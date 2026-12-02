@@ -1,0 +1,51 @@
+{
+ "checked_utc": "2026-12-02T18:36:53.392233+00:00",
+ "checker_files_checked": 13,
+ "checks": {
+  "evaluated_checker_files_frozen": true,
+  "experiment_code_committed": true,
+  "freeze_tag_commit_is_ancestor_of_head": true,
+  "inventories_equal_to_freeze": true,
+  "protocol_files_frozen": true,
+  "revision_freeze_sha256_frozen": true,
+  "rfc3161_tokens_present": true,
+  "roots_clone_is_this_repository": true,
+  "roots_manifest_sha256_frozen": true
+ },
+ "code_commit": "170d3b5c6f47201af9f7fc859cfc95f24e10713b",
+ "code_files_sha256": {
+  "scripts/revision_2026_12/README.md": "dbc72268b85d4fe72bb9ccf1fab4164ee0a3ef02c3ffbd091289498a0e8420e0",
+  "scripts/revision_2026_12/analysis/e0b_gate.py": "07593892f321a482d0b3412f740173a5fceb5e48dabb420051d483ba0f5b8059",
+  "scripts/revision_2026_12/preflight.py": "28b92eb2d0f95702d94d8261853aa24b7a4816ecf4c5b815eaa65ae200f525e0",
+  "scripts/revision_2026_12/revision_harness.diff": "0513032c7fdd05b265542e8ca063c74f33501f3c64172e64bc3338fde3883849",
+  "scripts/revision_2026_12/revision_harness.py": "6b7522a74279d9d403c14ac3c2bda29b99cf24a92924cca0a0c3646b047e0819",
+  "scripts/revision_2026_12/run_e0b.py": "b54eda5118859a71dc64bf1cbcc14d702a52a8c6e2b6239b144b222a3ee66ee4",
+  "scripts/revision_2026_12/selftest_revision_harness.py": "67791f3e01a7b8fe50b84f2cdc4ffabb070438df999a799591c237ca05678971"
+ },
+ "environments": {
+  "ENV_MIRP_B": {
+   "equal_to_freeze": true,
+   "inventory_sha256": "e5c860cd54e9dc4266eeaa2cb8ef665dfa3cff46a28329b915f00a9b1a8f0bcf",
+   "n_packages": 34,
+   "python": "3.13.5"
+  },
+  "ENV_PYR": {
+   "equal_to_freeze": true,
+   "inventory_sha256": "2b642d7bd81b2f5a006456df734c98e2e59554714cf1d3fbf58489eb841d214f",
+   "n_packages": 16,
+   "python": "3.10.11"
+  }
+ },
+ "experiment": "E0b",
+ "inventory_probe_sha256": "d372a078e259985336b90aae2c0492732ef7687be4de93d678ee694f585b4759",
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "passed": true,
+ "protocol_files_sha256_now": {
+  "protocol/revision_2026-12/DEVIATIONS.md": "00d36a05db1143622239cbb6ffd9bc4fda8f2e12565af37bb652b964257459bf",
+  "protocol/revision_2026-12/REVISION_PROTOCOL.md": "36a487de43183fd0a0bd66da45f43834a08c466ce6bb44829b128e0556662b9a",
+  "protocol/revision_2026-12/revision_protocol.json": "3ba9f915448a584dcd068ca7a58fece01a01176fbc682062ff101f4fe111f68b"
+ },
+ "protocol_id": "radaccord-revision-2026-12",
+ "revision_freeze_sha256": "e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be",
+ "schema": "radaccord-revision-preflight-1"
+}

@@ -1,0 +1,46 @@
+{
+ "code_commit": "170d3b5c6f47201af9f7fc859cfc95f24e10713b",
+ "code_files_sha256": {
+  "scripts/revision_2026_12/README.md": "dbc72268b85d4fe72bb9ccf1fab4164ee0a3ef02c3ffbd091289498a0e8420e0",
+  "scripts/revision_2026_12/analysis/e0b_gate.py": "07593892f321a482d0b3412f740173a5fceb5e48dabb420051d483ba0f5b8059",
+  "scripts/revision_2026_12/preflight.py": "28b92eb2d0f95702d94d8261853aa24b7a4816ecf4c5b815eaa65ae200f525e0",
+  "scripts/revision_2026_12/revision_harness.diff": "0513032c7fdd05b265542e8ca063c74f33501f3c64172e64bc3338fde3883849",
+  "scripts/revision_2026_12/revision_harness.py": "6b7522a74279d9d403c14ac3c2bda29b99cf24a92924cca0a0c3646b047e0819",
+  "scripts/revision_2026_12/run_e0b.py": "b54eda5118859a71dc64bf1cbcc14d702a52a8c6e2b6239b144b222a3ee66ee4",
+  "scripts/revision_2026_12/selftest_revision_harness.py": "67791f3e01a7b8fe50b84f2cdc4ffabb070438df999a799591c237ca05678971"
+ },
+ "concurrency": "one controller per engine, started together; slots run serially within each controller",
+ "controllers": {
+  "mirp": {
+   "environment": "ENV_MIRP_B",
+   "exit_code": 0,
+   "finished_utc": "2026-12-02T19:02:48.445832+00:00",
+   "started_utc": "2026-12-02T18:36:54.129187+00:00",
+   "wall_seconds": 1554.3166669999991
+  },
+  "pyradiomics": {
+   "environment": "ENV_PYR",
+   "exit_code": 0,
+   "finished_utc": "2026-12-02T18:46:12.246440+00:00",
+   "started_utc": "2026-12-02T18:36:54.111314+00:00",
+   "wall_seconds": 558.1351447000052
+  }
+ },
+ "deviations_md_sha256_at_start": "00d36a05db1143622239cbb6ffd9bc4fda8f2e12565af37bb652b964257459bf",
+ "experiment": "E0b",
+ "inputs": {
+  "freeze": "protocol/prospective_operational/coverage_freeze.json",
+  "freeze_sha256": "a6aa681e92833019bb13124d62e6094013ffd115384cc754c613a2e9afba2b37",
+  "plan": "protocol/prospective_operational/coverage_plan.json",
+  "plan_sha256": "5cb2e34b41c2217f8dea91ddabd411f05478702b75222d530319826f0003a983",
+  "private_manifest": "PRIV/cropped_inputs.json (frozen, read only)",
+  "private_manifest_sha256": "da4341633c9b21487052f51130d14b735637d4f066d50b88adde74cef4b1b6b3"
+ },
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "preflight_passed": true,
+ "protocol_id": "radaccord-revision-2026-12",
+ "protocol_section": "5.1",
+ "revision_freeze_sha256": "e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be",
+ "schema": "radaccord-revision-run-record-1",
+ "stray_files_in_working_directory": 0
+}
