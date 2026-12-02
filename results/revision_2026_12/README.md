@@ -1,0 +1,15 @@
+# Revision-stage results (protocol `radaccord-revision-2026-12`)
+
+> **Revision-stage, post hoc relative to the original frozen evaluation.** These analyses were designed after peer review and after the frozen results were known. Each was prespecified in the revision protocol (`protocol/revision_2026-12/REVISION_PROTOCOL.md`; freeze record SHA-256 `e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be`, publicly timestamped on 2026-12-02 before any of these experiments ran) and is author-run.
+
+Nothing in this folder replaces, re-scores or is pooled with the frozen results in `results/prospective_coverage/`, `results/prospective_timing/` and `results/prospective_aggregate.json` (protocol Section 0.3). Departures from the protocol are listed in `protocol/revision_2026-12/DEVIATIONS.md`.
+
+The records here are public and path-free: study identifiers, hashes, states and derived values. Worker logs, full native feature vectors, regenerated images and manifests with absolute paths are kept privately (protocol Section 1.5 item 6) and are bound here by SHA-256.
+
+## Contents
+
+| Folder | Experiment | Protocol section |
+|---|---|---|
+| `E0b/` | Realised native feature vectors of the 144 frozen coverage slots, digest-gated against the frozen ledgers | 5.1 |
+
+Every experiment folder holds `preflight.json` (checks made before the first worker), `run_record.json` (code commit and file hashes, inputs, environments, execution times) and the analysis outputs listed in its protocol section.

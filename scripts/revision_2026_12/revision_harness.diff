@@ -1,0 +1,388 @@
+diff --git a/scripts/run_operational_benchmark.py b/scripts/revision_2026_12/revision_harness.py
+index 2b4c7f2..27f4f6c 100644
+--- a/scripts/run_operational_benchmark.py
++++ b/scripts/revision_2026_12/revision_harness.py
+@@ -5,6 +5,27 @@ are loaded once per worker. Timing mode warms both arms before a measured pair;
+ coverage mode runs one un-warmed pair without estimating overhead. This is a
+ controlled development/validation experiment, not an
+ external-user study or a measurement of spontaneous error prevalence.
++
++Revision harness of protocol radaccord-revision-2026-12 (REVISION_PROTOCOL.md
++Section 1.4). This file is a copy of scripts/run_operational_benchmark.py; the
++published diff lists every change. Measurement, the AB/BA order, warm-up,
++digests, preservation comparison and the ledger structure are unchanged. Changes:
++  * location: the copy lives in scripts/revision_2026_12/, so ROOT is two levels up;
++  * environment gate: the interpreter's package inventory must equal the one
++    recorded in protocol/revision_2026-12/revision_freeze.json (PyRadiomics:
++    ENV_PYR; MIRP: ENV_MIRP_B), instead of the frozen plan's package versions;
++  * evaluated checker: the SHA-256 of the checker files bound in the revision
++    freeze are verified before every run, and the import locations of radaccord
++    and of the frozen study helpers must lie inside this repository (Section 1.2);
++  * feature vectors: with --vector-dir, the full native outputs of both arms
++    (PyRadiomics key/values; MIRP table with column names) are kept in a private
++    file per slot; the public ledger holds the file's SHA-256 and a check that the
++    stored values reproduce the ledger digests;
++  * settings: --timeout-seconds overrides the plan's per-pair timeout;
++  * worker records: UTC window, AC-line state, battery percentage and active
++    power scheme before and after each worker (Section 1.5 item 7);
++  * output locations: public output under results/revision_2026_12/; private
++    logs and vectors outside the repository (Section 1.5 item 6).
+ """
+ from __future__ import annotations
+ 
+@@ -21,13 +42,14 @@ import platform
+ import re
+ import subprocess
+ import sys
++import tempfile
+ import time
+ 
+ for _variable in ('OPENBLAS_NUM_THREADS', 'OMP_NUM_THREADS', 'MKL_NUM_THREADS',
+                   'NUMEXPR_NUM_THREADS', 'ITK_GLOBAL_DEFAULT_NUMBER_OF_THREADS'):
+     os.environ[_variable] = '1'
+ 
+-ROOT = Path(__file__).resolve().parents[1]
++ROOT = Path(__file__).resolve().parents[2]
+ sys.path.insert(0, str(ROOT))
+ sys.path.insert(0, str(ROOT/'scripts'))
+ from run_native_study import digest, json_value, mirp_objects, pair_synthetic, sitk
+@@ -47,6 +69,202 @@ REQUIRED_FREEZE_FILES = {
+     'software/physical_contracts.py', 'software/sampling_contracts.py',
+ }
+ 
++# Revision-stage additions (protocol radaccord-revision-2026-12, Sections 1.2-1.5).
++REVISION_PROTOCOL_ID = 'radaccord-revision-2026-12'
++REVISION_FREEZE_SHA256 = 'e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be'
++REVISION_FREEZE = ROOT/'protocol'/'revision_2026-12'/'revision_freeze.json'
++ENGINE_ENVIRONMENTS = {'pyradiomics': 'ENV_PYR', 'mirp': 'ENV_MIRP_B'}
++VECTOR_SCHEMA = 'radaccord-revision-native-vectors-1'
++# Identical to the probe that recorded the inventories bound in the revision freeze.
++INVENTORY_PROBE = (
++    "import hashlib, importlib.metadata as md, json, platform, sys\n"
++    "packages, shadowed = {}, []\n"
++    "for dist in md.distributions():\n"
++    "    name = dist.metadata.get('Name')\n"
++    "    if not name:\n"
++    "        continue\n"
++    "    key = name.lower().replace('_', '-')\n"
++    "    location = str(getattr(dist, '_path', ''))\n"
++    "    if key in packages:\n"
++    "        shadowed.append({'name': name, 'version': dist.version, 'location': location})\n"
++    "        continue\n"
++    "    packages[key] = {'name': name, 'version': dist.version, 'location': location}\n"
++    "flat = {v['name']: v['version'] for v in packages.values()}\n"
++    "canonical = json.dumps({'python': platform.python_version(), 'packages': flat}, sort_keys=True, separators=(',', ':'))\n"
++    "print(json.dumps({'python': platform.python_version(), 'sys_version': sys.version, 'platform': platform.platform(),\n"
++    "                  'implementation': platform.python_implementation(), 'executable': sys.executable,\n"
++    "                  'prefix': sys.prefix, 'base_prefix': sys.base_prefix, 'sys_path': sys.path,\n"
++    "                  'packages': dict(sorted(flat.items(), key=lambda kv: kv[0].lower())),\n"
++    "                  'shadowed_duplicates': shadowed, 'n_packages': len(flat),\n"
++    "                  'inventory_sha256': hashlib.sha256(canonical.encode('utf-8')).hexdigest()}))\n"
++)
++POWER_SCHEMES = {'381b4222-f694-41f0-9685-ff5bb260df2e': 'Balanced',
++                 '8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c': 'High performance',
++                 'a1841308-3541-4fab-bc81-f71556f20b4a': 'Power saver',
++                 'e9a42b02-d5df-448d-aa00-03f14749eb61': 'Ultimate Performance'}
++POWER_OVERLAYS = {'961cc777-2547-4f9d-8174-7d86181b8a7a': 'Best power efficiency',
++                  '00000000-0000-0000-0000-000000000000': 'Balanced',
++                  '3af9b8d9-7c97-431d-ad78-34a8bfea439f': 'Better performance',
++                  'ded574b5-45a0-4f42-8737-46345c09c238': 'Best performance'}
++
++
++def revision_freeze_record(path):
++    if digest(path) != REVISION_FREEZE_SHA256:
++        raise ValueError('The revision freeze record differs from the frozen record.')
++    return json.loads(path.read_text(encoding='utf-8'))
++
++
++def revision_environment_gate(revision_freeze, engine):
++    """Section 1.3: the inventory must equal the one recorded at the revision freeze."""
++    name = ENGINE_ENVIRONMENTS[engine]
++    expected = revision_freeze_record(revision_freeze)['environment_inventories_at_freeze'][name]
++    with tempfile.TemporaryDirectory(prefix='radaccord_inventory_') as cwd:
++        process = subprocess.run([sys.executable, '-I', '-B', '-X', 'utf8', '-c', INVENTORY_PROBE], cwd=cwd,
++                                 check=True, capture_output=True, text=True, encoding='utf-8')
++    observed = json.loads(process.stdout)
++    if observed['python'] != expected['python'] or observed['inventory_sha256'] != expected['inventory_sha256']:
++        raise ValueError('The Python environment differs from the revision freeze.')
++    return {'environment': name, 'python': observed['python'], 'n_packages': observed['n_packages'],
++            'inventory_sha256': observed['inventory_sha256'],
++            'probe_sha256': hashlib.sha256(INVENTORY_PROBE.encode('utf-8')).hexdigest()}
++
++
++def checker_hash_gate(revision_freeze):
++    """Section 1.2: the evaluated checker files must equal their frozen SHA-256 values."""
++    files = revision_freeze_record(revision_freeze)['evaluated_checker_files_in_CLONE']['files_sha256']
++    package = {f'radaccord/{path.name}' for path in (ROOT/'radaccord').glob('*.py')}
++    if not package <= files.keys() or any(digest(ROOT/relative) != expected for relative, expected in files.items()):
++        raise ValueError('An evaluated checker file differs from the revision freeze.')
++    return {'files_checked': len(files), 'all_equal': True}
++
++
++def import_locations():
++    """Section 1.2: radaccord and the frozen study helpers must be imported from this repository."""
++    import radaccord
++    import run_native_study
++    locations = {}
++    for name, module in (('radaccord', radaccord), ('run_native_study', run_native_study)):
++        path = Path(module.__file__).resolve()
++        inside = ROOT in path.parents
++        locations[name] = {'inside_repository': inside, 'relative_path': path.relative_to(ROOT).as_posix() if inside else None}
++    if not all(value['inside_repository'] for value in locations.values()):
++        raise ValueError('An evaluated module was imported from outside the repository.')
++    return locations
++
++
++def power_state():
++    """Section 1.5 item 7: UTC time, AC-line state, battery percentage and active power scheme."""
++    state = {'utc': datetime.now(timezone.utc).isoformat(), 'available': False}
++    if sys.platform != 'win32':
++        return state
++    import ctypes
++    from ctypes import wintypes
++    class Status(ctypes.Structure):
++        _fields_ = [('ACLineStatus', ctypes.c_ubyte), ('BatteryFlag', ctypes.c_ubyte),
++                    ('BatteryLifePercent', ctypes.c_ubyte), ('SystemStatusFlag', ctypes.c_ubyte),
++                    ('BatteryLifeTime', wintypes.DWORD), ('BatteryFullLifeTime', wintypes.DWORD)]
++    class Guid(ctypes.Structure):
++        _fields_ = [('Data1', wintypes.DWORD), ('Data2', wintypes.WORD), ('Data3', wintypes.WORD),
++                    ('Data4', ctypes.c_ubyte*8)]
++    def text(guid):
++        tail = bytes(guid.Data4)
++        return f'{guid.Data1:08x}-{guid.Data2:04x}-{guid.Data3:04x}-{tail[:2].hex()}-{tail[2:].hex()}'
++    kernel = ctypes.WinDLL('kernel32', use_last_error=True)
++    status = Status()
++    if kernel.GetSystemPowerStatus(ctypes.byref(status)):
++        state.update(available=True, ac_line={0: 'offline', 1: 'online'}.get(status.ACLineStatus, 'unknown'),
++                     battery_percent=None if status.BatteryLifePercent == 255 else int(status.BatteryLifePercent),
++                     battery_saver=bool(status.SystemStatusFlag & 1))
++    try:
++        powrprof = ctypes.WinDLL('powrprof', use_last_error=True)
++        active = ctypes.POINTER(Guid)()
++        if powrprof.PowerGetActiveScheme(None, ctypes.byref(active)) == 0 and active:
++            scheme = text(active.contents)
++            kernel.LocalFree.argtypes = (ctypes.c_void_p,)
++            kernel.LocalFree(ctypes.cast(active, ctypes.c_void_p))
++            state['power_scheme'] = {'guid': scheme, 'name': POWER_SCHEMES.get(scheme, 'custom')}
++        overlay = Guid()
++        getter = getattr(powrprof, 'PowerGetEffectiveOverlayScheme', None)
++        if getter is not None and getter(ctypes.byref(overlay)) == 0:
++            mode = text(overlay)
++            state['power_mode_overlay'] = {'guid': mode, 'name': POWER_OVERLAYS.get(mode, 'other')}
++    except OSError:
++        pass
++    return state
++
++
++def encode_value(value):
++    """Lossless JSON form of a native output value (finite floats round-trip through repr)."""
++    if value is None or isinstance(value, (bool, str)):
++        return value
++    if isinstance(value, np.bool_):
++        return bool(value)
++    if isinstance(value, (int, np.integer)):
++        return int(value)
++    if isinstance(value, (float, np.floating)):
++        number = float(value)
++        if math.isfinite(number):
++            return number
++        return {'nonfinite': 'nan' if math.isnan(number) else ('inf' if number > 0 else '-inf')}
++    if isinstance(value, np.ndarray):
++        return {'ndarray': value.dtype.str, 'shape': list(value.shape), 'values': encode_value(value.tolist())}
++    if isinstance(value, (list, tuple)):
++        return [encode_value(item) for item in value]
++    return {'unsupported_type': type(value).__name__, 'repr': repr(value)}
++
++
++def decode_value(value):
++    if isinstance(value, dict):
++        if 'nonfinite' in value:
++            return float(value['nonfinite'])
++        if 'ndarray' in value:
++            return decode_value(value['values'])
++        raise ValueError('A stored native value has an unsupported type.')
++    if isinstance(value, list):
++        return [decode_value(item) for item in value]
++    return value
++
++
++def native_output_payload(value):
++    if hasattr(value, 'select_dtypes'):  # MIRP table
++        return {'kind': 'table', 'columns': [str(column) for column in value.columns],
++                'dtypes': [str(dtype) for dtype in value.dtypes],
++                'index': [encode_value(item) for item in value.index.tolist()],
++                'rows': [[encode_value(item) for item in row] for row in value.itertuples(index=False, name=None)],
++                'digest_columns': [str(column) for column in value.select_dtypes(include=np.number).columns]}
++    return {'kind': 'mapping', 'entries': [[str(key), encode_value(item)] for key, item in value.items()]}
++
++
++def payload_digest(payload):
++    """Recompute the ledger digest (feature_comparison) from a stored native output."""
++    if payload['kind'] == 'mapping':
++        return feature_digest({key: decode_value(item) for key, item in payload['entries']})
++    position = {name: index for index, name in enumerate(payload['columns'])}
++    return feature_digest({name: decode_value(payload['rows'][0][position[name]]) for name in payload['digest_columns']})
++
++
++def write_native_vectors(vector_dir, slot, outputs, record):
++    """Keep both arms' native outputs privately; return the public, path-free record."""
++    payload = {'schema': VECTOR_SCHEMA, 'protocol_id': REVISION_PROTOCOL_ID, 'engine': slot['engine'],
++               'slot': slot['slot'], 'input_id': slot['input_id'], 'workflow': slot['workflow'],
++               'config_sha256': slot['config_sha256'], 'arms': {}}
++    for arm, role in (('A', 'direct'), ('B', 'audited')):
++        if arm in outputs:
++            payload['arms'][arm] = {'role': role, **native_output_payload(outputs[arm])}
++    data = (json.dumps(payload, separators=(',', ':'), allow_nan=False)+'\n').encode('utf-8')
++    target = vector_dir/f"{slot['slot']:05d}.json"
++    temporary = target.with_suffix('.tmp')
++    temporary.write_bytes(data)
++    temporary.replace(target)
++    stored = json.loads(target.read_bytes().decode('utf-8'))
++    expected = {'A': record.get('baseline_values'), 'B': record.get('observed_values')}
++    arms = {arm: {'role': body['role'], 'kind': body['kind'],
++                  'entries': len(body['entries']) if body['kind'] == 'mapping' else len(body['columns']),
++                  'digest_equals_record': payload_digest(body) == expected[arm]}
++            for arm, body in stored['arms'].items()}
++    return {'completed': True, 'file': target.name, 'sha256': hashlib.sha256(data).hexdigest(), 'bytes': len(data),
++            'arms': arms}
++
+ 
+ def emit(handle, record):
+     handle.write(json.dumps(json_value(record), sort_keys=True, allow_nan=False)+'\n')
+@@ -342,6 +560,7 @@ def measure_pair(engine, pair, modality, identity, config, order, *, mode='timin
+                           absolute_overhead_seconds=audited-direct, paired_log_ratio=math.log(audited/direct))
+     else:
+         result['reason_code'] = 'measured_pair_incomplete' if mode == 'timing' else 'coverage_pair_incomplete'
++    result['_native_outputs'] = outputs  # revision: taken out of the record by worker()
+     return result
+ 
+ 
+@@ -386,10 +605,13 @@ def worker(args, plan, slot):
+     item = next(value for value in plan['inputs'] if value['id'] == slot['input_id'])
+     workflow = next(value for value in plan['workflows'] if value['id'] == slot['workflow'])
+     record = dict(slot)
++    native_outputs = {}
+     try:
+         pair = load_pair(item, args.private_inputs)
+-        record.update(measure_pair(args.engine, pair, item['modality'], item['id'],
+-                                   workflow['configs'][args.engine], slot['order'], mode=plan['mode']))
++        measured = measure_pair(args.engine, pair, item['modality'], item['id'],
++                                workflow['configs'][args.engine], slot['order'], mode=plan['mode'])
++        native_outputs = measured.pop('_native_outputs', {})
++        record.update(measured)
+         # A single copy per input/engine: repeated timing pairs are not new fault cases.
+         first = next(value for value in planned_slots(plan, args.engine) if value['input_id'] == item['id'])
+         if plan['mode'] == 'coverage' and slot['slot'] == first['slot']:
+@@ -400,6 +622,17 @@ def worker(args, plan, slot):
+                                                       'exception_type': type(error).__name__}
+     except Exception as error:
+         record.update(completed=False, exception_type=type(error).__name__, reason_code='benchmark_worker_failed')
++    record['revision_environment'] = args.environment_gate
++    record['revision_imports'] = args.import_locations
++    if args.vector_dir is not None:
++        if not native_outputs:
++            record['native_vectors'] = {'completed': False, 'reason_code': 'no_native_outputs'}
++        else:
++            try:
++                record['native_vectors'] = write_native_vectors(args.vector_dir, slot, native_outputs, record)
++            except Exception as error:
++                record['native_vectors'] = {'completed': False, 'reason_code': 'native_vectors_failed',
++                                            'exception_type': type(error).__name__}
+     temporary = args.worker_result.with_suffix('.tmp')
+     temporary.write_text(json.dumps(json_value(record), sort_keys=True, allow_nan=False)+'\n', encoding='utf-8')
+     temporary.replace(args.worker_result)
+@@ -461,12 +694,31 @@ def run_controller(args, plan, freeze):
+     public, private = args.output.resolve(), args.private_log_dir.resolve()
+     if public == private or public in private.parents or private in public.parents:
+         raise ValueError('Public output and private logs must use separate, non-nested directories.')
++    vectors = args.vector_dir.resolve() if args.vector_dir is not None else None
++    if (ROOT/'results'/'revision_2026_12').resolve() not in public.parents:
++        raise ValueError('Revision output must lie under results/revision_2026_12/.')
++    for location in (private, vectors):
++        if location is not None and (location == ROOT or ROOT in location.parents):
++            raise ValueError('Private logs and native vectors must lie outside the repository.')
++    if vectors is not None and (vectors.exists() or vectors == private or private in vectors.parents
++                                or vectors in private.parents):
++        raise ValueError('Specify a new native-vector directory, separate from the private logs.')
++    timeout = plan['timeout_seconds_per_pair'] if args.timeout_seconds is None else args.timeout_seconds
+     args.output.mkdir(parents=True); args.private_log_dir.mkdir(parents=True)
++    if vectors is not None:
++        vectors.mkdir(parents=True)
+     (args.output/'planned_slots.json').write_text(json.dumps(slots, indent=2)+'\n', encoding='utf-8')
+     started = datetime.now(timezone.utc).isoformat()
+     metadata = {'schema_version': SCHEMA, 'mode': plan['mode'], 'engine': args.engine,
+                 'planned': len(slots), 'started_utc': started, 'plan_sha256': digest(args.plan),
+                 'freeze_sha256': digest(args.freeze)}
++    metadata['revision'] = {'protocol_id': REVISION_PROTOCOL_ID,
++                            'harness': Path(__file__).resolve().relative_to(ROOT).as_posix(),
++                            'harness_sha256': digest(Path(__file__).resolve()),
++                            'revision_freeze_sha256': digest(args.revision_freeze),
++                            'environment': args.environment_gate, 'checker': args.checker_gate,
++                            'imports': args.import_locations, 'timeout_seconds_per_pair': timeout,
++                            'native_vectors_retained': vectors is not None}
+     (args.output/'run_metadata.json').write_text(json.dumps(metadata, indent=2)+'\n', encoding='utf-8')
+     rows = []
+     with (args.output/'cases.jsonl').open('w', encoding='utf-8', newline='\n') as ledger, \
+@@ -479,12 +731,16 @@ def run_controller(args, plan, freeze):
+                        '--worker-slot', str(slot['slot']), '--worker-result', str(result_path)]
+             if args.private_inputs is not None:
+                 command.extend(['--private-inputs', str(args.private_inputs)])
++            command.extend(['--revision-freeze', str(args.revision_freeze)])
++            if args.vector_dir is not None:
++                command.extend(['--vector-dir', str(args.vector_dir)])
++            power_before = power_state()
+             start = time.perf_counter()
+             emit(starts, {**slot, 'attempt_started_utc': datetime.now(timezone.utc).isoformat()})
+             with (args.private_log_dir/f"{slot['slot']:05d}.log").open('wb') as log:
+                 try:
+                     process = subprocess.run(command, stdout=log, stderr=subprocess.STDOUT,
+-                        timeout=plan['timeout_seconds_per_pair'], check=False)
++                        timeout=timeout, check=False)
+                     if process.returncode == 0 and result_path.is_file():
+                         payload = json.loads(result_path.read_text(encoding='utf-8'))
+                         if any(payload.get(key) != value for key, value in slot.items()):
+@@ -497,6 +753,7 @@ def run_controller(args, plan, freeze):
+                 except (OSError, ValueError):
+                     record.update(completed=False, reason_code='worker_record_unavailable')
+             record['worker_wall_seconds'] = time.perf_counter()-start
++            record['revision_worker_window'] = {'power_before': power_before, 'power_after': power_state()}
+             rows.append(record); emit(ledger, record)
+             emit(sys.stdout, {'engine': args.engine, 'retained_slots': len(rows), 'planned_slots': len(slots)})
+     summary = {'schema_version': SCHEMA, 'analysis_role': 'controlled_operational_benchmark',
+@@ -505,6 +762,16 @@ def run_controller(args, plan, freeze):
+                'started_utc': started, 'finished_utc': datetime.now(timezone.utc).isoformat(),
+                'plan_sha256': digest(args.plan), 'freeze_sha256': digest(args.freeze),
+                'records_sha256': digest(args.output/'cases.jsonl'), **summarize(rows, plan['mode'])}
++    windows = [row['revision_worker_window'] for row in rows]
++    vector_records = [row.get('native_vectors', {}) for row in rows]
++    summary['revision'] = {**metadata['revision'],
++                           'workers_with_ac_line_not_online': sum(
++                               any(window[key].get('ac_line') != 'online' for key in ('power_before', 'power_after'))
++                               for window in windows),
++                           'native_vectors_completed': sum(bool(value.get('completed')) for value in vector_records),
++                           'native_vector_arms_reproducing_record_digest': sum(
++                               arm.get('digest_equals_record') is True
++                               for value in vector_records for arm in value.get('arms', {}).values())}
+     (args.output/'summary.json').write_text(json.dumps(json_value(summary), indent=2, allow_nan=False)+'\n', encoding='utf-8')
+     return summary
+ 
+@@ -519,10 +786,18 @@ def main(argv=None):
+     parser.add_argument('--private-log-dir', type=Path)
+     parser.add_argument('--worker-slot', type=int)
+     parser.add_argument('--worker-result', type=Path)
++    parser.add_argument('--revision-freeze', type=Path, default=REVISION_FREEZE)
++    parser.add_argument('--vector-dir', type=Path)
++    parser.add_argument('--timeout-seconds', type=float)
+     args = parser.parse_args(argv)
+     plan = validate_plan(json.loads(args.plan.read_text(encoding='utf-8')))
+     freeze = verify_freeze(args.freeze, args.plan, args.private_inputs)
+-    verify_environment(freeze, args.engine)
++    # Revision gates (Sections 1.2 and 1.3) replace verify_environment(freeze, args.engine).
++    args.checker_gate = checker_hash_gate(args.revision_freeze)
++    args.environment_gate = revision_environment_gate(args.revision_freeze, args.engine)
++    args.import_locations = import_locations()
++    if args.timeout_seconds is not None and not 0 < args.timeout_seconds < 86400:
++        raise ValueError('Supply a finite positive per-pair timeout below one day.')
+     if any(item['kind'] == 'image' for item in plan['inputs']) and args.private_inputs is None:
+         raise ValueError('Image inputs require the frozen private manifest.')
+     if args.worker_slot is not None:
