@@ -1,0 +1,109 @@
+{
+  "schema": "radaccord-revision-freeze-1",
+  "protocol_id": "radaccord-revision-2026-12",
+  "phase_label": "revision-2026-12",
+  "freeze_part": "(i) freeze record, REVISION_PROTOCOL.md Section 14",
+  "written_utc": "2026-12-02T18:12:57+00:00",
+  "protocol_files_sha256": {
+    "protocol/revision_2026-12/REVISION_PROTOCOL.md": "36a487de43183fd0a0bd66da45f43834a08c466ce6bb44829b128e0556662b9a",
+    "protocol/revision_2026-12/revision_protocol.json": "3ba9f915448a584dcd068ca7a58fece01a01176fbc682062ff101f4fe111f68b",
+    "protocol/revision_2026-12/DEVIATIONS.md": "0b60f862204d86638476873e04351629b48ae501e1fa46ae9ec6c33efeda8c22"
+  },
+  "deviations_at_freeze": "none recorded",
+  "private_roots_manifest": {
+    "path": "REVPRIV/roots.json",
+    "sha256": "ccc612e099a0cfad972ec1704c42b5864c6ceb752c9403b2bee06e9b9e7fecf0",
+    "visibility": "private; bound by hash only"
+  },
+  "environment_inventories_at_freeze": {
+    "method": "python -I -B -X utf8 -c PROBE from an empty working directory; first distribution on sys.path wins (names compared lower-cased, '_' -> '-'); inventory_sha256 = SHA-256 of the canonical JSON {\"packages\": {...}, \"python\": \"...\"} with sort_keys=True and separators (',', ':')",
+    "recorded_utc": "2026-12-02T18:12:54.621026+00:00",
+    "ENV_HIST_241": {
+      "python": "3.13.17",
+      "inventory_sha256": "5523e522e8321cda2a8fce0296877de789d232b880b71f57490631e0c7851005",
+      "protocol_section_1_3_sha256": "5523e522e8321cda2a8fce0296877de789d232b880b71f57490631e0c7851005",
+      "equal_to_protocol_section_1_3": true
+    },
+    "ENV_HIST_242": {
+      "python": "3.13.17",
+      "inventory_sha256": "bf924acc92a925ca4ed199d22e21564a2d51fd8f93d68ecb96a81daad5eff6c9",
+      "protocol_section_1_3_sha256": "bf924acc92a925ca4ed199d22e21564a2d51fd8f93d68ecb96a81daad5eff6c9",
+      "equal_to_protocol_section_1_3": true
+    },
+    "ENV_MIRP_B": {
+      "python": "3.13.5",
+      "inventory_sha256": "e5c860cd54e9dc4266eeaa2cb8ef665dfa3cff46a28329b915f00a9b1a8f0bcf",
+      "protocol_section_1_3_sha256": null,
+      "note": "no value printed in Section 1.3; bound by this record"
+    },
+    "ENV_ORACLE": {
+      "python": "3.13.17",
+      "inventory_sha256": "8c374991a3bbe5c52417fca124639953bc2193e10e785d86cd9eaa6c96d9d7b1",
+      "protocol_section_1_3_sha256": "8c374991a3bbe5c52417fca124639953bc2193e10e785d86cd9eaa6c96d9d7b1",
+      "equal_to_protocol_section_1_3": true
+    },
+    "ENV_PYR": {
+      "python": "3.10.11",
+      "inventory_sha256": "2b642d7bd81b2f5a006456df734c98e2e59554714cf1d3fbf58489eb841d214f",
+      "protocol_section_1_3_sha256": "2b642d7bd81b2f5a006456df734c98e2e59554714cf1d3fbf58489eb841d214f",
+      "equal_to_protocol_section_1_3": true
+    },
+    "ENV_TOOLS": {
+      "python": "3.13.17",
+      "inventory_sha256": "f746061201104de29528ecc6b7d33fa5d50c120ebb95b87b3a97cc8a3f75817b",
+      "protocol_section_1_3_sha256": "f746061201104de29528ecc6b7d33fa5d50c120ebb95b87b3a97cc8a3f75817b",
+      "equal_to_protocol_section_1_3": true
+    }
+  },
+  "e0_record": {
+    "path": "REVPRIV/replay/replay_gate.json",
+    "sha256": "365a7c806f518538e14437eeb4ef80e8eaa1aae93cddee50de5d4d72f8c4e5d6",
+    "verdict": "PASS",
+    "slots_passing_all_checks": 144,
+    "slots_total": 144,
+    "written_utc": "2026-12-01T15:28:38.179702+00:00"
+  },
+  "evaluated_software": {
+    "name": "RadAccord",
+    "version": "1.3.0rc1",
+    "commit": "67b06164dedd83c88efd19c602d1206489fd6a03",
+    "tag": "v1.3.0rc1"
+  },
+  "clone_state_before_freeze_commit": {
+    "branch": "revision-2026-12",
+    "head": "67b06164dedd83c88efd19c602d1206489fd6a03"
+  },
+  "evaluated_checker_files_in_CLONE": {
+    "files_sha256": {
+      "radaccord/__init__.py": "ecea5cad62b61b8e979df6fa0a3074d958c6203c9ea3c5e8a07af18c6e1da3a3",
+      "radaccord/__main__.py": "e5e93319e53fa96fabcf268f0fecfa3be1fab941d86a5ff7fb0bb438586e268e",
+      "radaccord/cli.py": "d8b71f3a9cf464a7d2e4f8fb6158748a70b5eb59b0a768e1ae00c00bc6bd5f48",
+      "radaccord/evidence.py": "108c2052959453dca928080532fbdbf94292c8376d7bbd01c919e8cdb7d64491",
+      "radaccord/legacy.py": "189bda551b5ee44831b9e82f10c17a6646875e0264978d0bd1af07cc033c9118",
+      "radaccord/mirp.py": "088b07c15c76658251e06afea7a47bca598a4ed1720cf5fb25ebe4ac9c08f9b6",
+      "radaccord/numerics.py": "cf78a7ea093dcc114d2cbf266f8240e7fab9041c45afc0f7d3f145cd92fb2d67",
+      "radaccord/operators.py": "fe2ee69516be4f3abd265ea5f5d199ef97397f9dec222173f778fabfe66eb8b7",
+      "radaccord/pyradiomics.py": "52f8419562f972206c469ca1d2ef1a21cd77556d54f0c2d71482f3f017f74629",
+      "radaccord/reporting.py": "75922b10427e28732d292d372dff15c5e4d507408bbb19265a58610c899d15ce",
+      "radaccord_sampling.py": "d48a7804f5ab3dd0e45cb752834e7565578ff49cfb3a5ff3c263575b357525a7",
+      "software/sampling_contracts.py": "a84cb4770c80028cf529252a8a7319e870033a344bdf07628482e273731606a9",
+      "software/physical_contracts.py": "b2ddc6b63ed65245d4c0104c72f126b01ea337d1fb393c8e2ae27477427eb6b2"
+    },
+    "verification": "each value recomputed from the file in CLONE and found equal to Appendix C.1 of REVISION_PROTOCOL.md (and revision_protocol.json), to the git blob at v1.3.0rc1, and to the frozen freeze record (protocol/prospective_freeze.json; radaccord_sampling.py: protocol/sampling_freeze.json)",
+    "equal_to_appendix_C1": true
+  },
+  "revision_code_at_freeze": {
+    "location": "scripts/revision_2026_12/",
+    "exists": false,
+    "files_sha256": {}
+  },
+  "additional_private_records_sha256": {
+    "REVENV/inventory_freeze.json": "a5cadd9d422349d061fb767c8d2b327571bcc379351385268f271652167cfbaf",
+    "REVPRIV/freeze/drafting_census/inputs_census.json": "c851d55bf6da1a0f7bf84d2ffdc21f9b9a6b4cc9b10e4577269c5b38ec1fcb41"
+  },
+  "analysis_cutoff": {
+    "utc": "2027-01-04 23:59 UTC",
+    "basis": "Section 4, as proposed; no different date fixed at freeze"
+  },
+  "statement": "No experiment of this protocol other than the E0 reproduction gate has been executed."
+}
