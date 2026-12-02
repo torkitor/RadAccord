@@ -10,6 +10,9 @@ All code of the revision protocol lives here (`protocol/revision_2026-12/REVISIO
 | `selftest_revision_harness.py` | Self-test on synthetic inputs only (no study image): lossless storage of native outputs, one synthetic slot end to end, and the refusals of the harness. |
 | `run_e0b.py` | E0b launcher (Section 5.1). |
 | `analysis/e0b_gate.py` | E0b gate: comparison with the frozen ledgers and frozen private worker records, and checks of the stored native vectors. |
+| `run_e6a.py` | E6a launcher (Section 11.1): `git archive` export of v1.2.0rc3 for E6a-0, this repository for E6a-1, MIRP 2.4.1 and 2.4.2. |
+| `e6a_regression_launcher.py` | The `-I` launcher that runs the frozen `scripts/reproduce_mirp_nifti_regression.py` unchanged after checking where `radaccord` and `mirp` are imported from. |
+| `analysis/e6a_compare.py` | E6a comparison with the stored 1.2.0rc3 records (T-E6.1). |
 
 Each experiment's execution code and analysis script is committed before that experiment starts; its run record lists the commit and the SHA-256 of every file in this folder.
 
