@@ -35,20 +35,22 @@ The public push of Section 14 (iii) came first: the repository host records the 
 |---|---|
 | `freetsa/revision_freeze.json.tsq` | RFC 3161 request (DER) |
 | `freetsa/revision_freeze.json.tsr` | RFC 3161 response holding the token (DER) |
-| `freetsa/cacert.pem` | FreeTSA root certificate, as published by the authority |
-| `freetsa/tsa.crt` | FreeTSA time-stamping certificate, as published by the authority |
+| `freetsa/cacert.crt` | FreeTSA root certificate (PEM), published by the authority as `cacert.pem` |
+| `freetsa/tsa.crt` | FreeTSA time-stamping certificate (PEM), as published by the authority |
 | `digicert/revision_freeze.json.tsq` | RFC 3161 request (DER) |
 | `digicert/revision_freeze.json.tsr` | RFC 3161 response holding the token (DER) |
-| `digicert/DigiCertTrustedRootG4.pem` | DigiCert Trusted Root G4, as published by the authority |
-| `digicert/chain.pem` | The certificates embedded in the DigiCert token: responder, intermediate and cross-signed root |
+| `digicert/DigiCertTrustedRootG4.crt` | DigiCert Trusted Root G4, published by the authority in DER and converted here to PEM |
+| `digicert/chain.crt` | The certificates embedded in the DigiCert token (PEM): responder, intermediate and cross-signed root |
+
+All certificate files are PEM text with the `.crt` extension and contain no keys.
 
 ## How to verify
 
 From `protocol/revision_2026-12/` (tested with OpenSSL 3.5):
 
 ```
-openssl ts -verify -data revision_freeze.json -in timestamp/freetsa/revision_freeze.json.tsr -CAfile timestamp/freetsa/cacert.pem -untrusted timestamp/freetsa/tsa.crt
-openssl ts -verify -data revision_freeze.json -in timestamp/digicert/revision_freeze.json.tsr -CAfile timestamp/digicert/DigiCertTrustedRootG4.pem -untrusted timestamp/digicert/chain.pem
+openssl ts -verify -data revision_freeze.json -in timestamp/freetsa/revision_freeze.json.tsr -CAfile timestamp/freetsa/cacert.crt -untrusted timestamp/freetsa/tsa.crt
+openssl ts -verify -data revision_freeze.json -in timestamp/digicert/revision_freeze.json.tsr -CAfile timestamp/digicert/DigiCertTrustedRootG4.crt -untrusted timestamp/digicert/chain.crt
 ```
 
 Both commands print `Verification: OK`. OpenSSL also warns that the time-stamping certificate "is not a CA cert". This warning is expected and does not affect the result.
