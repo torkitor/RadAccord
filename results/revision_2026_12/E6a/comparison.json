@@ -1,0 +1,1072 @@
+{
+ "E6a_0_gate": {
+  "passed": true,
+  "per_version": {
+   "2.4.1": true,
+   "2.4.2": true
+  }
+ },
+ "E6a_1_prediction": {
+  "holds": true,
+  "per_version": {
+   "2.4.1": true,
+   "2.4.2": true
+  }
+ },
+ "attribution_note": "E6a-0 passed: differences in E6a-1, if any, are attributable to the checker change.",
+ "compared_utc": "2026-12-02T19:04:33.962521+00:00",
+ "excluded_from_E6a_0_equality": [
+  "runtime_seconds",
+  "environment.python"
+ ],
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "protocol_section": "11.1",
+ "reference": "results/mirp_nifti_regression/{2.4.1,2.4.2}.json (checker 1.2.0rc3)",
+ "schema": "radaccord-revision-e6a-comparison-1",
+ "table_T_E6_1": [
+  {
+   "E6a_0": {
+    "corner_error_identical": true,
+    "max_corner_error_mm": 9.610960191761888e-07,
+    "status": "satisfied",
+    "status_identical": true
+   },
+   "E6a_1": {
+    "array_exact": true,
+    "corner_error_identical": true,
+    "mask_exact": true,
+    "max_corner_error_mm": 9.610960191761888e-07,
+    "paired_export_geometry_agrees": true,
+    "status": "satisfied",
+    "status_identical": true
+   },
+   "E6a_1_verification_fields_differing": [
+    "$.contract.antialias_quantisation",
+    "$.contract.output_quantisation"
+   ],
+   "export": "axis_aligned",
+   "mirp_version": "2.4.1",
+   "stored_1_2_0rc3": {
+    "max_corner_error_mm": 9.610960191761888e-07,
+    "status": "satisfied"
+   }
+  },
+  {
+   "E6a_0": {
+    "corner_error_identical": true,
+    "max_corner_error_mm": 10.696383924212057,
+    "status": "violated",
+    "status_identical": true
+   },
+   "E6a_1": {
+    "array_exact": true,
+    "corner_error_identical": true,
+    "mask_exact": true,
+    "max_corner_error_mm": 10.696383924212057,
+    "paired_export_geometry_agrees": true,
+    "status": "violated",
+    "status_identical": true
+   },
+   "E6a_1_verification_fields_differing": [
+    "$.contract.antialias_quantisation",
+    "$.contract.output_quantisation"
+   ],
+   "export": "oblique_z",
+   "mirp_version": "2.4.1",
+   "stored_1_2_0rc3": {
+    "max_corner_error_mm": 10.696383924212057,
+    "status": "violated"
+   }
+  },
+  {
+   "E6a_0": {
+    "corner_error_identical": true,
+    "max_corner_error_mm": 11.12241775716272,
+    "status": "violated",
+    "status_identical": true
+   },
+   "E6a_1": {
+    "array_exact": true,
+    "corner_error_identical": true,
+    "mask_exact": true,
+    "max_corner_error_mm": 11.12241775716272,
+    "paired_export_geometry_agrees": true,
+    "status": "violated",
+    "status_identical": true
+   },
+   "E6a_1_verification_fields_differing": [
+    "$.contract.antialias_quantisation",
+    "$.contract.output_quantisation"
+   ],
+   "export": "oblique_xyz",
+   "mirp_version": "2.4.1",
+   "stored_1_2_0rc3": {
+    "max_corner_error_mm": 11.12241775716272,
+    "status": "violated"
+   }
+  },
+  {
+   "E6a_0": {
+    "corner_error_identical": true,
+    "max_corner_error_mm": 9.610960191761888e-07,
+    "status": "satisfied",
+    "status_identical": true
+   },
+   "E6a_1": {
+    "array_exact": true,
+    "corner_error_identical": true,
+    "mask_exact": true,
+    "max_corner_error_mm": 9.610960191761888e-07,
+    "paired_export_geometry_agrees": true,
+    "status": "satisfied",
+    "status_identical": true
+   },
+   "E6a_1_verification_fields_differing": [
+    "$.contract.antialias_quantisation",
+    "$.contract.output_quantisation"
+   ],
+   "export": "axis_aligned",
+   "mirp_version": "2.4.2",
+   "stored_1_2_0rc3": {
+    "max_corner_error_mm": 9.610960191761888e-07,
+    "status": "satisfied"
+   }
+  },
+  {
+   "E6a_0": {
+    "corner_error_identical": true,
+    "max_corner_error_mm": 9.22884167962151e-07,
+    "status": "satisfied",
+    "status_identical": true
+   },
+   "E6a_1": {
+    "array_exact": true,
+    "corner_error_identical": true,
+    "mask_exact": true,
+    "max_corner_error_mm": 9.22884167962151e-07,
+    "paired_export_geometry_agrees": true,
+    "status": "satisfied",
+    "status_identical": true
+   },
+   "E6a_1_verification_fields_differing": [
+    "$.contract.antialias_quantisation",
+    "$.contract.output_quantisation"
+   ],
+   "export": "oblique_z",
+   "mirp_version": "2.4.2",
+   "stored_1_2_0rc3": {
+    "max_corner_error_mm": 9.22884167962151e-07,
+    "status": "satisfied"
+   }
+  },
+  {
+   "E6a_0": {
+    "corner_error_identical": true,
+    "max_corner_error_mm": 2.073229919145303e-06,
+    "status": "satisfied",
+    "status_identical": true
+   },
+   "E6a_1": {
+    "array_exact": true,
+    "corner_error_identical": true,
+    "mask_exact": true,
+    "max_corner_error_mm": 2.073229919145303e-06,
+    "paired_export_geometry_agrees": true,
+    "status": "satisfied",
+    "status_identical": true
+   },
+   "E6a_1_verification_fields_differing": [
+    "$.contract.antialias_quantisation",
+    "$.contract.output_quantisation"
+   ],
+   "export": "oblique_xyz",
+   "mirp_version": "2.4.2",
+   "stored_1_2_0rc3": {
+    "max_corner_error_mm": 2.073229919145303e-06,
+    "status": "satisfied"
+   }
+  }
+ ],
+ "versions": {
+  "2.4.1": {
+   "E6a-0": {
+    "differences_from_stored_excluding_runtime_and_python": [],
+    "final_state": "completed",
+    "gate_pass": true,
+    "identity": {
+     "expected_mirp_version": "2.4.1",
+     "identity_checks_pass": true,
+     "mirp_imported_from_running_environment": true,
+     "mirp_version": "2.4.1",
+     "operator_checker_sha256": "3fd1162b34ee806481a2e13daad7f8ddfae0ced3f473439582a5ffa1d5a0dbf2",
+     "python": "3.13.17",
+     "radaccord_imported_from_root": true,
+     "radaccord_relative_path": "radaccord/__init__.py",
+     "reproduction_script_sha256": "7d7ce0ec09978a29c31042c78f3949dd8a08930a3b317774d3a4db97209ea6fb",
+     "schema": "radaccord-revision-e6a-identity-1"
+    },
+    "identity_checks_pass": true,
+    "python": "3.13.17",
+    "record_operator_checker": "3fd1162b34ee806481a2e13daad7f8ddfae0ced3f473439582a5ffa1d5a0dbf2",
+    "record_operator_checker_expected": true
+   },
+   "E6a-1": {
+    "differences_from_stored_excluding_runtime_and_python": [
+     {
+      "observed": null,
+      "path": "$.cases[0].verification.contract.antialias_quantisation",
+      "stored": "<absent>"
+     },
+     {
+      "observed": null,
+      "path": "$.cases[0].verification.contract.output_quantisation",
+      "stored": "<absent>"
+     },
+     {
+      "observed": null,
+      "path": "$.cases[1].verification.contract.antialias_quantisation",
+      "stored": "<absent>"
+     },
+     {
+      "observed": null,
+      "path": "$.cases[1].verification.contract.output_quantisation",
+      "stored": "<absent>"
+     },
+     {
+      "observed": null,
+      "path": "$.cases[2].verification.contract.antialias_quantisation",
+      "stored": "<absent>"
+     },
+     {
+      "observed": null,
+      "path": "$.cases[2].verification.contract.output_quantisation",
+      "stored": "<absent>"
+     },
+     {
+      "observed": "fe2ee69516be4f3abd265ea5f5d199ef97397f9dec222173f778fabfe66eb8b7",
+      "path": "$.implementation_sha256.operator_checker",
+      "stored": "3fd1162b34ee806481a2e13daad7f8ddfae0ced3f473439582a5ffa1d5a0dbf2"
+     }
+    ],
+    "final_state": "completed",
+    "identity": {
+     "expected_mirp_version": "2.4.1",
+     "identity_checks_pass": true,
+     "mirp_imported_from_running_environment": true,
+     "mirp_version": "2.4.1",
+     "operator_checker_sha256": "fe2ee69516be4f3abd265ea5f5d199ef97397f9dec222173f778fabfe66eb8b7",
+     "python": "3.13.17",
+     "radaccord_imported_from_root": true,
+     "radaccord_relative_path": "radaccord/__init__.py",
+     "reproduction_script_sha256": "7d7ce0ec09978a29c31042c78f3949dd8a08930a3b317774d3a4db97209ea6fb",
+     "schema": "radaccord-revision-e6a-identity-1"
+    },
+    "identity_checks_pass": true,
+    "prediction_identical_statuses_and_corner_errors": true,
+    "python": "3.13.17",
+    "record_operator_checker": "fe2ee69516be4f3abd265ea5f5d199ef97397f9dec222173f778fabfe66eb8b7",
+    "record_operator_checker_expected": true
+   },
+   "cases": [
+    {
+     "E6a-0": {
+      "array_exact": true,
+      "available": true,
+      "case_id_matches": true,
+      "corner_error_identical": true,
+      "export_fields_equal_to_stored": {
+       "array_exact": true,
+       "exported_affine_ras_mm": true,
+       "exported_mask_nifti_sha256": true,
+       "exported_nifti_sha256": true,
+       "mask_exact": true,
+       "paired_export_geometry_agrees": true,
+       "paired_export_max_corner_error_mm": true
+      },
+      "exported_affine_ras_mm": [
+       [
+        0.800000011920929,
+        0.0,
+        -0.0,
+        27.5
+       ],
+       [
+        0.0,
+        1.2999999523162842,
+        -0.0,
+        -61.25
+       ],
+       [
+        0.0,
+        0.0,
+        2.0999999046325684,
+        14.75
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "exported_mask_nifti_sha256": "daffe7bdfb50f02a5d73bb963652d503697da618273af2c6531c26ee83333980",
+      "exported_nifti_sha256": "09cb2186edafcafc5b3afd98fbe15c72335d2fc53a1d9b2c333f02b244cded5d",
+      "mask_exact": true,
+      "max_corner_error_mm": 9.610960191761888e-07,
+      "paired_export_geometry_agrees": true,
+      "paired_export_max_corner_error_mm": 0.0,
+      "status": "satisfied",
+      "status_identical": true,
+      "verification_diff_against_stored": []
+     },
+     "E6a-1": {
+      "array_exact": true,
+      "available": true,
+      "case_id_matches": true,
+      "corner_error_identical": true,
+      "export_fields_equal_to_stored": {
+       "array_exact": true,
+       "exported_affine_ras_mm": true,
+       "exported_mask_nifti_sha256": true,
+       "exported_nifti_sha256": true,
+       "mask_exact": true,
+       "paired_export_geometry_agrees": true,
+       "paired_export_max_corner_error_mm": true
+      },
+      "exported_affine_ras_mm": [
+       [
+        0.800000011920929,
+        0.0,
+        -0.0,
+        27.5
+       ],
+       [
+        0.0,
+        1.2999999523162842,
+        -0.0,
+        -61.25
+       ],
+       [
+        0.0,
+        0.0,
+        2.0999999046325684,
+        14.75
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "exported_mask_nifti_sha256": "daffe7bdfb50f02a5d73bb963652d503697da618273af2c6531c26ee83333980",
+      "exported_nifti_sha256": "09cb2186edafcafc5b3afd98fbe15c72335d2fc53a1d9b2c333f02b244cded5d",
+      "mask_exact": true,
+      "max_corner_error_mm": 9.610960191761888e-07,
+      "paired_export_geometry_agrees": true,
+      "paired_export_max_corner_error_mm": 0.0,
+      "status": "satisfied",
+      "status_identical": true,
+      "verification_diff_against_stored": [
+       {
+        "observed": null,
+        "path": "$.contract.antialias_quantisation",
+        "stored": "<absent>"
+       },
+       {
+        "observed": null,
+        "path": "$.contract.output_quantisation",
+        "stored": "<absent>"
+       }
+      ]
+     },
+     "case_id": "axis_aligned",
+     "mirp_version": "2.4.1",
+     "stored": {
+      "max_corner_error_mm": 9.610960191761888e-07,
+      "status": "satisfied"
+     }
+    },
+    {
+     "E6a-0": {
+      "array_exact": true,
+      "available": true,
+      "case_id_matches": true,
+      "corner_error_identical": true,
+      "export_fields_equal_to_stored": {
+       "array_exact": true,
+       "exported_affine_ras_mm": true,
+       "exported_mask_nifti_sha256": true,
+       "exported_nifti_sha256": true,
+       "mask_exact": true,
+       "paired_export_geometry_agrees": true,
+       "paired_export_max_corner_error_mm": true
+      },
+      "exported_affine_ras_mm": [
+       [
+        0.7618668675422668,
+        0.3965761959552765,
+        -0.0,
+        27.5
+       ],
+       [
+        -0.2440469115972519,
+        1.238033652305603,
+        0.0,
+        -61.25
+       ],
+       [
+        0.0,
+        0.0,
+        2.0999999046325684,
+        14.75
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "exported_mask_nifti_sha256": "8faf145e338fe4b3b13b628fb13233942de363fcfd3a7151ec5fd405d5007230",
+      "exported_nifti_sha256": "39e1b2fa5f7030fe65ed1214bb2c353944ec5a1c4aad0c04e2d2d473198aba79",
+      "mask_exact": true,
+      "max_corner_error_mm": 10.696383924212057,
+      "paired_export_geometry_agrees": true,
+      "paired_export_max_corner_error_mm": 0.0,
+      "status": "violated",
+      "status_identical": true,
+      "verification_diff_against_stored": []
+     },
+     "E6a-1": {
+      "array_exact": true,
+      "available": true,
+      "case_id_matches": true,
+      "corner_error_identical": true,
+      "export_fields_equal_to_stored": {
+       "array_exact": true,
+       "exported_affine_ras_mm": true,
+       "exported_mask_nifti_sha256": true,
+       "exported_nifti_sha256": true,
+       "mask_exact": true,
+       "paired_export_geometry_agrees": true,
+       "paired_export_max_corner_error_mm": true
+      },
+      "exported_affine_ras_mm": [
+       [
+        0.7618668675422668,
+        0.3965761959552765,
+        -0.0,
+        27.5
+       ],
+       [
+        -0.2440469115972519,
+        1.238033652305603,
+        0.0,
+        -61.25
+       ],
+       [
+        0.0,
+        0.0,
+        2.0999999046325684,
+        14.75
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "exported_mask_nifti_sha256": "8faf145e338fe4b3b13b628fb13233942de363fcfd3a7151ec5fd405d5007230",
+      "exported_nifti_sha256": "39e1b2fa5f7030fe65ed1214bb2c353944ec5a1c4aad0c04e2d2d473198aba79",
+      "mask_exact": true,
+      "max_corner_error_mm": 10.696383924212057,
+      "paired_export_geometry_agrees": true,
+      "paired_export_max_corner_error_mm": 0.0,
+      "status": "violated",
+      "status_identical": true,
+      "verification_diff_against_stored": [
+       {
+        "observed": null,
+        "path": "$.contract.antialias_quantisation",
+        "stored": "<absent>"
+       },
+       {
+        "observed": null,
+        "path": "$.contract.output_quantisation",
+        "stored": "<absent>"
+       }
+      ]
+     },
+     "case_id": "oblique_z",
+     "mirp_version": "2.4.1",
+     "stored": {
+      "max_corner_error_mm": 10.696383924212057,
+      "status": "violated"
+     }
+    },
+    {
+     "E6a-0": {
+      "array_exact": true,
+      "available": true,
+      "case_id_matches": true,
+      "corner_error_identical": true,
+      "export_fields_equal_to_stored": {
+       "array_exact": true,
+       "exported_affine_ras_mm": true,
+       "exported_mask_nifti_sha256": true,
+       "exported_nifti_sha256": true,
+       "mask_exact": true,
+       "paired_export_geometry_agrees": true,
+       "paired_export_max_corner_error_mm": true
+      },
+      "exported_affine_ras_mm": [
+       [
+        0.7508843541145325,
+        0.3908594846725464,
+        -0.35528287291526794,
+        27.5
+       ],
+       [
+        -0.2670052945613861,
+        1.1901359558105469,
+        -0.4718514382839203,
+        -61.25
+       ],
+       [
+        0.069862961769104,
+        0.3475706875324249,
+        2.0152244567871094,
+        14.75
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "exported_mask_nifti_sha256": "9204b03a9ac9a23a4f47182e32f1d23ca3f9821bb067de4e4135af2a846a08ec",
+      "exported_nifti_sha256": "8a3944365cdd0518e668d90cfbad386f772193aa74334f3beb1c2e48af197af9",
+      "mask_exact": true,
+      "max_corner_error_mm": 11.12241775716272,
+      "paired_export_geometry_agrees": true,
+      "paired_export_max_corner_error_mm": 0.0,
+      "status": "violated",
+      "status_identical": true,
+      "verification_diff_against_stored": []
+     },
+     "E6a-1": {
+      "array_exact": true,
+      "available": true,
+      "case_id_matches": true,
+      "corner_error_identical": true,
+      "export_fields_equal_to_stored": {
+       "array_exact": true,
+       "exported_affine_ras_mm": true,
+       "exported_mask_nifti_sha256": true,
+       "exported_nifti_sha256": true,
+       "mask_exact": true,
+       "paired_export_geometry_agrees": true,
+       "paired_export_max_corner_error_mm": true
+      },
+      "exported_affine_ras_mm": [
+       [
+        0.7508843541145325,
+        0.3908594846725464,
+        -0.35528287291526794,
+        27.5
+       ],
+       [
+        -0.2670052945613861,
+        1.1901359558105469,
+        -0.4718514382839203,
+        -61.25
+       ],
+       [
+        0.069862961769104,
+        0.3475706875324249,
+        2.0152244567871094,
+        14.75
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "exported_mask_nifti_sha256": "9204b03a9ac9a23a4f47182e32f1d23ca3f9821bb067de4e4135af2a846a08ec",
+      "exported_nifti_sha256": "8a3944365cdd0518e668d90cfbad386f772193aa74334f3beb1c2e48af197af9",
+      "mask_exact": true,
+      "max_corner_error_mm": 11.12241775716272,
+      "paired_export_geometry_agrees": true,
+      "paired_export_max_corner_error_mm": 0.0,
+      "status": "violated",
+      "status_identical": true,
+      "verification_diff_against_stored": [
+       {
+        "observed": null,
+        "path": "$.contract.antialias_quantisation",
+        "stored": "<absent>"
+       },
+       {
+        "observed": null,
+        "path": "$.contract.output_quantisation",
+        "stored": "<absent>"
+       }
+      ]
+     },
+     "case_id": "oblique_xyz",
+     "mirp_version": "2.4.1",
+     "stored": {
+      "max_corner_error_mm": 11.12241775716272,
+      "status": "violated"
+     }
+    }
+   ],
+   "stored_sha256": "3ebdb595ecf4676f3ea41eeb3af95d53ae6c14abd21b97f2ad3569b85e917f33"
+  },
+  "2.4.2": {
+   "E6a-0": {
+    "differences_from_stored_excluding_runtime_and_python": [],
+    "final_state": "completed",
+    "gate_pass": true,
+    "identity": {
+     "expected_mirp_version": "2.4.2",
+     "identity_checks_pass": true,
+     "mirp_imported_from_running_environment": true,
+     "mirp_version": "2.4.2",
+     "operator_checker_sha256": "3fd1162b34ee806481a2e13daad7f8ddfae0ced3f473439582a5ffa1d5a0dbf2",
+     "python": "3.13.17",
+     "radaccord_imported_from_root": true,
+     "radaccord_relative_path": "radaccord/__init__.py",
+     "reproduction_script_sha256": "7d7ce0ec09978a29c31042c78f3949dd8a08930a3b317774d3a4db97209ea6fb",
+     "schema": "radaccord-revision-e6a-identity-1"
+    },
+    "identity_checks_pass": true,
+    "python": "3.13.17",
+    "record_operator_checker": "3fd1162b34ee806481a2e13daad7f8ddfae0ced3f473439582a5ffa1d5a0dbf2",
+    "record_operator_checker_expected": true
+   },
+   "E6a-1": {
+    "differences_from_stored_excluding_runtime_and_python": [
+     {
+      "observed": null,
+      "path": "$.cases[0].verification.contract.antialias_quantisation",
+      "stored": "<absent>"
+     },
+     {
+      "observed": null,
+      "path": "$.cases[0].verification.contract.output_quantisation",
+      "stored": "<absent>"
+     },
+     {
+      "observed": null,
+      "path": "$.cases[1].verification.contract.antialias_quantisation",
+      "stored": "<absent>"
+     },
+     {
+      "observed": null,
+      "path": "$.cases[1].verification.contract.output_quantisation",
+      "stored": "<absent>"
+     },
+     {
+      "observed": null,
+      "path": "$.cases[2].verification.contract.antialias_quantisation",
+      "stored": "<absent>"
+     },
+     {
+      "observed": null,
+      "path": "$.cases[2].verification.contract.output_quantisation",
+      "stored": "<absent>"
+     },
+     {
+      "observed": "fe2ee69516be4f3abd265ea5f5d199ef97397f9dec222173f778fabfe66eb8b7",
+      "path": "$.implementation_sha256.operator_checker",
+      "stored": "3fd1162b34ee806481a2e13daad7f8ddfae0ced3f473439582a5ffa1d5a0dbf2"
+     }
+    ],
+    "final_state": "completed",
+    "identity": {
+     "expected_mirp_version": "2.4.2",
+     "identity_checks_pass": true,
+     "mirp_imported_from_running_environment": true,
+     "mirp_version": "2.4.2",
+     "operator_checker_sha256": "fe2ee69516be4f3abd265ea5f5d199ef97397f9dec222173f778fabfe66eb8b7",
+     "python": "3.13.17",
+     "radaccord_imported_from_root": true,
+     "radaccord_relative_path": "radaccord/__init__.py",
+     "reproduction_script_sha256": "7d7ce0ec09978a29c31042c78f3949dd8a08930a3b317774d3a4db97209ea6fb",
+     "schema": "radaccord-revision-e6a-identity-1"
+    },
+    "identity_checks_pass": true,
+    "prediction_identical_statuses_and_corner_errors": true,
+    "python": "3.13.17",
+    "record_operator_checker": "fe2ee69516be4f3abd265ea5f5d199ef97397f9dec222173f778fabfe66eb8b7",
+    "record_operator_checker_expected": true
+   },
+   "cases": [
+    {
+     "E6a-0": {
+      "array_exact": true,
+      "available": true,
+      "case_id_matches": true,
+      "corner_error_identical": true,
+      "export_fields_equal_to_stored": {
+       "array_exact": true,
+       "exported_affine_ras_mm": true,
+       "exported_mask_nifti_sha256": true,
+       "exported_nifti_sha256": true,
+       "mask_exact": true,
+       "paired_export_geometry_agrees": true,
+       "paired_export_max_corner_error_mm": true
+      },
+      "exported_affine_ras_mm": [
+       [
+        0.800000011920929,
+        0.0,
+        -0.0,
+        27.5
+       ],
+       [
+        0.0,
+        1.2999999523162842,
+        -0.0,
+        -61.25
+       ],
+       [
+        0.0,
+        0.0,
+        2.0999999046325684,
+        14.75
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "exported_mask_nifti_sha256": "daffe7bdfb50f02a5d73bb963652d503697da618273af2c6531c26ee83333980",
+      "exported_nifti_sha256": "09cb2186edafcafc5b3afd98fbe15c72335d2fc53a1d9b2c333f02b244cded5d",
+      "mask_exact": true,
+      "max_corner_error_mm": 9.610960191761888e-07,
+      "paired_export_geometry_agrees": true,
+      "paired_export_max_corner_error_mm": 0.0,
+      "status": "satisfied",
+      "status_identical": true,
+      "verification_diff_against_stored": []
+     },
+     "E6a-1": {
+      "array_exact": true,
+      "available": true,
+      "case_id_matches": true,
+      "corner_error_identical": true,
+      "export_fields_equal_to_stored": {
+       "array_exact": true,
+       "exported_affine_ras_mm": true,
+       "exported_mask_nifti_sha256": true,
+       "exported_nifti_sha256": true,
+       "mask_exact": true,
+       "paired_export_geometry_agrees": true,
+       "paired_export_max_corner_error_mm": true
+      },
+      "exported_affine_ras_mm": [
+       [
+        0.800000011920929,
+        0.0,
+        -0.0,
+        27.5
+       ],
+       [
+        0.0,
+        1.2999999523162842,
+        -0.0,
+        -61.25
+       ],
+       [
+        0.0,
+        0.0,
+        2.0999999046325684,
+        14.75
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "exported_mask_nifti_sha256": "daffe7bdfb50f02a5d73bb963652d503697da618273af2c6531c26ee83333980",
+      "exported_nifti_sha256": "09cb2186edafcafc5b3afd98fbe15c72335d2fc53a1d9b2c333f02b244cded5d",
+      "mask_exact": true,
+      "max_corner_error_mm": 9.610960191761888e-07,
+      "paired_export_geometry_agrees": true,
+      "paired_export_max_corner_error_mm": 0.0,
+      "status": "satisfied",
+      "status_identical": true,
+      "verification_diff_against_stored": [
+       {
+        "observed": null,
+        "path": "$.contract.antialias_quantisation",
+        "stored": "<absent>"
+       },
+       {
+        "observed": null,
+        "path": "$.contract.output_quantisation",
+        "stored": "<absent>"
+       }
+      ]
+     },
+     "case_id": "axis_aligned",
+     "mirp_version": "2.4.2",
+     "stored": {
+      "max_corner_error_mm": 9.610960191761888e-07,
+      "status": "satisfied"
+     }
+    },
+    {
+     "E6a-0": {
+      "array_exact": true,
+      "available": true,
+      "case_id_matches": true,
+      "corner_error_identical": true,
+      "export_fields_equal_to_stored": {
+       "array_exact": true,
+       "exported_affine_ras_mm": true,
+       "exported_mask_nifti_sha256": true,
+       "exported_nifti_sha256": true,
+       "mask_exact": true,
+       "paired_export_geometry_agrees": true,
+       "paired_export_max_corner_error_mm": true
+      },
+      "exported_affine_ras_mm": [
+       [
+        0.7618668675422668,
+        -0.3965761959552765,
+        0.0,
+        27.5
+       ],
+       [
+        0.2440469115972519,
+        1.238033652305603,
+        -0.0,
+        -61.25
+       ],
+       [
+        0.0,
+        0.0,
+        2.0999999046325684,
+        14.75
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "exported_mask_nifti_sha256": "a6d747d95b9cceb4fd4646f934e04d90bc6da684da3bec4bf45a96338d2660df",
+      "exported_nifti_sha256": "f03f9b61e4ea43ff4bdab669655e87b58a9df873181359276807ab9053f56fa6",
+      "mask_exact": true,
+      "max_corner_error_mm": 9.22884167962151e-07,
+      "paired_export_geometry_agrees": true,
+      "paired_export_max_corner_error_mm": 0.0,
+      "status": "satisfied",
+      "status_identical": true,
+      "verification_diff_against_stored": []
+     },
+     "E6a-1": {
+      "array_exact": true,
+      "available": true,
+      "case_id_matches": true,
+      "corner_error_identical": true,
+      "export_fields_equal_to_stored": {
+       "array_exact": true,
+       "exported_affine_ras_mm": true,
+       "exported_mask_nifti_sha256": true,
+       "exported_nifti_sha256": true,
+       "mask_exact": true,
+       "paired_export_geometry_agrees": true,
+       "paired_export_max_corner_error_mm": true
+      },
+      "exported_affine_ras_mm": [
+       [
+        0.7618668675422668,
+        -0.3965761959552765,
+        0.0,
+        27.5
+       ],
+       [
+        0.2440469115972519,
+        1.238033652305603,
+        -0.0,
+        -61.25
+       ],
+       [
+        0.0,
+        0.0,
+        2.0999999046325684,
+        14.75
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "exported_mask_nifti_sha256": "a6d747d95b9cceb4fd4646f934e04d90bc6da684da3bec4bf45a96338d2660df",
+      "exported_nifti_sha256": "f03f9b61e4ea43ff4bdab669655e87b58a9df873181359276807ab9053f56fa6",
+      "mask_exact": true,
+      "max_corner_error_mm": 9.22884167962151e-07,
+      "paired_export_geometry_agrees": true,
+      "paired_export_max_corner_error_mm": 0.0,
+      "status": "satisfied",
+      "status_identical": true,
+      "verification_diff_against_stored": [
+       {
+        "observed": null,
+        "path": "$.contract.antialias_quantisation",
+        "stored": "<absent>"
+       },
+       {
+        "observed": null,
+        "path": "$.contract.output_quantisation",
+        "stored": "<absent>"
+       }
+      ]
+     },
+     "case_id": "oblique_z",
+     "mirp_version": "2.4.2",
+     "stored": {
+      "max_corner_error_mm": 9.22884167962151e-07,
+      "status": "satisfied"
+     }
+    },
+    {
+     "E6a-0": {
+      "array_exact": true,
+      "available": true,
+      "case_id_matches": true,
+      "corner_error_identical": true,
+      "export_fields_equal_to_stored": {
+       "array_exact": true,
+       "exported_affine_ras_mm": true,
+       "exported_mask_nifti_sha256": true,
+       "exported_nifti_sha256": true,
+       "mask_exact": true,
+       "paired_export_geometry_agrees": true,
+       "paired_export_max_corner_error_mm": true
+      },
+      "exported_affine_ras_mm": [
+       [
+        0.7508843541145325,
+        -0.4338836073875427,
+        -0.18339025974273682,
+        27.5
+       ],
+       [
+        0.2405289262533188,
+        1.1901359558105469,
+        -0.5614603757858276,
+        -61.25
+       ],
+       [
+        0.13534586131572723,
+        0.2920984923839569,
+        2.0152244567871094,
+        14.75
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "exported_mask_nifti_sha256": "f923eafb97f7f81d61a3194082c569876fa5ea6efedf8560af4e848cdb183650",
+      "exported_nifti_sha256": "b7cf45c85a4696d61ea0721b886decf50ca11d963546ce0fe651a90f4e1ab0b3",
+      "mask_exact": true,
+      "max_corner_error_mm": 2.073229919145303e-06,
+      "paired_export_geometry_agrees": true,
+      "paired_export_max_corner_error_mm": 0.0,
+      "status": "satisfied",
+      "status_identical": true,
+      "verification_diff_against_stored": []
+     },
+     "E6a-1": {
+      "array_exact": true,
+      "available": true,
+      "case_id_matches": true,
+      "corner_error_identical": true,
+      "export_fields_equal_to_stored": {
+       "array_exact": true,
+       "exported_affine_ras_mm": true,
+       "exported_mask_nifti_sha256": true,
+       "exported_nifti_sha256": true,
+       "mask_exact": true,
+       "paired_export_geometry_agrees": true,
+       "paired_export_max_corner_error_mm": true
+      },
+      "exported_affine_ras_mm": [
+       [
+        0.7508843541145325,
+        -0.4338836073875427,
+        -0.18339025974273682,
+        27.5
+       ],
+       [
+        0.2405289262533188,
+        1.1901359558105469,
+        -0.5614603757858276,
+        -61.25
+       ],
+       [
+        0.13534586131572723,
+        0.2920984923839569,
+        2.0152244567871094,
+        14.75
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "exported_mask_nifti_sha256": "f923eafb97f7f81d61a3194082c569876fa5ea6efedf8560af4e848cdb183650",
+      "exported_nifti_sha256": "b7cf45c85a4696d61ea0721b886decf50ca11d963546ce0fe651a90f4e1ab0b3",
+      "mask_exact": true,
+      "max_corner_error_mm": 2.073229919145303e-06,
+      "paired_export_geometry_agrees": true,
+      "paired_export_max_corner_error_mm": 0.0,
+      "status": "satisfied",
+      "status_identical": true,
+      "verification_diff_against_stored": [
+       {
+        "observed": null,
+        "path": "$.contract.antialias_quantisation",
+        "stored": "<absent>"
+       },
+       {
+        "observed": null,
+        "path": "$.contract.output_quantisation",
+        "stored": "<absent>"
+       }
+      ]
+     },
+     "case_id": "oblique_xyz",
+     "mirp_version": "2.4.2",
+     "stored": {
+      "max_corner_error_mm": 2.073229919145303e-06,
+      "status": "satisfied"
+     }
+    }
+   ],
+   "stored_sha256": "86a18030ca12ac1fc46c44fd4d9d7c6f15d0c0ecb64ae335f120ea41cc5238f4"
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "expected_mirp_version": "2.4.1",
+  "identity_checks_pass": true,
+  "mirp_imported_from_running_environment": true,
+  "mirp_version": "2.4.1",
+  "operator_checker_sha256": "fe2ee69516be4f3abd265ea5f5d199ef97397f9dec222173f778fabfe66eb8b7",
+  "python": "3.13.17",
+  "radaccord_imported_from_root": true,
+  "radaccord_relative_path": "radaccord/__init__.py",
+  "reproduction_script_sha256": "7d7ce0ec09978a29c31042c78f3949dd8a08930a3b317774d3a4db97209ea6fb",
+  "schema": "radaccord-revision-e6a-identity-1"
+}

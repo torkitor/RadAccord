@@ -11,5 +11,6 @@ The records here are public and path-free: study identifiers, hashes, states and
 | Folder | Experiment | Protocol section |
 |---|---|---|
 | `E0b/` | Realised native feature vectors of the 144 frozen coverage slots, digest-gated against the frozen ledgers | 5.1 |
+| `E6a/` | MIRP writer regression re-run: E6a-0 under the historical checker 1.2.0rc3 (environment gate) and E6a-1 under the evaluated checker 1.3.0rc1, MIRP 2.4.1 and 2.4.2 | 11.1 |
 
 Every experiment folder holds `preflight.json` (checks made before the first worker), `run_record.json` (code commit and file hashes, inputs, environments, execution times) and the analysis outputs listed in its protocol section.

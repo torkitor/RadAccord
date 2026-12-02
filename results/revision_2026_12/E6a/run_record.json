@@ -1,0 +1,207 @@
+{
+ "code_commit": "d2f8a8d92eff8bb9c8f0bcd49dab3af2e3e1bab5",
+ "code_files_sha256": {
+  "scripts/revision_2026_12/README.md": "69b022fb08e609e9ff8d49998e8b4d950c34b7b677f2d11d3f9907c85d028e2e",
+  "scripts/revision_2026_12/analysis/e0b_gate.py": "07593892f321a482d0b3412f740173a5fceb5e48dabb420051d483ba0f5b8059",
+  "scripts/revision_2026_12/analysis/e6a_compare.py": "736873184e641c255f501680ee82017e492d2e591472d0660e52993267c70f95",
+  "scripts/revision_2026_12/e6a_regression_launcher.py": "66d23d14a154692906270a0a5c3b650ea246790ac9f35d1ee825591b86efe88b",
+  "scripts/revision_2026_12/preflight.py": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88",
+  "scripts/revision_2026_12/revision_harness.diff": "0513032c7fdd05b265542e8ca063c74f33501f3c64172e64bc3338fde3883849",
+  "scripts/revision_2026_12/revision_harness.py": "6b7522a74279d9d403c14ac3c2bda29b99cf24a92924cca0a0c3646b047e0819",
+  "scripts/revision_2026_12/run_e0b.py": "b54eda5118859a71dc64bf1cbcc14d702a52a8c6e2b6239b144b222a3ee66ee4",
+  "scripts/revision_2026_12/run_e6a.py": "0e7c626d9bba6d00df336436210bb2175dd8b3f2b90f401b945b1a25c9cf510e",
+  "scripts/revision_2026_12/selftest_revision_harness.py": "67791f3e01a7b8fe50b84f2cdc4ffabb070438df999a799591c237ca05678971"
+ },
+ "deviations_md_sha256_at_start": "00d36a05db1143622239cbb6ffd9bc4fda8f2e12565af37bb652b964257459bf",
+ "experiment": "E6a",
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "preflight_passed": true,
+ "protocol_id": "radaccord-revision-2026-12",
+ "protocol_section": "11.1",
+ "revision_freeze_sha256": "e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be",
+ "runs": [
+  {
+   "environment": "ENV_HIST_241",
+   "exit_code": 0,
+   "final_state": "completed",
+   "finished_utc": "2026-12-02T19:04:11.231127+00:00",
+   "mirp_version": "2.4.1",
+   "power_after": {
+    "ac_line": "online",
+    "available": true,
+    "battery_percent": 68,
+    "battery_saver": false,
+    "power_mode_overlay": {
+     "guid": "ded574b5-45a0-4f42-8737-46345c09c238",
+     "name": "Best performance"
+    },
+    "power_scheme": {
+     "guid": "27fa6203-3987-4dcc-918d-748559d549ec",
+     "name": "custom"
+    },
+    "utc": "2026-12-02T19:04:11.231162+00:00"
+   },
+   "power_before": {
+    "ac_line": "online",
+    "available": true,
+    "battery_percent": 68,
+    "battery_saver": false,
+    "power_mode_overlay": {
+     "guid": "ded574b5-45a0-4f42-8737-46345c09c238",
+     "name": "Best performance"
+    },
+    "power_scheme": {
+     "guid": "27fa6203-3987-4dcc-918d-748559d549ec",
+     "name": "custom"
+    },
+    "utc": "2026-12-02T19:03:57.260115+00:00"
+   },
+   "record_sha256": "fc7c47f6b8a371f821f621d7016f96355b7d329381a6786372943dd2fb390463",
+   "stage": "E6a-0",
+   "started_utc": "2026-12-02T19:03:57.275032+00:00",
+   "wall_seconds": 13.956109999999171
+  },
+  {
+   "environment": "ENV_HIST_242",
+   "exit_code": 0,
+   "final_state": "completed",
+   "finished_utc": "2026-12-02T19:04:17.161818+00:00",
+   "mirp_version": "2.4.2",
+   "power_after": {
+    "ac_line": "online",
+    "available": true,
+    "battery_percent": 69,
+    "battery_saver": false,
+    "power_mode_overlay": {
+     "guid": "ded574b5-45a0-4f42-8737-46345c09c238",
+     "name": "Best performance"
+    },
+    "power_scheme": {
+     "guid": "27fa6203-3987-4dcc-918d-748559d549ec",
+     "name": "custom"
+    },
+    "utc": "2026-12-02T19:04:17.161856+00:00"
+   },
+   "power_before": {
+    "ac_line": "online",
+    "available": true,
+    "battery_percent": 68,
+    "battery_saver": false,
+    "power_mode_overlay": {
+     "guid": "ded574b5-45a0-4f42-8737-46345c09c238",
+     "name": "Best performance"
+    },
+    "power_scheme": {
+     "guid": "27fa6203-3987-4dcc-918d-748559d549ec",
+     "name": "custom"
+    },
+    "utc": "2026-12-02T19:04:11.255214+00:00"
+   },
+   "record_sha256": "b18b5063d47ca02c7e249a7e7675f8f29dedca0f216424711ca2f691424c5457",
+   "stage": "E6a-0",
+   "started_utc": "2026-12-02T19:04:11.264966+00:00",
+   "wall_seconds": 5.896867600000405
+  },
+  {
+   "environment": "ENV_HIST_241",
+   "exit_code": 0,
+   "final_state": "completed",
+   "finished_utc": "2026-12-02T19:04:22.978491+00:00",
+   "mirp_version": "2.4.1",
+   "power_after": {
+    "ac_line": "online",
+    "available": true,
+    "battery_percent": 69,
+    "battery_saver": false,
+    "power_mode_overlay": {
+     "guid": "ded574b5-45a0-4f42-8737-46345c09c238",
+     "name": "Best performance"
+    },
+    "power_scheme": {
+     "guid": "27fa6203-3987-4dcc-918d-748559d549ec",
+     "name": "custom"
+    },
+    "utc": "2026-12-02T19:04:22.978529+00:00"
+   },
+   "power_before": {
+    "ac_line": "online",
+    "available": true,
+    "battery_percent": 69,
+    "battery_saver": false,
+    "power_mode_overlay": {
+     "guid": "ded574b5-45a0-4f42-8737-46345c09c238",
+     "name": "Best performance"
+    },
+    "power_scheme": {
+     "guid": "27fa6203-3987-4dcc-918d-748559d549ec",
+     "name": "custom"
+    },
+    "utc": "2026-12-02T19:04:17.181189+00:00"
+   },
+   "record_sha256": "9d05b138e4f45ba43ae2ac31d375a278e2b85778e99a2a5aa41edef33ae898b7",
+   "stage": "E6a-1",
+   "started_utc": "2026-12-02T19:04:17.190375+00:00",
+   "wall_seconds": 5.788129699998535
+  },
+  {
+   "environment": "ENV_HIST_242",
+   "exit_code": 0,
+   "final_state": "completed",
+   "finished_utc": "2026-12-02T19:04:28.892115+00:00",
+   "mirp_version": "2.4.2",
+   "power_after": {
+    "ac_line": "online",
+    "available": true,
+    "battery_percent": 69,
+    "battery_saver": false,
+    "power_mode_overlay": {
+     "guid": "ded574b5-45a0-4f42-8737-46345c09c238",
+     "name": "Best performance"
+    },
+    "power_scheme": {
+     "guid": "27fa6203-3987-4dcc-918d-748559d549ec",
+     "name": "custom"
+    },
+    "utc": "2026-12-02T19:04:28.892147+00:00"
+   },
+   "power_before": {
+    "ac_line": "online",
+    "available": true,
+    "battery_percent": 69,
+    "battery_saver": false,
+    "power_mode_overlay": {
+     "guid": "ded574b5-45a0-4f42-8737-46345c09c238",
+     "name": "Best performance"
+    },
+    "power_scheme": {
+     "guid": "27fa6203-3987-4dcc-918d-748559d549ec",
+     "name": "custom"
+    },
+    "utc": "2026-12-02T19:04:22.998640+00:00"
+   },
+   "record_sha256": "736660042384123dcc571dec25ce4362c6ab0bf0df995ba1489fee8c240b971b",
+   "stage": "E6a-1",
+   "started_utc": "2026-12-02T19:04:23.008377+00:00",
+   "wall_seconds": 5.883749100001296
+  }
+ ],
+ "schema": "radaccord-revision-run-record-1",
+ "stage_identity": {
+  "E6a-0": {
+   "operators_expected": true,
+   "operators_sha256": "3fd1162b34ee806481a2e13daad7f8ddfae0ced3f473439582a5ffa1d5a0dbf2",
+   "script_expected": true,
+   "script_sha256": "7d7ce0ec09978a29c31042c78f3949dd8a08930a3b317774d3a4db97209ea6fb",
+   "source": "git archive of v1.2.0rc3 (09b6a15a48f87569957787db6a9fb7e0e8657ebb)"
+  },
+  "E6a-1": {
+   "operators_expected": true,
+   "operators_sha256": "fe2ee69516be4f3abd265ea5f5d199ef97397f9dec222173f778fabfe66eb8b7",
+   "script_expected": true,
+   "script_sha256": "7d7ce0ec09978a29c31042c78f3949dd8a08930a3b317774d3a4db97209ea6fb",
+   "source": "this repository (evaluated checker files of v1.3.0rc1)"
+  }
+ },
+ "stray_files_in_working_directory": 0,
+ "timeout_seconds_per_run": 900
+}
