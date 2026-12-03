@@ -1,0 +1,50 @@
+# Pre-execution clarifications for protocol `radaccord-revision-2026-12`
+
+This file records, for each experiment and before its first worker starts:
+- how the implementation reads protocol text that admits more than one reading (where the text was open, the stricter reading was taken);
+- predictions about consequences of the implementation that became visible while it was tested on synthetic data.
+
+A clarification is not a departure from `REVISION_PROTOCOL.md`; departures are recorded in `DEVIATIONS.md`. Each section is committed and pushed to the public repository before the experiment it concerns starts, and that experiment's run record lists the commit. Sections are appended and never edited; a correction is a new section.
+
+The implementation itself is hash-bound in each run record, and the experiment's plan file repeats the settings below in machine-readable form.
+
+---
+
+## E6b — Feature impact in the realistic case (Section 11.2)
+
+Recorded 2026-12-03, before any E6b worker. Code: `scripts/revision_2026_12/run_e6b.py`, `e6b_common.py`, `e6b_mirp_worker.py`, `e6b_pyradiomics_worker.py`, `analysis/e6b_analysis.py`.
+
+**Readings**
+1. **Units.** The 12 frozen Heart crops (coverage plan, selection ranks 1–12), hash-checked against Appendix C.2 and the frozen private manifest before the first worker and again by each worker. 156 units: 144 exports (12 × 6 obliquities × 2 MIRP versions) and 12 extractions of the unmodified source pair.
+2. **Construction.** Done inside each export's MIRP stage: A_θ[:3,:3] = R·A[:3,:3] with R from the frozen `_rotation` (Rz·Ry·Rx), translation and decoded arrays unchanged, written with the frozen `_write_input`. The independent mask is the source mask written with A_θ. A 2.4.1 unit is analysed only if both versions built identical arrays, affines and mask.
+3. **Verdict.** Computed in the MIRP environment, as the frozen script and E6a do, with `verify_operation` imported from this repository (operators.py `fe2ee695…`) and the identity declaration read from the frozen script. An exception inside the check is recorded as `raised`, counted separately and never as S, V, I or U.
+4. **Mask mapping.** In ENV_PYR, in the same process as the extraction (SimpleITK resampling, identity transform, nearest neighbour, default 0), so the mapped mask is exactly what PyRadiomics receives.
+5. **Exact equality** is bitwise (Section 12): float64 bit patterns with identical NaN positions, so −0.0 differs from 0.0; feature names must match.
+6. **Gates.** A failed 2.4.2 control excludes both versions at that source and obliquity. A failed 0° control excludes every 2.4.1 unit of that source. A missing private record is counted as unavailable, never as a difference.
+7. **Ratios.** IQR over the 2.4.2 0° units that pass their control (`numpy.percentile`, linear). A zero IQR with a non-zero difference counts as reaching 0.10 IQR; a ratio that cannot be computed (NaN) is counted and excluded from the fraction's denominator. The comparison is inclusive (≥ 0.10 IQR), as the protocol's wording "fraction of features ≥ 0.10 IQR" states.
+8. **Negative-result wording** ("the displaced affine did not propagate to features in this construction") is used only if no feature reaches 0.10 IQR in any analysed pair, at least one analysed 2.4.1 export is displaced (corner error against A_θ above 1e-4 mm), every pair not excluded by a gate has features in both versions, and no ratio is incomputable. Otherwise the result is reported as not evaluable, with reasons and counts.
+9. **Dice and centroid shift** are computed on the common index grid (the exported array equals the source array) and converted to millimetres through the source grid.
+10. **Execution.** Serial (E6 is not among the experiments allowed six workers), one fresh subprocess per stage with a 300 s timeout, no retry. A failed identity check stops the run; units not run stay unstarted.
+
+**Prediction stated in advance.** MIRP 2.4.1's defect acts as a transposition of the direction matrix. For a rotation about world z, that matrix is symmetric, so the transposition moves nothing, exactly when the crop affine's x and y diagonal signs are opposite. The crops' orientation was not inspected before execution. If the signs are opposite, every angle about z will show 2.4.1 bitwise equal to 2.4.2, and only the three-axis case will show the defect. If they are equal, the predicted corner shifts on a Heart-sized grid are about 8.7, 21.7, 43.3 and 85.3 mm at 2°, 5°, 10° and 20°. Either outcome is reported from the data; the construction is not changed.
+
+---
+
+## E3 — Third-party producers (Section 8)
+
+Recorded 2026-12-03, before any E3 worker. Code: `scripts/revision_2026_12/run_e3.py`, `e3_worker.py`, `e3_design.py`, `e3_checks.py`, `producers/`, `analysis/e3_analysis.py`.
+
+**Readings**
+1. **Units.** 600 planned (F1 240, F2 144, F3 48, F4 48, F5 96, F6 24). An F6 unit is one source with both arms; 11 are constructible from the Appendix B.5 partners and 13 are not (la_029 and the 12 Lung sources). Calibration: 13 producer × operation pairs × 5 phantoms (seeds 33000–33004) = 65 units.
+2. **Time budget.** One 300 s budget per unit, shared by fresh processes for the producer, the check and, for clinical units, one C4 process per arm. The unit's state comes from the producer and check stages; C4 has its own state and is never counted as a miss.
+3. **Decoders for C1 and C2.** SimpleITK is primary, as in the frozen comparators; nibabel results are kept in separate rows. For F4, SimpleITK 2.5.3 decodes the qform and nibabel the sform.
+4. **F4 changes the image only** (sform +5 mm in x, code 2; qform code 1 unchanged); the mask is written as in the control. This is the only reading under which the advance pattern "F4: C1 and C2 depend on the decoder" is possible. **F5** writes the origin of index lo − 1 on all three axes.
+5. **Declared output type.** Float64 for every producer except MONAI F1, which is declared float32, the output type MONAI documents for its resampling ("the output data type is always float32").
+6. **Library settings that differ from defaults** are disclosed with their documented justification in the plan and in T-E3.1: `mode="nearest"` for scipy.ndimage and nibabel.processing (their default `"constant"` returns 0 for points a rounding error past the edge); float64 computation for nibabel.processing, scipy and TorchIO; `LoadImage(dtype=float64)` for MONAI; a millimetre-unit header for MONAI's writer, with the default-writer file also written and the readers' verdict on it recorded. The TorchIO F1 fault resamples the label as a float64 image and thresholds it at 0.5.
+7. **No correction after calibration.** The correction of a misdeclared convention that Section 8.4 permits is waived: no declaration is changed once calibration has run. A calibration unit that did not complete is recorded as calibration incomplete, not as "not declarable".
+
+**Predictions stated in advance**
+- **MONAI F1 will be not declarable.** With its documented float32 output declared, RadAccord's standalone check is violated on every phantom: RadAccord's file readers always decode to float64, and the check requires the decoded storage type to equal the declared one. MONAI F1 therefore contributes no detection data and is reported as a negative result. Its default writer also writes unknown spatial units, which the readers refuse.
+- **nibabel F2 will be an abstention, not a detection.** `Nifti1Image(array, eye(4))` writes no millimetre units, so the readers refuse the file. SimpleITK F2 and TorchIO F2 keep millimetre units and are expected to be detected.
+- **Two Lung F1 controls will abstain.** lung_074 and lung_020 have 1.0 mm slices, so the 1.5 mm grid places target planes exactly halfway between source slices; nearest-neighbour controls there are expected to be indeterminate with no violating voxel.
+- **TorchIO** is installed as Section 8.1 specifies, in a new environment. A smoke test must pass before any E3 record is written; if installation or import fails, the TorchIO arm is reported as "not executed (installation)".

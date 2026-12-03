@@ -13,6 +13,19 @@ All code of the revision protocol lives here (`protocol/revision_2026-12/REVISIO
 | `run_e6a.py` | E6a launcher (Section 11.1): `git archive` export of v1.2.0rc3 for E6a-0, this repository for E6a-1, MIRP 2.4.1 and 2.4.2. |
 | `e6a_regression_launcher.py` | The `-I` launcher that runs the frozen `scripts/reproduce_mirp_nifti_regression.py` unchanged after checking where `radaccord` and `mirp` are imported from. |
 | `analysis/e6a_compare.py` | E6a comparison with the stored 1.2.0rc3 records (T-E6.1). |
+| `run_e6b.py` | E6b launcher (Section 11.2): constructed obliquity, MIRP 2.4.1 and 2.4.2 exports, independent-mask mapping and PyRadiomics extraction. |
+| `e6b_common.py` | E6b shared definitions: angles, units, identity declaration, final states, path-free writers. |
+| `e6b_mirp_worker.py` | E6b MIRP stage, run through the `-I` launcher in the historical environments: construction, native export, RadAccord verdict. |
+| `e6b_pyradiomics_worker.py` | E6b PyRadiomics stage: mask mapping, controls, Dice, centroid shift, extraction. |
+| `analysis/e6b_analysis.py` | E6b gates and endpoints, T-E6.2 and F-E6. |
+| `selftest_e6b.py` | E6b self-test on synthetic images. |
+| `run_e3.py` | E3 launcher (Section 8): calibration on phantoms, then the clinical units. |
+| `e3_worker.py` | E3 stage worker: producer, check and C4 stages, each in a fresh process. |
+| `e3_design.py` | E3 constants, unit plan, declarations, declarability rule, disclosed library settings and the expected pattern. |
+| `e3_checks.py` | E3 comparators C1–C3, decoder records and fault activity. |
+| `producers/` | E3 producers: SimpleITK, nibabel and nibabel.processing, scipy.ndimage, MONAI, TorchIO. |
+| `analysis/e3_analysis.py` | E3 tables T-E3.1 to T-E3.3. |
+| `e3_synthetic.py`, `selftest_e3.py` | E3 synthetic inputs and self-test. |
 
 Each experiment's execution code and analysis script is committed before that experiment starts; its run record lists the commit and the SHA-256 of every file in this folder.
 
