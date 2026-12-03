@@ -7,7 +7,7 @@ All code of the revision protocol lives here (`protocol/revision_2026-12/REVISIO
 | `revision_harness.py` | Copy of `scripts/run_operational_benchmark.py` with only the changes allowed by Section 1.4. `revision_harness.diff` is the complete diff against the frozen harness. |
 | `revision_harness.diff` | Unified diff of the revision harness against the frozen harness (published as Section 1.4 requires). |
 | `preflight.py` | Checks run by every launcher before the first worker: frozen freeze record and private roots manifest, completed public freeze (tag and RFC 3161 tokens), evaluated checker files, environment inventories re-recorded against the freeze, and committed experiment code. |
-| `selftest_revision_harness.py` | Self-test on synthetic inputs only (no study image): lossless storage of native outputs, one synthetic slot end to end, and the refusals of the harness. |
+| `selftest_revision_harness.py` | Self-test of the harness on synthetic inputs only (no study image), run per engine with `--roots` and `--scratch`: lossless storage, end to end, invariance against the frozen harness, the E5 perturbation hooks and partner placement, failure records, the memory watchdog and its timeout semantics, the E4 session rules, the label option, option validation and hygiene. |
 | `run_e0b.py` | E0b launcher (Section 5.1). |
 | `analysis/e0b_gate.py` | E0b gate: comparison with the frozen ledgers and frozen private worker records, and checks of the stored native vectors. |
 | `run_e1.py` | E1 launcher (Section 6): plan from hash-verified frozen records, scheduler (at most six workers, no retry), ledger and close-out; refuses to start unless amendment D3 is recorded. |
@@ -25,6 +25,17 @@ All code of the revision protocol lives here (`protocol/revision_2026-12/REVISIO
 | `e6b_pyradiomics_worker.py` | E6b PyRadiomics stage: mask mapping, controls, Dice, centroid shift, extraction. |
 | `analysis/e6b_analysis.py` | E6b gates and endpoints, T-E6.2 and F-E6. |
 | `selftest_e6b.py` | E6b self-test on synthetic images. |
+| `run_e5.py` | E5 launcher (Section 10): one harness controller per engine and perturbation over the frozen coverage plan, partner map of Appendix B.3, standalone preprocessing validation. |
+| `e5_common.py` | E5 shared definitions: perturbations, units, interpretations bound in the plan. |
+| `e5_spv.py` | E5 standalone preprocessing validation (SPV): standalone checks of the input files, the externalised PyRadiomics resampling and MIRP's native export. |
+| `analysis/e5_analysis.py` | E5 P0 gate, SPV versus interception, feature impact (T-E5.1 to T-E5.3). |
+| `selftest_e5.py` | E5 self-test on synthetic inputs. |
+| `run_e4.py` | E4 launcher (Section 9): timing plan on the 24 crops, serial controllers under the E4 session rules (AC power, background load), then the E4c throughput batches. |
+| `e4_throughput.py`, `e4_throughput_worker.py` | E4c throughput batches (audited-only and native-only jobs, worker pools W of 1 to 12). |
+| `timing_model.py` | E4 models: Table 4-format summaries, mixed-effects model with cluster bootstrap, empirical scaling, projections. |
+| `analysis/e4_analysis.py` | E4 tables T-E4.1 to T-E4.6 and F-E4. |
+| `analysis/e4_complexity.json`, `analysis/e4_complexity.md` | Theoretical time and memory complexity of the reference computations in `radaccord/operators.py` and `radaccord/numerics.py`, with line references (T-E4.4). |
+| `selftest_e4.py` | E4 self-test on synthetic inputs. |
 | `run_e3.py` | E3 launcher (Section 8): calibration on phantoms, then the clinical units. |
 | `e3_worker.py` | E3 stage worker: producer, check and C4 stages, each in a fresh process. |
 | `e3_design.py` | E3 constants, unit plan, declarations, declarability rule, disclosed library settings and the expected pattern. |
