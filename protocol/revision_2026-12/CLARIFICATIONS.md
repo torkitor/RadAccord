@@ -48,3 +48,26 @@ Recorded 2026-12-03, before any E3 worker. Code: `scripts/revision_2026_12/run_e
 - **nibabel F2 will be an abstention, not a detection.** `Nifti1Image(array, eye(4))` writes no millimetre units, so the readers refuse the file. SimpleITK F2 and TorchIO F2 keep millimetre units and are expected to be detected.
 - **Two Lung F1 controls will abstain.** lung_074 and lung_020 have 1.0 mm slices, so the 1.5 mm grid places target planes exactly halfway between source slices; nearest-neighbour controls there are expected to be indeterminate with no violating voxel.
 - **TorchIO** is installed as Section 8.1 specifies, in a new environment. A smoke test must pass before any E3 record is written; if installation or import fails, the TorchIO arm is reported as "not executed (installation)".
+
+---
+
+## E1 — Feature instability under unresolved states (Section 6)
+
+Recorded 2026-12-03, before any E1 worker. Code: `scripts/revision_2026_12/run_e1.py`, `e1_worker.py`, `bounds.py`, `challenge_bounds.py`, `analysis/e1_analysis.py`; the workers also import `revision_harness.py`. Because some of these readings add rules to the frozen text, they are also recorded as the pre-execution amendment D3 in `DEVIATIONS.md` (outcome seen: no), whose 13 entries E1-I01 to E1-I13 give the exact wording. Every E1 plan binds them with SHA-256 `2720c4c677e1afd2f91beabfa9859e618bc22368be12a6f0eaa5e33140df8550`, and the launcher refuses to start unless `DEVIATIONS.md` records that value.
+
+**Readings (summary; D3 has the exact text)**
+1. **Units.** 219 units and 2,647 planned items, of which 2,406 are extractions: the 56 unresolved slots (PyRadiomics 33, MIRP 23), the 40 satisfied resampled slots as negative controls (PyRadiomics Lung 15, MIRP 25), the 11 anatomical controls and the other 112 Spleen candidates (41 volumes × 3 grids, all regenerated). The plan is built from hash-verified frozen records only and hashed before the first worker. The native arm runs first.
+2. **Alternatives change only the ambiguous voxels.** MIRP I_nom sets only the ambiguous-intensity voxels to their nominal stored value; I_lo, I_hi and the random images likewise change only those voxels (Section 6.3: "set the ambiguous voxels to the alternative values").
+3. **PyRadiomics fallback route** only after an evaluated gate failure; never after a timeout, crash or missing record.
+4. **Anatomical gates** are stricter than the literal text, and the spread gate (at least 30 of 41) is applied per engine and grid.
+5. **Special cases** are decided per (feature, unit) pair: a nonfinite value under any admissible alternative fails the pair; a nonfinite realised value or spread, or a zero IQR, excludes the pair and is listed. Units that could not be evaluated stay in every denominator.
+6. **ICC(2,1)** only for the four groups with at least 10 unresolved sources, and only when at least 10 are evaluated with finite values.
+7. **Decision sentence (6.6).** k counts features that are reuse-safe by the primary pair in every evaluated unit and whose full-set range is below 0.10 × IQR in every fully evaluated unit; "empirically inconsequential" is used only for a complete row in which both hold for every feature.
+8. **Hypotheses.** H1 is "confirmed" only if all three of its parts hold. H2 is tested without VoxelVolume, against a list of 22 size-dependent PyRadiomics features fixed in advance.
+9. **Execution.** One fresh process per item, one native thread, 300 s timeout, at most six workers, no retry. The launcher stops starting workers if any file the workers import changes during the run.
+
+**Predictions stated in advance**
+- MIRP 2.5.0 estimates `morph_moran_i` and `morph_geary_c` by Monte Carlo for every Heart ROI (1000 voxels or more), seeded with a hash of the dispatched image, its export attributes and the mask, so every admissible alternative re-seeds the estimator. These two features may fail the reuse-safe criterion on estimator noise alone. They are flagged descriptively and computed exactly like every other feature; if they are the only failures, H1 fails and is reported with this explanation.
+- PyRadiomics I_lo/I_hi will not be attempted in at least 14 units whose records hold no ambiguous-intensity voxel (8 Heart linear, 4 Lung linear, and lung_038 and lung_073 cubic).
+- The 48 fallback items will not be attempted if every primary-route gate passes.
+- The VoxelVolume result is known in advance (Section 3, item 5) and is reported as known, not as a test.
