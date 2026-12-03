@@ -872,7 +872,13 @@ def condition_checks():
         # Pre-start checks happen in memory; a refusal is recorded outside the E1 output folders.
         revpriv = Path(folder)/'revpriv'
         calls = []
-        deviations = (run_e1.PROTOCOL_DIR/'DEVIATIONS.md').read_text(encoding='utf-8')
+        # The committed DEVIATIONS.md records the amendment (D3); the refusal is tested on a copy of its text
+        # without the entry that carries the interpretations SHA-256.
+        recorded = (run_e1.PROTOCOL_DIR/'DEVIATIONS.md').read_text(encoding='utf-8')
+        check(run_e1.amendment_recorded(recorded), 'launcher: the committed DEVIATIONS.md records the E1 amendment')
+        deviations = '\n### '.join(part for part in recorded.split('\n### ')
+                                   if run_e1.interpretations_sha256() not in part).rstrip('\n')+'\n'
+        check(not run_e1.amendment_recorded(deviations), 'launcher: test copy of DEVIATIONS.md without the amendment')
         amended = deviations+'\n'+run_e1.amendment_entry(deviations, utc='2026-12-02T00:00:00Z')
         failing = (False, {'checks': {'experiment_code_committed': False, 'inventories_equal_to_freeze': True}}, {})
         e0 = {'verdict': 'PASS', 'slots_passing_all_checks': 144, 'slots_total': 144}
