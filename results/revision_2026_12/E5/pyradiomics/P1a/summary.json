@@ -1,0 +1,1799 @@
+{
+  "schema_version": "operational-benchmark-1",
+  "analysis_role": "controlled_operational_benchmark",
+  "engine": "pyradiomics",
+  "engine_version": "3.0.1",
+  "python_version": "3.10.11",
+  "numpy_version": "1.23.5",
+  "started_utc": "2026-12-05T19:40:12.186694+00:00",
+  "finished_utc": "2026-12-05T19:50:10.483336+00:00",
+  "plan_sha256": "5cb2e34b41c2217f8dea91ddabd411f05478702b75222d530319826f0003a983",
+  "freeze_sha256": "a6aa681e92833019bb13124d62e6094013ffd115384cc754c613a2e9afba2b37",
+  "records_sha256": "b5dae0191b4ef8bc5950d60f6d03bcbbf8e94a7fc8d98a602d5b6ddb894653c5",
+  "mode": "coverage",
+  "planned": 72,
+  "completed": 72,
+  "unchanged": 72,
+  "volume_workflow_summaries": [
+    {
+      "input_id": "Task02_Heart_la_003",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 145555456.0,
+        "q1": 145555456.0,
+        "q3": 145555456.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_003",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 124051456.0,
+        "q1": 124051456.0,
+        "q3": 124051456.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_003",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 141053952.0,
+        "q1": 141053952.0,
+        "q3": 141053952.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_007",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 155308032.0,
+        "q1": 155308032.0,
+        "q3": 155308032.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_007",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 124448768.0,
+        "q1": 124448768.0,
+        "q3": 124448768.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_007",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 149352448.0,
+        "q1": 149352448.0,
+        "q3": 149352448.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_009",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 165281792.0,
+        "q1": 165281792.0,
+        "q3": 165281792.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_009",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 126517248.0,
+        "q1": 126517248.0,
+        "q3": 126517248.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_009",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 157409280.0,
+        "q1": 157409280.0,
+        "q3": 157409280.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_011",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 149954560.0,
+        "q1": 149954560.0,
+        "q3": 149954560.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_011",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 123899904.0,
+        "q1": 123899904.0,
+        "q3": 123899904.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_011",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 145477632.0,
+        "q1": 145477632.0,
+        "q3": 145477632.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_014",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 154255360.0,
+        "q1": 154255360.0,
+        "q3": 154255360.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_014",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 125575168.0,
+        "q1": 125575168.0,
+        "q3": 125575168.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_014",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 150130688.0,
+        "q1": 150130688.0,
+        "q3": 150130688.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_017",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 133144576.0,
+        "q1": 133144576.0,
+        "q3": 133144576.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_017",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 121950208.0,
+        "q1": 121950208.0,
+        "q3": 121950208.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_017",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 137084928.0,
+        "q1": 137084928.0,
+        "q3": 137084928.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_020",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 129515520.0,
+        "q1": 129515520.0,
+        "q3": 129515520.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_020",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 119672832.0,
+        "q1": 119672832.0,
+        "q3": 119672832.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_020",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 135401472.0,
+        "q1": 135401472.0,
+        "q3": 135401472.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_021",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 143486976.0,
+        "q1": 143486976.0,
+        "q3": 143486976.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_021",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 123756544.0,
+        "q1": 123756544.0,
+        "q3": 123756544.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_021",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 139612160.0,
+        "q1": 139612160.0,
+        "q3": 139612160.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_023",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 135512064.0,
+        "q1": 135512064.0,
+        "q3": 135512064.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_023",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 121286656.0,
+        "q1": 121286656.0,
+        "q3": 121286656.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_023",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 137003008.0,
+        "q1": 137003008.0,
+        "q3": 137003008.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_026",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 142671872.0,
+        "q1": 142671872.0,
+        "q3": 142671872.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_026",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 123305984.0,
+        "q1": 123305984.0,
+        "q3": 123305984.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_026",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 139464704.0,
+        "q1": 139464704.0,
+        "q3": 139464704.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_029",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 122920960.0,
+        "q1": 122920960.0,
+        "q3": 122920960.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_029",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 120791040.0,
+        "q1": 120791040.0,
+        "q3": 120791040.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_029",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 133615616.0,
+        "q1": 133615616.0,
+        "q3": 133615616.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_030",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 135262208.0,
+        "q1": 135262208.0,
+        "q3": 135262208.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_030",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 122171392.0,
+        "q1": 122171392.0,
+        "q3": 122171392.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_030",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 136785920.0,
+        "q1": 136785920.0,
+        "q3": 136785920.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_020",
+      "workflow": "cubic_2_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 93880320.0,
+        "q1": 93880320.0,
+        "q3": 93880320.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_020",
+      "workflow": "identity_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 116613120.0,
+        "q1": 116613120.0,
+        "q3": 116613120.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_020",
+      "workflow": "linear_1p5_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 92090368.0,
+        "q1": 92090368.0,
+        "q3": 92090368.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_025",
+      "workflow": "cubic_2_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 92041216.0,
+        "q1": 92041216.0,
+        "q3": 92041216.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_025",
+      "workflow": "identity_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 117534720.0,
+        "q1": 117534720.0,
+        "q3": 117534720.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_025",
+      "workflow": "linear_1p5_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 93151232.0,
+        "q1": 93151232.0,
+        "q3": 93151232.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_028",
+      "workflow": "cubic_2_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 220241920.0,
+        "q1": 220241920.0,
+        "q3": 220241920.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_028",
+      "workflow": "identity_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 146411520.0,
+        "q1": 146411520.0,
+        "q3": 146411520.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_028",
+      "workflow": "linear_1p5_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 202186752.0,
+        "q1": 202186752.0,
+        "q3": 202186752.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_029",
+      "workflow": "cubic_2_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 87719936.0,
+        "q1": 87719936.0,
+        "q3": 87719936.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_029",
+      "workflow": "identity_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 104185856.0,
+        "q1": 104185856.0,
+        "q3": 104185856.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_029",
+      "workflow": "linear_1p5_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 88866816.0,
+        "q1": 88866816.0,
+        "q3": 88866816.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_037",
+      "workflow": "cubic_2_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 83406848.0,
+        "q1": 83406848.0,
+        "q3": 83406848.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_037",
+      "workflow": "identity_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 85499904.0,
+        "q1": 85499904.0,
+        "q3": 85499904.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_037",
+      "workflow": "linear_1p5_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 83435520.0,
+        "q1": 83435520.0,
+        "q3": 83435520.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_038",
+      "workflow": "cubic_2_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 92839936.0,
+        "q1": 92839936.0,
+        "q3": 92839936.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_038",
+      "workflow": "identity_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 108949504.0,
+        "q1": 108949504.0,
+        "q3": 108949504.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_038",
+      "workflow": "linear_1p5_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 96600064.0,
+        "q1": 96600064.0,
+        "q3": 96600064.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_069",
+      "workflow": "cubic_2_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 84373504.0,
+        "q1": 84373504.0,
+        "q3": 84373504.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_069",
+      "workflow": "identity_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 95891456.0,
+        "q1": 95891456.0,
+        "q3": 95891456.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_069",
+      "workflow": "linear_1p5_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 85028864.0,
+        "q1": 85028864.0,
+        "q3": 85028864.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_070",
+      "workflow": "cubic_2_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 89473024.0,
+        "q1": 89473024.0,
+        "q3": 89473024.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_070",
+      "workflow": "identity_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 104898560.0,
+        "q1": 104898560.0,
+        "q3": 104898560.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_070",
+      "workflow": "linear_1p5_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 88563712.0,
+        "q1": 88563712.0,
+        "q3": 88563712.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_073",
+      "workflow": "cubic_2_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 135032832.0,
+        "q1": 135032832.0,
+        "q3": 135032832.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_073",
+      "workflow": "identity_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 128282624.0,
+        "q1": 128282624.0,
+        "q3": 128282624.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_073",
+      "workflow": "linear_1p5_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 128163840.0,
+        "q1": 128163840.0,
+        "q3": 128163840.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_074",
+      "workflow": "cubic_2_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 270082048.0,
+        "q1": 270082048.0,
+        "q3": 270082048.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_074",
+      "workflow": "identity_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 169349120.0,
+        "q1": 169349120.0,
+        "q3": 169349120.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_074",
+      "workflow": "linear_1p5_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 242610176.0,
+        "q1": 242610176.0,
+        "q3": 242610176.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_078",
+      "workflow": "cubic_2_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 98639872.0,
+        "q1": 98639872.0,
+        "q3": 98639872.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_078",
+      "workflow": "identity_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 117161984.0,
+        "q1": 117161984.0,
+        "q3": 117161984.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_078",
+      "workflow": "linear_1p5_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 99704832.0,
+        "q1": 99704832.0,
+        "q3": 99704832.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_095",
+      "workflow": "cubic_2_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 95862784.0,
+        "q1": 95862784.0,
+        "q3": 95862784.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_095",
+      "workflow": "identity_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 116244480.0,
+        "q1": 116244480.0,
+        "q3": 116244480.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_095",
+      "workflow": "linear_1p5_ct",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 96440320.0,
+        "q1": 96440320.0,
+        "q3": 96440320.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 1,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    }
+  ],
+  "constructed_tasks": {
+    "recorded_tasks": 48,
+    "active_faults": 48,
+    "restored_relationships": 48,
+    "task_errors": 0,
+    "comparators": {
+      "paired_geometry": {
+        "valid_control": {
+          "satisfied": 48,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        },
+        "fault": {
+          "satisfied": 48,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        },
+        "correction": {
+          "satisfied": 48,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        }
+      },
+      "source_aware_geometry": {
+        "valid_control": {
+          "satisfied": 48,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        },
+        "fault": {
+          "satisfied": 24,
+          "violated": 24,
+          "indeterminate": 0,
+          "unavailable": 0
+        },
+        "correction": {
+          "satisfied": 48,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        }
+      },
+      "radaccord": {
+        "valid_control": {
+          "satisfied": 48,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        },
+        "fault": {
+          "satisfied": 0,
+          "violated": 48,
+          "indeterminate": 0,
+          "unavailable": 0
+        },
+        "correction": {
+          "satisfied": 48,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        }
+      }
+    }
+  },
+  "memory_scope": "Process lifetime high-water mark including both arms and any warmup; not per-arm incremental memory.",
+  "inference_scope": "Coverage and exact-output preservation; no overhead estimate.",
+  "revision": {
+    "protocol_id": "radaccord-revision-2026-12",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "harness": "scripts/revision_2026_12/revision_harness.py",
+    "harness_sha256": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27",
+    "revision_freeze_sha256": "e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be",
+    "environment": {
+      "environment": "ENV_PYR",
+      "python": "3.10.11",
+      "n_packages": 16,
+      "inventory_sha256": "2b642d7bd81b2f5a006456df734c98e2e59554714cf1d3fbf58489eb841d214f",
+      "probe_sha256": "d372a078e259985336b90aae2c0492732ef7687be4de93d678ee694f585b4759"
+    },
+    "checker": {
+      "files_checked": 13,
+      "all_equal": true
+    },
+    "frozen_helpers": {
+      "files_checked": 3,
+      "all_equal": true,
+      "reference": "Appendix C.1, read from revision_protocol.json (bound in the revision freeze)"
+    },
+    "imports": {
+      "radaccord": {
+        "inside_repository": true,
+        "relative_path": "radaccord/__init__.py"
+      },
+      "run_native_study": {
+        "inside_repository": true,
+        "relative_path": "scripts/run_native_study.py"
+      }
+    },
+    "timeout_seconds_per_pair": 300,
+    "native_vectors_retained": true,
+    "options": {
+      "label": 1,
+      "memory_cap_mib": null,
+      "e4_session": false,
+      "perturbation": "P1a",
+      "partner_map_sha256": null,
+      "perturbation_definition": "Shared origin shift of +7 mm along physical x (the first world coordinate), image and mask together; arrays unchanged.",
+      "feature_input_grid": "output of radiomics.imageoperations.cropToTumorMask at featureextractor.py line 329 with padDistance 0 (kernelRadius 0 in segment-based extraction): exactly the bounding box of the selected ROI on the image after any resampling",
+      "perturbation_outcomes": "no partner, an empty partner or placed ROI (P5) or an offset that the integer storage type cannot hold (P2): not_constructible; an exception raised by the perturbation code: failed, reason code perturbation_hook_failed; a native failure under the perturbation: recorded per arm (native_arm_failed)"
+    },
+    "workers_with_ac_line_not_online": 0,
+    "native_vectors_completed": 72,
+    "native_vector_arms_reproducing_record_digest": 144,
+    "perturbation_slots": {
+      "not_constructible": 0,
+      "hook_failed": 0,
+      "active": 72,
+      "active_in_both_arms": 72
+    }
+  }
+}

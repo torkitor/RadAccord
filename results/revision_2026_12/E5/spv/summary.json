@@ -1,0 +1,22 @@
+{
+  "schema": "radaccord-revision-e5-spv-1",
+  "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+  "engine": "pyradiomics",
+  "planned_units": 72,
+  "started_utc": "2026-12-05T19:38:22.711997+00:00",
+  "finished_utc": "2026-12-05T19:43:36.474870+00:00",
+  "records_sha256": "7b9c82bbf269d99a514655efd07847cc7b4d962c0035542d716a077061749cd0",
+  "completed": 72,
+  "reason_codes": {},
+  "routes": {
+    "identity_input_files": 24,
+    "externalised_resampling": 48
+  },
+  "spv_verdicts": {
+    "satisfied": 39,
+    "indeterminate": 33
+  },
+  "externalised_route_gate_passed": 48,
+  "externalised_route_units": 48,
+  "workers_with_ac_line_not_online": 0
+}

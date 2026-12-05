@@ -1,0 +1,55 @@
+{
+  "schema": "radaccord-revision-e5-spv-1",
+  "protocol_id": "radaccord-revision-2026-12",
+  "experiment": "E5",
+  "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+  "engine": "pyradiomics",
+  "planned_units": 72,
+  "started_utc": "2026-12-05T19:38:22.711997+00:00",
+  "plan_sha256": "5cb2e34b41c2217f8dea91ddabd411f05478702b75222d530319826f0003a983",
+  "freeze_sha256": "a6aa681e92833019bb13124d62e6094013ffd115384cc754c613a2e9afba2b37",
+  "private_inputs_sha256": "da4341633c9b21487052f51130d14b735637d4f066d50b88adde74cef4b1b6b3",
+  "module": "scripts/revision_2026_12/e5_spv.py",
+  "module_sha256": "127265486bdadbca84f2a93023d072ac321c27ba0a1499a0781132b1608d9be6",
+  "harness_sha256": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27",
+  "worker_code_files_sha256": {
+    "scripts/revision_2026_12/e5_spv.py": "127265486bdadbca84f2a93023d072ac321c27ba0a1499a0781132b1608d9be6",
+    "scripts/revision_2026_12/e5_common.py": "4d7eadc34873241f89e74d38ab8f7971c44937079a9122cbaa50008329695cdd",
+    "scripts/revision_2026_12/revision_harness.py": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27"
+  },
+  "worker_code_sha256": "467171da0c69c9ac9c8306abd9ac9689ba984d568767b0c5ba4d692e69b477e2",
+  "worker_code_check": "every worker compares the SHA-256 of these files on disk with worker_code_sha256 and records worker_code_changed without computing on a difference",
+  "revision_freeze_sha256": "e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be",
+  "environment": {
+    "environment": "ENV_PYR",
+    "python": "3.10.11",
+    "n_packages": 16,
+    "inventory_sha256": "2b642d7bd81b2f5a006456df734c98e2e59554714cf1d3fbf58489eb841d214f",
+    "probe_sha256": "d372a078e259985336b90aae2c0492732ef7687be4de93d678ee694f585b4759"
+  },
+  "checker": {
+    "files_checked": 13,
+    "all_equal": true
+  },
+  "imports": {
+    "radaccord": {
+      "inside_repository": true,
+      "relative_path": "radaccord/__init__.py"
+    },
+    "run_native_study": {
+      "inside_repository": true,
+      "relative_path": "scripts/run_native_study.py"
+    }
+  },
+  "timeout_seconds_per_unit": 300,
+  "save_format": "MetaImage (.mha), compressed; SimpleITK WriteImage/ReadImage",
+  "label_value": 1,
+  "externalised_removed_settings": [
+    "interpolator",
+    "resampledPixelSpacing"
+  ],
+  "routes": {
+    "identity_input_files": "standalone check of the input files against the retained source",
+    "externalised_resampling": "getMask and resampleImage outside the extractor, saved, checked standalone with the PyRadiomics declaration; gate: externalised-route features equal internal-route features"
+  }
+}

@@ -1,0 +1,186 @@
+{
+ "attempt": "first",
+ "code_commit": "dc4965a63ddaba3acc71f3de141b15e8b89ed93e",
+ "code_watched_sha256": {
+  "scripts/revision_2026_12/analysis/e5_analysis.py": "30747e9f8b7b70a13361dbad1e85615ac922648e96fb3664fbbacee072e244d2",
+  "scripts/revision_2026_12/e5_common.py": "4d7eadc34873241f89e74d38ab8f7971c44937079a9122cbaa50008329695cdd",
+  "scripts/revision_2026_12/e5_spv.py": "127265486bdadbca84f2a93023d072ac321c27ba0a1499a0781132b1608d9be6",
+  "scripts/revision_2026_12/preflight.py": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88",
+  "scripts/revision_2026_12/revision_harness.py": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27",
+  "scripts/revision_2026_12/run_e5.py": "2a8e23ceeab6b02c387d5cf72947af535af177163d3b12c430ae8f0173e17386",
+  "scripts/revision_2026_12/selftest_e5.py": "1c3b3767f22192f411300cc65e06bf1f87ed10df18a63c19615b6e71361f9b33"
+ },
+ "e0_gate": {
+  "checks": {
+   "record_sha256_equals_freeze": true,
+   "slots_144_of_144": true,
+   "verdict_pass": true
+  },
+  "passed": true,
+  "record": "REVPRIV/replay/replay_gate.json",
+  "sha256": "365a7c806f518538e14437eeb4ef80e8eaa1aae93cddee50de5d4d72f8c4e5d6"
+ },
+ "e0b_gate": {
+  "available": true,
+  "per_engine": {
+   "mirp": {
+    "e0b_cases_sha256": "5deb5873ec4186522cfaf0bd6a880da3710c2ed3e81bceee473f4b0df29f3391",
+    "protocol_gate_pass": 72,
+    "usable_spread_units": 72
+   },
+   "pyradiomics": {
+    "e0b_cases_sha256": "9621fb1b33e21bb46ff8dd2b0a8578a459309b2983a846c3d8203625d7207bdf",
+    "protocol_gate_pass": 72,
+    "usable_spread_units": 72
+   }
+  },
+  "protocol_gate_pass": 144,
+  "sha256": "e1113aee0a35f8a1a3d3ffdabe1ccfe0ffa0bc62873bdf6f2f2a1a5bbb95dde2",
+  "slots_total": 144,
+  "usable_spread_units": 144
+ },
+ "experiment": "E5",
+ "host_other_revision_processes_at_start": [],
+ "interpretations_sha256": "e4afe7edde4dfbe07d819559350fcfcd1cda68b9defd9d7d612dc36b7f95fc89",
+ "jobs": [
+  {
+   "engine": "mirp",
+   "environment": "ENV_MIRP_B",
+   "kind": "harness",
+   "name": "mirp_P0",
+   "perturbation": "P0"
+  },
+  {
+   "engine": "mirp",
+   "environment": "ENV_MIRP_B",
+   "kind": "harness",
+   "name": "mirp_P1a",
+   "perturbation": "P1a"
+  },
+  {
+   "engine": "mirp",
+   "environment": "ENV_MIRP_B",
+   "kind": "harness",
+   "name": "mirp_P1b",
+   "perturbation": "P1b"
+  },
+  {
+   "engine": "mirp",
+   "environment": "ENV_MIRP_B",
+   "kind": "harness",
+   "name": "mirp_P2",
+   "perturbation": "P2"
+  },
+  {
+   "engine": "mirp",
+   "environment": "ENV_MIRP_B",
+   "kind": "harness",
+   "name": "mirp_P3",
+   "perturbation": "P3"
+  },
+  {
+   "engine": "mirp",
+   "environment": "ENV_MIRP_B",
+   "kind": "harness",
+   "name": "mirp_P4",
+   "perturbation": "P4"
+  },
+  {
+   "engine": "mirp",
+   "environment": "ENV_MIRP_B",
+   "kind": "harness",
+   "name": "mirp_P5",
+   "perturbation": "P5"
+  },
+  {
+   "engine": "mirp",
+   "environment": "ENV_MIRP_B",
+   "kind": "harness",
+   "name": "mirp_P6",
+   "perturbation": "P6"
+  },
+  {
+   "engine": "pyradiomics",
+   "environment": "ENV_PYR",
+   "kind": "spv",
+   "name": "pyradiomics_spv",
+   "perturbation": null
+  },
+  {
+   "engine": "pyradiomics",
+   "environment": "ENV_PYR",
+   "kind": "harness",
+   "name": "pyradiomics_P0",
+   "perturbation": "P0"
+  },
+  {
+   "engine": "pyradiomics",
+   "environment": "ENV_PYR",
+   "kind": "harness",
+   "name": "pyradiomics_P1a",
+   "perturbation": "P1a"
+  },
+  {
+   "engine": "pyradiomics",
+   "environment": "ENV_PYR",
+   "kind": "harness",
+   "name": "pyradiomics_P1b",
+   "perturbation": "P1b"
+  },
+  {
+   "engine": "pyradiomics",
+   "environment": "ENV_PYR",
+   "kind": "harness",
+   "name": "pyradiomics_P2",
+   "perturbation": "P2"
+  },
+  {
+   "engine": "pyradiomics",
+   "environment": "ENV_PYR",
+   "kind": "harness",
+   "name": "pyradiomics_P3",
+   "perturbation": "P3"
+  },
+  {
+   "engine": "pyradiomics",
+   "environment": "ENV_PYR",
+   "kind": "harness",
+   "name": "pyradiomics_P4",
+   "perturbation": "P4"
+  },
+  {
+   "engine": "pyradiomics",
+   "environment": "ENV_PYR",
+   "kind": "harness",
+   "name": "pyradiomics_P5",
+   "perturbation": "P5"
+  },
+  {
+   "engine": "pyradiomics",
+   "environment": "ENV_PYR",
+   "kind": "harness",
+   "name": "pyradiomics_P6",
+   "perturbation": "P6"
+  },
+  {
+   "engine": "pyradiomics",
+   "environment": "ENV_PYR",
+   "kind": "harness",
+   "name": "pyradiomics_P7",
+   "perturbation": "P7"
+  }
+ ],
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "max_concurrent_jobs": 6,
+ "pairs_planned": 1224,
+ "partner_map": "partner_map.json (first attempt)",
+ "partner_map_sha256": "80304a88ac1d5807bde1b160ae8aeda0c4b412a37a3d963e6a3433d74bfd7716",
+ "plan_record": "plan.json",
+ "plan_sha256": "2ecb5295eac1855931824c8dd18f6d8343f0d1384af3aa27ea95db2cbf5ef240",
+ "preflight_passed": true,
+ "protocol_id": "radaccord-revision-2026-12",
+ "protocol_section": "10",
+ "schema": "radaccord-revision-e5-run-metadata-1",
+ "spv_units_planned": 72,
+ "written_before_first_worker_utc": "2026-12-05T19:03:53.610930+00:00"
+}

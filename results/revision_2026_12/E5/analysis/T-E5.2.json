@@ -1,0 +1,5800 @@
+{
+ "content": "Feature impact |f_pert - f_P0| / IQR_f per perturbation over every completed pair of a slot that passed the P0 gate (active pairs also summarised alone); fraction of features > 0.10 IQR; spread groups; P7 endpoint",
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "label_full": "Revision-stage, post hoc relative to the original frozen evaluation. (designed after peer review and after the frozen results were known; prespecified in the revision protocol, freeze record SHA-256 e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be, before its own execution; author-run)",
+ "p7": {
+  "expected": "shape-dispatch checkpoint satisfied where decidable (the internal shape crop is not observed by design, R3.8), together with the shape-feature impact",
+  "table": [
+   {
+    "active": 12,
+    "activity_not_observed": 0,
+    "collection": "Task02_Heart",
+    "denominator": 12,
+    "engine": "pyradiomics",
+    "excluded_p0_gate_failed": 0,
+    "feature_input_verdict_equals_p0": 12,
+    "feature_input_verdicts": {
+     "U": 12
+    },
+    "final_states": {
+     "completed": 12
+    },
+    "other_feature_fraction_above_0_10_iqr": {
+     "max": 0.0,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.0
+    },
+    "pairs_evaluated": 12,
+    "pairs_evaluated_active": 12,
+    "pairs_with_any_non_shape_feature_above": 0,
+    "planned": 12,
+    "shape_dispatch_verdicts": {
+     "I": 12
+    },
+    "shape_dispatch_verdicts_recorded_active_only": {
+     "I": 12
+    },
+    "shape_feature_fraction_above_0_10_iqr": {
+     "max": 1.0,
+     "median": 1.0,
+     "min": 0.9285714285714286,
+     "n": 12,
+     "q1": 0.9285714285714286,
+     "q3": 1.0
+    },
+    "shape_feature_fraction_above_0_10_iqr_active_only": {
+     "max": 1.0,
+     "median": 1.0,
+     "min": 0.9285714285714286,
+     "n": 12,
+     "q1": 0.9285714285714286,
+     "q3": 1.0
+    },
+    "workflow": "cubic_2_mr"
+   },
+   {
+    "active": 12,
+    "activity_not_observed": 0,
+    "collection": "Task02_Heart",
+    "denominator": 12,
+    "engine": "pyradiomics",
+    "excluded_p0_gate_failed": 0,
+    "feature_input_verdict_equals_p0": 12,
+    "feature_input_verdicts": {
+     "S": 12
+    },
+    "final_states": {
+     "completed": 12
+    },
+    "other_feature_fraction_above_0_10_iqr": {
+     "max": 0.0,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.0
+    },
+    "pairs_evaluated": 12,
+    "pairs_evaluated_active": 12,
+    "pairs_with_any_non_shape_feature_above": 0,
+    "planned": 12,
+    "shape_dispatch_verdicts": {
+     "S": 12
+    },
+    "shape_dispatch_verdicts_recorded_active_only": {
+     "S": 12
+    },
+    "shape_feature_fraction_above_0_10_iqr": {
+     "max": 1.0,
+     "median": 0.9285714285714286,
+     "min": 0.8571428571428571,
+     "n": 12,
+     "q1": 0.9285714285714286,
+     "q3": 1.0
+    },
+    "shape_feature_fraction_above_0_10_iqr_active_only": {
+     "max": 1.0,
+     "median": 0.9285714285714286,
+     "min": 0.8571428571428571,
+     "n": 12,
+     "q1": 0.9285714285714286,
+     "q3": 1.0
+    },
+    "workflow": "identity_mr"
+   },
+   {
+    "active": 12,
+    "activity_not_observed": 0,
+    "collection": "Task02_Heart",
+    "denominator": 12,
+    "engine": "pyradiomics",
+    "excluded_p0_gate_failed": 0,
+    "feature_input_verdict_equals_p0": 12,
+    "feature_input_verdicts": {
+     "U": 12
+    },
+    "final_states": {
+     "completed": 12
+    },
+    "other_feature_fraction_above_0_10_iqr": {
+     "max": 0.0,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.0
+    },
+    "pairs_evaluated": 12,
+    "pairs_evaluated_active": 12,
+    "pairs_with_any_non_shape_feature_above": 0,
+    "planned": 12,
+    "shape_dispatch_verdicts": {
+     "I": 12
+    },
+    "shape_dispatch_verdicts_recorded_active_only": {
+     "I": 12
+    },
+    "shape_feature_fraction_above_0_10_iqr": {
+     "max": 1.0,
+     "median": 0.9642857142857143,
+     "min": 0.8571428571428571,
+     "n": 12,
+     "q1": 0.9285714285714286,
+     "q3": 1.0
+    },
+    "shape_feature_fraction_above_0_10_iqr_active_only": {
+     "max": 1.0,
+     "median": 0.9642857142857143,
+     "min": 0.8571428571428571,
+     "n": 12,
+     "q1": 0.9285714285714286,
+     "q3": 1.0
+    },
+    "workflow": "linear_1p5_mr"
+   },
+   {
+    "active": 12,
+    "activity_not_observed": 0,
+    "collection": "Task06_Lung",
+    "denominator": 12,
+    "engine": "pyradiomics",
+    "excluded_p0_gate_failed": 0,
+    "feature_input_verdict_equals_p0": 12,
+    "feature_input_verdicts": {
+     "S": 7,
+     "U": 5
+    },
+    "final_states": {
+     "completed": 12
+    },
+    "other_feature_fraction_above_0_10_iqr": {
+     "max": 0.0,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.0
+    },
+    "pairs_evaluated": 12,
+    "pairs_evaluated_active": 12,
+    "pairs_with_any_non_shape_feature_above": 0,
+    "planned": 12,
+    "shape_dispatch_verdicts": {
+     "I": 5,
+     "S": 7
+    },
+    "shape_dispatch_verdicts_recorded_active_only": {
+     "I": 5,
+     "S": 7
+    },
+    "shape_feature_fraction_above_0_10_iqr": {
+     "max": 1.0,
+     "median": 0.9285714285714286,
+     "min": 0.8571428571428571,
+     "n": 12,
+     "q1": 0.9285714285714286,
+     "q3": 1.0
+    },
+    "shape_feature_fraction_above_0_10_iqr_active_only": {
+     "max": 1.0,
+     "median": 0.9285714285714286,
+     "min": 0.8571428571428571,
+     "n": 12,
+     "q1": 0.9285714285714286,
+     "q3": 1.0
+    },
+    "workflow": "cubic_2_ct"
+   },
+   {
+    "active": 12,
+    "activity_not_observed": 0,
+    "collection": "Task06_Lung",
+    "denominator": 12,
+    "engine": "pyradiomics",
+    "excluded_p0_gate_failed": 0,
+    "feature_input_verdict_equals_p0": 12,
+    "feature_input_verdicts": {
+     "S": 12
+    },
+    "final_states": {
+     "completed": 12
+    },
+    "other_feature_fraction_above_0_10_iqr": {
+     "max": 0.0,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.0
+    },
+    "pairs_evaluated": 12,
+    "pairs_evaluated_active": 12,
+    "pairs_with_any_non_shape_feature_above": 0,
+    "planned": 12,
+    "shape_dispatch_verdicts": {
+     "S": 12
+    },
+    "shape_dispatch_verdicts_recorded_active_only": {
+     "S": 12
+    },
+    "shape_feature_fraction_above_0_10_iqr": {
+     "max": 1.0,
+     "median": 1.0,
+     "min": 0.7857142857142857,
+     "n": 12,
+     "q1": 0.9107142857142857,
+     "q3": 1.0
+    },
+    "shape_feature_fraction_above_0_10_iqr_active_only": {
+     "max": 1.0,
+     "median": 1.0,
+     "min": 0.7857142857142857,
+     "n": 12,
+     "q1": 0.9107142857142857,
+     "q3": 1.0
+    },
+    "workflow": "identity_ct"
+   },
+   {
+    "active": 12,
+    "activity_not_observed": 0,
+    "collection": "Task06_Lung",
+    "denominator": 12,
+    "engine": "pyradiomics",
+    "excluded_p0_gate_failed": 0,
+    "feature_input_verdict_equals_p0": 12,
+    "feature_input_verdicts": {
+     "S": 8,
+     "U": 4
+    },
+    "final_states": {
+     "completed": 12
+    },
+    "other_feature_fraction_above_0_10_iqr": {
+     "max": 0.0,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.0
+    },
+    "pairs_evaluated": 12,
+    "pairs_evaluated_active": 12,
+    "pairs_with_any_non_shape_feature_above": 0,
+    "planned": 12,
+    "shape_dispatch_verdicts": {
+     "I": 4,
+     "S": 8
+    },
+    "shape_dispatch_verdicts_recorded_active_only": {
+     "I": 4,
+     "S": 8
+    },
+    "shape_feature_fraction_above_0_10_iqr": {
+     "max": 1.0,
+     "median": 0.9285714285714286,
+     "min": 0.8571428571428571,
+     "n": 12,
+     "q1": 0.9285714285714286,
+     "q3": 1.0
+    },
+    "shape_feature_fraction_above_0_10_iqr_active_only": {
+     "max": 1.0,
+     "median": 0.9285714285714286,
+     "min": 0.8571428571428571,
+     "n": 12,
+     "q1": 0.9285714285714286,
+     "q3": 1.0
+    },
+    "workflow": "linear_1p5_ct"
+   }
+  ]
+ },
+ "rows": [
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.011560693641618497,
+     "median": 0.005780346820809248,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.005780346820809248
+    },
+    "max_impact": 0.48855729579131535,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.0,
+    "dzm": 0.0,
+    "ih": 0.0,
+    "ivh": 0.0,
+    "loc": 0.0,
+    "morph": 0.04,
+    "ngl": 0.0,
+    "ngt": 0.0,
+    "rlm": 0.0,
+    "stat": 0.0,
+    "szm": 0.0
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.011560693641618497,
+    "median": 0.005780346820809248,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.0,
+    "q3": 0.005780346820809248
+   },
+   "max_impact": 0.48855729579131535,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P1a",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.8092485549132948,
+     "median": 0.7601156069364161,
+     "min": 0.5433526011560693,
+     "n": 12,
+     "q1": 0.6921965317919075,
+     "q3": 0.7774566473988439
+    },
+    "max_impact": 6.663204544944234,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.9199999999999999,
+    "dzm": 0.8125,
+    "ih": 0.9,
+    "ivh": 0.8214285714285714,
+    "loc": 0.0,
+    "morph": 0.12,
+    "ngl": 0.84375,
+    "ngt": 0.9,
+    "rlm": 0.90625,
+    "stat": 0.7777777777777778,
+    "szm": 0.9375
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.8092485549132948,
+    "median": 0.7601156069364161,
+    "min": 0.5433526011560693,
+    "n": 12,
+    "q1": 0.6921965317919075,
+    "q3": 0.7774566473988439
+   },
+   "max_impact": 6.663204544944234,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P1b",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.011560693641618497,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.005780346820809248
+    },
+    "max_impact": 0.43983042545158324,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.0,
+    "dzm": 0.0,
+    "ih": 0.0,
+    "ivh": 0.0,
+    "loc": 0.0,
+    "morph": 0.0,
+    "ngl": 0.0,
+    "ngt": 0.0,
+    "rlm": 0.0,
+    "stat": 0.0,
+    "szm": 0.0
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.011560693641618497,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.0,
+    "q3": 0.005780346820809248
+   },
+   "max_impact": 0.43983042545158324,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P2",
+   "perturbation_class": "intensity",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.9421965317919075,
+     "median": 0.8815028901734103,
+     "min": 0.7976878612716763,
+     "n": 12,
+     "q1": 0.8468208092485549,
+     "q3": 0.903179190751445
+    },
+    "max_impact": 10.091646805984382,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.94,
+    "dzm": 0.875,
+    "ih": 0.9,
+    "ivh": 0.9285714285714286,
+    "loc": 0.0,
+    "morph": 0.8400000000000001,
+    "ngl": 0.875,
+    "ngt": 0.8,
+    "rlm": 0.9375,
+    "stat": 0.9444444444444444,
+    "szm": 0.9375
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.9421965317919075,
+    "median": 0.8815028901734103,
+    "min": 0.7976878612716763,
+    "n": 12,
+    "q1": 0.8468208092485549,
+    "q3": 0.903179190751445
+   },
+   "max_impact": 10.091646805984382,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P3",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.9248554913294798,
+     "median": 0.8930635838150289,
+     "min": 0.8439306358381503,
+     "n": 12,
+     "q1": 0.8482658959537572,
+     "q3": 0.9089595375722543
+    },
+    "max_impact": 10.487126736644631,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.88,
+    "dzm": 0.90625,
+    "ih": 0.9,
+    "ivh": 0.8571428571428571,
+    "loc": 0.0,
+    "morph": 0.92,
+    "ngl": 0.9375,
+    "ngt": 1.0,
+    "rlm": 0.90625,
+    "stat": 0.9444444444444444,
+    "szm": 0.875
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.9248554913294798,
+    "median": 0.8930635838150289,
+    "min": 0.8439306358381503,
+    "n": 12,
+    "q1": 0.8482658959537572,
+    "q3": 0.9089595375722543
+   },
+   "max_impact": 10.487126736644631,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P4",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.9826589595375722,
+     "median": 0.9653179190751445,
+     "min": 0.9364161849710982,
+     "n": 12,
+     "q1": 0.953757225433526,
+     "q3": 0.972543352601156
+    },
+    "max_impact": 198.2404639141935,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 1.0,
+    "dzm": 1.0,
+    "ih": 0.95,
+    "ivh": 0.9642857142857143,
+    "loc": 1.0,
+    "morph": 0.96,
+    "ngl": 1.0,
+    "ngt": 1.0,
+    "rlm": 0.96875,
+    "stat": 1.0,
+    "szm": 1.0
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.9826589595375722,
+    "median": 0.9653179190751445,
+    "min": 0.9364161849710982,
+    "n": 12,
+    "q1": 0.953757225433526,
+    "q3": 0.972543352601156
+   },
+   "max_impact": 198.2404639141935,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P5",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.10404624277456648,
+     "median": 0.08959537572254335,
+     "min": 0.06358381502890173,
+     "n": 12,
+     "q1": 0.07947976878612717,
+     "q3": 0.09393063583815028
+    },
+    "max_impact": 0.9224482137095452,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.0,
+    "dzm": 0.0,
+    "ih": 0.0,
+    "ivh": 0.0,
+    "loc": 0.75,
+    "morph": 0.56,
+    "ngl": 0.0,
+    "ngt": 0.0,
+    "rlm": 0.0,
+    "stat": 0.0,
+    "szm": 0.0
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.10404624277456648,
+    "median": 0.08959537572254335,
+    "min": 0.06358381502890173,
+    "n": 12,
+    "q1": 0.07947976878612717,
+    "q3": 0.09393063583815028
+   },
+   "max_impact": 0.9224482137095452,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P6",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.011560693641618497,
+     "median": 0.005780346820809248,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.005780346820809248
+    },
+    "max_impact": 0.26300974921777714,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.0,
+    "dzm": 0.0,
+    "ih": 0.0,
+    "ivh": 0.0,
+    "loc": 0.0,
+    "morph": 0.04,
+    "ngl": 0.0,
+    "ngt": 0.0,
+    "rlm": 0.0,
+    "stat": 0.0,
+    "szm": 0.0
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.011560693641618497,
+    "median": 0.005780346820809248,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.0,
+    "q3": 0.005780346820809248
+   },
+   "max_impact": 0.26300974921777714,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P1a",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.7861271676300579,
+     "median": 0.7456647398843931,
+     "min": 0.3930635838150289,
+     "n": 12,
+     "q1": 0.7052023121387283,
+     "q3": 0.7601156069364162
+    },
+    "max_impact": 4.729441866356037,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.96,
+    "dzm": 0.78125,
+    "ih": 0.925,
+    "ivh": 0.8928571428571428,
+    "loc": 0.0,
+    "morph": 0.12,
+    "ngl": 0.84375,
+    "ngt": 0.9,
+    "rlm": 0.9375,
+    "stat": 0.5833333333333334,
+    "szm": 0.9375
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.7861271676300579,
+    "median": 0.7456647398843931,
+    "min": 0.3930635838150289,
+    "n": 12,
+    "q1": 0.7052023121387283,
+    "q3": 0.7601156069364162
+   },
+   "max_impact": 4.729441866356037,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P1b",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.011560693641618497,
+     "median": 0.005780346820809248,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.005780346820809248,
+     "q3": 0.005780346820809248
+    },
+    "max_impact": 0.32160039967423837,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.0,
+    "dzm": 0.0,
+    "ih": 0.0,
+    "ivh": 0.0,
+    "loc": 0.0,
+    "morph": 0.04,
+    "ngl": 0.0,
+    "ngt": 0.0,
+    "rlm": 0.0,
+    "stat": 0.0,
+    "szm": 0.0
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.011560693641618497,
+    "median": 0.005780346820809248,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.005780346820809248,
+    "q3": 0.005780346820809248
+   },
+   "max_impact": 0.32160039967423837,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P2",
+   "perturbation_class": "intensity",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.9190751445086706,
+     "median": 0.846820809248555,
+     "min": 0.6994219653179191,
+     "n": 12,
+     "q1": 0.8020231213872833,
+     "q3": 0.8858381502890174
+    },
+    "max_impact": 9.753398300219178,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.84,
+    "dzm": 0.90625,
+    "ih": 0.85,
+    "ivh": 0.8571428571428571,
+    "loc": 0.0,
+    "morph": 0.88,
+    "ngl": 0.8125,
+    "ngt": 0.8,
+    "rlm": 0.90625,
+    "stat": 0.9444444444444444,
+    "szm": 0.875
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.9190751445086706,
+    "median": 0.846820809248555,
+    "min": 0.6994219653179191,
+    "n": 12,
+    "q1": 0.8020231213872833,
+    "q3": 0.8858381502890174
+   },
+   "max_impact": 9.753398300219178,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P3",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.884393063583815,
+     "median": 0.823699421965318,
+     "min": 0.7861271676300579,
+     "n": 12,
+     "q1": 0.8020231213872833,
+     "q3": 0.8395953757225434
+    },
+    "max_impact": 3.096774193548387,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.88,
+    "dzm": 0.75,
+    "ih": 0.85,
+    "ivh": 0.8214285714285714,
+    "loc": 0.0,
+    "morph": 0.92,
+    "ngl": 0.8125,
+    "ngt": 0.8,
+    "rlm": 0.84375,
+    "stat": 0.9444444444444444,
+    "szm": 0.78125
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.884393063583815,
+    "median": 0.823699421965318,
+    "min": 0.7861271676300579,
+    "n": 12,
+    "q1": 0.8020231213872833,
+    "q3": 0.8395953757225434
+   },
+   "max_impact": 3.096774193548387,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P4",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.9826589595375722,
+     "median": 0.9335260115606936,
+     "min": 0.8554913294797688,
+     "n": 12,
+     "q1": 0.9031791907514451,
+     "q3": 0.9595375722543352
+    },
+    "max_impact": 109.05332805787579,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.92,
+    "dzm": 0.96875,
+    "ih": 0.95,
+    "ivh": 0.9642857142857143,
+    "loc": 0.5,
+    "morph": 0.98,
+    "ngl": 0.96875,
+    "ngt": 0.9,
+    "rlm": 0.9375,
+    "stat": 0.9444444444444444,
+    "szm": 1.0
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.9826589595375722,
+    "median": 0.9335260115606936,
+    "min": 0.8554913294797688,
+    "n": 12,
+    "q1": 0.9031791907514451,
+    "q3": 0.9595375722543352
+   },
+   "max_impact": 109.05332805787579,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P5",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.09248554913294797,
+     "median": 0.08092485549132948,
+     "min": 0.06358381502890173,
+     "n": 12,
+     "q1": 0.07514450867052024,
+     "q3": 0.08670520231213873
+    },
+    "max_impact": 0.9706331300288433,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.0,
+    "dzm": 0.0,
+    "ih": 0.0,
+    "ivh": 0.0,
+    "loc": 0.0,
+    "morph": 0.56,
+    "ngl": 0.0,
+    "ngt": 0.0,
+    "rlm": 0.0,
+    "stat": 0.0,
+    "szm": 0.0
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.09248554913294797,
+    "median": 0.08092485549132948,
+    "min": 0.06358381502890173,
+    "n": 12,
+    "q1": 0.07514450867052024,
+    "q3": 0.08670520231213873
+   },
+   "max_impact": 0.9706331300288433,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P6",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.011560693641618497,
+     "median": 0.005780346820809248,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.005780346820809248
+    },
+    "max_impact": 0.4122563751080642,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.0,
+    "dzm": 0.0,
+    "ih": 0.0,
+    "ivh": 0.0,
+    "loc": 0.0,
+    "morph": 0.04,
+    "ngl": 0.0,
+    "ngt": 0.0,
+    "rlm": 0.0,
+    "stat": 0.0,
+    "szm": 0.0
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.011560693641618497,
+    "median": 0.005780346820809248,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.0,
+    "q3": 0.005780346820809248
+   },
+   "max_impact": 0.4122563751080642,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P1a",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.791907514450867,
+     "median": 0.7514450867052023,
+     "min": 0.4508670520231214,
+     "n": 12,
+     "q1": 0.7167630057803469,
+     "q3": 0.7803468208092486
+    },
+    "max_impact": 3.59753076568606,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 1.0,
+    "dzm": 0.9375,
+    "ih": 0.9,
+    "ivh": 0.8214285714285714,
+    "loc": 0.0,
+    "morph": 0.12,
+    "ngl": 0.8125,
+    "ngt": 1.0,
+    "rlm": 0.90625,
+    "stat": 0.6666666666666666,
+    "szm": 0.9375
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.791907514450867,
+    "median": 0.7514450867052023,
+    "min": 0.4508670520231214,
+    "n": 12,
+    "q1": 0.7167630057803469,
+    "q3": 0.7803468208092486
+   },
+   "max_impact": 3.59753076568606,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P1b",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.011560693641618497,
+     "median": 0.005780346820809248,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.005780346820809248
+    },
+    "max_impact": 0.36975606645212883,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.0,
+    "dzm": 0.0,
+    "ih": 0.0,
+    "ivh": 0.0,
+    "loc": 0.0,
+    "morph": 0.04,
+    "ngl": 0.0,
+    "ngt": 0.0,
+    "rlm": 0.0,
+    "stat": 0.0,
+    "szm": 0.0
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.011560693641618497,
+    "median": 0.005780346820809248,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.0,
+    "q3": 0.005780346820809248
+   },
+   "max_impact": 0.36975606645212883,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P2",
+   "perturbation_class": "intensity",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.9132947976878613,
+     "median": 0.8641618497109826,
+     "min": 0.7514450867052023,
+     "n": 12,
+     "q1": 0.8309248554913294,
+     "q3": 0.8973988439306358
+    },
+    "max_impact": 11.973959598892131,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.88,
+    "dzm": 0.875,
+    "ih": 0.9,
+    "ivh": 0.8571428571428571,
+    "loc": 0.0,
+    "morph": 0.88,
+    "ngl": 0.8125,
+    "ngt": 0.8,
+    "rlm": 0.90625,
+    "stat": 0.9444444444444444,
+    "szm": 0.875
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.9132947976878613,
+    "median": 0.8641618497109826,
+    "min": 0.7514450867052023,
+    "n": 12,
+    "q1": 0.8309248554913294,
+    "q3": 0.8973988439306358
+   },
+   "max_impact": 11.973959598892131,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P3",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.8901734104046243,
+     "median": 0.8670520231213873,
+     "min": 0.7687861271676301,
+     "n": 12,
+     "q1": 0.8078034682080926,
+     "q3": 0.8757225433526011
+    },
+    "max_impact": 4.100333352701714,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.88,
+    "dzm": 0.75,
+    "ih": 0.875,
+    "ivh": 0.7857142857142857,
+    "loc": 0.0,
+    "morph": 0.92,
+    "ngl": 0.875,
+    "ngt": 0.8,
+    "rlm": 0.875,
+    "stat": 0.9444444444444444,
+    "szm": 0.8125
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.8901734104046243,
+    "median": 0.8670520231213873,
+    "min": 0.7687861271676301,
+    "n": 12,
+    "q1": 0.8078034682080926,
+    "q3": 0.8757225433526011
+   },
+   "max_impact": 4.100333352701714,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P4",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.9884393063583815,
+     "median": 0.9364161849710984,
+     "min": 0.8554913294797688,
+     "n": 12,
+     "q1": 0.9248554913294798,
+     "q3": 0.9552023121387283
+    },
+    "max_impact": 128.3091397405411,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.94,
+    "dzm": 0.9375,
+    "ih": 0.95,
+    "ivh": 0.9285714285714286,
+    "loc": 0.5,
+    "morph": 1.0,
+    "ngl": 1.0,
+    "ngt": 1.0,
+    "rlm": 0.9375,
+    "stat": 1.0,
+    "szm": 0.9375
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.9884393063583815,
+    "median": 0.9364161849710984,
+    "min": 0.8554913294797688,
+    "n": 12,
+    "q1": 0.9248554913294798,
+    "q3": 0.9552023121387283
+   },
+   "max_impact": 128.3091397405411,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P5",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.09826589595375723,
+     "median": 0.09248554913294797,
+     "min": 0.057803468208092484,
+     "n": 12,
+     "q1": 0.08526011560693642,
+     "q3": 0.09248554913294797
+    },
+    "max_impact": 0.9320216935867714,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.0,
+    "dzm": 0.0,
+    "ih": 0.0,
+    "ivh": 0.0,
+    "loc": 0.5,
+    "morph": 0.6,
+    "ngl": 0.0,
+    "ngt": 0.0,
+    "rlm": 0.0,
+    "stat": 0.0,
+    "szm": 0.0
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.09826589595375723,
+    "median": 0.09248554913294797,
+    "min": 0.057803468208092484,
+    "n": 12,
+    "q1": 0.08526011560693642,
+    "q3": 0.09248554913294797
+   },
+   "max_impact": 0.9320216935867714,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P6",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.011560693641618497,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.001445086705202312
+    },
+    "max_impact": 0.16156029543107628,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 3
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.0,
+    "dzm": 0.0,
+    "ih": 0.0,
+    "ivh": 0.0,
+    "loc": 0.0,
+    "morph": 0.0,
+    "ngl": 0.0,
+    "ngt": 0.0,
+    "rlm": 0.0,
+    "stat": 0.0,
+    "szm": 0.0
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.011560693641618497,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.0,
+    "q3": 0.001445086705202312
+   },
+   "max_impact": 0.16156029543107628,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 3,
+   "perturbation": "P1a",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.7398843930635838,
+     "median": 0.6676300578034682,
+     "min": 0.3930635838150289,
+     "n": 12,
+     "q1": 0.6083815028901733,
+     "q3": 0.7138728323699423
+    },
+    "max_impact": 83.941089616654,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.84,
+    "dzm": 0.8125,
+    "ih": 0.7,
+    "ivh": 0.75,
+    "loc": 0.25,
+    "morph": 0.12,
+    "ngl": 0.6875,
+    "ngt": 0.6,
+    "rlm": 0.8125,
+    "stat": 0.7222222222222222,
+    "szm": 0.71875
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.7398843930635838,
+    "median": 0.6676300578034682,
+    "min": 0.3930635838150289,
+    "n": 12,
+    "q1": 0.6083815028901733,
+    "q3": 0.7138728323699423
+   },
+   "max_impact": 83.941089616654,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P1b",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.023121387283236993,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.0
+    },
+    "max_impact": 0.22856917686995296,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.0,
+    "dzm": 0.0,
+    "ih": 0.0,
+    "ivh": 0.0,
+    "loc": 0.0,
+    "morph": 0.0,
+    "ngl": 0.0,
+    "ngt": 0.0,
+    "rlm": 0.0,
+    "stat": 0.0,
+    "szm": 0.0
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.023121387283236993,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.0,
+    "q3": 0.0
+   },
+   "max_impact": 0.22856917686995296,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P2",
+   "perturbation_class": "intensity",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.9595375722543352,
+     "median": 0.9190751445086704,
+     "min": 0.8208092485549133,
+     "n": 12,
+     "q1": 0.9002890173410405,
+     "q3": 0.9436416184971098
+    },
+    "max_impact": 115.34629391223508,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.96,
+    "dzm": 1.0,
+    "ih": 0.825,
+    "ivh": 1.0,
+    "loc": 0.0,
+    "morph": 0.94,
+    "ngl": 0.90625,
+    "ngt": 1.0,
+    "rlm": 0.96875,
+    "stat": 0.9444444444444444,
+    "szm": 1.0
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.9595375722543352,
+    "median": 0.9190751445086704,
+    "min": 0.8208092485549133,
+    "n": 12,
+    "q1": 0.9002890173410405,
+    "q3": 0.9436416184971098
+   },
+   "max_impact": 115.34629391223508,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P3",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.9421965317919075,
+     "median": 0.9104046242774566,
+     "min": 0.8554913294797688,
+     "n": 12,
+     "q1": 0.8973988439306358,
+     "q3": 0.930635838150289
+    },
+    "max_impact": 710.8516481140176,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.86,
+    "dzm": 1.0,
+    "ih": 0.925,
+    "ivh": 0.9285714285714286,
+    "loc": 0.5,
+    "morph": 0.92,
+    "ngl": 0.9375,
+    "ngt": 0.8,
+    "rlm": 1.0,
+    "stat": 0.9444444444444444,
+    "szm": 0.90625
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.9421965317919075,
+    "median": 0.9104046242774566,
+    "min": 0.8554913294797688,
+    "n": 12,
+    "q1": 0.8973988439306358,
+    "q3": 0.930635838150289
+   },
+   "max_impact": 710.8516481140176,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P4",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.9884393063583815,
+     "median": 0.9710982658959537,
+     "min": 0.9017341040462428,
+     "n": 12,
+     "q1": 0.9595375722543352,
+     "q3": 0.976878612716763
+    },
+    "max_impact": 34991.19647122677,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 1.0,
+    "dzm": 1.0,
+    "ih": 0.975,
+    "ivh": 0.9642857142857143,
+    "loc": 1.0,
+    "morph": 1.0,
+    "ngl": 0.9375,
+    "ngt": 1.0,
+    "rlm": 1.0,
+    "stat": 0.9444444444444444,
+    "szm": 1.0
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.9884393063583815,
+    "median": 0.9710982658959537,
+    "min": 0.9017341040462428,
+    "n": 12,
+    "q1": 0.9595375722543352,
+    "q3": 0.976878612716763
+   },
+   "max_impact": 34991.19647122677,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P5",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.06358381502890173,
+     "median": 0.031791907514450865,
+     "min": 0.023121387283236993,
+     "n": 12,
+     "q1": 0.028901734104046242,
+     "q3": 0.04190751445086705
+    },
+    "max_impact": 3.775394981898795,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.0,
+    "dzm": 0.0,
+    "ih": 0.0,
+    "ivh": 0.0,
+    "loc": 0.5,
+    "morph": 0.2,
+    "ngl": 0.0,
+    "ngt": 0.0,
+    "rlm": 0.0,
+    "stat": 0.0,
+    "szm": 0.0
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.06358381502890173,
+    "median": 0.031791907514450865,
+    "min": 0.023121387283236993,
+    "n": 12,
+    "q1": 0.028901734104046242,
+    "q3": 0.04190751445086705
+   },
+   "max_impact": 3.775394981898795,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P6",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.011560693641618497,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.0
+    },
+    "max_impact": 0.1661311458012417,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 11
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.0,
+    "dzm": 0.0,
+    "ih": 0.0,
+    "ivh": 0.0,
+    "loc": 0.0,
+    "morph": 0.0,
+    "ngl": 0.0,
+    "ngt": 0.0,
+    "rlm": 0.0,
+    "stat": 0.0,
+    "szm": 0.0
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.011560693641618497,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.0,
+    "q3": 0.0
+   },
+   "max_impact": 0.1661311458012417,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 11,
+   "perturbation": "P1a",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.7976878612716763,
+     "median": 0.28034682080924855,
+     "min": 0.04046242774566474,
+     "n": 12,
+     "q1": 0.11127167630057803,
+     "q3": 0.5
+    },
+    "max_impact": 429.11389225731074,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.5,
+    "dzm": 0.34375,
+    "ih": 0.175,
+    "ivh": 0.3214285714285714,
+    "loc": 0.0,
+    "morph": 0.12,
+    "ngl": 0.3125,
+    "ngt": 0.30000000000000004,
+    "rlm": 0.125,
+    "stat": 0.2777777777777778,
+    "szm": 0.375
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.7976878612716763,
+    "median": 0.28034682080924855,
+    "min": 0.04046242774566474,
+    "n": 12,
+    "q1": 0.11127167630057803,
+    "q3": 0.5
+   },
+   "max_impact": 429.11389225731074,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P1b",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.028901734104046242,
+     "median": 0.005780346820809248,
+     "min": 0.005780346820809248,
+     "n": 12,
+     "q1": 0.005780346820809248,
+     "q3": 0.011560693641618497
+    },
+    "max_impact": 0.21607555353114988,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.0,
+    "dzm": 0.0,
+    "ih": 0.0,
+    "ivh": 0.0,
+    "loc": 0.0,
+    "morph": 0.0,
+    "ngl": 0.0,
+    "ngt": 0.0,
+    "rlm": 0.0,
+    "stat": 0.05555555555555555,
+    "szm": 0.0
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.028901734104046242,
+    "median": 0.005780346820809248,
+    "min": 0.005780346820809248,
+    "n": 12,
+    "q1": 0.005780346820809248,
+    "q3": 0.011560693641618497
+   },
+   "max_impact": 0.21607555353114988,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P2",
+   "perturbation_class": "intensity",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.930635838150289,
+     "median": 0.8757225433526011,
+     "min": 0.7803468208092486,
+     "n": 12,
+     "q1": 0.8554913294797688,
+     "q3": 0.8916184971098267
+    },
+    "max_impact": 417.24405892619797,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.96,
+    "dzm": 0.875,
+    "ih": 0.875,
+    "ivh": 0.9285714285714286,
+    "loc": 0.25,
+    "morph": 0.9,
+    "ngl": 0.84375,
+    "ngt": 0.9,
+    "rlm": 0.9375,
+    "stat": 0.8611111111111112,
+    "szm": 0.75
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.930635838150289,
+    "median": 0.8757225433526011,
+    "min": 0.7803468208092486,
+    "n": 12,
+    "q1": 0.8554913294797688,
+    "q3": 0.8916184971098267
+   },
+   "max_impact": 417.24405892619797,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P3",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.9364161849710982,
+     "median": 0.800578034682081,
+     "min": 0.6936416184971098,
+     "n": 12,
+     "q1": 0.7789017341040463,
+     "q3": 0.8395953757225434
+    },
+    "max_impact": 310.6889118795873,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.74,
+    "dzm": 0.84375,
+    "ih": 0.825,
+    "ivh": 0.9285714285714286,
+    "loc": 0.5,
+    "morph": 0.84,
+    "ngl": 0.8125,
+    "ngt": 0.9,
+    "rlm": 0.875,
+    "stat": 0.8611111111111112,
+    "szm": 0.65625
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.9364161849710982,
+    "median": 0.800578034682081,
+    "min": 0.6936416184971098,
+    "n": 12,
+    "q1": 0.7789017341040463,
+    "q3": 0.8395953757225434
+   },
+   "max_impact": 310.6889118795873,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P4",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.9884393063583815,
+     "median": 0.9450867052023122,
+     "min": 0.8554913294797688,
+     "n": 12,
+     "q1": 0.9263005780346821,
+     "q3": 0.9609826589595376
+    },
+    "max_impact": 1470.1222730248917,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.96,
+    "dzm": 0.96875,
+    "ih": 1.0,
+    "ivh": 0.9285714285714286,
+    "loc": 0.5,
+    "morph": 0.98,
+    "ngl": 0.9375,
+    "ngt": 1.0,
+    "rlm": 1.0,
+    "stat": 0.8888888888888888,
+    "szm": 0.96875
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.9884393063583815,
+    "median": 0.9450867052023122,
+    "min": 0.8554913294797688,
+    "n": 12,
+    "q1": 0.9263005780346821,
+    "q3": 0.9609826589595376
+   },
+   "max_impact": 1470.1222730248917,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P5",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.057803468208092484,
+     "median": 0.031791907514450865,
+     "min": 0.011560693641618497,
+     "n": 12,
+     "q1": 0.02167630057803468,
+     "q3": 0.04046242774566474
+    },
+    "max_impact": 3.8444517547951915,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.0,
+    "dzm": 0.0,
+    "ih": 0.0,
+    "ivh": 0.0,
+    "loc": 0.0,
+    "morph": 0.18,
+    "ngl": 0.0,
+    "ngt": 0.0,
+    "rlm": 0.0,
+    "stat": 0.0,
+    "szm": 0.0
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.057803468208092484,
+    "median": 0.031791907514450865,
+    "min": 0.011560693641618497,
+    "n": 12,
+    "q1": 0.02167630057803468,
+    "q3": 0.04046242774566474
+   },
+   "max_impact": 3.8444517547951915,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P6",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.005780346820809248,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.0
+    },
+    "max_impact": 0.1549580465640361,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 8
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.0,
+    "dzm": 0.0,
+    "ih": 0.0,
+    "ivh": 0.0,
+    "loc": 0.0,
+    "morph": 0.0,
+    "ngl": 0.0,
+    "ngt": 0.0,
+    "rlm": 0.0,
+    "stat": 0.0,
+    "szm": 0.0
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.005780346820809248,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.0,
+    "q3": 0.0
+   },
+   "max_impact": 0.1549580465640361,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 8,
+   "perturbation": "P1a",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.7514450867052023,
+     "median": 0.5924855491329479,
+     "min": 0.3468208092485549,
+     "n": 12,
+     "q1": 0.4667630057803468,
+     "q3": 0.6213872832369942
+    },
+    "max_impact": 372.8481361204026,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.76,
+    "dzm": 0.78125,
+    "ih": 0.675,
+    "ivh": 0.5714285714285714,
+    "loc": 0.0,
+    "morph": 0.12,
+    "ngl": 0.59375,
+    "ngt": 0.6,
+    "rlm": 0.59375,
+    "stat": 0.6111111111111112,
+    "szm": 0.59375
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.7514450867052023,
+    "median": 0.5924855491329479,
+    "min": 0.3468208092485549,
+    "n": 12,
+    "q1": 0.4667630057803468,
+    "q3": 0.6213872832369942
+   },
+   "max_impact": 372.8481361204026,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P1b",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.011560693641618497,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.005780346820809248
+    },
+    "max_impact": 0.17685486902103267,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.0,
+    "dzm": 0.0,
+    "ih": 0.0,
+    "ivh": 0.0,
+    "loc": 0.0,
+    "morph": 0.0,
+    "ngl": 0.0,
+    "ngt": 0.0,
+    "rlm": 0.0,
+    "stat": 0.0,
+    "szm": 0.0
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.011560693641618497,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.0,
+    "q3": 0.005780346820809248
+   },
+   "max_impact": 0.17685486902103267,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P2",
+   "perturbation_class": "intensity",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.953757225433526,
+     "median": 0.9104046242774566,
+     "min": 0.815028901734104,
+     "n": 12,
+     "q1": 0.880057803468208,
+     "q3": 0.9320809248554913
+    },
+    "max_impact": 220.55250625624996,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.98,
+    "dzm": 1.0,
+    "ih": 0.825,
+    "ivh": 0.9285714285714286,
+    "loc": 0.0,
+    "morph": 0.94,
+    "ngl": 0.875,
+    "ngt": 1.0,
+    "rlm": 0.9375,
+    "stat": 0.9444444444444444,
+    "szm": 0.9375
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.953757225433526,
+    "median": 0.9104046242774566,
+    "min": 0.815028901734104,
+    "n": 12,
+    "q1": 0.880057803468208,
+    "q3": 0.9320809248554913
+   },
+   "max_impact": 220.55250625624996,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P3",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.9595375722543352,
+     "median": 0.8757225433526011,
+     "min": 0.7861271676300579,
+     "n": 12,
+     "q1": 0.8381502890173411,
+     "q3": 0.911849710982659
+    },
+    "max_impact": 682.4666711235366,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.8200000000000001,
+    "dzm": 0.9375,
+    "ih": 0.875,
+    "ivh": 0.9285714285714286,
+    "loc": 0.0,
+    "morph": 0.92,
+    "ngl": 0.9375,
+    "ngt": 0.9,
+    "rlm": 0.9375,
+    "stat": 0.9444444444444444,
+    "szm": 0.8125
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.9595375722543352,
+    "median": 0.8757225433526011,
+    "min": 0.7861271676300579,
+    "n": 12,
+    "q1": 0.8381502890173411,
+    "q3": 0.911849710982659
+   },
+   "max_impact": 682.4666711235366,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P4",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.9942196531791907,
+     "median": 0.9595375722543352,
+     "min": 0.8554913294797688,
+     "n": 12,
+     "q1": 0.9277456647398844,
+     "q3": 0.9797687861271677
+    },
+    "max_impact": 39552.483952329945,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 1.0,
+    "dzm": 1.0,
+    "ih": 0.95,
+    "ivh": 1.0,
+    "loc": 0.75,
+    "morph": 0.98,
+    "ngl": 1.0,
+    "ngt": 1.0,
+    "rlm": 1.0,
+    "stat": 0.9444444444444444,
+    "szm": 0.96875
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.9942196531791907,
+    "median": 0.9595375722543352,
+    "min": 0.8554913294797688,
+    "n": 12,
+    "q1": 0.9277456647398844,
+    "q3": 0.9797687861271677
+   },
+   "max_impact": 39552.483952329945,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P5",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.057803468208092484,
+     "median": 0.03468208092485549,
+     "min": 0.017341040462427744,
+     "n": 12,
+     "q1": 0.023121387283236993,
+     "q3": 0.04190751445086705
+    },
+    "max_impact": 3.8729408342122587,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "excluded_feature_cases": {
+    "zero_iqr": 48
+   },
+   "family_median_fraction": {
+    "cm": 0.0,
+    "dzm": 0.0,
+    "ih": 0.0,
+    "ivh": 0.0,
+    "loc": 0.5,
+    "morph": 0.22,
+    "ngl": 0.0,
+    "ngt": 0.0,
+    "rlm": 0.0,
+    "stat": 0.0,
+    "szm": 0.0
+   },
+   "features_evaluated": {
+    "max": 173.0,
+    "median": 173.0,
+    "min": 173.0,
+    "n": 12,
+    "q1": 173.0,
+    "q3": 173.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.057803468208092484,
+    "median": 0.03468208092485549,
+    "min": 0.017341040462427744,
+    "n": 12,
+    "q1": 0.023121387283236993,
+    "q3": 0.04190751445086705
+   },
+   "max_impact": 3.8729408342122587,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P6",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.0,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.0
+    },
+    "max_impact": 0.0,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 0
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.0,
+    "glcm": 0.0,
+    "gldm": 0.0,
+    "glrlm": 0.0,
+    "glszm": 0.0,
+    "ngtdm": 0.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.0,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.0,
+    "q3": 0.0
+   },
+   "max_impact": 0.0,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 0,
+   "perturbation": "P1a",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.822429906542056,
+     "median": 0.7476635514018691,
+     "min": 0.6355140186915887,
+     "n": 12,
+     "q1": 0.7242990654205608,
+     "q3": 0.780373831775701
+    },
+    "max_impact": 4.422785353182345,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.7222222222222222,
+    "glcm": 0.9583333333333334,
+    "gldm": 0.8571428571428571,
+    "glrlm": 0.9375,
+    "glszm": 0.9375,
+    "ngtdm": 1.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.822429906542056,
+    "median": 0.7476635514018691,
+    "min": 0.6355140186915887,
+    "n": 12,
+    "q1": 0.7242990654205608,
+    "q3": 0.780373831775701
+   },
+   "max_impact": 4.422785353182345,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P1b",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.0,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.0
+    },
+    "max_impact": 0.03657305521930823,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.0,
+    "glcm": 0.0,
+    "gldm": 0.0,
+    "glrlm": 0.0,
+    "glszm": 0.0,
+    "ngtdm": 0.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.0,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.0,
+    "q3": 0.0
+   },
+   "max_impact": 0.03657305521930823,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P2",
+   "perturbation_class": "intensity",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.8598130841121495,
+     "median": 0.8037383177570093,
+     "min": 0.6822429906542056,
+     "n": 12,
+     "q1": 0.7686915887850467,
+     "q3": 0.8247663551401869
+    },
+    "max_impact": 5.781730679800616,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.9444444444444444,
+    "glcm": 0.9166666666666666,
+    "gldm": 0.9642857142857143,
+    "glrlm": 0.9375,
+    "glszm": 0.9375,
+    "ngtdm": 0.9,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.8598130841121495,
+    "median": 0.8037383177570093,
+    "min": 0.6822429906542056,
+    "n": 12,
+    "q1": 0.7686915887850467,
+    "q3": 0.8247663551401869
+   },
+   "max_impact": 5.781730679800616,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P3",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.8130841121495327,
+     "median": 0.7570093457943925,
+     "min": 0.6915887850467289,
+     "n": 12,
+     "q1": 0.7149532710280373,
+     "q3": 0.7967289719626168
+    },
+    "max_impact": 6.387935464290245,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.9444444444444444,
+    "glcm": 0.875,
+    "gldm": 0.8571428571428571,
+    "glrlm": 0.9375,
+    "glszm": 0.84375,
+    "ngtdm": 0.8,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.8130841121495327,
+    "median": 0.7570093457943925,
+    "min": 0.6915887850467289,
+    "n": 12,
+    "q1": 0.7149532710280373,
+    "q3": 0.7967289719626168
+   },
+   "max_impact": 6.387935464290245,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P4",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.8691588785046729,
+     "median": 0.8457943925233644,
+     "min": 0.7663551401869159,
+     "n": 12,
+     "q1": 0.8247663551401869,
+     "q3": 0.852803738317757
+    },
+    "max_impact": 29.622634790295884,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 1.0,
+    "glcm": 0.9583333333333334,
+    "gldm": 0.9642857142857143,
+    "glrlm": 1.0,
+    "glszm": 0.9375,
+    "ngtdm": 1.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.8691588785046729,
+    "median": 0.8457943925233644,
+    "min": 0.7663551401869159,
+    "n": 12,
+    "q1": 0.8247663551401869,
+    "q3": 0.852803738317757
+   },
+   "max_impact": 29.622634790295884,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P5",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.009345794392523364,
+     "median": 0.009345794392523364,
+     "min": 0.009345794392523364,
+     "n": 12,
+     "q1": 0.009345794392523364,
+     "q3": 0.009345794392523364
+    },
+    "max_impact": 0.775272449277441,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.05555555555555555,
+    "glcm": 0.0,
+    "gldm": 0.0,
+    "glrlm": 0.0,
+    "glszm": 0.0,
+    "ngtdm": 0.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.009345794392523364,
+    "median": 0.009345794392523364,
+    "min": 0.009345794392523364,
+    "n": 12,
+    "q1": 0.009345794392523364,
+    "q3": 0.009345794392523364
+   },
+   "max_impact": 0.775272449277441,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P6",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.1308411214953271,
+     "median": 0.1308411214953271,
+     "min": 0.12149532710280374,
+     "n": 12,
+     "q1": 0.12149532710280374,
+     "q3": 0.1308411214953271
+    },
+    "max_impact": 1.3070931457781403,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.0,
+    "glcm": 0.0,
+    "gldm": 0.0,
+    "glrlm": 0.0,
+    "glszm": 0.0,
+    "ngtdm": 0.0,
+    "shape": 1.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.1308411214953271,
+    "median": 0.1308411214953271,
+    "min": 0.12149532710280374,
+    "n": 12,
+    "q1": 0.12149532710280374,
+    "q3": 0.1308411214953271
+   },
+   "max_impact": 1.3070931457781403,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P7",
+   "perturbation_class": "internal_shape_crop",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.0,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.0
+    },
+    "max_impact": 0.0,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 0
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.0,
+    "glcm": 0.0,
+    "gldm": 0.0,
+    "glrlm": 0.0,
+    "glszm": 0.0,
+    "ngtdm": 0.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.0,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.0,
+    "q3": 0.0
+   },
+   "max_impact": 0.0,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 0,
+   "perturbation": "P1a",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.7757009345794392,
+     "median": 0.733644859813084,
+     "min": 0.37383177570093457,
+     "n": 12,
+     "q1": 0.7102803738317757,
+     "q3": 0.7476635514018691
+    },
+    "max_impact": 2.7311827956989245,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.5833333333333334,
+    "glcm": 0.9166666666666666,
+    "gldm": 0.8571428571428571,
+    "glrlm": 0.9375,
+    "glszm": 0.9375,
+    "ngtdm": 0.9,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.7757009345794392,
+    "median": 0.733644859813084,
+    "min": 0.37383177570093457,
+    "n": 12,
+    "q1": 0.7102803738317757,
+    "q3": 0.7476635514018691
+   },
+   "max_impact": 2.7311827956989245,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P1b",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.0,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.0
+    },
+    "max_impact": 0.03773368574394686,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.0,
+    "glcm": 0.0,
+    "gldm": 0.0,
+    "glrlm": 0.0,
+    "glszm": 0.0,
+    "ngtdm": 0.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.0,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.0,
+    "q3": 0.0
+   },
+   "max_impact": 0.03773368574394686,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P2",
+   "perturbation_class": "intensity",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.822429906542056,
+     "median": 0.7383177570093458,
+     "min": 0.6448598130841121,
+     "n": 12,
+     "q1": 0.7102803738317757,
+     "q3": 0.7780373831775701
+    },
+    "max_impact": 4.010752688172043,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.9166666666666666,
+    "glcm": 0.8333333333333334,
+    "gldm": 0.8214285714285714,
+    "glrlm": 0.90625,
+    "glszm": 0.875,
+    "ngtdm": 0.8,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.822429906542056,
+    "median": 0.7383177570093458,
+    "min": 0.6448598130841121,
+    "n": 12,
+    "q1": 0.7102803738317757,
+    "q3": 0.7780373831775701
+   },
+   "max_impact": 4.010752688172043,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P3",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.7850467289719626,
+     "median": 0.7149532710280373,
+     "min": 0.6915887850467289,
+     "n": 12,
+     "q1": 0.7009345794392523,
+     "q3": 0.7383177570093458
+    },
+    "max_impact": 3.096774193548387,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.8611111111111112,
+    "glcm": 0.875,
+    "gldm": 0.8571428571428571,
+    "glrlm": 0.84375,
+    "glszm": 0.75,
+    "ngtdm": 0.8,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.7850467289719626,
+    "median": 0.7149532710280373,
+    "min": 0.6915887850467289,
+    "n": 12,
+    "q1": 0.7009345794392523,
+    "q3": 0.7383177570093458
+   },
+   "max_impact": 3.096774193548387,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P4",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.8598130841121495,
+     "median": 0.7990654205607477,
+     "min": 0.7570093457943925,
+     "n": 12,
+     "q1": 0.7757009345794392,
+     "q3": 0.8341121495327103
+    },
+    "max_impact": 16.886299902271,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.9444444444444444,
+    "glcm": 0.9375,
+    "gldm": 0.9285714285714286,
+    "glrlm": 0.9375,
+    "glszm": 0.96875,
+    "ngtdm": 1.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.8598130841121495,
+    "median": 0.7990654205607477,
+    "min": 0.7570093457943925,
+    "n": 12,
+    "q1": 0.7757009345794392,
+    "q3": 0.8341121495327103
+   },
+   "max_impact": 16.886299902271,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P5",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.009345794392523364,
+     "median": 0.009345794392523364,
+     "min": 0.009345794392523364,
+     "n": 12,
+     "q1": 0.009345794392523364,
+     "q3": 0.009345794392523364
+    },
+    "max_impact": 0.7663500668317564,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.05555555555555555,
+    "glcm": 0.0,
+    "gldm": 0.0,
+    "glrlm": 0.0,
+    "glszm": 0.0,
+    "ngtdm": 0.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.009345794392523364,
+    "median": 0.009345794392523364,
+    "min": 0.009345794392523364,
+    "n": 12,
+    "q1": 0.009345794392523364,
+    "q3": 0.009345794392523364
+   },
+   "max_impact": 0.7663500668317564,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P6",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.1308411214953271,
+     "median": 0.12149532710280374,
+     "min": 0.11214953271028037,
+     "n": 12,
+     "q1": 0.12149532710280374,
+     "q3": 0.1308411214953271
+    },
+    "max_impact": 0.76434005208782,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.0,
+    "glcm": 0.0,
+    "gldm": 0.0,
+    "glrlm": 0.0,
+    "glszm": 0.0,
+    "ngtdm": 0.0,
+    "shape": 0.9285714285714286
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.1308411214953271,
+    "median": 0.12149532710280374,
+    "min": 0.11214953271028037,
+    "n": 12,
+    "q1": 0.12149532710280374,
+    "q3": 0.1308411214953271
+   },
+   "max_impact": 0.76434005208782,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P7",
+   "perturbation_class": "internal_shape_crop",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.0,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.0
+    },
+    "max_impact": 0.0,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 0
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.0,
+    "glcm": 0.0,
+    "gldm": 0.0,
+    "glrlm": 0.0,
+    "glszm": 0.0,
+    "ngtdm": 0.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.0,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.0,
+    "q3": 0.0
+   },
+   "max_impact": 0.0,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 0,
+   "perturbation": "P1a",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.7757009345794392,
+     "median": 0.7149532710280373,
+     "min": 0.42990654205607476,
+     "n": 12,
+     "q1": 0.6495327102803738,
+     "q3": 0.7593457943925234
+    },
+    "max_impact": 3.7383426312493246,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.5555555555555556,
+    "glcm": 0.9166666666666666,
+    "gldm": 0.8214285714285714,
+    "glrlm": 0.875,
+    "glszm": 0.9375,
+    "ngtdm": 0.9,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.7757009345794392,
+    "median": 0.7149532710280373,
+    "min": 0.42990654205607476,
+    "n": 12,
+    "q1": 0.6495327102803738,
+    "q3": 0.7593457943925234
+   },
+   "max_impact": 3.7383426312493246,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P1b",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.0,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.0
+    },
+    "max_impact": 0.038736001567336156,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.0,
+    "glcm": 0.0,
+    "gldm": 0.0,
+    "glrlm": 0.0,
+    "glszm": 0.0,
+    "ngtdm": 0.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.0,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.0,
+    "q3": 0.0
+   },
+   "max_impact": 0.038736001567336156,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P2",
+   "perturbation_class": "intensity",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.822429906542056,
+     "median": 0.7710280373831775,
+     "min": 0.7476635514018691,
+     "n": 12,
+     "q1": 0.7546728971962616,
+     "q3": 0.8060747663551402
+    },
+    "max_impact": 3.965171335114104,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.9444444444444444,
+    "glcm": 0.875,
+    "gldm": 0.8928571428571428,
+    "glrlm": 1.0,
+    "glszm": 0.875,
+    "ngtdm": 0.8,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.822429906542056,
+    "median": 0.7710280373831775,
+    "min": 0.7476635514018691,
+    "n": 12,
+    "q1": 0.7546728971962616,
+    "q3": 0.8060747663551402
+   },
+   "max_impact": 3.965171335114104,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P3",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.8037383177570093,
+     "median": 0.7523364485981308,
+     "min": 0.6635514018691588,
+     "n": 12,
+     "q1": 0.6962616822429906,
+     "q3": 0.7710280373831775
+    },
+    "max_impact": 3.7885914716817077,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.9444444444444444,
+    "glcm": 0.8333333333333333,
+    "gldm": 0.8571428571428571,
+    "glrlm": 0.875,
+    "glszm": 0.84375,
+    "ngtdm": 0.8,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.8037383177570093,
+    "median": 0.7523364485981308,
+    "min": 0.6635514018691588,
+    "n": 12,
+    "q1": 0.6962616822429906,
+    "q3": 0.7710280373831775
+   },
+   "max_impact": 3.7885914716817077,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P4",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.8504672897196262,
+     "median": 0.808411214953271,
+     "min": 0.7383177570093458,
+     "n": 12,
+     "q1": 0.7733644859813084,
+     "q3": 0.822429906542056
+    },
+    "max_impact": 22.77899731516321,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.9722222222222222,
+    "glcm": 0.9166666666666666,
+    "gldm": 0.8928571428571428,
+    "glrlm": 0.9375,
+    "glszm": 0.875,
+    "ngtdm": 1.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.8504672897196262,
+    "median": 0.808411214953271,
+    "min": 0.7383177570093458,
+    "n": 12,
+    "q1": 0.7733644859813084,
+    "q3": 0.822429906542056
+   },
+   "max_impact": 22.77899731516321,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P5",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.009345794392523364,
+     "median": 0.009345794392523364,
+     "min": 0.009345794392523364,
+     "n": 12,
+     "q1": 0.009345794392523364,
+     "q3": 0.009345794392523364
+    },
+    "max_impact": 0.7646084330608065,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.05555555555555555,
+    "glcm": 0.0,
+    "gldm": 0.0,
+    "glrlm": 0.0,
+    "glszm": 0.0,
+    "ngtdm": 0.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.009345794392523364,
+    "median": 0.009345794392523364,
+    "min": 0.009345794392523364,
+    "n": 12,
+    "q1": 0.009345794392523364,
+    "q3": 0.009345794392523364
+   },
+   "max_impact": 0.7646084330608065,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P6",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.1308411214953271,
+     "median": 0.1261682242990654,
+     "min": 0.11214953271028037,
+     "n": 12,
+     "q1": 0.12149532710280374,
+     "q3": 0.1308411214953271
+    },
+    "max_impact": 0.9333957545891897,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.0,
+    "glcm": 0.0,
+    "gldm": 0.0,
+    "glrlm": 0.0,
+    "glszm": 0.0,
+    "ngtdm": 0.0,
+    "shape": 0.9642857142857143
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.1308411214953271,
+    "median": 0.1261682242990654,
+    "min": 0.11214953271028037,
+    "n": 12,
+    "q1": 0.12149532710280374,
+    "q3": 0.1308411214953271
+   },
+   "max_impact": 0.9333957545891897,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P7",
+   "perturbation_class": "internal_shape_crop",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.0,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.0
+    },
+    "max_impact": 0.0,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 0
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.0,
+    "glcm": 0.0,
+    "gldm": 0.0,
+    "glrlm": 0.0,
+    "glszm": 0.0,
+    "ngtdm": 0.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.0,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.0,
+    "q3": 0.0
+   },
+   "max_impact": 0.0,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 0,
+   "perturbation": "P1a",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.6448598130841121,
+     "median": 0.49065420560747663,
+     "min": 0.2616822429906542,
+     "n": 12,
+     "q1": 0.352803738317757,
+     "q3": 0.5373831775700935
+    },
+    "max_impact": 31.64693055934023,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.6666666666666666,
+    "glcm": 0.5833333333333334,
+    "gldm": 0.42857142857142855,
+    "glrlm": 0.4375,
+    "glszm": 0.5,
+    "ngtdm": 0.6,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.6448598130841121,
+    "median": 0.49065420560747663,
+    "min": 0.2616822429906542,
+    "n": 12,
+    "q1": 0.352803738317757,
+    "q3": 0.5373831775700935
+   },
+   "max_impact": 31.64693055934023,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P1b",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.2523364485981308,
+     "median": 0.10747663551401869,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.053738317757009345,
+     "q3": 0.12383177570093458
+    },
+    "max_impact": 2.8631835902377545,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.0,
+    "glcm": 0.0,
+    "gldm": 0.2857142857142857,
+    "glrlm": 0.09375,
+    "glszm": 0.25,
+    "ngtdm": 0.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.2523364485981308,
+    "median": 0.10747663551401869,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.053738317757009345,
+    "q3": 0.12383177570093458
+   },
+   "max_impact": 2.8631835902377545,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P2",
+   "perturbation_class": "intensity",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.8691588785046729,
+     "median": 0.8271028037383177,
+     "min": 0.7383177570093458,
+     "n": 12,
+     "q1": 0.7850467289719626,
+     "q3": 0.8411214953271028
+    },
+    "max_impact": 119.45952642339321,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.9444444444444444,
+    "glcm": 1.0,
+    "gldm": 0.9285714285714286,
+    "glrlm": 1.0,
+    "glszm": 0.90625,
+    "ngtdm": 1.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.8691588785046729,
+    "median": 0.8271028037383177,
+    "min": 0.7383177570093458,
+    "n": 12,
+    "q1": 0.7850467289719626,
+    "q3": 0.8411214953271028
+   },
+   "max_impact": 119.45952642339321,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P3",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.822429906542056,
+     "median": 0.719626168224299,
+     "min": 0.5981308411214953,
+     "n": 12,
+     "q1": 0.6705607476635513,
+     "q3": 0.7710280373831775
+    },
+    "max_impact": 24.75464468577924,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.8888888888888888,
+    "glcm": 0.7916666666666666,
+    "gldm": 0.8571428571428571,
+    "glrlm": 0.84375,
+    "glszm": 0.78125,
+    "ngtdm": 0.9,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.822429906542056,
+    "median": 0.719626168224299,
+    "min": 0.5981308411214953,
+    "n": 12,
+    "q1": 0.6705607476635513,
+    "q3": 0.7710280373831775
+   },
+   "max_impact": 24.75464468577924,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P4",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.8504672897196262,
+     "median": 0.7990654205607477,
+     "min": 0.7476635514018691,
+     "n": 12,
+     "q1": 0.7616822429906542,
+     "q3": 0.8060747663551402
+    },
+    "max_impact": 210.40624349633188,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.9166666666666666,
+    "glcm": 0.9166666666666666,
+    "gldm": 0.8928571428571428,
+    "glrlm": 0.96875,
+    "glszm": 0.875,
+    "ngtdm": 1.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.8504672897196262,
+    "median": 0.7990654205607477,
+    "min": 0.7476635514018691,
+    "n": 12,
+    "q1": 0.7616822429906542,
+    "q3": 0.8060747663551402
+   },
+   "max_impact": 210.40624349633188,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P5",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.009345794392523364,
+     "median": 0.009345794392523364,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.009345794392523364
+    },
+    "max_impact": 1.7059368910535149,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.05555555555555555,
+    "glcm": 0.0,
+    "gldm": 0.0,
+    "glrlm": 0.0,
+    "glszm": 0.0,
+    "ngtdm": 0.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.009345794392523364,
+    "median": 0.009345794392523364,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.0,
+    "q3": 0.009345794392523364
+   },
+   "max_impact": 1.7059368910535149,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P6",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.1308411214953271,
+     "median": 0.12149532710280374,
+     "min": 0.11214953271028037,
+     "n": 12,
+     "q1": 0.12149532710280374,
+     "q3": 0.1308411214953271
+    },
+    "max_impact": 10.215598652783582,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.0,
+    "glcm": 0.0,
+    "gldm": 0.0,
+    "glrlm": 0.0,
+    "glszm": 0.0,
+    "ngtdm": 0.0,
+    "shape": 0.9285714285714286
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.1308411214953271,
+    "median": 0.12149532710280374,
+    "min": 0.11214953271028037,
+    "n": 12,
+    "q1": 0.12149532710280374,
+    "q3": 0.1308411214953271
+   },
+   "max_impact": 10.215598652783582,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P7",
+   "perturbation_class": "internal_shape_crop",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.0,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.0
+    },
+    "max_impact": 0.0,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 0
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.0,
+    "glcm": 0.0,
+    "gldm": 0.0,
+    "glrlm": 0.0,
+    "glszm": 0.0,
+    "ngtdm": 0.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.0,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.0,
+    "q3": 0.0
+   },
+   "max_impact": 0.0,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 0,
+   "perturbation": "P1a",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.514018691588785,
+     "median": 0.26635514018691586,
+     "min": 0.028037383177570093,
+     "n": 12,
+     "q1": 0.13551401869158877,
+     "q3": 0.40654205607476634
+    },
+    "max_impact": 6.4935064935064934,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.25,
+    "glcm": 0.4583333333333333,
+    "gldm": 0.2857142857142857,
+    "glrlm": 0.21875,
+    "glszm": 0.25,
+    "ngtdm": 0.1,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.514018691588785,
+    "median": 0.26635514018691586,
+    "min": 0.028037383177570093,
+    "n": 12,
+    "q1": 0.13551401869158877,
+    "q3": 0.40654205607476634
+   },
+   "max_impact": 6.4935064935064934,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P1b",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.1308411214953271,
+     "median": 0.037383177570093455,
+     "min": 0.009345794392523364,
+     "n": 12,
+     "q1": 0.009345794392523364,
+     "q3": 0.04906542056074766
+    },
+    "max_impact": 1.1263725464253123,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.05555555555555555,
+    "glcm": 0.0,
+    "gldm": 0.0,
+    "glrlm": 0.0,
+    "glszm": 0.09375,
+    "ngtdm": 0.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.1308411214953271,
+    "median": 0.037383177570093455,
+    "min": 0.009345794392523364,
+    "n": 12,
+    "q1": 0.009345794392523364,
+    "q3": 0.04906542056074766
+   },
+   "max_impact": 1.1263725464253123,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P2",
+   "perturbation_class": "intensity",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.822429906542056,
+     "median": 0.7710280373831775,
+     "min": 0.6822429906542056,
+     "n": 12,
+     "q1": 0.7289719626168224,
+     "q3": 0.794392523364486
+    },
+    "max_impact": 31.36495268329972,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.8611111111111112,
+    "glcm": 1.0,
+    "gldm": 0.8571428571428571,
+    "glrlm": 0.90625,
+    "glszm": 0.8125,
+    "ngtdm": 0.9,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.822429906542056,
+    "median": 0.7710280373831775,
+    "min": 0.6822429906542056,
+    "n": 12,
+    "q1": 0.7289719626168224,
+    "q3": 0.794392523364486
+   },
+   "max_impact": 31.36495268329972,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P3",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.7663551401869159,
+     "median": 0.6308411214953271,
+     "min": 0.5514018691588785,
+     "n": 12,
+     "q1": 0.5957943925233644,
+     "q3": 0.6728971962616822
+    },
+    "max_impact": 62.7849582632187,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.8333333333333334,
+    "glcm": 0.625,
+    "gldm": 0.7857142857142857,
+    "glrlm": 0.75,
+    "glszm": 0.6875,
+    "ngtdm": 0.8,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.7663551401869159,
+    "median": 0.6308411214953271,
+    "min": 0.5514018691588785,
+    "n": 12,
+    "q1": 0.5957943925233644,
+    "q3": 0.6728971962616822
+   },
+   "max_impact": 62.7849582632187,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P4",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.8504672897196262,
+     "median": 0.794392523364486,
+     "min": 0.5233644859813084,
+     "n": 12,
+     "q1": 0.7453271028037383,
+     "q3": 0.8177570093457944
+    },
+    "max_impact": 103.70268223762372,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.9444444444444444,
+    "glcm": 0.9583333333333334,
+    "gldm": 0.9285714285714286,
+    "glrlm": 1.0,
+    "glszm": 0.8125,
+    "ngtdm": 1.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.8504672897196262,
+    "median": 0.794392523364486,
+    "min": 0.5233644859813084,
+    "n": 12,
+    "q1": 0.7453271028037383,
+    "q3": 0.8177570093457944
+   },
+   "max_impact": 103.70268223762372,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P5",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.009345794392523364,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.009345794392523364
+    },
+    "max_impact": 1.667686254424288,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.0,
+    "glcm": 0.0,
+    "gldm": 0.0,
+    "glrlm": 0.0,
+    "glszm": 0.0,
+    "ngtdm": 0.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.009345794392523364,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.0,
+    "q3": 0.009345794392523364
+   },
+   "max_impact": 1.667686254424288,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P6",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.1308411214953271,
+     "median": 0.1308411214953271,
+     "min": 0.102803738317757,
+     "n": 12,
+     "q1": 0.1191588785046729,
+     "q3": 0.1308411214953271
+    },
+    "max_impact": 6.746206145915081,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.0,
+    "glcm": 0.0,
+    "gldm": 0.0,
+    "glrlm": 0.0,
+    "glszm": 0.0,
+    "ngtdm": 0.0,
+    "shape": 1.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.1308411214953271,
+    "median": 0.1308411214953271,
+    "min": 0.102803738317757,
+    "n": 12,
+    "q1": 0.1191588785046729,
+    "q3": 0.1308411214953271
+   },
+   "max_impact": 6.746206145915081,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P7",
+   "perturbation_class": "internal_shape_crop",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "identity_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.0,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.0
+    },
+    "max_impact": 0.0,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 0
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.0,
+    "glcm": 0.0,
+    "gldm": 0.0,
+    "glrlm": 0.0,
+    "glszm": 0.0,
+    "ngtdm": 0.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.0,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.0,
+    "q3": 0.0
+   },
+   "max_impact": 0.0,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 0,
+   "perturbation": "P1a",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.6355140186915887,
+     "median": 0.5,
+     "min": 0.2616822429906542,
+     "n": 12,
+     "q1": 0.43224299065420557,
+     "q3": 0.52803738317757
+    },
+    "max_impact": 30.00674215904517,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.5555555555555556,
+    "glcm": 0.5833333333333334,
+    "gldm": 0.6071428571428572,
+    "glrlm": 0.46875,
+    "glszm": 0.59375,
+    "ngtdm": 0.6,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.6355140186915887,
+    "median": 0.5,
+    "min": 0.2616822429906542,
+    "n": 12,
+    "q1": 0.43224299065420557,
+    "q3": 0.52803738317757
+   },
+   "max_impact": 30.00674215904517,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P1b",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.2336448598130841,
+     "median": 0.05607476635514018,
+     "min": 0.018691588785046728,
+     "n": 12,
+     "q1": 0.03271028037383177,
+     "q3": 0.0911214953271028
+    },
+    "max_impact": 4.030111494672548,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.0,
+    "glcm": 0.0,
+    "gldm": 0.07142857142857142,
+    "glrlm": 0.0,
+    "glszm": 0.25,
+    "ngtdm": 0.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.2336448598130841,
+    "median": 0.05607476635514018,
+    "min": 0.018691588785046728,
+    "n": 12,
+    "q1": 0.03271028037383177,
+    "q3": 0.0911214953271028
+   },
+   "max_impact": 4.030111494672548,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P2",
+   "perturbation_class": "intensity",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.8504672897196262,
+     "median": 0.8177570093457944,
+     "min": 0.7289719626168224,
+     "n": 12,
+     "q1": 0.8014018691588785,
+     "q3": 0.8411214953271028
+    },
+    "max_impact": 126.32564283215842,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.9444444444444444,
+    "glcm": 1.0,
+    "gldm": 0.9285714285714286,
+    "glrlm": 1.0,
+    "glszm": 0.90625,
+    "ngtdm": 1.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.8504672897196262,
+    "median": 0.8177570093457944,
+    "min": 0.7289719626168224,
+    "n": 12,
+    "q1": 0.8014018691588785,
+    "q3": 0.8411214953271028
+   },
+   "max_impact": 126.32564283215842,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P3",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.794392523364486,
+     "median": 0.7009345794392523,
+     "min": 0.5700934579439252,
+     "n": 12,
+     "q1": 0.6682242990654206,
+     "q3": 0.764018691588785
+    },
+    "max_impact": 35.2139704221986,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.8888888888888888,
+    "glcm": 0.75,
+    "gldm": 0.8571428571428571,
+    "glrlm": 0.8125,
+    "glszm": 0.8125,
+    "ngtdm": 0.6,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.794392523364486,
+    "median": 0.7009345794392523,
+    "min": 0.5700934579439252,
+    "n": 12,
+    "q1": 0.6682242990654206,
+    "q3": 0.764018691588785
+   },
+   "max_impact": 35.2139704221986,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P4",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.8504672897196262,
+     "median": 0.822429906542056,
+     "min": 0.6822429906542056,
+     "n": 12,
+     "q1": 0.7827102803738317,
+     "q3": 0.8317757009345794
+    },
+    "max_impact": 352.7280823199747,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.9444444444444444,
+    "glcm": 0.9375,
+    "gldm": 1.0,
+    "glrlm": 0.96875,
+    "glszm": 0.9375,
+    "ngtdm": 1.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.8504672897196262,
+    "median": 0.822429906542056,
+    "min": 0.6822429906542056,
+    "n": 12,
+    "q1": 0.7827102803738317,
+    "q3": 0.8317757009345794
+   },
+   "max_impact": 352.7280823199747,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P5",
+   "perturbation_class": "roi_membership",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.009345794392523364,
+     "median": 0.0,
+     "min": 0.0,
+     "n": 12,
+     "q1": 0.0,
+     "q3": 0.009345794392523364
+    },
+    "max_impact": 1.5321881996130229,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.0,
+    "glcm": 0.0,
+    "gldm": 0.0,
+    "glrlm": 0.0,
+    "glszm": 0.0,
+    "ngtdm": 0.0,
+    "shape": 0.0
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.009345794392523364,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 12,
+    "q1": 0.0,
+    "q3": 0.009345794392523364
+   },
+   "max_impact": 1.5321881996130229,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P6",
+   "perturbation_class": "geometry",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "active_only": {
+    "fraction_above_0_10_iqr": {
+     "max": 0.1308411214953271,
+     "median": 0.12149532710280374,
+     "min": 0.11214953271028037,
+     "n": 12,
+     "q1": 0.12149532710280374,
+     "q3": 0.1308411214953271
+    },
+    "max_impact": 8.294995383194829,
+    "pairs_evaluated": 12,
+    "pairs_with_any_exact_difference": 12
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "excluded_feature_cases": {},
+   "family_median_fraction": {
+    "firstorder": 0.0,
+    "glcm": 0.0,
+    "gldm": 0.0,
+    "glrlm": 0.0,
+    "glszm": 0.0,
+    "ngtdm": 0.0,
+    "shape": 0.9285714285714286
+   },
+   "features_evaluated": {
+    "max": 107.0,
+    "median": 107.0,
+    "min": 107.0,
+    "n": 12,
+    "q1": 107.0,
+    "q3": 107.0
+   },
+   "fraction_above_0_10_iqr": {
+    "max": 0.1308411214953271,
+    "median": 0.12149532710280374,
+    "min": 0.11214953271028037,
+    "n": 12,
+    "q1": 0.12149532710280374,
+    "q3": 0.1308411214953271
+   },
+   "max_impact": 8.294995383194829,
+   "not_evaluated": {},
+   "pairs": 12,
+   "pairs_evaluated": 12,
+   "pairs_evaluated_by_activity": {
+    "active": 12
+   },
+   "pairs_with_any_exact_difference": 12,
+   "perturbation": "P7",
+   "perturbation_class": "internal_shape_crop",
+   "spread_group_complete": true,
+   "spread_units": 12,
+   "workflow": "linear_1p5_ct"
+  }
+ ],
+ "spread_groups": [
+  {
+   "collection": "Task02_Heart",
+   "complete": true,
+   "engine": "mirp",
+   "excluded_units": [],
+   "expected_units": 12,
+   "features": 177,
+   "iqr_not_computable": [],
+   "spread_units": 12,
+   "usable_in_e0b_gate": 12,
+   "workflow": "cubic_2_mr",
+   "zero_iqr": [
+    "ih_max_fbn_n32",
+    "ih_min_fbn_n32",
+    "ih_range_fbn_n32",
+    "ngl_dc_perc_d1_a0.0_3d_fbn_n32"
+   ]
+  },
+  {
+   "collection": "Task02_Heart",
+   "complete": true,
+   "engine": "mirp",
+   "excluded_units": [],
+   "expected_units": 12,
+   "features": 177,
+   "iqr_not_computable": [],
+   "spread_units": 12,
+   "usable_in_e0b_gate": 12,
+   "workflow": "identity_mr",
+   "zero_iqr": [
+    "ih_max_fbn_n32",
+    "ih_min_fbn_n32",
+    "ih_range_fbn_n32",
+    "ngl_dc_perc_d1_a0.0_3d_fbn_n32"
+   ]
+  },
+  {
+   "collection": "Task02_Heart",
+   "complete": true,
+   "engine": "mirp",
+   "excluded_units": [],
+   "expected_units": 12,
+   "features": 177,
+   "iqr_not_computable": [],
+   "spread_units": 12,
+   "usable_in_e0b_gate": 12,
+   "workflow": "linear_1p5_mr",
+   "zero_iqr": [
+    "ih_max_fbn_n32",
+    "ih_min_fbn_n32",
+    "ih_range_fbn_n32",
+    "ngl_dc_perc_d1_a0.0_3d_fbn_n32"
+   ]
+  },
+  {
+   "collection": "Task06_Lung",
+   "complete": true,
+   "engine": "mirp",
+   "excluded_units": [],
+   "expected_units": 12,
+   "features": 177,
+   "iqr_not_computable": [],
+   "spread_units": 12,
+   "usable_in_e0b_gate": 12,
+   "workflow": "cubic_2_ct",
+   "zero_iqr": [
+    "ih_max_fbn_n32",
+    "ih_min_fbn_n32",
+    "ih_range_fbn_n32",
+    "ngl_dc_perc_d1_a0.0_3d_fbn_n32"
+   ]
+  },
+  {
+   "collection": "Task06_Lung",
+   "complete": true,
+   "engine": "mirp",
+   "excluded_units": [],
+   "expected_units": 12,
+   "features": 177,
+   "iqr_not_computable": [],
+   "spread_units": 12,
+   "usable_in_e0b_gate": 12,
+   "workflow": "identity_ct",
+   "zero_iqr": [
+    "ih_max_fbn_n32",
+    "ih_min_fbn_n32",
+    "ih_range_fbn_n32",
+    "ngl_dc_perc_d1_a0.0_3d_fbn_n32"
+   ]
+  },
+  {
+   "collection": "Task06_Lung",
+   "complete": true,
+   "engine": "mirp",
+   "excluded_units": [],
+   "expected_units": 12,
+   "features": 177,
+   "iqr_not_computable": [],
+   "spread_units": 12,
+   "usable_in_e0b_gate": 12,
+   "workflow": "linear_1p5_ct",
+   "zero_iqr": [
+    "ih_max_fbn_n32",
+    "ih_min_fbn_n32",
+    "ih_range_fbn_n32",
+    "ngl_dc_perc_d1_a0.0_3d_fbn_n32"
+   ]
+  },
+  {
+   "collection": "Task02_Heart",
+   "complete": true,
+   "engine": "pyradiomics",
+   "excluded_units": [],
+   "expected_units": 12,
+   "features": 107,
+   "iqr_not_computable": [],
+   "spread_units": 12,
+   "usable_in_e0b_gate": 12,
+   "workflow": "cubic_2_mr",
+   "zero_iqr": []
+  },
+  {
+   "collection": "Task02_Heart",
+   "complete": true,
+   "engine": "pyradiomics",
+   "excluded_units": [],
+   "expected_units": 12,
+   "features": 107,
+   "iqr_not_computable": [],
+   "spread_units": 12,
+   "usable_in_e0b_gate": 12,
+   "workflow": "identity_mr",
+   "zero_iqr": []
+  },
+  {
+   "collection": "Task02_Heart",
+   "complete": true,
+   "engine": "pyradiomics",
+   "excluded_units": [],
+   "expected_units": 12,
+   "features": 107,
+   "iqr_not_computable": [],
+   "spread_units": 12,
+   "usable_in_e0b_gate": 12,
+   "workflow": "linear_1p5_mr",
+   "zero_iqr": []
+  },
+  {
+   "collection": "Task06_Lung",
+   "complete": true,
+   "engine": "pyradiomics",
+   "excluded_units": [],
+   "expected_units": 12,
+   "features": 107,
+   "iqr_not_computable": [],
+   "spread_units": 12,
+   "usable_in_e0b_gate": 12,
+   "workflow": "cubic_2_ct",
+   "zero_iqr": []
+  },
+  {
+   "collection": "Task06_Lung",
+   "complete": true,
+   "engine": "pyradiomics",
+   "excluded_units": [],
+   "expected_units": 12,
+   "features": 107,
+   "iqr_not_computable": [],
+   "spread_units": 12,
+   "usable_in_e0b_gate": 12,
+   "workflow": "identity_ct",
+   "zero_iqr": []
+  },
+  {
+   "collection": "Task06_Lung",
+   "complete": true,
+   "engine": "pyradiomics",
+   "excluded_units": [],
+   "expected_units": 12,
+   "features": 107,
+   "iqr_not_computable": [],
+   "spread_units": 12,
+   "usable_in_e0b_gate": 12,
+   "workflow": "linear_1p5_ct",
+   "zero_iqr": []
+  }
+ ],
+ "spread_groups_incomplete": [],
+ "table": "T-E5.2"
+}
