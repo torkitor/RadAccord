@@ -12,5 +12,7 @@ The records here are public and path-free: study identifiers, hashes, states and
 |---|---|---|
 | `E0b/` | Realised native feature vectors of the 144 frozen coverage slots, digest-gated against the frozen ledgers | 5.1 |
 | `E6a/` | MIRP writer regression re-run: E6a-0 under the historical checker 1.2.0rc3 (environment gate) and E6a-1 under the evaluated checker 1.3.0rc1, MIRP 2.4.1 and 2.4.2 | 11.1 |
+| `E1/` | Feature instability under unresolved states, first attempt. A host shutdown on 2026-12-03 interrupted it after 2,565 of 2,647 items; it was closed out (`run_record.json`) and is kept and reported, not analysed | 6 |
+| `E1_technical_retry_1/` | E1 technical retry 1 (Section 1.5 item 2): byte-identical plan, code and configuration; all 2,647 items reached a final state. It reproduced every one of the 2,262 extractions completed in the first attempt (identical vector SHA-256). The host ran on battery during this attempt (recorded for every worker, Section 1.5 item 7); E1 has no AC-power requirement and no timing endpoint. Endpoints in `analysis/` | 6 |
 
 Every experiment folder holds `preflight.json` (checks made before the first worker), `run_record.json` (code commit and file hashes, inputs, environments, execution times) and the analysis outputs listed in its protocol section.

@@ -1,0 +1,62 @@
+{
+ "closed_out_utc": "2026-12-03T17:30:00.147004+00:00",
+ "damaged_last_attempt_start_lines": 0,
+ "damaged_last_journal_lines": 0,
+ "experiment": "E1",
+ "final_items": 2647,
+ "final_state_counts": {
+  "anatomical|extract_anatomical|completed": 740,
+  "anatomical|extract_anatomical|started_without_record": 4,
+  "anatomical|extract_anatomical|unstarted": 52,
+  "anatomical|regenerate|completed": 97,
+  "anatomical|regenerate|unstarted": 26,
+  "anatomical|validity|completed": 22,
+  "native|bounds|completed": 96,
+  "native|extract_native|completed": 1522,
+  "native|extract_native|not_attempted": 88
+ },
+ "gates": {
+  "bounds": {
+   "completed": 96,
+   "final": 96,
+   "passed": 96,
+   "planned": 96
+  },
+  "regeneration": {
+   "completed": 97,
+   "final": 123,
+   "passed": 97,
+   "planned": 123
+  },
+  "route": {
+   "completed": 96,
+   "final": 144,
+   "passed": 96,
+   "planned": 144
+  },
+  "validity": {
+   "completed": 22,
+   "final": 22,
+   "passed": 22,
+   "planned": 22
+  }
+ },
+ "incomplete_files_retained": {},
+ "interrupted": "launcher_ended (closed out without starting any worker)",
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "max_utc_interval_minus_wall_seconds": 0.09295230000286736,
+ "planned_items": 2647,
+ "public_records_withheld": 0,
+ "reason_counts": {
+  "extract_anatomical|launcher_ended_before_start": 52,
+  "extract_anatomical|launcher_ended_while_worker_ran": 4,
+  "extract_native|no_intensity_ambiguous_voxel_inside_bbox_U": 40,
+  "extract_native|primary_route_gate_passed": 48,
+  "regenerate|launcher_ended_before_start": 26
+ },
+ "schema": "radaccord-revision-e1-run-summary-1",
+ "scope": "Execution states only; endpoints are computed by analysis/e1_analysis.py.",
+ "worker_job_object": null,
+ "workers_with_ac_line_not_online": 0,
+ "workers_with_power_state_error": 0
+}

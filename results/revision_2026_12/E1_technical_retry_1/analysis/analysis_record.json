@@ -1,0 +1,192 @@
+{
+ "analysed_utc": "2026-12-05T18:53:43.767208+00:00",
+ "analysis_code_files": [
+  "scripts/revision_2026_12/analysis/e1_analysis.py",
+  "scripts/revision_2026_12/run_e1.py"
+ ],
+ "analysis_code_sha256": "032e419d748cfea9ce103dab417e9cd56cc7780e435c3a9af5126989d2c6c3e7",
+ "code_check": {
+  "deviation": null,
+  "deviation_recorded": null,
+  "differs": [],
+  "observed": {
+   "scripts/revision_2026_12/analysis/e1_analysis.py": "032e419d748cfea9ce103dab417e9cd56cc7780e435c3a9af5126989d2c6c3e7",
+   "scripts/revision_2026_12/run_e1.py": "55b92301632caa0590151859aa51fd755c3961b9ecbdf96b83cdfc17ee27bfcd"
+  },
+  "passed": true,
+  "recorded_in_run_record": {
+   "scripts/revision_2026_12/analysis/e1_analysis.py": "032e419d748cfea9ce103dab417e9cd56cc7780e435c3a9af5126989d2c6c3e7",
+   "scripts/revision_2026_12/run_e1.py": "55b92301632caa0590151859aa51fd755c3961b9ecbdf96b83cdfc17ee27bfcd"
+  }
+ },
+ "counts": {
+  "rows_T_E1_1": 28,
+  "rows_T_E1_2": 3588,
+  "units": 78
+ },
+ "environment": {
+  "environment": "ENV_TOOLS",
+  "equal_to_freeze": true,
+  "inventory_probe_equal_to_run": true,
+  "inventory_probe_sha256": "d372a078e259985336b90aae2c0492732ef7687be4de93d678ee694f585b4759",
+  "inventory_sha256": "f746061201104de29528ecc6b7d33fa5d50c120ebb95b87b3a97cc8a3f75817b",
+  "python": "3.13.17",
+  "revision_freeze_sha256_equal": true
+ },
+ "execution": {
+  "attempt": "technical_retry_1",
+  "closed_out_utc": null,
+  "earlier_attempts": [
+   {
+    "attempt": "first",
+    "closed_out_utc": "2026-12-03T17:30:00.147004+00:00",
+    "final_state_counts": {
+     "anatomical|extract_anatomical|completed": 740,
+     "anatomical|extract_anatomical|started_without_record": 4,
+     "anatomical|extract_anatomical|unstarted": 52,
+     "anatomical|regenerate|completed": 97,
+     "anatomical|regenerate|unstarted": 26,
+     "anatomical|validity|completed": 22,
+     "native|bounds|completed": 96,
+     "native|extract_native|completed": 1522,
+     "native|extract_native|not_attempted": 88
+    },
+    "folder": "E1",
+    "interrupted": "launcher_ended (closed out without starting any worker)",
+    "plan_sha256": "52fcbf30e0629874ec4eaacaa904434759dff071d231de145784160a13e2bebd",
+    "run_record_sha256": "f9bf9c667b479ecc0019a3cefa10c274d4e7772eea0849b65ad8ff0056a37d10"
+   }
+  ],
+  "earlier_attempts_reproduced_by_this_attempt": {
+   "first": {
+    "differing_items": [],
+    "extractions_compared": 2262,
+    "identical": 2262
+   }
+  },
+  "final_state_counts": {
+   "anatomical|extract_anatomical|completed": 796,
+   "anatomical|regenerate|completed": 123,
+   "anatomical|validity|completed": 22,
+   "native|bounds|completed": 96,
+   "native|extract_native|completed": 1522,
+   "native|extract_native|not_attempted": 88
+  },
+  "interrupted": null,
+  "launch_stop": null,
+  "ledger_completeness": {
+   "final_state_counts": {
+    "completed": 2559,
+    "not_attempted": 88
+   },
+   "ledger_entries": 2647,
+   "planned_items": 2647
+  },
+  "note": "every planned item keeps its final state; units whose items did not complete stay in their denominators as not evaluated",
+  "technical_retry": {
+   "attempt": "technical_retry_1",
+   "earlier_attempts": [
+    {
+     "attempt": "first",
+     "closed_out_utc": "2026-12-03T17:30:00.147004+00:00",
+     "final_state_counts": {
+      "anatomical|extract_anatomical|completed": 740,
+      "anatomical|extract_anatomical|started_without_record": 4,
+      "anatomical|extract_anatomical|unstarted": 52,
+      "anatomical|regenerate|completed": 97,
+      "anatomical|regenerate|unstarted": 26,
+      "anatomical|validity|completed": 22,
+      "native|bounds|completed": 96,
+      "native|extract_native|completed": 1522,
+      "native|extract_native|not_attempted": 88
+     },
+     "folder": "E1",
+     "interrupted": "launcher_ended (closed out without starting any worker)",
+     "plan_sha256": "52fcbf30e0629874ec4eaacaa904434759dff071d231de145784160a13e2bebd",
+     "run_record_sha256": "f9bf9c667b479ecc0019a3cefa10c274d4e7772eea0849b65ad8ff0056a37d10"
+    }
+   ],
+   "number": 1,
+   "reason": "Host shutdown initiated by the operator at 2026-12-03T05:04:22Z (Windows event 1074; system off at 05:04:35Z) interrupted the first attempt after 2565 of 2647 items; infrastructure failure unrelated to the units (Section 1.5 item 2).",
+   "rule": "Section 1.5 item 2: identical inputs, code and configuration; labelled separately; earlier attempts kept and reported"
+  }
+ },
+ "feature_counts_per_output": {
+  "mirp": {
+   "all_expected": true,
+   "counts": {
+    "177": 1021
+   },
+   "expected": 177
+  },
+  "pyradiomics": {
+   "all_expected": true,
+   "counts": {
+    "107": 1297
+   },
+   "expected": 107
+  }
+ },
+ "figure": {
+  "features_drawn_at_nonfinite_ceiling": 0,
+  "features_without_defined_ratio_not_drawn": 0,
+  "height_mm": 229.99999999999997,
+  "mathtext_labels": false,
+  "maximum_height_mm": 234.0,
+  "minimum_font_pt_measured": 8.0,
+  "nonfinite_ceiling": 1000,
+  "panels": [
+   {
+    "content": "MIRP, float32 storage ties (M3), by group",
+    "letter": "a"
+   },
+   {
+    "content": "PyRadiomics, nearest-neighbour mask ties (M1), by group",
+    "letter": "b"
+   },
+   {
+    "content": "PyRadiomics, crop-dependent against crop-invariant slots",
+    "letter": "c"
+   },
+   {
+    "content": "anatomical challenge (SimpleITK ties along z), PyRadiomics, by grid",
+    "letter": "d"
+   },
+   {
+    "content": "anatomical challenge (SimpleITK ties along z), MIRP, by grid",
+    "letter": "e"
+   }
+  ],
+  "width_mm": 174.0,
+  "zero_floor": 1e-10
+ },
+ "inputs": {
+  "e0b_gate_sha256": "e1113aee0a35f8a1a3d3ffdabe1ccfe0ffa0bc62873bdf6f2f2a1a5bbb95dde2",
+  "e0b_ledgers_sha256": {
+   "mirp": "5deb5873ec4186522cfaf0bd6a880da3710c2ed3e81bceee473f4b0df29f3391",
+   "pyradiomics": "9621fb1b33e21bb46ff8dd2b0a8578a459309b2983a846c3d8203625d7207bdf"
+  },
+  "ledger_sha256": "b561b8eccb77957c61d4ddc44a7e3ae3f78956dd3419e2e9b2c737c0443b73ee",
+  "plan_sha256": "52fcbf30e0629874ec4eaacaa904434759dff071d231de145784160a13e2bebd"
+ },
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "label_full": "Revision-stage, post hoc relative to the original frozen evaluation. (designed after peer review and after the frozen results were known; prespecified in the revision protocol, SHA-256 e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be, before its own execution; author-run)",
+ "outputs_sha256": {
+  "F-E1.pdf": "1f648500094cff70ab17b8c47dfee1e5dbec939b8746d3a1e2abaee05044a4aa",
+  "F-E1.png": "ae16ef9ba82227d51e5609cef01802213f407d06ad6164d9cc15f40f5fa1d13b",
+  "F-E1_caption.txt": "c560e226980ebf02be2557d1b2157f4f5ad9113d8a35612240bd36f85d892471",
+  "T-E1.1.csv": "66b690410295c02ff59d2ba8cb2f28d68f36888e6d9c510d27c77c699e5e79e1",
+  "T-E1.1.json": "0d150dd510af86c615b6de81ae381d16e0a16498b5537639c593bb6b689fdf96",
+  "T-E1.2.csv": "e6bfee99e9fe31b17cb9106f75067cd27876094d508543dccedb76eb660917ba",
+  "T-E1.2.json": "3e2be1939670a27b27aae87a7d9318184d4761cfc1a5f9d420f69faf128eebd6",
+  "T-E1.3.csv": "5c34e2bd5692e96e5f4f0d216d46f5249e224a6061f2f1995aff86c634ccdf0e",
+  "T-E1.3.json": "0afc889a107ee3ef72375c42c3321a22626f9e311071b667d6201af8e6409f40",
+  "T-E1.4.csv": "1d71e995fc9a9555b7391ac70cd20c5ad5084254a9d793f868bf98ebedf468ce",
+  "T-E1.4.json": "2003130aeb90a845dc547fa3e813738e3a0ab13516be341883381c692b6a3175",
+  "T-E1.4_gates.csv": "ab7c5fbeeba3374c22b214ae67e62c951feda67780a298e98b128f26bff4e468",
+  "decision.json": "b7f967cde743d1809e2cb6b1720864e2f0b0e0ee5ded38f38e281b6acb769b50"
+ },
+ "run_e1_sha256": "55b92301632caa0590151859aa51fd755c3961b9ecbdf96b83cdfc17ee27bfcd",
+ "schema": "radaccord-revision-e1-analysis-record-1",
+ "value_convention": "nonfinite numbers are written as the strings 'inf', '-inf' or 'nan'; null means not applicable"
+}
