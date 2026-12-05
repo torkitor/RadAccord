@@ -1,0 +1,356 @@
+{
+ "analysed_utc": "2026-12-05T21:43:06.418116+00:00",
+ "analysis_code_equal_to_run_code": true,
+ "analysis_code_sha256": "a68a00846ad9e0abf6578abe0e14fe495cb9c23da27ace7889ccad421c156228",
+ "calibration_final_states": {
+  "completed": 65,
+  "failed": 0,
+  "not_attempted": 0,
+  "not_constructible": 0,
+  "not_declarable": 0,
+  "started_without_record": 0,
+  "timeout": 0,
+  "unstarted": 0
+ },
+ "calibration_sha256": "620878778ecedddf6c3c6a913bf4cd7e5bd8a6ec86c36876e89e16d860b7ce40",
+ "cases_sha256": "45a70ec90caff610d13405db9258945cf365faf03126461cb06db4e9c6c1c8ca",
+ "correction_policy": "No declaration is corrected after calibration. Section 8.4 permits a correction that cites the producer's documented semantics; this run does not use it: a producer x operation whose correct-usage control fails the declarability rule is reported as not declarable.",
+ "declarability_file": "declarability.json",
+ "declarability_sha256": "ff5b5842ad8c143d0e87b5fa9eb49dea978a774375fa3f8f63865dcb0c95ce87",
+ "declared_output_dtype": {
+  "default": "float64",
+  "exceptions": [
+   {
+    "fault_class": "F1",
+    "output_dtype": "float32",
+    "producer": "monai"
+   }
+  ]
+ },
+ "default_writer_reader_verdicts": {
+  "monai": {
+   "accepted": 0,
+   "reasons": {
+    "units_not_millimetre": 5
+   },
+   "refused": 5
+  }
+ },
+ "expected_pattern": {
+  "F1": {
+   "C1": "miss",
+   "C2": "miss",
+   "C3": "detect"
+  },
+  "F2": {
+   "C1": "miss",
+   "C2": "detect",
+   "C3": "detect"
+  },
+  "F3": {
+   "C1": "miss",
+   "C2": "detect",
+   "C3": "detect"
+  },
+  "F4": {
+   "C1": "depends on the decoder",
+   "C2": "depends on the decoder",
+   "C3": "abstain"
+  },
+  "F5": {
+   "C1": "miss",
+   "C2": "detect",
+   "C3": "detect"
+  },
+  "F6": {
+   "C1": "miss",
+   "C2": "miss",
+   "C3": "detect"
+  }
+ },
+ "final_states": {
+  "completed": 539,
+  "not_constructible": 13,
+  "not_declarable": 48
+ },
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "mode": "clinical",
+ "negative_results": {
+  "active_faults_missed_by_c3_in_declarable_producers": [],
+  "c3_false_alarms_on_controls": [],
+  "producer_operations_not_declarable": [
+   {
+    "fault_class": "F1",
+    "operation": "F1:monai",
+    "phantoms": [
+     {
+      "c3_reason": "Candidate storage dtype differs from the declared native output",
+      "c3_status": "violated",
+      "declared_output_dtype": "float32",
+      "final_state": "completed",
+      "reason_code": null,
+      "seed": 33000,
+      "violating_intensity_voxels": 0,
+      "violating_roi_voxels": 0
+     },
+     {
+      "c3_reason": "Candidate storage dtype differs from the declared native output",
+      "c3_status": "violated",
+      "declared_output_dtype": "float32",
+      "final_state": "completed",
+      "reason_code": null,
+      "seed": 33001,
+      "violating_intensity_voxels": 0,
+      "violating_roi_voxels": 0
+     },
+     {
+      "c3_reason": "Candidate storage dtype differs from the declared native output",
+      "c3_status": "violated",
+      "declared_output_dtype": "float32",
+      "final_state": "completed",
+      "reason_code": null,
+      "seed": 33002,
+      "violating_intensity_voxels": 0,
+      "violating_roi_voxels": 0
+     },
+     {
+      "c3_reason": "Candidate storage dtype differs from the declared native output",
+      "c3_status": "violated",
+      "declared_output_dtype": "float32",
+      "final_state": "completed",
+      "reason_code": null,
+      "seed": 33003,
+      "violating_intensity_voxels": 0,
+      "violating_roi_voxels": 0
+     },
+     {
+      "c3_reason": "Candidate storage dtype differs from the declared native output",
+      "c3_status": "violated",
+      "declared_output_dtype": "float32",
+      "final_state": "completed",
+      "reason_code": null,
+      "seed": 33004,
+      "violating_intensity_voxels": 0,
+      "violating_roi_voxels": 0
+     }
+    ],
+    "producer": "monai",
+    "state": "not_declarable"
+   }
+  ]
+ },
+ "plan_sha256": "dbe497c3bf7bed1cc4730a754f25255318cefd07572ad9fe1a5aff63b5e0e060",
+ "planned_counts": {
+  "F1": 240,
+  "F2": 144,
+  "F3": 48,
+  "F4": 48,
+  "F5": 96,
+  "F6": 24
+ },
+ "planned_units": 600,
+ "primary_decoder_for_c1_c2": "sitk",
+ "producer_configuration": {
+  "monai": [
+   {
+    "default_consequence": "RadAccord's readers refuse unknown units ('Explicit millimetre spatial units are required.'); every MONAI arm also writes the default-writer file and records the readers' verdict on it",
+    "justification": "the documented header argument of NibabelWriter.write; millimetre units state the physical meaning of the written affine",
+    "library_default": "no header: spatial units unknown",
+    "operation": "F1",
+    "setting": "NibabelWriter.write(header=Nifti1Header with xyzt units \"mm\")"
+   },
+   {
+    "justification": "documented LoadImage dtype argument, which keeps the decoded values unrounded before resampling; the resampled output stays float32 as documented and is declared float32",
+    "library_default": "LoadImage dtype float32 (SpatialResample computes in float64 by default; its dtype=float64 argument restates that default)",
+    "operation": "F1",
+    "setting": "LoadImage(dtype=float64)"
+   }
+  ],
+  "nibabel": [
+   {
+    "justification": "identity operations keep every decoded (scaled) value",
+    "library_default": "the stored type",
+    "operation": "F2, F4, F5",
+    "setting": "data written as float64 from get_fdata with the source header"
+   }
+  ],
+  "nibabel_processing": [
+   {
+    "default_consequence": "float32 output would have to be declared, which RadAccord cannot match after its float64 decoding (not declarable, as MONAI)",
+    "justification": "resample_from_to returns the input data type; float64 keeps the linear values of the intended operation unrounded",
+    "library_default": "the stored type (float32 for the crops)",
+    "operation": "F1",
+    "setting": "image and mask converted to float64 (get_fdata, set_data_dtype float64) before resample_from_to"
+   },
+   {
+    "justification": "every target centre lies inside the source grid; \"constant\" returns cval for centres that floating-point rounding places about 1e-14 voxel beyond the last source centre (a zero last plane), which is not the intended operation; RadAccord declares no constant image boundary",
+    "library_default": "mode=\"constant\", cval=0",
+    "operation": "F1",
+    "setting": "mode=\"nearest\""
+   }
+  ],
+  "scipy_ndimage": [
+   {
+    "justification": "get_fdata is the documented nibabel data accessor; mode as for nibabel.processing",
+    "library_default": "mode=\"constant\", cval=0 (scipy has no image reader)",
+    "operation": "F1",
+    "setting": "input decoded with nibabel get_fdata (float64); mode=\"nearest\""
+   }
+  ],
+  "sitk": [
+   {
+    "justification": "frozen comparator code; float64 output of the intended linear operation",
+    "library_default": "output pixel type of the input image (float32 for float32 crops)",
+    "operation": "F1",
+    "setting": "frozen scripts/run_sampling_study.resample, unchanged: SetOutputPixelType sitkFloat64 for the image"
+   }
+  ],
+  "torchio": [
+   {
+    "default_consequence": "as for nibabel.processing",
+    "justification": "SimpleITK's resampler keeps the input pixel type; float64 keeps the linear values of the intended operation unrounded",
+    "library_default": "the stored type (float32 for the crops)",
+    "operation": "F1",
+    "setting": "image converted to a float64 ScalarImage before Resample"
+   }
+  ]
+ },
+ "producer_operations_calibration_incomplete": [],
+ "producer_operations_not_executed": [],
+ "protocol_section": "8.6-8.7",
+ "run_record_hashes_verified": true,
+ "run_record_present": true,
+ "schema": "radaccord-revision-e3-analysis-2",
+ "scope": "Faults produced by unmodified third-party library calls through misuse constructed by the author; not an estimate of spontaneous error prevalence.",
+ "technical_retries": [
+  {
+   "number": 1,
+   "phase": "clinical",
+   "record": "technical_retry_1.json",
+   "units": 373,
+   "utc": "2026-12-05T21:18:19.799678+00:00"
+  }
+ ],
+ "timing_seconds_excluding_battery": [
+  {
+   "fault_class": "F1",
+   "max_s": 3.994113099997776,
+   "median_s": 2.7093637499983743,
+   "producer": "nibabel_processing",
+   "q1_s": 2.4559587250014374,
+   "q3_s": 2.990438350002478,
+   "units": 48
+  },
+  {
+   "fault_class": "F1",
+   "max_s": 5.161204500000167,
+   "median_s": 3.1526539499991486,
+   "producer": "scipy_ndimage",
+   "q1_s": 2.2191776499994376,
+   "q3_s": 3.567086199998812,
+   "units": 48
+  },
+  {
+   "fault_class": "F1",
+   "max_s": 4.3278957000002265,
+   "median_s": 2.7044016999989253,
+   "producer": "sitk",
+   "q1_s": 2.005988600000819,
+   "q3_s": 3.146328700000595,
+   "units": 48
+  },
+  {
+   "fault_class": "F1",
+   "max_s": 6.586259100000461,
+   "median_s": 4.927708549999807,
+   "producer": "torchio",
+   "q1_s": 4.498182324999135,
+   "q3_s": 5.361169150000023,
+   "units": 48
+  },
+  {
+   "fault_class": "F2",
+   "max_s": 6.116356200000041,
+   "median_s": 2.3250525999999923,
+   "producer": "nibabel",
+   "q1_s": 1.9696810500000197,
+   "q3_s": 2.6324948999999833,
+   "units": 48
+  },
+  {
+   "fault_class": "F2",
+   "max_s": 5.220538699999963,
+   "median_s": 2.0891624000000206,
+   "producer": "sitk",
+   "q1_s": 1.7208125250000137,
+   "q3_s": 2.332979325000011,
+   "units": 48
+  },
+  {
+   "fault_class": "F2",
+   "max_s": 11.254966800000034,
+   "median_s": 4.357807900000012,
+   "producer": "torchio",
+   "q1_s": 4.1469989750000025,
+   "q3_s": 4.667423250000013,
+   "units": 48
+  },
+  {
+   "fault_class": "F3",
+   "max_s": 5.657900799999993,
+   "median_s": 2.3675566000000003,
+   "producer": "sitk_nibabel",
+   "q1_s": 1.826646549999964,
+   "q3_s": 2.5865864250000072,
+   "units": 48
+  },
+  {
+   "fault_class": "F4",
+   "max_s": 6.243262500000128,
+   "median_s": 2.6287737999999763,
+   "producer": "nibabel",
+   "q1_s": 2.1557523499999434,
+   "q3_s": 2.831947699999887,
+   "units": 48
+  },
+  {
+   "fault_class": "F5",
+   "max_s": 4.799955800000134,
+   "median_s": 2.2751595499998984,
+   "producer": "nibabel",
+   "q1_s": 1.8228922749999583,
+   "q3_s": 2.4366906749999657,
+   "units": 48
+  },
+  {
+   "fault_class": "F5",
+   "max_s": 5.878697600000123,
+   "median_s": 2.0243341000000328,
+   "producer": "sitk",
+   "q1_s": 1.7692471249999926,
+   "q3_s": 2.2424161750000167,
+   "units": 48
+  },
+  {
+   "fault_class": "F6",
+   "max_s": 46.88562999999999,
+   "median_s": 40.109953500000074,
+   "producer": "sitk_file_io",
+   "q1_s": 37.656051299999945,
+   "q3_s": 45.64587860000006,
+   "units": 11
+  }
+ ],
+ "torchio_arm": {
+  "available": true,
+  "reason_code": null,
+  "report": "executed",
+  "versions": {
+   "SimpleITK": "2.5.3",
+   "nibabel": "5.3.3",
+   "torch": "2.10.0+cu128",
+   "torchio": "1.2.1"
+  }
+ },
+ "unreadable_ledger_lines": 0
+}

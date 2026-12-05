@@ -1,0 +1,14 @@
+label,active,c4_satisfied,fault_class,producer
+"Revision-stage, post hoc relative to the original frozen evaluation.",24,24,F1,sitk
+"Revision-stage, post hoc relative to the original frozen evaluation.",24,24,F1,nibabel_processing
+"Revision-stage, post hoc relative to the original frozen evaluation.",24,24,F1,scipy_ndimage
+"Revision-stage, post hoc relative to the original frozen evaluation.",0,,F1,monai
+"Revision-stage, post hoc relative to the original frozen evaluation.",24,24,F1,torchio
+"Revision-stage, post hoc relative to the original frozen evaluation.",24,24,F2,sitk
+"Revision-stage, post hoc relative to the original frozen evaluation.",24,24,F2,nibabel
+"Revision-stage, post hoc relative to the original frozen evaluation.",24,24,F2,torchio
+"Revision-stage, post hoc relative to the original frozen evaluation.",24,24,F3,sitk_nibabel
+"Revision-stage, post hoc relative to the original frozen evaluation.",24,24,F4,nibabel
+"Revision-stage, post hoc relative to the original frozen evaluation.",24,24,F5,sitk
+"Revision-stage, post hoc relative to the original frozen evaluation.",24,24,F5,nibabel
+"Revision-stage, post hoc relative to the original frozen evaluation.",11,11,F6,sitk_file_io

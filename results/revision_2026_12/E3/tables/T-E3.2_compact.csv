@@ -1,0 +1,14 @@
+label,fault_class,producer,declarability,active,C1_sitk_D_A_M,C2_sitk_D_A_M,C3_D_A_M,C1_nibabel_D_A_M,C2_nibabel_D_A_M,C3_detected_in_faulted_component,C3_detected_with_paired_control_false_alarm
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,SimpleITK,declarable,24,0/0/24,0/0/24,24/0/0,0/0/24,0/0/24,24,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,nibabel.processing,declarable,24,0/0/24,0/0/24,24/0/0,0/0/24,0/0/24,24,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,scipy.ndimage,declarable,24,0/0/24,0/0/24,24/0/0,0/0/24,0/0/24,24,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,MONAI,not_declarable,0,0/0/0,0/0/0,0/0/0,0/0/0,0/0/0,0,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,TorchIO,declarable,24,0/0/24,0/0/24,24/0/0,0/0/24,0/0/24,24,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F2,SimpleITK,declarable,24,0/0/24,24/0/0,24/0/0,0/0/24,24/0/0,24,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F2,nibabel,declarable,24,0/0/24,24/0/0,0/24/0,0/0/24,24/0/0,0,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F2,TorchIO,declarable,24,0/0/24,24/0/0,24/0/0,0/0/24,24/0/0,24,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F3,SimpleITK + nibabel,declarable,24,0/0/24,24/0/0,24/0/0,0/0/24,24/0/0,24,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F4,nibabel,declarable,24,0/0/24,0/0/24,0/24/0,24/0/0,24/0/0,0,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F5,SimpleITK,declarable,24,0/0/24,24/0/0,24/0/0,0/0/24,24/0/0,24,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F5,nibabel,declarable,24,0/0/24,24/0/0,24/0/0,0/0/24,24/0/0,24,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F6,file I/O (SimpleITK),declarable,11,0/0/11,0/0/11,11/0/0,0/0/11,0/0/11,11,0

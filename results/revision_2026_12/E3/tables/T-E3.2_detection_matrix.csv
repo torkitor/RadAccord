@@ -1,0 +1,66 @@
+label,fault_class,producer,producer_label,declarability,comparator,decoder,primary_decoder,planned_fault_units,state_completed,state_failed,state_timeout,state_started_without_record,state_unstarted,state_not_attempted,state_not_constructible,state_not_declarable,technical_retry_units,active,inactive,activity_unavailable,detected,abstained,missed,expected_pattern,all_active_match_expected,faulted_component,detected_in_faulted_component,detected_only_outside_faulted_component,detected_with_paired_control_false_alarm
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,sitk,SimpleITK,declarable,C1,sitk,True,24,24,0,0,0,0,0,0,0,0,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,sitk,SimpleITK,declarable,C1,nibabel,False,24,24,0,0,0,0,0,0,0,0,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,sitk,SimpleITK,declarable,C2,sitk,True,24,24,0,0,0,0,0,0,0,0,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,sitk,SimpleITK,declarable,C2,nibabel,False,24,24,0,0,0,0,0,0,0,0,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,sitk,SimpleITK,declarable,C3,radaccord_readers,True,24,24,0,0,0,0,0,0,0,0,24,0,0,24,0,0,detect,True,roi,24,0,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,nibabel_processing,nibabel.processing,declarable,C1,sitk,True,24,24,0,0,0,0,0,0,0,0,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,nibabel_processing,nibabel.processing,declarable,C1,nibabel,False,24,24,0,0,0,0,0,0,0,0,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,nibabel_processing,nibabel.processing,declarable,C2,sitk,True,24,24,0,0,0,0,0,0,0,0,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,nibabel_processing,nibabel.processing,declarable,C2,nibabel,False,24,24,0,0,0,0,0,0,0,0,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,nibabel_processing,nibabel.processing,declarable,C3,radaccord_readers,True,24,24,0,0,0,0,0,0,0,0,24,0,0,24,0,0,detect,True,roi,24,0,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,scipy_ndimage,scipy.ndimage,declarable,C1,sitk,True,24,24,0,0,0,0,0,0,0,0,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,scipy_ndimage,scipy.ndimage,declarable,C1,nibabel,False,24,24,0,0,0,0,0,0,0,0,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,scipy_ndimage,scipy.ndimage,declarable,C2,sitk,True,24,24,0,0,0,0,0,0,0,0,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,scipy_ndimage,scipy.ndimage,declarable,C2,nibabel,False,24,24,0,0,0,0,0,0,0,0,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,scipy_ndimage,scipy.ndimage,declarable,C3,radaccord_readers,True,24,24,0,0,0,0,0,0,0,0,24,0,0,24,0,0,detect,True,roi,24,0,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,monai,MONAI,not_declarable,C1,sitk,True,24,0,0,0,0,0,0,0,24,0,0,0,0,0,0,0,miss,,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,monai,MONAI,not_declarable,C1,nibabel,False,24,0,0,0,0,0,0,0,24,0,0,0,0,0,0,0,miss,,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,monai,MONAI,not_declarable,C2,sitk,True,24,0,0,0,0,0,0,0,24,0,0,0,0,0,0,0,miss,,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,monai,MONAI,not_declarable,C2,nibabel,False,24,0,0,0,0,0,0,0,24,0,0,0,0,0,0,0,miss,,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,monai,MONAI,not_declarable,C3,radaccord_readers,True,24,0,0,0,0,0,0,0,24,0,0,0,0,0,0,0,detect,,roi,0,0,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,torchio,TorchIO,declarable,C1,sitk,True,24,24,0,0,0,0,0,0,0,7,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,torchio,TorchIO,declarable,C1,nibabel,False,24,24,0,0,0,0,0,0,0,7,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,torchio,TorchIO,declarable,C2,sitk,True,24,24,0,0,0,0,0,0,0,7,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,torchio,TorchIO,declarable,C2,nibabel,False,24,24,0,0,0,0,0,0,0,7,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F1,torchio,TorchIO,declarable,C3,radaccord_readers,True,24,24,0,0,0,0,0,0,0,7,24,0,0,24,0,0,detect,True,roi,24,0,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F2,sitk,SimpleITK,declarable,C1,sitk,True,24,24,0,0,0,0,0,0,0,24,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F2,sitk,SimpleITK,declarable,C1,nibabel,False,24,24,0,0,0,0,0,0,0,24,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F2,sitk,SimpleITK,declarable,C2,sitk,True,24,24,0,0,0,0,0,0,0,24,24,0,0,24,0,0,detect,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F2,sitk,SimpleITK,declarable,C2,nibabel,False,24,24,0,0,0,0,0,0,0,24,24,0,0,24,0,0,detect,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F2,sitk,SimpleITK,declarable,C3,radaccord_readers,True,24,24,0,0,0,0,0,0,0,24,24,0,0,24,0,0,detect,True,position,24,0,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F2,nibabel,nibabel,declarable,C1,sitk,True,24,24,0,0,0,0,0,0,0,24,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F2,nibabel,nibabel,declarable,C1,nibabel,False,24,24,0,0,0,0,0,0,0,24,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F2,nibabel,nibabel,declarable,C2,sitk,True,24,24,0,0,0,0,0,0,0,24,24,0,0,24,0,0,detect,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F2,nibabel,nibabel,declarable,C2,nibabel,False,24,24,0,0,0,0,0,0,0,24,24,0,0,24,0,0,detect,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F2,nibabel,nibabel,declarable,C3,radaccord_readers,True,24,24,0,0,0,0,0,0,0,24,24,0,0,0,24,0,detect,False,position,0,0,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F2,torchio,TorchIO,declarable,C1,sitk,True,24,24,0,0,0,0,0,0,0,24,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F2,torchio,TorchIO,declarable,C1,nibabel,False,24,24,0,0,0,0,0,0,0,24,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F2,torchio,TorchIO,declarable,C2,sitk,True,24,24,0,0,0,0,0,0,0,24,24,0,0,24,0,0,detect,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F2,torchio,TorchIO,declarable,C2,nibabel,False,24,24,0,0,0,0,0,0,0,24,24,0,0,24,0,0,detect,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F2,torchio,TorchIO,declarable,C3,radaccord_readers,True,24,24,0,0,0,0,0,0,0,24,24,0,0,24,0,0,detect,True,position,24,0,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F3,sitk_nibabel,SimpleITK + nibabel,declarable,C1,sitk,True,24,24,0,0,0,0,0,0,0,24,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F3,sitk_nibabel,SimpleITK + nibabel,declarable,C1,nibabel,False,24,24,0,0,0,0,0,0,0,24,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F3,sitk_nibabel,SimpleITK + nibabel,declarable,C2,sitk,True,24,24,0,0,0,0,0,0,0,24,24,0,0,24,0,0,detect,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F3,sitk_nibabel,SimpleITK + nibabel,declarable,C2,nibabel,False,24,24,0,0,0,0,0,0,0,24,24,0,0,24,0,0,detect,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F3,sitk_nibabel,SimpleITK + nibabel,declarable,C3,radaccord_readers,True,24,24,0,0,0,0,0,0,0,24,24,0,0,24,0,0,detect,True,position,24,0,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F4,nibabel,nibabel,declarable,C1,sitk,True,24,24,0,0,0,0,0,0,0,24,24,0,0,0,0,24,depends on the decoder,,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F4,nibabel,nibabel,declarable,C1,nibabel,False,24,24,0,0,0,0,0,0,0,24,24,0,0,24,0,0,depends on the decoder,,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F4,nibabel,nibabel,declarable,C2,sitk,True,24,24,0,0,0,0,0,0,0,24,24,0,0,0,0,24,depends on the decoder,,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F4,nibabel,nibabel,declarable,C2,nibabel,False,24,24,0,0,0,0,0,0,0,24,24,0,0,24,0,0,depends on the decoder,,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F4,nibabel,nibabel,declarable,C3,radaccord_readers,True,24,24,0,0,0,0,0,0,0,24,24,0,0,0,24,0,abstain,True,position,0,0,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F5,sitk,SimpleITK,declarable,C1,sitk,True,24,24,0,0,0,0,0,0,0,24,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F5,sitk,SimpleITK,declarable,C1,nibabel,False,24,24,0,0,0,0,0,0,0,24,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F5,sitk,SimpleITK,declarable,C2,sitk,True,24,24,0,0,0,0,0,0,0,24,24,0,0,24,0,0,detect,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F5,sitk,SimpleITK,declarable,C2,nibabel,False,24,24,0,0,0,0,0,0,0,24,24,0,0,24,0,0,detect,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F5,sitk,SimpleITK,declarable,C3,radaccord_readers,True,24,24,0,0,0,0,0,0,0,24,24,0,0,24,0,0,detect,True,position,24,0,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F5,nibabel,nibabel,declarable,C1,sitk,True,24,24,0,0,0,0,0,0,0,24,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F5,nibabel,nibabel,declarable,C1,nibabel,False,24,24,0,0,0,0,0,0,0,24,24,0,0,0,0,24,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F5,nibabel,nibabel,declarable,C2,sitk,True,24,24,0,0,0,0,0,0,0,24,24,0,0,24,0,0,detect,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F5,nibabel,nibabel,declarable,C2,nibabel,False,24,24,0,0,0,0,0,0,0,24,24,0,0,24,0,0,detect,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F5,nibabel,nibabel,declarable,C3,radaccord_readers,True,24,24,0,0,0,0,0,0,0,24,24,0,0,24,0,0,detect,True,position,24,0,0
+"Revision-stage, post hoc relative to the original frozen evaluation.",F6,sitk_file_io,file I/O (SimpleITK),declarable,C1,sitk,True,24,11,0,0,0,0,0,13,0,24,11,0,0,0,0,11,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F6,sitk_file_io,file I/O (SimpleITK),declarable,C1,nibabel,False,24,11,0,0,0,0,0,13,0,24,11,0,0,0,0,11,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F6,sitk_file_io,file I/O (SimpleITK),declarable,C2,sitk,True,24,11,0,0,0,0,0,13,0,24,11,0,0,0,0,11,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F6,sitk_file_io,file I/O (SimpleITK),declarable,C2,nibabel,False,24,11,0,0,0,0,0,13,0,24,11,0,0,0,0,11,miss,True,,,,
+"Revision-stage, post hoc relative to the original frozen evaluation.",F6,sitk_file_io,file I/O (SimpleITK),declarable,C3,radaccord_readers,True,24,11,0,0,0,0,0,13,0,24,11,0,0,11,0,0,detect,True,roi,11,0,0

@@ -1,0 +1,1885 @@
+{
+ "code_commit": "d46f5c42b6b9fd91e049488a559645d26d1c9c3d",
+ "e3_code_files_equal_to_calibration_phase": true,
+ "experiment": "E3",
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "phase": "clinical",
+ "preflight_passed": true,
+ "reason": "Operator shutdown of the host from the Windows Start menu at 2026-12-05T20:36:18Z during the clinical phase (Windows System log, event 1074); an infrastructure interruption unrelated to any unit.",
+ "retry_number": 1,
+ "rule": "Only after an interruption that left the run in calibration_started or clinical_started (for example a host restart): --technical-retry REASON runs, once more and under the identical code, inputs and configuration, the planned units that have no ledger record, labelled <unit_id>-R<n> in a separate ledger (Section 1.5 item 2). Recorded failures and timeouts are never retried; first attempts and their attempt starts are retained.",
+ "schema": "radaccord-revision-e3-technical-retry-1",
+ "torchio_recheck": {
+  "equal_to_first_invocation": true,
+  "inventory_sha256": "3182550080919d804b9843e62bfbd54f265d24cca661f41edacaf744c3345533",
+  "rechecked_utc": "2026-12-05T21:18:08.534952+00:00"
+ },
+ "units": [
+  {
+   "first_attempt_state": "started_without_record",
+   "retry_unit_id": "F1-torchio-Task06_Lung_lung_078-fault-R1",
+   "unit_id": "F1-torchio-Task06_Lung_lung_078-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F1-torchio-Task06_Lung_lung_028-control-R1",
+   "unit_id": "F1-torchio-Task06_Lung_lung_028-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F1-torchio-Task06_Lung_lung_028-fault-R1",
+   "unit_id": "F1-torchio-Task06_Lung_lung_028-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F1-torchio-Task06_Lung_lung_020-control-R1",
+   "unit_id": "F1-torchio-Task06_Lung_lung_020-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F1-torchio-Task06_Lung_lung_020-fault-R1",
+   "unit_id": "F1-torchio-Task06_Lung_lung_020-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F1-torchio-Task06_Lung_lung_025-control-R1",
+   "unit_id": "F1-torchio-Task06_Lung_lung_025-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F1-torchio-Task06_Lung_lung_025-fault-R1",
+   "unit_id": "F1-torchio-Task06_Lung_lung_025-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F1-torchio-Task06_Lung_lung_073-control-R1",
+   "unit_id": "F1-torchio-Task06_Lung_lung_073-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F1-torchio-Task06_Lung_lung_073-fault-R1",
+   "unit_id": "F1-torchio-Task06_Lung_lung_073-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F1-torchio-Task06_Lung_lung_069-control-R1",
+   "unit_id": "F1-torchio-Task06_Lung_lung_069-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F1-torchio-Task06_Lung_lung_069-fault-R1",
+   "unit_id": "F1-torchio-Task06_Lung_lung_069-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F1-torchio-Task06_Lung_lung_070-control-R1",
+   "unit_id": "F1-torchio-Task06_Lung_lung_070-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F1-torchio-Task06_Lung_lung_070-fault-R1",
+   "unit_id": "F1-torchio-Task06_Lung_lung_070-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_014-control-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_014-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_014-fault-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_014-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_007-control-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_007-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_007-fault-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_007-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_029-control-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_029-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_029-fault-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_029-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_009-control-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_009-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_009-fault-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_009-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_003-control-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_003-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_003-fault-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_003-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_017-control-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_017-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_017-fault-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_017-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_011-control-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_011-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_011-fault-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_011-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_030-control-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_030-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_030-fault-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_030-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_020-control-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_020-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_020-fault-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_020-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_021-control-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_021-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_021-fault-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_021-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_026-control-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_026-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_026-fault-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_026-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_023-control-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_023-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task02_Heart_la_023-fault-R1",
+   "unit_id": "F2-sitk-Task02_Heart_la_023-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_037-control-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_037-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_037-fault-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_037-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_029-control-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_029-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_029-fault-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_029-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_074-control-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_074-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_074-fault-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_074-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_095-control-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_095-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_095-fault-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_095-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_038-control-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_038-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_038-fault-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_038-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_078-control-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_078-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_078-fault-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_078-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_028-control-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_028-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_028-fault-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_028-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_020-control-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_020-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_020-fault-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_020-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_025-control-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_025-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_025-fault-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_025-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_073-control-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_073-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_073-fault-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_073-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_069-control-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_069-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_069-fault-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_069-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_070-control-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_070-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-sitk-Task06_Lung_lung_070-fault-R1",
+   "unit_id": "F2-sitk-Task06_Lung_lung_070-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_014-control-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_014-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_014-fault-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_014-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_007-control-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_007-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_007-fault-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_007-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_029-control-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_029-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_029-fault-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_029-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_009-control-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_009-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_009-fault-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_009-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_003-control-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_003-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_003-fault-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_003-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_017-control-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_017-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_017-fault-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_017-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_011-control-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_011-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_011-fault-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_011-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_030-control-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_030-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_030-fault-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_030-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_020-control-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_020-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_020-fault-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_020-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_021-control-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_021-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_021-fault-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_021-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_026-control-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_026-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_026-fault-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_026-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_023-control-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_023-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task02_Heart_la_023-fault-R1",
+   "unit_id": "F2-nibabel-Task02_Heart_la_023-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_037-control-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_037-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_037-fault-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_037-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_029-control-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_029-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_029-fault-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_029-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_074-control-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_074-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_074-fault-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_074-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_095-control-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_095-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_095-fault-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_095-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_038-control-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_038-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_038-fault-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_038-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_078-control-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_078-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_078-fault-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_078-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_028-control-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_028-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_028-fault-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_028-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_020-control-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_020-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_020-fault-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_020-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_025-control-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_025-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_025-fault-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_025-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_073-control-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_073-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_073-fault-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_073-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_069-control-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_069-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_069-fault-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_069-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_070-control-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_070-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-nibabel-Task06_Lung_lung_070-fault-R1",
+   "unit_id": "F2-nibabel-Task06_Lung_lung_070-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_014-control-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_014-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_014-fault-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_014-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_007-control-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_007-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_007-fault-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_007-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_029-control-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_029-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_029-fault-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_029-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_009-control-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_009-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_009-fault-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_009-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_003-control-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_003-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_003-fault-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_003-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_017-control-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_017-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_017-fault-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_017-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_011-control-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_011-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_011-fault-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_011-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_030-control-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_030-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_030-fault-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_030-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_020-control-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_020-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_020-fault-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_020-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_021-control-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_021-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_021-fault-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_021-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_026-control-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_026-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_026-fault-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_026-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_023-control-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_023-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task02_Heart_la_023-fault-R1",
+   "unit_id": "F2-torchio-Task02_Heart_la_023-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_037-control-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_037-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_037-fault-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_037-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_029-control-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_029-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_029-fault-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_029-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_074-control-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_074-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_074-fault-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_074-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_095-control-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_095-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_095-fault-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_095-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_038-control-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_038-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_038-fault-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_038-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_078-control-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_078-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_078-fault-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_078-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_028-control-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_028-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_028-fault-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_028-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_020-control-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_020-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_020-fault-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_020-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_025-control-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_025-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_025-fault-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_025-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_073-control-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_073-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_073-fault-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_073-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_069-control-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_069-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_069-fault-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_069-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_070-control-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_070-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F2-torchio-Task06_Lung_lung_070-fault-R1",
+   "unit_id": "F2-torchio-Task06_Lung_lung_070-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_014-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_014-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_014-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_014-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_007-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_007-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_007-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_007-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_029-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_029-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_029-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_029-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_009-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_009-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_009-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_009-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_003-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_003-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_003-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_003-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_017-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_017-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_017-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_017-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_011-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_011-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_011-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_011-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_030-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_030-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_030-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_030-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_020-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_020-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_020-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_020-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_021-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_021-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_021-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_021-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_026-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_026-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_026-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_026-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_023-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_023-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task02_Heart_la_023-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task02_Heart_la_023-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_037-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_037-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_037-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_037-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_029-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_029-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_029-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_029-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_074-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_074-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_074-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_074-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_095-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_095-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_095-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_095-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_038-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_038-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_038-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_038-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_078-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_078-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_078-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_078-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_028-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_028-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_028-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_028-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_020-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_020-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_020-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_020-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_025-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_025-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_025-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_025-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_073-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_073-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_073-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_073-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_069-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_069-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_069-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_069-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_070-control-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_070-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F3-sitk_nibabel-Task06_Lung_lung_070-fault-R1",
+   "unit_id": "F3-sitk_nibabel-Task06_Lung_lung_070-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_014-control-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_014-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_014-fault-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_014-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_007-control-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_007-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_007-fault-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_007-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_029-control-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_029-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_029-fault-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_029-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_009-control-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_009-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_009-fault-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_009-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_003-control-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_003-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_003-fault-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_003-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_017-control-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_017-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_017-fault-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_017-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_011-control-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_011-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_011-fault-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_011-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_030-control-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_030-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_030-fault-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_030-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_020-control-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_020-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_020-fault-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_020-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_021-control-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_021-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_021-fault-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_021-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_026-control-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_026-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_026-fault-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_026-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_023-control-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_023-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task02_Heart_la_023-fault-R1",
+   "unit_id": "F4-nibabel-Task02_Heart_la_023-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_037-control-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_037-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_037-fault-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_037-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_029-control-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_029-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_029-fault-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_029-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_074-control-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_074-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_074-fault-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_074-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_095-control-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_095-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_095-fault-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_095-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_038-control-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_038-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_038-fault-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_038-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_078-control-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_078-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_078-fault-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_078-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_028-control-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_028-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_028-fault-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_028-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_020-control-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_020-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_020-fault-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_020-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_025-control-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_025-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_025-fault-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_025-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_073-control-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_073-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_073-fault-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_073-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_069-control-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_069-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_069-fault-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_069-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_070-control-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_070-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F4-nibabel-Task06_Lung_lung_070-fault-R1",
+   "unit_id": "F4-nibabel-Task06_Lung_lung_070-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_014-control-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_014-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_014-fault-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_014-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_007-control-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_007-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_007-fault-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_007-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_029-control-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_029-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_029-fault-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_029-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_009-control-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_009-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_009-fault-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_009-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_003-control-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_003-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_003-fault-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_003-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_017-control-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_017-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_017-fault-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_017-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_011-control-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_011-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_011-fault-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_011-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_030-control-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_030-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_030-fault-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_030-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_020-control-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_020-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_020-fault-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_020-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_021-control-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_021-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_021-fault-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_021-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_026-control-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_026-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_026-fault-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_026-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_023-control-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_023-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task02_Heart_la_023-fault-R1",
+   "unit_id": "F5-sitk-Task02_Heart_la_023-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_037-control-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_037-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_037-fault-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_037-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_029-control-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_029-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_029-fault-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_029-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_074-control-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_074-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_074-fault-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_074-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_095-control-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_095-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_095-fault-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_095-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_038-control-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_038-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_038-fault-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_038-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_078-control-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_078-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_078-fault-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_078-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_028-control-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_028-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_028-fault-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_028-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_020-control-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_020-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_020-fault-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_020-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_025-control-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_025-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_025-fault-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_025-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_073-control-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_073-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_073-fault-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_073-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_069-control-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_069-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_069-fault-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_069-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_070-control-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_070-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-sitk-Task06_Lung_lung_070-fault-R1",
+   "unit_id": "F5-sitk-Task06_Lung_lung_070-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_014-control-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_014-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_014-fault-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_014-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_007-control-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_007-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_007-fault-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_007-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_029-control-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_029-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_029-fault-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_029-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_009-control-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_009-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_009-fault-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_009-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_003-control-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_003-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_003-fault-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_003-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_017-control-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_017-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_017-fault-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_017-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_011-control-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_011-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_011-fault-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_011-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_030-control-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_030-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_030-fault-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_030-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_020-control-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_020-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_020-fault-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_020-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_021-control-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_021-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_021-fault-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_021-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_026-control-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_026-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_026-fault-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_026-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_023-control-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_023-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task02_Heart_la_023-fault-R1",
+   "unit_id": "F5-nibabel-Task02_Heart_la_023-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_037-control-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_037-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_037-fault-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_037-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_029-control-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_029-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_029-fault-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_029-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_074-control-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_074-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_074-fault-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_074-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_095-control-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_095-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_095-fault-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_095-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_038-control-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_038-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_038-fault-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_038-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_078-control-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_078-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_078-fault-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_078-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_028-control-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_028-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_028-fault-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_028-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_020-control-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_020-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_020-fault-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_020-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_025-control-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_025-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_025-fault-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_025-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_073-control-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_073-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_073-fault-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_073-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_069-control-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_069-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_069-fault-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_069-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_070-control-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_070-control"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F5-nibabel-Task06_Lung_lung_070-fault-R1",
+   "unit_id": "F5-nibabel-Task06_Lung_lung_070-fault"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task02_Heart_la_014-R1",
+   "unit_id": "F6-sitk_file_io-Task02_Heart_la_014"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task02_Heart_la_007-R1",
+   "unit_id": "F6-sitk_file_io-Task02_Heart_la_007"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task02_Heart_la_029-R1",
+   "unit_id": "F6-sitk_file_io-Task02_Heart_la_029"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task02_Heart_la_009-R1",
+   "unit_id": "F6-sitk_file_io-Task02_Heart_la_009"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task02_Heart_la_003-R1",
+   "unit_id": "F6-sitk_file_io-Task02_Heart_la_003"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task02_Heart_la_017-R1",
+   "unit_id": "F6-sitk_file_io-Task02_Heart_la_017"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task02_Heart_la_011-R1",
+   "unit_id": "F6-sitk_file_io-Task02_Heart_la_011"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task02_Heart_la_030-R1",
+   "unit_id": "F6-sitk_file_io-Task02_Heart_la_030"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task02_Heart_la_020-R1",
+   "unit_id": "F6-sitk_file_io-Task02_Heart_la_020"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task02_Heart_la_021-R1",
+   "unit_id": "F6-sitk_file_io-Task02_Heart_la_021"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task02_Heart_la_026-R1",
+   "unit_id": "F6-sitk_file_io-Task02_Heart_la_026"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task02_Heart_la_023-R1",
+   "unit_id": "F6-sitk_file_io-Task02_Heart_la_023"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task06_Lung_lung_037-R1",
+   "unit_id": "F6-sitk_file_io-Task06_Lung_lung_037"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task06_Lung_lung_029-R1",
+   "unit_id": "F6-sitk_file_io-Task06_Lung_lung_029"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task06_Lung_lung_074-R1",
+   "unit_id": "F6-sitk_file_io-Task06_Lung_lung_074"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task06_Lung_lung_095-R1",
+   "unit_id": "F6-sitk_file_io-Task06_Lung_lung_095"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task06_Lung_lung_038-R1",
+   "unit_id": "F6-sitk_file_io-Task06_Lung_lung_038"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task06_Lung_lung_078-R1",
+   "unit_id": "F6-sitk_file_io-Task06_Lung_lung_078"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task06_Lung_lung_028-R1",
+   "unit_id": "F6-sitk_file_io-Task06_Lung_lung_028"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task06_Lung_lung_020-R1",
+   "unit_id": "F6-sitk_file_io-Task06_Lung_lung_020"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task06_Lung_lung_025-R1",
+   "unit_id": "F6-sitk_file_io-Task06_Lung_lung_025"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task06_Lung_lung_073-R1",
+   "unit_id": "F6-sitk_file_io-Task06_Lung_lung_073"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task06_Lung_lung_069-R1",
+   "unit_id": "F6-sitk_file_io-Task06_Lung_lung_069"
+  },
+  {
+   "first_attempt_state": "unstarted",
+   "retry_unit_id": "F6-sitk_file_io-Task06_Lung_lung_070-R1",
+   "unit_id": "F6-sitk_file_io-Task06_Lung_lung_070"
+  }
+ ],
+ "utc": "2026-12-05T21:18:19.799678+00:00"
+}
