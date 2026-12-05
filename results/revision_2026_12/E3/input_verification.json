@@ -1,0 +1,45 @@
+{
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "sha256_equal_to_records": {
+  "crops": {
+   "Task02_Heart_la_003": true,
+   "Task02_Heart_la_007": true,
+   "Task02_Heart_la_009": true,
+   "Task02_Heart_la_011": true,
+   "Task02_Heart_la_014": true,
+   "Task02_Heart_la_017": true,
+   "Task02_Heart_la_020": true,
+   "Task02_Heart_la_021": true,
+   "Task02_Heart_la_023": true,
+   "Task02_Heart_la_026": true,
+   "Task02_Heart_la_029": true,
+   "Task02_Heart_la_030": true,
+   "Task06_Lung_lung_020": true,
+   "Task06_Lung_lung_025": true,
+   "Task06_Lung_lung_028": true,
+   "Task06_Lung_lung_029": true,
+   "Task06_Lung_lung_037": true,
+   "Task06_Lung_lung_038": true,
+   "Task06_Lung_lung_069": true,
+   "Task06_Lung_lung_070": true,
+   "Task06_Lung_lung_073": true,
+   "Task06_Lung_lung_074": true,
+   "Task06_Lung_lung_078": true,
+   "Task06_Lung_lung_095": true
+  },
+  "full_volumes": {
+   "Task02_Heart_la_003": true,
+   "Task02_Heart_la_007": true,
+   "Task02_Heart_la_009": true,
+   "Task02_Heart_la_011": true,
+   "Task02_Heart_la_014": true,
+   "Task02_Heart_la_017": true,
+   "Task02_Heart_la_020": true,
+   "Task02_Heart_la_021": true,
+   "Task02_Heart_la_023": true,
+   "Task02_Heart_la_026": true,
+   "Task02_Heart_la_030": true
+  }
+ },
+ "verified_utc": "2026-12-05T20:22:26.846071+00:00"
+}

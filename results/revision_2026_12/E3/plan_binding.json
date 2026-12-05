@@ -1,0 +1,10 @@
+{
+ "experiment": "E3",
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "plan_file": "plan.json",
+ "plan_sha256": "dbe497c3bf7bed1cc4730a754f25255318cefd07572ad9fe1a5aff63b5e0e060",
+ "private_plan_sha256": "291a6563406fc8b8b971d7ad138fe1c3017dbe2863f20169237f8870fed04b92",
+ "schema": "radaccord-revision-e3-plan-binding-1",
+ "statement": "The plan with all calibration and clinical units was written and hashed before the first worker.",
+ "written_utc": "2026-12-05T20:22:26.869525+00:00"
+}

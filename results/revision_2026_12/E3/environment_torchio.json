@@ -1,0 +1,53 @@
+{
+ "available": true,
+ "checked_utc": "2026-12-05T20:22:13.785896+00:00",
+ "environment": "ENV_TORCHIO",
+ "inventory": {
+  "inventory_sha256": "3182550080919d804b9843e62bfbd54f265d24cca661f41edacaf744c3345533",
+  "n_packages": 532,
+  "note": "recorded at E3 time; ENV_TORCHIO has no inventory in the revision freeze",
+  "python": "3.13.17"
+ },
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "reason_code": null,
+ "report": "executed",
+ "required_version": "1.2.1",
+ "smoke_test": {
+  "c3_status": {
+   "F1_control": "satisfied",
+   "F1_fault": "violated",
+   "F2_control": "satisfied",
+   "F2_fault": "violated"
+  },
+  "inputs": "one e3_synthetic crop (no study image)",
+  "passed": true,
+  "stages": {
+   "F1_check": {
+    "reason_code": null,
+    "state": "completed",
+    "wall_seconds": 0.8810953000011068
+   },
+   "F1_producer": {
+    "reason_code": null,
+    "state": "completed",
+    "wall_seconds": 3.5511633999994956
+   },
+   "F2_check": {
+    "reason_code": null,
+    "state": "completed",
+    "wall_seconds": 0.6130559000011999
+   },
+   "F2_producer": {
+    "reason_code": null,
+    "state": "completed",
+    "wall_seconds": 3.3414279999997234
+   }
+  }
+ },
+ "versions": {
+  "SimpleITK": "2.5.3",
+  "nibabel": "5.3.3",
+  "torch": "2.10.0+cu128",
+  "torchio": "1.2.1"
+ }
+}
