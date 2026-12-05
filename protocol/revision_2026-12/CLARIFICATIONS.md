@@ -71,3 +71,49 @@ Recorded 2026-12-03, before any E1 worker. Code: `scripts/revision_2026_12/run_e
 - PyRadiomics I_lo/I_hi will not be attempted in at least 14 units whose records hold no ambiguous-intensity voxel (8 Heart linear, 4 Lung linear, and lung_038 and lung_073 cubic).
 - The 48 fallback items will not be attempted if every primary-route gate passes.
 - The VoxelVolume result is known in advance (Section 3, item 5) and is reported as known, not as a test.
+
+---
+
+## Revision harness options (Section 1.4 items 3 to 6; used by E2, E4 and E5)
+
+Recorded 2026-12-05, before any experiment that uses them. Code: `scripts/revision_2026_12/revision_harness.py`; `revision_harness.diff` is the complete diff against the frozen harness. Each option is inactive unless given; without options the records equal those of the frozen harness (tested against the frozen harness on synthetic inputs, both engines).
+
+1. **Label** (`--label N`, E2e). PyRadiomics receives label N natively in both arms. For MIRP the harness builds the binary mask from mask == N, as it does for label 1, so MIRP's own label handling is not exercised (Section 7.6). Constructed tasks use the same label, and records carry the label.
+2. **Memory watchdog** (`--memory-cap-mib 12288`, E2 full-volume slots, coverage mode only). The worker's process tree is sampled every 0.1 s and tree membership is verified process by process. An excess found after the worker has exited is still recorded as `memory_cap` (the stricter reading); an incomplete measurement is flagged, not terminated. The per-worker timeout keeps the meaning of the frozen controller: no wait extends past the deadline, so a worker still running at the timeout is recorded as `worker_timeout`.
+3. **E4 session rules** (`--e4-session`, timing mode only), as Section 9.1, with the reading for E4c recorded in D5.
+4. **Perturbations** (`--perturbation`, `--partner-map`; E5), injected as Section 10.2 states. For PyRadiomics the feature-input crop is the ROI bounding box without padding, so P1b (translation), P4 (dilation) and P5 (mask swap) act on that grid and are engine-specific perturbations: ROI voxels moved or dilated beyond the grid are dropped and counted. P5 places the partner's mask, on its own source grid, by index with the bounding-box centres aligned, without resampling; the physical-extent scale between the two grids is recorded. A P2 offset that cannot be represented in the stored type makes the slot not constructible, and a hook failure is recorded as `perturbation_hook_failed`.
+5. **Interpreter gate.** The harness and its workers run only under `-I -B -X utf8` (Section 1.2); otherwise they stop before importing or writing anything.
+
+---
+
+## E5 — Standalone validation versus runtime interception (Section 10)
+
+Recorded 2026-12-05, before any E5 worker. Code: `scripts/revision_2026_12/run_e5.py`, `e5_common.py`, `e5_spv.py`, `analysis/e5_analysis.py`, and the harness options above. The exact readings are the ten entries E5-I01 to E5-I10 of the pre-execution amendment D4 in `DEVIATIONS.md`; every E5 plan binds them with SHA-256 `e4afe7edde4dfbe07d819559350fcfcd1cda68b9defd9d7d612dc36b7f95fc89`, and the launcher refuses to start unless `DEVIATIONS.md` records that value.
+
+**Readings (summary; D4 has the exact text)**
+1. **Denominators.** A perturbed pair that failed before its activity could be observed stays in the denominator as INT = F; observed-inactive and not-constructible pairs are outside it, and the figures over recorded-active pairs only are shown alongside.
+2. **P0 gate, stricter than the literal text.** Every P0 slot must reproduce the frozen ledger record and the E0b vectors in both arms, with the hooks inactive at every call. The perturbation pairs of a slot whose P0 does not reproduce are excluded from the primary analysis and shown in a sensitivity table.
+3. **SPV** is computed once per slot and workflow and used for every perturbation, because the perturbations act inside the extractor after the inputs SPV checks. For MIRP, SPV is the standalone check of the native export after extraction in the same pair.
+4. **Feature impact** uses the audited-arm values of the same slot and the IQR of the E0b spread units of the group.
+5. **Host.** E5 starts only when no other revision process runs on the host (the six-worker limit is read as host-wide).
+
+**Prediction stated in advance.** In the 33 PyRadiomics resampled tie slots, interception abstains (U) for every perturbation, by the frozen tie mechanism; P1a changes no PyRadiomics feature but is a physical discrepancy that interception reports.
+
+---
+
+## E4 — Timing at scale (Section 9)
+
+Recorded 2026-12-05, before any E4 worker. Code: `scripts/revision_2026_12/run_e4.py`, `e4_throughput.py`, `e4_throughput_worker.py`, `timing_model.py`, `analysis/e4_analysis.py`, `analysis/e4_complexity.json` and `.md`, and the harness option `--e4-session`.
+
+**Readings**
+1. **Exclusive host.** The launcher refuses to start while any Python process outside the launcher, its descendants and its virtual-environment redirector runs; a monitor writes the host's processes every 15 s; children run in a kill-on-close job object.
+2. **E4c quiet rule** applied once per batch, as recorded in D5.
+3. **Throughput.** T(W) is the batch makespan, taken as the median of the valid passes; S(W) = T(1)/T(W).
+4. **Memory-feasible W.** W_mem uses every observed peak (completed and failed jobs as each job reports it; timeouts as the controller reads the process tree), and the projection uses the largest measured W not above W_mem.
+5. **Linear cost.** A slope is "consistent with linear cost" only if both the source-bootstrap CI and the t-based CI include 1; the within-collection CI is secondary.
+6. **Full-volume durations.** The E2 series uses the first-attempt E2a, E2b and E2c full-volume records measured on AC power, with `report.elapsed_seconds` as an upper bound; this step runs after E2 (D6).
+7. **Sensitivity analyses** exclude pairs and batches flagged `power_compromised`.
+8. **Technical retry** only after an infrastructure failure, with identical plan, code and configuration, in labelled folders; the cut-off is also checked for a technical retry.
+9. **Labels.** The frozen-format timing ledgers and freeze carry no label field; every other E4 output carries the Section 0.2 label.
+
+**Prediction stated in advance.** At W = 8 and W = 12 the per-job idle fraction will be below 80 % because of the batch's own jobs; this is recorded, not flagged (D5).
