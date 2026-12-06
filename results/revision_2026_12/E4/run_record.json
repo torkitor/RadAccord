@@ -1,0 +1,274 @@
+{
+ "analysis_cutoff_utc": "2027-01-04T23:59:00+00:00",
+ "attempt": "first attempt",
+ "code_commit": "248bf09032ae8d05620a3a951f8fa728fcd33c79",
+ "code_files_sha256": {
+  "scripts/revision_2026_12/README.md": "44e84fa2a1d69405eb11e9c9ee4a46eb45bf0feac2553de99ce7e97982a73e11",
+  "scripts/revision_2026_12/analysis/e0b_gate.py": "07593892f321a482d0b3412f740173a5fceb5e48dabb420051d483ba0f5b8059",
+  "scripts/revision_2026_12/analysis/e1_analysis.py": "032e419d748cfea9ce103dab417e9cd56cc7780e435c3a9af5126989d2c6c3e7",
+  "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+  "scripts/revision_2026_12/analysis/e3_analysis.py": "a68a00846ad9e0abf6578abe0e14fe495cb9c23da27ace7889ccad421c156228",
+  "scripts/revision_2026_12/analysis/e4_analysis.py": "bef9d04fdf1d25f387a6999ef73b67f47b16c316cb51e1bfce60e0ab2253fdf7",
+  "scripts/revision_2026_12/analysis/e4_complexity.json": "600476520ecb5e4e2d8843a656926d871ee9a8e2186d1deb7283130587b25f58",
+  "scripts/revision_2026_12/analysis/e4_complexity.md": "461e8817045a89292cd0f87b6399e0b509a4b87daffe594869df0bdf7cd2d268",
+  "scripts/revision_2026_12/analysis/e5_analysis.py": "30747e9f8b7b70a13361dbad1e85615ac922648e96fb3664fbbacee072e244d2",
+  "scripts/revision_2026_12/analysis/e6a_compare.py": "736873184e641c255f501680ee82017e492d2e591472d0660e52993267c70f95",
+  "scripts/revision_2026_12/analysis/e6b_analysis.py": "5cad9a8cadc85e079ce43e60cfdabc2696a125c080e4d394e7c4b86cea278a32",
+  "scripts/revision_2026_12/bounds.py": "415e9ec5d37de9483ec99a42243fbeecfa9e7ac6346286d43e35088025afcbd5",
+  "scripts/revision_2026_12/challenge_bounds.py": "3d1f40dfbb685caf704489836d30fdf1f2eda597e9fdd302604969a6ed0bf49d",
+  "scripts/revision_2026_12/e1_worker.py": "548ad62b5a9d330381238a98715a853b1ee5b63a8e1f99074d8e200dcb7855c8",
+  "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06",
+  "scripts/revision_2026_12/e2_prepare_crops.py": "37b961f43deeb955ef75a4730f91b8f6c6494f84f397b20268d5e7f2f85b0b1f",
+  "scripts/revision_2026_12/e2e_prepare.py": "7c1eed55b3af43e0ffc0cc58db0ddd4091b78e5c92a0d0adb748ad3be4976700",
+  "scripts/revision_2026_12/e3_checks.py": "0ba1446609193102258e8d1298d30bcb5ee23ec500fb4fd2b311a2f4cafbe3b2",
+  "scripts/revision_2026_12/e3_design.py": "fba0549163a0704b61433e2004f6230197ee678696921dac1f5b673cec27df6d",
+  "scripts/revision_2026_12/e3_synthetic.py": "566442471c0a74d3aa5ad30b174891c72bd1d407274319473a1428c901a18709",
+  "scripts/revision_2026_12/e3_worker.py": "12af31b6c509159abfbfc96f23397b536fee14c26c4f2da6968fdc6be94c838b",
+  "scripts/revision_2026_12/e4_throughput.py": "78ed0779bd07dfc5b782ff66fccb9fc561f7038784a499451682d9aa2e812e44",
+  "scripts/revision_2026_12/e4_throughput_worker.py": "4906be14c4567ec78c4b203112193e93d9d39e36be9da7fb9330ad40cb1b639b",
+  "scripts/revision_2026_12/e5_common.py": "4d7eadc34873241f89e74d38ab8f7971c44937079a9122cbaa50008329695cdd",
+  "scripts/revision_2026_12/e5_spv.py": "127265486bdadbca84f2a93023d072ac321c27ba0a1499a0781132b1608d9be6",
+  "scripts/revision_2026_12/e6a_regression_launcher.py": "66d23d14a154692906270a0a5c3b650ea246790ac9f35d1ee825591b86efe88b",
+  "scripts/revision_2026_12/e6b_common.py": "cbf13f22b521646aa486e4d71269a8ee459ae01473e5d4d1b6ddca057cc89439",
+  "scripts/revision_2026_12/e6b_mirp_worker.py": "d3b90fe750b887f9404db652882c46d5c701550f5f0656596e82c3da2bad85ab",
+  "scripts/revision_2026_12/e6b_pyradiomics_worker.py": "3b6df44ee3628d6fa2998e3831e0d540efff48ef0a0c231494c54eb77cdb1c2a",
+  "scripts/revision_2026_12/predict_states.py": "9a4fbbf325c49ee7bbac56dbbe41d87ae357251abbf6da3535bab8171b983e65",
+  "scripts/revision_2026_12/preflight.py": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88",
+  "scripts/revision_2026_12/producers/__init__.py": "c5f72f6b09776ee5969909d26034b355423a0e7e91301f098b101fb06bfc2411",
+  "scripts/revision_2026_12/producers/common.py": "14d330af42e25b2c6947fd93f4e18efe2cf1d1cbf277aee8fd2e7d0b482e3969",
+  "scripts/revision_2026_12/producers/monai_producer.py": "ceb3410648df3be63193db996b9c2b986f0fd7f05aa4f6d493d666f5fc7feb06",
+  "scripts/revision_2026_12/producers/nibabel_producer.py": "11ace90aecb9042cb0da3614d53086b32d0a95071ba864d32022ba1019e677ef",
+  "scripts/revision_2026_12/producers/scipy_producer.py": "894fda0315b784a784f16f21bec1dba88d300a59a6f097236ef3837d16e378dc",
+  "scripts/revision_2026_12/producers/sitk_producer.py": "e13a655b3db6179c6c515e653125c8e06b3b1533d3cea0bb05dbaa39426c5079",
+  "scripts/revision_2026_12/producers/torchio_producer.py": "3813129c3ae0148adb59fd54874cae6842f7367b1123d7b9557f5e9770a543f8",
+  "scripts/revision_2026_12/revision_harness.diff": "7f1ddf5385e03d926e2466fc0c0bf53466aa73c2d82c1ceadd7acb5887d92e07",
+  "scripts/revision_2026_12/revision_harness.py": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27",
+  "scripts/revision_2026_12/run_e0b.py": "b54eda5118859a71dc64bf1cbcc14d702a52a8c6e2b6239b144b222a3ee66ee4",
+  "scripts/revision_2026_12/run_e1.py": "55b92301632caa0590151859aa51fd755c3961b9ecbdf96b83cdfc17ee27bfcd",
+  "scripts/revision_2026_12/run_e2.py": "77522dcd9f06bcbc9045a97dab1182f9e346472598c21a2e5d0743a7275cd676",
+  "scripts/revision_2026_12/run_e3.py": "e518d3ea73cf705375a7afc2174f4d5f3b204818bc4ba6d3624d381674796da9",
+  "scripts/revision_2026_12/run_e4.py": "3bdbeea65277a8978bab00a17426c320265afe8a7393a62f89b3ef31c89fa753",
+  "scripts/revision_2026_12/run_e5.py": "2a8e23ceeab6b02c387d5cf72947af535af177163d3b12c430ae8f0173e17386",
+  "scripts/revision_2026_12/run_e6a.py": "0e7c626d9bba6d00df336436210bb2175dd8b3f2b90f401b945b1a25c9cf510e",
+  "scripts/revision_2026_12/run_e6b.py": "e624fd3aa6801bc5810e43d7c340b9502248654a2daa5de974e36a3118143367",
+  "scripts/revision_2026_12/selftest_e1.py": "b1eab4f3fc7199011fa919501522887a6411f134f8c556564c892d2053e1b840",
+  "scripts/revision_2026_12/selftest_e2_analysis.py": "589f974e1396de883e3df80569fdd469db5c7110676abc6c4f6ca18fcd9909b9",
+  "scripts/revision_2026_12/selftest_e2_launcher.py": "5e2dc33faf9d64b688cb4f44dba0754b1064e91af2038a913d05a2d5d1ed215e",
+  "scripts/revision_2026_12/selftest_e2_plans.py": "d771a395aa84878f80550d44bd6455375c5f5036a2399cc0f56a3f6deb80cb09",
+  "scripts/revision_2026_12/selftest_e2_prepare_crops.py": "17207fb41e6cf64877a4913b2f8401e9477ff690011dc2ee3478f86965eb4ff7",
+  "scripts/revision_2026_12/selftest_e2e_prepare.py": "43c65b0bd7c04ef7a85b8988536a56b0ef41f13fa1bb7128026321557588a7f5",
+  "scripts/revision_2026_12/selftest_e2p.py": "ab98ad704bcfb7cf5ed06dd6248900dbce6fcabe8ae825834ef96624ce990233",
+  "scripts/revision_2026_12/selftest_e3.py": "89a4c13bd42672f587f9251c02bcd76e4cead64d6845061a36851a6712a3aaaa",
+  "scripts/revision_2026_12/selftest_e4.py": "64bc22ee583e73b736239f0fb1748d6bbe36aa5575aae64a0aabdb4db659b605",
+  "scripts/revision_2026_12/selftest_e5.py": "1c3b3767f22192f411300cc65e06bf1f87ed10df18a63c19615b6e71361f9b33",
+  "scripts/revision_2026_12/selftest_e6b.py": "719b8b7c92ae8c9083030f1f7b82749a1c2ff5d19bca6e48a62f7f13dc5df266",
+  "scripts/revision_2026_12/selftest_revision_harness.py": "b7455b194595c43ad66d548a9d5f4365f7bc60016f5699e82aae68b6376a9c76",
+  "scripts/revision_2026_12/timing_model.py": "7ed0a5685d4e5d151b563a97a92ceb93538c11493bfd81dd9369e1c482d9befd"
+ },
+ "containment": {
+  "created": true,
+  "errors": [],
+  "job_object": "JOB_OBJECT_LIMIT_KILL_ON_JOB_CLOSE",
+  "processes_assigned": 962
+ },
+ "deviations_md_sha256_at_start": "39be8aff5837294e7fd56b1c49d042d6e252b7d44080e05d14783412432f6905",
+ "e0_gate": {
+  "checks": {
+   "record_sha256_equals_freeze": true,
+   "slots_144_of_144": true,
+   "verdict_pass": true
+  },
+  "passed": true,
+  "record": "REVPRIV/replay/replay_gate.json",
+  "sha256": "365a7c806f518538e14437eeb4ef80e8eaa1aae93cddee50de5d4d72f8c4e5d6"
+ },
+ "exclusive_host": {
+  "monitor": {
+   "changes_recorded": 53,
+   "failed_snapshots": 0,
+   "file": "host_monitor.jsonl",
+   "interval_seconds": 15.0,
+   "sha256": "42b6ba10bdd0ac0bc49714dea2cbed2e2221cdd207d5488c52af2b437d9a7834",
+   "snapshots": 582,
+   "snapshots_with_outside_python_processes": 26
+  },
+  "python_processes_outside_this_run": {
+   "at_finish": 0,
+   "at_launch": 0,
+   "before_throughput": 0,
+   "before_timing_mirp": 0,
+   "before_timing_pyradiomics": 0
+  },
+  "rule": "refused at launch if any Python process runs outside this launcher, its descendants and its virtual-environment redirector; afterwards the count is recorded before each stage, and host_monitor.jsonl records every change of the set of such processes from the first controller to the end of E4c"
+ },
+ "experiment": "E4",
+ "finish_power_state": {
+  "ac_line": "online",
+  "available": true,
+  "battery_percent": 100,
+  "battery_saver": false,
+  "power_mode_overlay": {
+   "guid": "ded574b5-45a0-4f42-8737-46345c09c238",
+   "name": "Best performance"
+  },
+  "power_scheme": {
+   "guid": "27fa6203-3987-4dcc-918d-748559d549ec",
+   "name": "custom"
+  },
+  "utc": "2026-12-06T06:22:31.811471+00:00"
+ },
+ "finished_utc": "2026-12-06T06:22:31.811471+00:00",
+ "host": {
+  "clock_info": {
+   "adjustable": false,
+   "implementation": "QueryPerformanceCounter()",
+   "monotonic": true,
+   "resolution": 1e-07
+  },
+  "clock_measurement": "time.perf_counter",
+  "logical_processors": 24,
+  "memory_measurement": "Windows PeakWorkingSetSize for whole worker",
+  "native_threads": 1,
+  "no_hostname_or_hardware_serial_recorded": true,
+  "os": "Microsoft Windows NT 10.0.26100.0",
+  "os_build": "26100.9711",
+  "physical_memory_bytes": 33412722688,
+  "processor": "AMD Ryzen AI 9 HX 370 w/ Radeon 890M           "
+ },
+ "interpreter_flags": {
+  "dont_write_bytecode": true,
+  "isolated": true,
+  "utf8_mode": true
+ },
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "launch_power_state": {
+  "ac_line": "online",
+  "available": true,
+  "battery_percent": 100,
+  "battery_saver": false,
+  "power_mode_overlay": {
+   "guid": "ded574b5-45a0-4f42-8737-46345c09c238",
+   "name": "Best performance"
+  },
+  "power_scheme": {
+   "guid": "27fa6203-3987-4dcc-918d-748559d549ec",
+   "name": "custom"
+  },
+  "utc": "2026-12-06T03:56:59.837252+00:00"
+ },
+ "launcher_environment": "ENV_PYR",
+ "order": "timing PyRadiomics, timing MIRP, then E4c throughput; E4 runs alone",
+ "plans": {
+  "attempt": "first attempt",
+  "experiment": "E4",
+  "freeze_format_note": "timing_freeze.json is written by the frozen harness function create_freeze in its frozen format: it carries no label, and its analysis_role field holds the frozen harness string. The ledgers under timing/ have the frozen harness formats as well. The label of Section 0.2 for these files is carried by this record, run_record_start.json, run_record.json and results/revision_2026_12/README.md.",
+  "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+  "planned_measured_pairs": {
+   "mirp": 144,
+   "pyradiomics": 144
+  },
+  "planned_warmup_pairs": {
+   "mirp": 144,
+   "pyradiomics": 144
+  },
+  "private_manifest": "PRIV/cropped_inputs.json (frozen, read only)",
+  "private_manifest_sha256": "da4341633c9b21487052f51130d14b735637d4f066d50b88adde74cef4b1b6b3",
+  "schema": "radaccord-revision-e4-plan-record-1",
+  "source_plan": "protocol/prospective_operational/coverage_plan.json",
+  "source_plan_sha256": "5cb2e34b41c2217f8dea91ddabd411f05478702b75222d530319826f0003a983",
+  "statement": "written before the first worker of E4",
+  "throughput_job_executions": 960,
+  "throughput_jobs_per_run": 48,
+  "throughput_plan": "results/revision_2026_12/E4/plan/throughput_plan.json",
+  "throughput_plan_sha256": "8d875ceb5e29e432b0d29fb34291cca3184de047bd973323d0a18a9c929340f8",
+  "throughput_runs": 20,
+  "timing_freeze": "results/revision_2026_12/E4/plan/timing_freeze.json",
+  "timing_freeze_sha256": "b9627671563c54db400dafbf7db1f10709d1ad0f9d5a8b2403902788d39fee45",
+  "timing_plan": "results/revision_2026_12/E4/plan/timing_plan.json",
+  "timing_plan_sha256": "ebc7a3ef883ad50801b98e28d7fb0f9617f4b9bbeb6b8da2cc6d246231af76f0",
+  "written_utc": "2026-12-06T03:57:00.987341+00:00"
+ },
+ "preflight_passed": true,
+ "protocol_id": "radaccord-revision-2026-12",
+ "protocol_section": "9",
+ "refused_launches_before_this_launch": [],
+ "revision_freeze_sha256": "e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be",
+ "schema": "radaccord-revision-run-record-1",
+ "session_rules": "revision harness --e4-session (Section 9.1); E4c: e4_throughput.py",
+ "started_utc": "2026-12-06T03:57:00.957040+00:00",
+ "status": "completed",
+ "stray_files_in_working_directory": 0,
+ "system_sleep_prevented": true,
+ "throughput": {
+  "executed_runs": 20,
+  "finished_utc": "2026-12-06T06:22:31.780956+00:00",
+  "job_executions": {
+   "completed": 960,
+   "failed": 0,
+   "timeout": 0,
+   "unstarted": 0
+  },
+  "job_starts_sha256": "5d8d8c14a37bc69cd98dabc063505fd3e9268bc2378c1f33419683b25c8e7b95",
+  "jobs_sha256": "8fdc8f7ec7dfa42b0b8f778f64d30f582a2fa56ae1241ca47b86995252538227",
+  "runs_background_load_flagged": 0,
+  "runs_power_compromised": 0,
+  "runs_sha256": "6d12853df253f512eda175d65cb81b79316509afa10a86245806fe4fe9b7a949",
+  "runs_with_invalid_makespan": [],
+  "stage_gates": {
+   "checker": {
+    "all_equal": true,
+    "files_checked": 13
+   },
+   "environments": {
+    "mirp": {
+     "environment": "ENV_MIRP_B",
+     "equal_to_freeze": true,
+     "inventory_sha256": "e5c860cd54e9dc4266eeaa2cb8ef665dfa3cff46a28329b915f00a9b1a8f0bcf",
+     "python": "3.13.5"
+    },
+    "pyradiomics": {
+     "environment": "ENV_PYR",
+     "equal_to_freeze": true,
+     "inventory_sha256": "2b642d7bd81b2f5a006456df734c98e2e59554714cf1d3fbf58489eb841d214f",
+     "python": "3.10.11"
+    }
+   },
+   "passed": true
+  },
+  "started_utc": "2026-12-06T05:33:11.079860+00:00",
+  "status": "completed",
+  "unstarted_runs": []
+ },
+ "timing": {
+  "mirp": {
+   "assigned_to_job_object": true,
+   "attempt_starts_jsonl_sha256": "83dad77b694431312d3490904abbfbe0c6bfcceccc81b021413d3aee5c64f45a",
+   "cases_jsonl_sha256": "077fa5016af9e21bef61a6635714bcd891b34856ce8c595a6a1b1148d78c592e",
+   "environment": "ENV_MIRP_B",
+   "exit_code": 0,
+   "finished_utc": "2026-12-06T05:33:11.018823+00:00",
+   "launch_error": null,
+   "output": "results/revision_2026_12/E4/timing/mirp",
+   "planned_slots_json_sha256": "54d0f2371ace486f4b4f2a99476f81f0d6fb681e9a1a268b1ca7a59bfc05dad4",
+   "run_metadata_json_sha256": "e7bd1150e1978f9a24043300daf1786292358c570e94df511ebcb261a2ebe81c",
+   "started_utc": "2026-12-06T04:28:14.803898+00:00",
+   "summary_json_sha256": "c4dba8111fe74e669f6cbb8c29c4ab8ddb6dc8c60acab29017d7e02c6a0487a1",
+   "wall_seconds": 3896.215099599998
+  },
+  "pyradiomics": {
+   "assigned_to_job_object": true,
+   "attempt_starts_jsonl_sha256": "fd57078017b9a92ad946e70992dfa98f59b15bb6544bda185e2bac87fa9b7ff0",
+   "cases_jsonl_sha256": "f5333a74da37d20322b3661efa1a98623fd11f5552b07a5bdd0c68c9a0fd931f",
+   "environment": "ENV_PYR",
+   "exit_code": 0,
+   "finished_utc": "2026-12-06T04:28:14.775092+00:00",
+   "launch_error": null,
+   "output": "results/revision_2026_12/E4/timing/pyradiomics",
+   "planned_slots_json_sha256": "12937f649e511e3c4b98da921b2f976989e1cc8f0768de80217368bb66f65e6f",
+   "run_metadata_json_sha256": "3aaca1b7ca6b78b9fdd8e56e815f023fcf6ec6e983c8c78b34ce08310fa91ad9",
+   "started_utc": "2026-12-06T03:57:01.017751+00:00",
+   "summary_json_sha256": "aa30c27ad58d3bbf85e8923a3e150fee9708238d3873ea0cd00012ecb3b82dee",
+   "wall_seconds": 1873.755433800001
+  }
+ }
+}

@@ -1,0 +1,3554 @@
+{
+  "schema_version": "operational-benchmark-1",
+  "analysis_role": "controlled_operational_benchmark",
+  "engine": "pyradiomics",
+  "engine_version": "3.0.1",
+  "python_version": "3.10.11",
+  "numpy_version": "1.23.5",
+  "started_utc": "2026-12-06T03:57:01.489878+00:00",
+  "finished_utc": "2026-12-06T04:28:14.701055+00:00",
+  "plan_sha256": "ebc7a3ef883ad50801b98e28d7fb0f9617f4b9bbeb6b8da2cc6d246231af76f0",
+  "freeze_sha256": "b9627671563c54db400dafbf7db1f10709d1ad0f9d5a8b2403902788d39fee45",
+  "records_sha256": "f5333a74da37d20322b3661efa1a98623fd11f5552b07a5bdd0c68c9a0fd931f",
+  "mode": "timing",
+  "planned": 144,
+  "completed": 144,
+  "unchanged": 144,
+  "volume_workflow_summaries": [
+    {
+      "input_id": "Task02_Heart_la_003",
+      "workflow": "cubic_2_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.14363185000001977,
+        "q1": 0.1359495250007967,
+        "q3": 0.15131417499924282
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 12.625336900000548,
+        "q1": 12.585756899999978,
+        "q3": 12.664916900001117
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 12.481705050000528,
+        "q1": 12.449807374999182,
+        "q3": 12.513602725001874
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 4.4819423937675165,
+        "q1": 4.431385750382474,
+        "q3": 4.532499037152559
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 148219904.0,
+        "q1": 147692544.0,
+        "q3": 148747264.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_003",
+      "workflow": "identity_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.24079394999898796,
+        "q1": 0.23765447499954462,
+        "q3": 0.2439334249984313
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.5941341500001727,
+        "q1": 0.5883289249995869,
+        "q3": 0.5999393750007584
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.3533402000011847,
+        "q1": 0.35067445000004227,
+        "q3": 0.35600595000232715
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.903312664948104,
+        "q1": 0.9000438376322354,
+        "q3": 0.9065814922639728
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 125880320.0,
+        "q1": 125588480.0,
+        "q3": 126172160.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_003",
+      "workflow": "linear_1p5_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.17860749999999825,
+        "q1": 0.1784805500001312,
+        "q3": 0.17873444999986532
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 1.4953119499987224,
+        "q1": 1.4801333249979507,
+        "q3": 1.5104905749994941
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 1.3167044499987242,
+        "q1": 1.3016527749978195,
+        "q3": 1.3317561249996288
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 2.1246943555305347,
+        "q1": 2.115252929183944,
+        "q3": 2.134135781877126
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 141211648.0,
+        "q1": 140962816.0,
+        "q3": 141460480.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_007",
+      "workflow": "cubic_2_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.17814774999897054,
+        "q1": 0.17272672499984765,
+        "q3": 0.18356877499809343
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 14.865561700000399,
+        "q1": 14.6083036,
+        "q3": 15.122819800000798
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 14.687413950001428,
+        "q1": 14.424734825001906,
+        "q3": 14.95009307500095
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 4.425445330229864,
+        "q1": 4.37766518028595,
+        "q3": 4.473225480173777
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 156069888.0,
+        "q1": 155412480.0,
+        "q3": 156727296.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_007",
+      "workflow": "identity_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.2736026000002312,
+        "q1": 0.2728007499999876,
+        "q3": 0.27440445000047475
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.6608779500002129,
+        "q1": 0.6605254249998325,
+        "q3": 0.6612304750005933
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.3872753499999817,
+        "q1": 0.38682602500011853,
+        "q3": 0.38772467499984486
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.8819090990471714,
+        "q1": 0.8795117744511023,
+        "q3": 0.8843064236432406
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 126865408.0,
+        "q1": 126480384.0,
+        "q3": 127250432.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_007",
+      "workflow": "linear_1p5_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.20800934999897436,
+        "q1": 0.20755342499887774,
+        "q3": 0.20846527499907097
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 1.6827807499994378,
+        "q1": 1.6740490250003859,
+        "q3": 1.6915124749984898
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 1.4747714000004635,
+        "q1": 1.4664956000015081,
+        "q3": 1.4830471999994188
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 2.0905756386911745,
+        "q1": 2.0875784483305475,
+        "q3": 2.0935728290518014
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 150380544.0,
+        "q1": 150288384.0,
+        "q3": 150472704.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_009",
+      "workflow": "cubic_2_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.1617756499999814,
+        "q1": 0.16122182499839255,
+        "q3": 0.16232947500157024
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 21.53479685000093,
+        "q1": 21.208799475000887,
+        "q3": 21.860794225000973
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 21.37302120000095,
+        "q1": 21.046469999999317,
+        "q3": 21.69957240000258
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 4.890779766715464,
+        "q1": 4.872213503204476,
+        "q3": 4.909346030226452
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 167870464.0,
+        "q1": 167053312.0,
+        "q3": 168687616.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_009",
+      "workflow": "identity_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.26455110000097193,
+        "q1": 0.26447210000151244,
+        "q3": 0.2646301000004314
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.7187837000001309,
+        "q1": 0.7160848000012265,
+        "q3": 0.7214825999990353
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.454232599999159,
+        "q1": 0.45145470000079513,
+        "q3": 0.45701049999752286
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.9994980308962347,
+        "q1": 0.9954445259687552,
+        "q3": 1.0035515358237144
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 129138688.0,
+        "q1": 128552960.0,
+        "q3": 129724416.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_009",
+      "workflow": "linear_1p5_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.20632095000109985,
+        "q1": 0.20621447500161594,
+        "q3": 0.20642742500058375
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 1.8578666000012163,
+        "q1": 1.843967600000724,
+        "q3": 1.8717656000017087
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 1.6515456500001164,
+        "q1": 1.637753124999108,
+        "q3": 1.665338175001125
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 2.1976397376606176,
+        "q1": 2.190674082935148,
+        "q3": 2.2046053923860867
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 158588928.0,
+        "q1": 158476288.0,
+        "q3": 158701568.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_011",
+      "workflow": "cubic_2_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.14425965000009455,
+        "q1": 0.1431075749997035,
+        "q3": 0.1454117250004856
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 15.385069300000396,
+        "q1": 15.201372250000531,
+        "q3": 15.56876635000026
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 15.240809650000301,
+        "q1": 15.055960525000046,
+        "q3": 15.425658775000556
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 4.669380357337088,
+        "q1": 4.649451330919667,
+        "q3": 4.689309383754509
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 152557568.0,
+        "q1": 152114176.0,
+        "q3": 153000960.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_011",
+      "workflow": "identity_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.273016250001092,
+        "q1": 0.27266552500077523,
+        "q3": 0.2733669750014087
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.6678725999991002,
+        "q1": 0.6609506499989948,
+        "q3": 0.6747945499992056
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.3948563499980082,
+        "q1": 0.38828512499821954,
+        "q3": 0.4014275749977969
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.8943545416123433,
+        "q1": 0.8852735129373942,
+        "q3": 0.9034355702872925
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 127096832.0,
+        "q1": 126684160.0,
+        "q3": 127509504.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_011",
+      "workflow": "linear_1p5_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.20403285000065807,
+        "q1": 0.20365277500059165,
+        "q3": 0.2044129250007245
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 1.619976799998767,
+        "q1": 1.5889309999993202,
+        "q3": 1.651022599998214
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 1.415943949998109,
+        "q1": 1.3852782249987285,
+        "q3": 1.4466096749974895
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 2.0711579524376433,
+        "q1": 2.053847032315939,
+        "q3": 2.0884688725593477
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 145895424.0,
+        "q1": 145833984.0,
+        "q3": 145956864.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_014",
+      "workflow": "cubic_2_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.14912045000164653,
+        "q1": 0.1471717250024085,
+        "q3": 0.15106917500088457
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 15.798938999998427,
+        "q1": 15.628017399997589,
+        "q3": 15.969860599999265
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 15.64981854999678,
+        "q1": 15.476948224996704,
+        "q3": 15.822688874996857
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 4.663051227990195,
+        "q1": 4.639159885974088,
+        "q3": 4.686942570006303
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 156762112.0,
+        "q1": 156327936.0,
+        "q3": 157196288.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_014",
+      "workflow": "identity_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.2719624000019394,
+        "q1": 0.2702069000024494,
+        "q3": 0.27371790000142937
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.680834099999629,
+        "q1": 0.6774738999993133,
+        "q3": 0.6841942999999446
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.4088716999976896,
+        "q1": 0.4072669999968639,
+        "q3": 0.41047639999851526
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.9176894629856956,
+        "q1": 0.9161697449507029,
+        "q3": 0.9192091810206884
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 127008768.0,
+        "q1": 126273536.0,
+        "q3": 127744000.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_014",
+      "workflow": "linear_1p5_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.21080115000040678,
+        "q1": 0.210012425000059,
+        "q3": 0.21158987500075455
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 1.6347304999999324,
+        "q1": 1.6299217999994653,
+        "q3": 1.6395392000003994
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 1.4239293499995256,
+        "q1": 1.4199093749994063,
+        "q3": 1.4279493249996449
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 2.0483286590409273,
+        "q1": 2.0475286496365817,
+        "q3": 2.049128668445273
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 150880256.0,
+        "q1": 150865920.0,
+        "q3": 150894592.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_017",
+      "workflow": "cubic_2_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.10792894999940472,
+        "q1": 0.1061264249992746,
+        "q3": 0.10973147499953484
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 10.622885400000087,
+        "q1": 10.48229899999933,
+        "q3": 10.763471800000843
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 10.514956450000682,
+        "q1": 10.376172575000055,
+        "q3": 10.653740325001309
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 4.589500557118221,
+        "q1": 4.586030695410631,
+        "q3": 4.592970418825812
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 134828032.0,
+        "q1": 134486016.0,
+        "q3": 135170048.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_017",
+      "workflow": "identity_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.18195420000120066,
+        "q1": 0.18193720000090252,
+        "q3": 0.1819712000014988
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.45794854999985546,
+        "q1": 0.4565628749987809,
+        "q3": 0.45933422500093
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.2759943499986548,
+        "q1": 0.2745916749972821,
+        "q3": 0.2773970250000275
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.9229835403105604,
+        "q1": 0.9198642420848985,
+        "q3": 0.9261028385362223
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 123650048.0,
+        "q1": 123197440.0,
+        "q3": 124102656.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_017",
+      "workflow": "linear_1p5_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.14324310000120022,
+        "q1": 0.14224130000093282,
+        "q3": 0.1442449000014676
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 1.0718394499999704,
+        "q1": 1.0651853750005102,
+        "q3": 1.0784935249994305
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.9285963499987702,
+        "q1": 0.9229440749995774,
+        "q3": 0.9342486249979629
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 2.012609123425616,
+        "q1": 2.011823370488344,
+        "q3": 2.013394876362888
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 137596928.0,
+        "q1": 137564160.0,
+        "q3": 137629696.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_020",
+      "workflow": "cubic_2_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.10215449999850534,
+        "q1": 0.10130114999901707,
+        "q3": 0.10300784999799362
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 9.734351399998559,
+        "q1": 9.57174059999852,
+        "q3": 9.896962199998597
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 9.632196900000054,
+        "q1": 9.470439449999503,
+        "q3": 9.793954350000604
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 4.5565110838627225,
+        "q1": 4.548154323251817,
+        "q3": 4.564867844473628
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 130181120.0,
+        "q1": 130016256.0,
+        "q3": 130345984.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_020",
+      "workflow": "identity_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.15562279999903694,
+        "q1": 0.15408800000022893,
+        "q3": 0.15715759999784495
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.4083338999989792,
+        "q1": 0.40762829999948735,
+        "q3": 0.409039499998471
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.25271109999994223,
+        "q1": 0.2504707000016424,
+        "q3": 0.25495149999824207
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.9648386876020014,
+        "q1": 0.9532470957253768,
+        "q3": 0.9764302794786259
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 122490880.0,
+        "q1": 122134528.0,
+        "q3": 122847232.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_020",
+      "workflow": "linear_1p5_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.12599244999910297,
+        "q1": 0.12428777500008437,
+        "q3": 0.12769712499812158
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 1.040144850001525,
+        "q1": 1.0213274250018003,
+        "q3": 1.0589622750012495
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.9141524000024219,
+        "q1": 0.8936303000036787,
+        "q3": 0.9346745000011651
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 2.110604522599191,
+        "q1": 2.07897218224557,
+        "q3": 2.142236862952812
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 136345600.0,
+        "q1": 136281088.0,
+        "q3": 136410112.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_021",
+      "workflow": "cubic_2_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.13015400000040245,
+        "q1": 0.12535330000082467,
+        "q3": 0.13495469999998022
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 12.979221999999936,
+        "q1": 12.835213350000231,
+        "q3": 13.123230649999641
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 12.849067999999534,
+        "q1": 12.709860049999406,
+        "q3": 12.988275949999661
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 4.604868815138101,
+        "q1": 4.5790140642063415,
+        "q3": 4.63072356606986
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 143642624.0,
+        "q1": 143128576.0,
+        "q3": 144156672.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_021",
+      "workflow": "identity_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.20221110000238696,
+        "q1": 0.19782220000251982,
+        "q3": 0.2066000000022541
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.5396878999981709,
+        "q1": 0.5384503499981292,
+        "q3": 0.5409254499982126
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.33747679999578395,
+        "q1": 0.3343254499959585,
+        "q3": 0.3406281499956094
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.9826113550802553,
+        "q1": 0.96318626192209,
+        "q3": 1.0020364482384205
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 124977152.0,
+        "q1": 124633088.0,
+        "q3": 125321216.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_021",
+      "workflow": "linear_1p5_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.16879019999760203,
+        "q1": 0.16502349999791477,
+        "q3": 0.1725568999972893
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 1.902331649998814,
+        "q1": 1.6517060749993107,
+        "q3": 2.1529572249983175
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 1.733541450001212,
+        "q1": 1.486682575001396,
+        "q3": 1.9804003250010282
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 2.3871978358321693,
+        "q1": 2.274599357078925,
+        "q3": 2.499796314585413
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 140247040.0,
+        "q1": 140173312.0,
+        "q3": 140320768.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_023",
+      "workflow": "cubic_2_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.12164499999926193,
+        "q1": 0.11756539999987581,
+        "q3": 0.12572459999864805
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 11.00626265000028,
+        "q1": 10.88697237499946,
+        "q3": 11.125552925001102
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 10.884617650001019,
+        "q1": 10.769406974999583,
+        "q3": 10.999828325002454
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 4.50713228446952,
+        "q1": 4.4843850217932,
+        "q3": 4.52987954714584
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 137148416.0,
+        "q1": 136872960.0,
+        "q3": 137423872.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_023",
+      "workflow": "identity_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.19113690000085626,
+        "q1": 0.19109640000169748,
+        "q3": 0.19117740000001504
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.4877724499983742,
+        "q1": 0.485491024998737,
+        "q3": 0.49005387499801145
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.29663554999751796,
+        "q1": 0.2943946249970395,
+        "q3": 0.2988764749979964
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.9368154157649606,
+        "q1": 0.9323499371692924,
+        "q3": 0.941280894360629
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 123265024.0,
+        "q1": 122857472.0,
+        "q3": 123672576.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_023",
+      "workflow": "linear_1p5_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.14940720000049623,
+        "q1": 0.1485569000005853,
+        "q3": 0.15025750000040716
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 1.2136601000001974,
+        "q1": 1.1949211000001014,
+        "q3": 1.2323991000002934
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 1.0642528999997012,
+        "q1": 1.0463641999995161,
+        "q3": 1.0821415999998862
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 2.094308248181778,
+        "q1": 2.084554668937693,
+        "q3": 2.1040618274258627
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 138262528.0,
+        "q1": 138109952.0,
+        "q3": 138415104.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_026",
+      "workflow": "cubic_2_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.12706210000033025,
+        "q1": 0.12693919999946957,
+        "q3": 0.12718500000119093
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 12.792929349998303,
+        "q1": 12.700957824998113,
+        "q3": 12.884900874998493
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 12.665867249997973,
+        "q1": 12.573772824996922,
+        "q3": 12.757961674999024
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 4.611870449321991,
+        "q1": 4.6037134623423075,
+        "q3": 4.620027436301675
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 143986688.0,
+        "q1": 143681536.0,
+        "q3": 144291840.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_026",
+      "workflow": "identity_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.23388040000099863,
+        "q1": 0.23102585000106046,
+        "q3": 0.2367349500009368
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.5630844000006618,
+        "q1": 0.5586469999998371,
+        "q3": 0.5675218000014866
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.3292039999996632,
+        "q1": 0.32191204999890033,
+        "q3": 0.3364959500004261
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.8787934549065965,
+        "q1": 0.8587046836018511,
+        "q3": 0.898882226211342
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 124530688.0,
+        "q1": 124153856.0,
+        "q3": 124907520.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_026",
+      "workflow": "linear_1p5_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.18086425000001327,
+        "q1": 0.17890137500035053,
+        "q3": 0.18282712499967602
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 1.296812750000754,
+        "q1": 1.27977222500067,
+        "q3": 1.313853275000838
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 1.1159485000007408,
+        "q1": 1.096945100000994,
+        "q3": 1.1349519000004875
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 1.969808217442734,
+        "q1": 1.9458104206604125,
+        "q3": 1.9938060142250553
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 139364352.0,
+        "q1": 139308032.0,
+        "q3": 139420672.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_029",
+      "workflow": "cubic_2_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.09379839999928663,
+        "q1": 0.09351329999935842,
+        "q3": 0.09408349999921484
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 8.276546600000074,
+        "q1": 8.195418000000245,
+        "q3": 8.357675199999903
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 8.182748200000788,
+        "q1": 8.101904700000887,
+        "q3": 8.263591700000688
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 4.479859557924791,
+        "q1": 4.473095608388954,
+        "q3": 4.486623507460628
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 124708864.0,
+        "q1": 124419072.0,
+        "q3": 124998656.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_029",
+      "workflow": "identity_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.1567274000026373,
+        "q1": 0.15613060000305268,
+        "q3": 0.15732420000222191
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.3836986500009516,
+        "q1": 0.3800645750006879,
+        "q3": 0.3873327250012153
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.2269712499983143,
+        "q1": 0.22393397499763523,
+        "q3": 0.23000852499899338
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.8951990508917766,
+        "q1": 0.889534707386969,
+        "q3": 0.9008633943965842
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 121812992.0,
+        "q1": 121349120.0,
+        "q3": 122276864.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_029",
+      "workflow": "linear_1p5_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.12387425000088115,
+        "q1": 0.12248977500075853,
+        "q3": 0.12525872500100377
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.9378365999982634,
+        "q1": 0.9330689499984146,
+        "q3": 0.9426042499981122
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.8139623499973823,
+        "q1": 0.8105791749976561,
+        "q3": 0.8173455249971084
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 2.024506993954115,
+        "q1": 2.0184125200696608,
+        "q3": 2.030601467838569
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 134668288.0,
+        "q1": 134483968.0,
+        "q3": 134852608.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_030",
+      "workflow": "cubic_2_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.11832454999967013,
+        "q1": 0.11738697500004491,
+        "q3": 0.11926212499929534
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 11.753813600000285,
+        "q1": 11.725810800000545,
+        "q3": 11.781816400000025
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 11.635489050000615,
+        "q1": 11.6084238250005,
+        "q3": 11.66255427500073
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 4.598615991338438,
+        "q1": 4.593074032551888,
+        "q3": 4.6041579501249865
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 137517056.0,
+        "q1": 137182208.0,
+        "q3": 137851904.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_030",
+      "workflow": "identity_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.21031104999929084,
+        "q1": 0.20742582499951823,
+        "q3": 0.21319627499906346
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.5102143999993132,
+        "q1": 0.5079214999996111,
+        "q3": 0.5125072999990152
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.29990335000002233,
+        "q1": 0.29472522500054765,
+        "q3": 0.305081474999497
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.8865795658979991,
+        "q1": 0.8683631611290412,
+        "q3": 0.9047959706669569
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 123123712.0,
+        "q1": 122762240.0,
+        "q3": 123485184.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task02_Heart_la_030",
+      "workflow": "linear_1p5_mr",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.1765195499992842,
+        "q1": 0.17090907499823516,
+        "q3": 0.18213002500033326
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 1.186785649999365,
+        "q1": 1.1784382249988994,
+        "q3": 1.1951330749998306
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 1.0102661000000808,
+        "q1": 1.0075291500006642,
+        "q3": 1.0130030499994973
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 1.9074977302359786,
+        "q1": 1.8827050472078621,
+        "q3": 1.932290413264095
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 138647552.0,
+        "q1": 138533888.0,
+        "q3": 138761216.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_020",
+      "workflow": "cubic_2_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.044439999999667634,
+        "q1": 0.044205150000379945,
+        "q3": 0.044674849998955324
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 1.5560750500007998,
+        "q1": 1.552405375001399,
+        "q3": 1.5597447250002006
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 1.5116350500011322,
+        "q1": 1.5082002250010191,
+        "q3": 1.5150698750012452
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 3.555826706524031,
+        "q1": 3.5529001629753676,
+        "q3": 3.558753250072695
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 95483904.0,
+        "q1": 95228928.0,
+        "q3": 95738880.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_020",
+      "workflow": "identity_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.05820520000088436,
+        "q1": 0.05804525000075955,
+        "q3": 0.05836515000100917
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.17723035000017262,
+        "q1": 0.17657887499990466,
+        "q3": 0.17788182500044059
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.11902514999928826,
+        "q1": 0.11821372499889549,
+        "q3": 0.11983657499968103
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 1.113463679984739,
+        "q1": 1.1070396839264491,
+        "q3": 1.1198876760430287
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 117645312.0,
+        "q1": 117458944.0,
+        "q3": 117831680.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_020",
+      "workflow": "linear_1p5_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.038575100001253304,
+        "q1": 0.038422550001087075,
+        "q3": 0.038727650001419534
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.1053855999980442,
+        "q1": 0.10514014999807841,
+        "q3": 0.10563104999800998
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.0668104999967909,
+        "q1": 0.06641249999665888,
+        "q3": 0.06720849999692291
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 1.0050394435939398,
+        "q1": 0.9987556548701106,
+        "q3": 1.0113232323177688
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 94076928.0,
+        "q1": 93870080.0,
+        "q3": 94283776.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_025",
+      "workflow": "cubic_2_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.04328104999876814,
+        "q1": 0.043044724998253514,
+        "q3": 0.043517374999282765
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.5443015500004549,
+        "q1": 0.5441550250006912,
+        "q3": 0.5444480750002185
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.5010205000016867,
+        "q1": 0.5006376500014085,
+        "q3": 0.501403350001965
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 2.531848005389868,
+        "q1": 2.5261183482369223,
+        "q3": 2.5375776625428137
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 94349312.0,
+        "q1": 94237696.0,
+        "q3": 94460928.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_025",
+      "workflow": "identity_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.055287350000071456,
+        "q1": 0.05522717500116414,
+        "q3": 0.05534752499897877
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.16430550000040967,
+        "q1": 0.16421854999953212,
+        "q3": 0.16439245000128722
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.10901815000033821,
+        "q1": 0.10899137499836797,
+        "q3": 0.10904492500230845
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 1.089185178888658,
+        "q1": 1.0886259700376912,
+        "q3": 1.0897443877396247
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 117921792.0,
+        "q1": 117584896.0,
+        "q3": 118258688.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_025",
+      "workflow": "linear_1p5_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.039382899998599896,
+        "q1": 0.039103549997889786,
+        "q3": 0.039662249999310006
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.10657495000123163,
+        "q1": 0.10570757500136096,
+        "q3": 0.10744232500110229
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.06719205000263173,
+        "q1": 0.06660402500347118,
+        "q3": 0.06778007500179228
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.9954849257081193,
+        "q1": 0.9944392241874181,
+        "q3": 0.9965306272288204
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 95307776.0,
+        "q1": 95194112.0,
+        "q3": 95421440.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_028",
+      "workflow": "cubic_2_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.26674774999992223,
+        "q1": 0.2645015250000142,
+        "q3": 0.26899397499983024
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 16.615766450000592,
+        "q1": 16.465773975000957,
+        "q3": 16.765758925000227
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 16.34901870000067,
+        "q1": 16.201272450000943,
+        "q3": 16.496764950000397
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 4.131782689479486,
+        "q1": 4.131176170634257,
+        "q3": 4.132389208324716
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 223438848.0,
+        "q1": 222241792.0,
+        "q3": 224635904.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_028",
+      "workflow": "identity_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 1.4470649499999126,
+        "q1": 1.4355751250004687,
+        "q3": 1.4585547749993566
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 2.5811073499990016,
+        "q1": 2.556356424999649,
+        "q3": 2.6058582749983543
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 1.134042399999089,
+        "q1": 1.1207812999991802,
+        "q3": 1.1473034999989977
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.5786233437274664,
+        "q1": 0.5769736586507399,
+        "q3": 0.5802730288041927
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 149526528.0,
+        "q1": 147960832.0,
+        "q3": 151092224.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_028",
+      "workflow": "linear_1p5_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.37653265000153624,
+        "q1": 0.37534742500156426,
+        "q3": 0.3777178750015082
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 2.111391549999098,
+        "q1": 2.1020765249995748,
+        "q3": 2.1207065749986214
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 1.7348588999975618,
+        "q1": 1.7243586499980665,
+        "q3": 1.745359149997057
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 1.7240786356839322,
+        "q1": 1.7165189503988234,
+        "q3": 1.7316383209690407
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 204587008.0,
+        "q1": 203083776.0,
+        "q3": 206090240.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_029",
+      "workflow": "cubic_2_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.04469060000155878,
+        "q1": 0.04423660000156815,
+        "q3": 0.045144600001549406
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.5219624500005011,
+        "q1": 0.5167186250009763,
+        "q3": 0.5272062750000259
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.47727184999894234,
+        "q1": 0.4715740249994269,
+        "q3": 0.4829696749984578
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 2.45783700452309,
+        "q1": 2.4376291537566837,
+        "q3": 2.478044855289496
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 90019840.0,
+        "q1": 90000384.0,
+        "q3": 90039296.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_029",
+      "workflow": "identity_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.05408709999937855,
+        "q1": 0.05388614999992569,
+        "q3": 0.05428804999883141
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.14871479999965231,
+        "q1": 0.1424759499996071,
+        "q3": 0.15495364999969752
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.09462770000027376,
+        "q1": 0.08858979999968142,
+        "q3": 0.1006656000008661
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 1.0079299241826951,
+        "q1": 0.9695946580090218,
+        "q3": 1.0462651903563687
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 105676800.0,
+        "q1": 105494528.0,
+        "q3": 105859072.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_029",
+      "workflow": "linear_1p5_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.04115019999881042,
+        "q1": 0.040981299998748,
+        "q3": 0.041319099998872844
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.09958255000128702,
+        "q1": 0.09911462500076595,
+        "q3": 0.10005047500180808
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.058432350002476596,
+        "q1": 0.058133325002017955,
+        "q3": 0.05873137500293524
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.8837476950570696,
+        "q1": 0.8831532593001867,
+        "q3": 0.8843421308139525
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 90101760.0,
+        "q1": 90057728.0,
+        "q3": 90145792.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_037",
+      "workflow": "cubic_2_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.029458800001521013,
+        "q1": 0.029336650001823728,
+        "q3": 0.029580950001218298
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.5967362000010326,
+        "q1": 0.59646370000155,
+        "q3": 0.5970087000005151
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.5672773999995115,
+        "q1": 0.5668827500003317,
+        "q3": 0.5676720499986914
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 3.008516433164707,
+        "q1": 3.0039132183293336,
+        "q3": 3.01311964800008
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 83783680.0,
+        "q1": 83714048.0,
+        "q3": 83853312.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_037",
+      "workflow": "identity_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.02797619999910239,
+        "q1": 0.02788929999951506,
+        "q3": 0.028063099998689722
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.05261594999865338,
+        "q1": 0.05239602499841567,
+        "q3": 0.052835874998891086
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.024639749999550986,
+        "q1": 0.02450672499890061,
+        "q3": 0.024772775000201364
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.6316495115300733,
+        "q1": 0.6305758496136695,
+        "q3": 0.6327231734464771
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 87107584.0,
+        "q1": 87041024.0,
+        "q3": 87174144.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_037",
+      "workflow": "linear_1p5_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.030025650001334725,
+        "q1": 0.029441525000947877,
+        "q3": 0.030609775001721573
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.06644925000000512,
+        "q1": 0.06483982499958074,
+        "q3": 0.0680586750004295
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.0364235999986704,
+        "q1": 0.035398299998632865,
+        "q3": 0.03744889999870793
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.7939693566220366,
+        "q1": 0.7891940477767547,
+        "q3": 0.7987446654673185
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 83668992.0,
+        "q1": 83488768.0,
+        "q3": 83849216.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_038",
+      "workflow": "cubic_2_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.04392140000163636,
+        "q1": 0.04382575000181532,
+        "q3": 0.04401705000145739
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 1.4948875999998563,
+        "q1": 1.4783069499999328,
+        "q3": 1.5114682499997798
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 1.45096619999822,
+        "q1": 1.4342898999984754,
+        "q3": 1.4676424999979645
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 3.5271680051018497,
+        "q1": 3.513896847850515,
+        "q3": 3.5404391623531843
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 94816256.0,
+        "q1": 94766080.0,
+        "q3": 94866432.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_038",
+      "workflow": "identity_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.050915249999889056,
+        "q1": 0.050770824999744946,
+        "q3": 0.05105967500003317
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.1393139499996323,
+        "q1": 0.13852517499981332,
+        "q3": 0.1401027249994513
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.08839869999974326,
+        "q1": 0.08775435000006837,
+        "q3": 0.08904304999941814
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 1.0065195089290548,
+        "q1": 1.0036940215739707,
+        "q3": 1.0093449962841388
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 108847104.0,
+        "q1": 108613632.0,
+        "q3": 109080576.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_038",
+      "workflow": "linear_1p5_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.04246369999964372,
+        "q1": 0.04229375000068103,
+        "q3": 0.042633649998606415
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.15444690000003902,
+        "q1": 0.15435580000121263,
+        "q3": 0.15453799999886542
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.1119832000003953,
+        "q1": 0.111904350000259,
+        "q3": 0.1120620500005316
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 1.2912320957021688,
+        "q1": 1.2878196153345192,
+        "q3": 1.2946445760698186
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 97212416.0,
+        "q1": 96977920.0,
+        "q3": 97446912.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_069",
+      "workflow": "cubic_2_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.0335407500006113,
+        "q1": 0.033290225000200735,
+        "q3": 0.03379127500102186
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.3249227000014798,
+        "q1": 0.3226938500010874,
+        "q3": 0.32715155000187224
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.29138195000086853,
+        "q1": 0.28890257500006555,
+        "q3": 0.2938613250016715
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 2.2708436649346595,
+        "q1": 2.256513774825508,
+        "q3": 2.2851735550438104
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 86933504.0,
+        "q1": 86628352.0,
+        "q3": 87238656.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_069",
+      "workflow": "identity_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.04267344999971101,
+        "q1": 0.04225712500010559,
+        "q3": 0.04308977499931643
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.09664795000026061,
+        "q1": 0.09653957499995158,
+        "q3": 0.09675632500056963
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.0539745000005496,
+        "q1": 0.05344980000063515,
+        "q3": 0.05449920000046404
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.8176859309910954,
+        "q1": 0.8068072867843572,
+        "q3": 0.8285645751978337
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 97658880.0,
+        "q1": 97467392.0,
+        "q3": 97850368.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_069",
+      "workflow": "linear_1p5_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.03561824999997043,
+        "q1": 0.035521574998711,
+        "q3": 0.03571492500122986
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.0713062999984686,
+        "q1": 0.07069959999807907,
+        "q3": 0.07191299999885814
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.03568804999849817,
+        "q1": 0.03517802499936806,
+        "q3": 0.03619807499762828
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.6939964640507384,
+        "q1": 0.6882015032064885,
+        "q3": 0.6997914248949884
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 86317056.0,
+        "q1": 86256640.0,
+        "q3": 86377472.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_070",
+      "workflow": "cubic_2_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.043654749999404885,
+        "q1": 0.04325862499899813,
+        "q3": 0.04405087499981164
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.43401879999873927,
+        "q1": 0.43341564999900584,
+        "q3": 0.4346219499984727
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.3903640499993344,
+        "q1": 0.3901570250000077,
+        "q3": 0.39057107499866106
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 2.2969365957205667,
+        "q1": 2.2892512480518996,
+        "q3": 2.3046219433892343
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 90177536.0,
+        "q1": 90011648.0,
+        "q3": 90343424.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_070",
+      "workflow": "identity_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.04836789999899338,
+        "q1": 0.047830449999310076,
+        "q3": 0.048905349998676684
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.1274128999993991,
+        "q1": 0.1268830999988495,
+        "q3": 0.12794269999994867
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.07904500000040571,
+        "q1": 0.07903735000127199,
+        "q3": 0.07905264999953943
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.9688090431242787,
+        "q1": 0.9618537354807932,
+        "q3": 0.9757643507677642
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 106188800.0,
+        "q1": 106076160.0,
+        "q3": 106301440.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_070",
+      "workflow": "linear_1p5_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.03898655000011786,
+        "q1": 0.03897782500098401,
+        "q3": 0.038995274999251706
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.08736909999970521,
+        "q1": 0.0871959500009325,
+        "q3": 0.08754224999847793
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.048382549999587354,
+        "q1": 0.048218124999948486,
+        "q3": 0.04854697499922622
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.8069172032495178,
+        "q1": 0.8051591660585885,
+        "q3": 0.8086752404404471
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 88580096.0,
+        "q1": 88266752.0,
+        "q3": 88893440.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_073",
+      "workflow": "cubic_2_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.09683885000049486,
+        "q1": 0.09586992500044289,
+        "q3": 0.09780777500054683
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 2.1836847999984457,
+        "q1": 2.158424749997721,
+        "q3": 2.2089448499991704
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 2.086845949997951,
+        "q1": 2.062554824997278,
+        "q3": 2.1111370749986236
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 3.115653317515773,
+        "q1": 3.114090502611184,
+        "q3": 3.1172161324203613
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 136499200.0,
+        "q1": 135716864.0,
+        "q3": 137281536.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_073",
+      "workflow": "identity_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.24533840000003693,
+        "q1": 0.24530369999956747,
+        "q3": 0.24537310000050638
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.6884335499998997,
+        "q1": 0.6861199249997298,
+        "q3": 0.6907471750000695
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.44309514999986277,
+        "q1": 0.44074682499922346,
+        "q3": 0.4454434750005021
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 1.0317577680933905,
+        "q1": 1.0282555709295051,
+        "q3": 1.0352599652572756
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 129851392.0,
+        "q1": 129146880.0,
+        "q3": 130555904.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_073",
+      "workflow": "linear_1p5_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.08128000000033353,
+        "q1": 0.08025195000027452,
+        "q3": 0.08230805000039254
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.33799295000062557,
+        "q1": 0.33618762500009325,
+        "q3": 0.3397982750011579
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.25671295000029204,
+        "q1": 0.25593567499981873,
+        "q3": 0.25749022500076535
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 1.4253880500331295,
+        "q1": 1.4180786109450998,
+        "q3": 1.432697489121159
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 128147456.0,
+        "q1": 128106496.0,
+        "q3": 128188416.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_074",
+      "workflow": "cubic_2_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.22630145000039192,
+        "q1": 0.22568212500027585,
+        "q3": 0.226920775000508
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 31.756929299999683,
+        "q1": 31.690721399999347,
+        "q3": 31.82313720000002
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 31.53062784999929,
+        "q1": 31.46503927499907,
+        "q3": 31.59621642499951
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 4.944004552558941,
+        "q1": 4.943352644768275,
+        "q3": 4.9446564603496075
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 276387840.0,
+        "q1": 274256896.0,
+        "q3": 278518784.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_074",
+      "workflow": "identity_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.9631172499975946,
+        "q1": 0.9625733249977202,
+        "q3": 0.9636611749974691
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 2.6725753499995335,
+        "q1": 2.6616642749995663,
+        "q3": 2.6834864249995007
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 1.7094581000019389,
+        "q1": 1.6980031000020972,
+        "q3": 1.7209131000017805
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 1.020589979183343,
+        "q1": 1.015942526440023,
+        "q3": 1.025237431926663
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 175267840.0,
+        "q1": 173043712.0,
+        "q3": 177491968.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_074",
+      "workflow": "linear_1p5_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.20228025000142225,
+        "q1": 0.20130587500079855,
+        "q3": 0.20325462500204594
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 1.7875976499999524,
+        "q1": 1.7700767749993247,
+        "q3": 1.8051185250005801
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 1.5853173999985302,
+        "q1": 1.5687708999985261,
+        "q3": 1.6018638999985342
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 2.1788280286429074,
+        "q1": 2.1738425249600004,
+        "q3": 2.1838135323258143
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 243357696.0,
+        "q1": 243246080.0,
+        "q3": 243469312.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 2
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_078",
+      "workflow": "cubic_2_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.05677079999986745,
+        "q1": 0.056753600000774895,
+        "q3": 0.056787999998960004
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 1.1459164500010957,
+        "q1": 1.1421917250008846,
+        "q3": 1.1496411750013067
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 1.0891456500012282,
+        "q1": 1.0854037250019246,
+        "q3": 1.0928875750005318
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 3.0049169323326863,
+        "q1": 3.0013634805557605,
+        "q3": 3.0084703841096117
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 101148672.0,
+        "q1": 101035008.0,
+        "q3": 101262336.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_078",
+      "workflow": "identity_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.08425025000178721,
+        "q1": 0.08421752500180446,
+        "q3": 0.08428297500176996
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.23792619999949238,
+        "q1": 0.23612094999953115,
+        "q3": 0.23973144999945362
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.15367594999770517,
+        "q1": 0.1518379749977612,
+        "q3": 0.15551392499764916
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 1.0380541550386764,
+        "q1": 1.030077709553177,
+        "q3": 1.0460306005241755
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 119107584.0,
+        "q1": 119087104.0,
+        "q3": 119128064.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_078",
+      "workflow": "linear_1p5_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.053287349999664,
+        "q1": 0.05187487499915733,
+        "q3": 0.054699825000170677
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.17985289999887755,
+        "q1": 0.17606399999840505,
+        "q3": 0.18364179999935004
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.12656554999921354,
+        "q1": 0.12418912499924772,
+        "q3": 0.12894197499917937
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 1.2169591252313123,
+        "q1": 1.211506631238179,
+        "q3": 1.2224116192244456
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 100364288.0,
+        "q1": 100091904.0,
+        "q3": 100636672.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_095",
+      "workflow": "cubic_2_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.05862224999873433,
+        "q1": 0.05860222499904921,
+        "q3": 0.05864227499841945
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.811047300001519,
+        "q1": 0.805009900001096,
+        "q3": 0.8170847000019421
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.7524250500027847,
+        "q1": 0.7463676250026765,
+        "q3": 0.7584824750028929
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 2.6271014542876,
+        "q1": 2.6193153548452557,
+        "q3": 2.6348875537299445
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 98164736.0,
+        "q1": 98015232.0,
+        "q3": 98314240.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_095",
+      "workflow": "identity_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.08052405000125873,
+        "q1": 0.08004487500147661,
+        "q3": 0.08100322500104085
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.21570045000044047,
+        "q1": 0.21543007500076783,
+        "q3": 0.2159708250001131
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.13517639999918174,
+        "q1": 0.13442684999972698,
+        "q3": 0.1359259499986365
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.9854024264702088,
+        "q1": 0.9781979617761222,
+        "q3": 0.9926068911642953
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 118837248.0,
+        "q1": 118724608.0,
+        "q3": 118949888.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task06_Lung_lung_095",
+      "workflow": "linear_1p5_ct",
+      "planned": 2,
+      "completed": 2,
+      "unchanged": 2,
+      "orders": {
+        "AB": 1,
+        "BA": 1
+      },
+      "baseline_seconds": {
+        "n": 2,
+        "median": 0.05219004999889876,
+        "q1": 0.05183742499866639,
+        "q3": 0.05254267499913112
+      },
+      "audited_seconds": {
+        "n": 2,
+        "median": 0.14014839999981632,
+        "q1": 0.13950354999997217,
+        "q3": 0.14079324999966047
+      },
+      "absolute_overhead_seconds": {
+        "n": 2,
+        "median": 0.08795835000091756,
+        "q1": 0.08696087500084104,
+        "q3": 0.08895582500099408
+      },
+      "paired_log_ratio": {
+        "n": 2,
+        "median": 0.9878589642021345,
+        "q1": 0.9765006727564401,
+        "q3": 0.9992172556478287
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 2,
+        "median": 97853440.0,
+        "q1": 97271808.0,
+        "q3": 98435072.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 2,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    }
+  ],
+  "constructed_tasks": {
+    "recorded_tasks": 0,
+    "active_faults": 0,
+    "restored_relationships": 0,
+    "task_errors": 0,
+    "comparators": {
+      "paired_geometry": {
+        "valid_control": {
+          "satisfied": 0,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        },
+        "fault": {
+          "satisfied": 0,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        },
+        "correction": {
+          "satisfied": 0,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        }
+      },
+      "source_aware_geometry": {
+        "valid_control": {
+          "satisfied": 0,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        },
+        "fault": {
+          "satisfied": 0,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        },
+        "correction": {
+          "satisfied": 0,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        }
+      },
+      "radaccord": {
+        "valid_control": {
+          "satisfied": 0,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        },
+        "fault": {
+          "satisfied": 0,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        },
+        "correction": {
+          "satisfied": 0,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        }
+      }
+    }
+  },
+  "memory_scope": "Process lifetime high-water mark including both arms and any warmup; not per-arm incremental memory.",
+  "inference_scope": "Descriptive within-volume paired timing; repeats are not independent volumes or participants.",
+  "revision": {
+    "protocol_id": "radaccord-revision-2026-12",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "harness": "scripts/revision_2026_12/revision_harness.py",
+    "harness_sha256": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27",
+    "revision_freeze_sha256": "e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be",
+    "environment": {
+      "environment": "ENV_PYR",
+      "python": "3.10.11",
+      "n_packages": 16,
+      "inventory_sha256": "2b642d7bd81b2f5a006456df734c98e2e59554714cf1d3fbf58489eb841d214f",
+      "probe_sha256": "d372a078e259985336b90aae2c0492732ef7687be4de93d678ee694f585b4759"
+    },
+    "checker": {
+      "files_checked": 13,
+      "all_equal": true
+    },
+    "frozen_helpers": {
+      "files_checked": 3,
+      "all_equal": true,
+      "reference": "Appendix C.1, read from revision_protocol.json (bound in the revision freeze)"
+    },
+    "imports": {
+      "radaccord": {
+        "inside_repository": true,
+        "relative_path": "radaccord/__init__.py"
+      },
+      "run_native_study": {
+        "inside_repository": true,
+        "relative_path": "scripts/run_native_study.py"
+      }
+    },
+    "timeout_seconds_per_pair": 300,
+    "native_vectors_retained": true,
+    "options": {
+      "label": 1,
+      "memory_cap_mib": null,
+      "e4_session": true,
+      "perturbation": null,
+      "partner_map_sha256": null,
+      "e4_session_rules": {
+        "power_step_seconds": 30,
+        "power_further_wait_seconds": 120,
+        "idle_window_seconds": 5,
+        "idle_threshold": 0.8,
+        "load_step_seconds": 10,
+        "load_max_wait_seconds": 120,
+        "load_step": "a 5-s pause followed by a new 5-s idle window, so the load wait is at most 120 s",
+        "idle_source": "GetSystemTimes",
+        "power_source": "GetSystemPowerStatus"
+      }
+    },
+    "e4_host": {
+      "os": "Microsoft Windows NT 10.0.26100.0",
+      "os_build": "26100.9711",
+      "processor": "AMD Ryzen AI 9 HX 370 w/ Radeon 890M           ",
+      "logical_processors": 24,
+      "physical_memory_bytes": 33412722688,
+      "native_threads": 1,
+      "clock_measurement": "time.perf_counter",
+      "clock_info": {
+        "implementation": "QueryPerformanceCounter()",
+        "resolution": 1e-07,
+        "monotonic": true,
+        "adjustable": false
+      },
+      "memory_measurement": "Windows PeakWorkingSetSize for whole worker",
+      "no_hostname_or_hardware_serial_recorded": true
+    },
+    "workers_with_ac_line_not_online": 0,
+    "native_vectors_completed": 144,
+    "native_vector_arms_reproducing_record_digest": 288,
+    "e4_session": {
+      "pairs_power_compromised": 0,
+      "pairs_background_load_flagged": 0,
+      "launches_refused_not_on_ac": 0,
+      "power_waited_seconds": 0,
+      "load_waited_seconds": 0,
+      "load_wait_wall_seconds": 0.00025589998404029757
+    }
+  }
+}

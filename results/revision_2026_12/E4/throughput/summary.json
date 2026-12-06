@@ -1,0 +1,204 @@
+{
+ "attempt": "first attempt",
+ "containment": "job processes assigned to the launcher job object",
+ "environments": {
+  "mirp": "ENV_MIRP_B",
+  "pyradiomics": "ENV_PYR"
+ },
+ "executed_runs": 20,
+ "experiment": "E4c",
+ "finished_utc": "2026-12-06T06:22:31.780956+00:00",
+ "freeze_sha256": "b9627671563c54db400dafbf7db1f10709d1ad0f9d5a8b2403902788d39fee45",
+ "job_executions": {
+  "completed": 960,
+  "failed": 0,
+  "timeout": 0,
+  "unstarted": 0
+ },
+ "job_starts_sha256": "5d8d8c14a37bc69cd98dabc063505fd3e9268bc2378c1f33419683b25c8e7b95",
+ "jobs_sha256": "8fdc8f7ec7dfa42b0b8f778f64d30f582a2fa56ae1241ca47b86995252538227",
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "load_sampler": {
+  "failed_samples": 0,
+  "sample_interval_seconds": 0.5,
+  "samples": 6800,
+  "source": "GetSystemTimes; idle fraction = idle / (kernel + user)",
+  "window_seconds": 5
+ },
+ "makespans": {
+  "run_00": {
+   "batch": "native_only",
+   "makespan_seconds": 120.13795640000171,
+   "makespan_valid_for_T": true,
+   "pass": 1,
+   "workers": 1
+  },
+  "run_01": {
+   "batch": "audited_only",
+   "makespan_seconds": 451.3736871000001,
+   "makespan_valid_for_T": true,
+   "pass": 1,
+   "workers": 1
+  },
+  "run_02": {
+   "batch": "native_only",
+   "makespan_seconds": 67.40825799999948,
+   "makespan_valid_for_T": true,
+   "pass": 1,
+   "workers": 2
+  },
+  "run_03": {
+   "batch": "audited_only",
+   "makespan_seconds": 262.38423930000135,
+   "makespan_valid_for_T": true,
+   "pass": 1,
+   "workers": 2
+  },
+  "run_04": {
+   "batch": "native_only",
+   "makespan_seconds": 41.10480309999912,
+   "makespan_valid_for_T": true,
+   "pass": 1,
+   "workers": 4
+  },
+  "run_05": {
+   "batch": "audited_only",
+   "makespan_seconds": 163.49775600000066,
+   "makespan_valid_for_T": true,
+   "pass": 1,
+   "workers": 4
+  },
+  "run_06": {
+   "batch": "native_only",
+   "makespan_seconds": 29.07789219999904,
+   "makespan_valid_for_T": true,
+   "pass": 1,
+   "workers": 8
+  },
+  "run_07": {
+   "batch": "audited_only",
+   "makespan_seconds": 130.6526171000005,
+   "makespan_valid_for_T": true,
+   "pass": 1,
+   "workers": 8
+  },
+  "run_08": {
+   "batch": "native_only",
+   "makespan_seconds": 24.898616800001037,
+   "makespan_valid_for_T": true,
+   "pass": 1,
+   "workers": 12
+  },
+  "run_09": {
+   "batch": "audited_only",
+   "makespan_seconds": 123.95909479999682,
+   "makespan_valid_for_T": true,
+   "pass": 1,
+   "workers": 12
+  },
+  "run_10": {
+   "batch": "audited_only",
+   "makespan_seconds": 127.27672040000107,
+   "makespan_valid_for_T": true,
+   "pass": 2,
+   "workers": 12
+  },
+  "run_11": {
+   "batch": "native_only",
+   "makespan_seconds": 24.645630600000004,
+   "makespan_valid_for_T": true,
+   "pass": 2,
+   "workers": 12
+  },
+  "run_12": {
+   "batch": "audited_only",
+   "makespan_seconds": 125.2084571000014,
+   "makespan_valid_for_T": true,
+   "pass": 2,
+   "workers": 8
+  },
+  "run_13": {
+   "batch": "native_only",
+   "makespan_seconds": 28.936114799998904,
+   "makespan_valid_for_T": true,
+   "pass": 2,
+   "workers": 8
+  },
+  "run_14": {
+   "batch": "audited_only",
+   "makespan_seconds": 162.94238530000075,
+   "makespan_valid_for_T": true,
+   "pass": 2,
+   "workers": 4
+  },
+  "run_15": {
+   "batch": "native_only",
+   "makespan_seconds": 42.963101299999835,
+   "makespan_valid_for_T": true,
+   "pass": 2,
+   "workers": 4
+  },
+  "run_16": {
+   "batch": "audited_only",
+   "makespan_seconds": 269.0913346999987,
+   "makespan_valid_for_T": true,
+   "pass": 2,
+   "workers": 2
+  },
+  "run_17": {
+   "batch": "native_only",
+   "makespan_seconds": 69.48057329999938,
+   "makespan_valid_for_T": true,
+   "pass": 2,
+   "workers": 2
+  },
+  "run_18": {
+   "batch": "audited_only",
+   "makespan_seconds": 470.00501849999637,
+   "makespan_valid_for_T": true,
+   "pass": 2,
+   "workers": 1
+  },
+  "run_19": {
+   "batch": "native_only",
+   "makespan_seconds": 124.5074728000036,
+   "makespan_valid_for_T": true,
+   "pass": 2,
+   "workers": 1
+  }
+ },
+ "planned_job_executions": 960,
+ "planned_runs": 20,
+ "protocol_id": "radaccord-revision-2026-12",
+ "runs_background_load_flagged": 0,
+ "runs_power_compromised": 0,
+ "runs_sha256": "6d12853df253f512eda175d65cb81b79316509afa10a86245806fe4fe9b7a949",
+ "runs_with_invalid_makespan": [],
+ "schema": "radaccord-revision-e4-throughput-summary-1",
+ "stage_gates": {
+  "checker": {
+   "all_equal": true,
+   "files_checked": 13
+  },
+  "environments": {
+   "mirp": {
+    "environment": "ENV_MIRP_B",
+    "equal_to_freeze": true,
+    "inventory_sha256": "e5c860cd54e9dc4266eeaa2cb8ef665dfa3cff46a28329b915f00a9b1a8f0bcf",
+    "python": "3.13.5"
+   },
+   "pyradiomics": {
+    "environment": "ENV_PYR",
+    "equal_to_freeze": true,
+    "inventory_sha256": "2b642d7bd81b2f5a006456df734c98e2e59554714cf1d3fbf58489eb841d214f",
+    "python": "3.10.11"
+   }
+  },
+  "passed": true
+ },
+ "started_utc": "2026-12-06T05:33:11.079860+00:00",
+ "status": "completed",
+ "throughput_plan_sha256": "8d875ceb5e29e432b0d29fb34291cca3184de047bd973323d0a18a9c929340f8",
+ "timing_plan_sha256": "ebc7a3ef883ad50801b98e28d7fb0f9617f4b9bbeb6b8da2cc6d246231af76f0",
+ "unstarted_runs": []
+}

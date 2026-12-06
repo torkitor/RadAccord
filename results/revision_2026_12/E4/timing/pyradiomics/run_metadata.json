@@ -1,0 +1,79 @@
+{
+  "schema_version": "operational-benchmark-1",
+  "mode": "timing",
+  "engine": "pyradiomics",
+  "planned": 144,
+  "started_utc": "2026-12-06T03:57:01.489878+00:00",
+  "plan_sha256": "ebc7a3ef883ad50801b98e28d7fb0f9617f4b9bbeb6b8da2cc6d246231af76f0",
+  "freeze_sha256": "b9627671563c54db400dafbf7db1f10709d1ad0f9d5a8b2403902788d39fee45",
+  "revision": {
+    "protocol_id": "radaccord-revision-2026-12",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "harness": "scripts/revision_2026_12/revision_harness.py",
+    "harness_sha256": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27",
+    "revision_freeze_sha256": "e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be",
+    "environment": {
+      "environment": "ENV_PYR",
+      "python": "3.10.11",
+      "n_packages": 16,
+      "inventory_sha256": "2b642d7bd81b2f5a006456df734c98e2e59554714cf1d3fbf58489eb841d214f",
+      "probe_sha256": "d372a078e259985336b90aae2c0492732ef7687be4de93d678ee694f585b4759"
+    },
+    "checker": {
+      "files_checked": 13,
+      "all_equal": true
+    },
+    "frozen_helpers": {
+      "files_checked": 3,
+      "all_equal": true,
+      "reference": "Appendix C.1, read from revision_protocol.json (bound in the revision freeze)"
+    },
+    "imports": {
+      "radaccord": {
+        "inside_repository": true,
+        "relative_path": "radaccord/__init__.py"
+      },
+      "run_native_study": {
+        "inside_repository": true,
+        "relative_path": "scripts/run_native_study.py"
+      }
+    },
+    "timeout_seconds_per_pair": 300,
+    "native_vectors_retained": true,
+    "options": {
+      "label": 1,
+      "memory_cap_mib": null,
+      "e4_session": true,
+      "perturbation": null,
+      "partner_map_sha256": null,
+      "e4_session_rules": {
+        "power_step_seconds": 30,
+        "power_further_wait_seconds": 120,
+        "idle_window_seconds": 5,
+        "idle_threshold": 0.8,
+        "load_step_seconds": 10,
+        "load_max_wait_seconds": 120,
+        "load_step": "a 5-s pause followed by a new 5-s idle window, so the load wait is at most 120 s",
+        "idle_source": "GetSystemTimes",
+        "power_source": "GetSystemPowerStatus"
+      }
+    },
+    "e4_host": {
+      "os": "Microsoft Windows NT 10.0.26100.0",
+      "os_build": "26100.9711",
+      "processor": "AMD Ryzen AI 9 HX 370 w/ Radeon 890M           ",
+      "logical_processors": 24,
+      "physical_memory_bytes": 33412722688,
+      "native_threads": 1,
+      "clock_measurement": "time.perf_counter",
+      "clock_info": {
+        "implementation": "QueryPerformanceCounter()",
+        "resolution": 1e-07,
+        "monotonic": true,
+        "adjustable": false
+      },
+      "memory_measurement": "Windows PeakWorkingSetSize for whole worker",
+      "no_hostname_or_hardware_serial_recorded": true
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+ "attempt": "first attempt",
+ "experiment": "E4",
+ "freeze_format_note": "timing_freeze.json is written by the frozen harness function create_freeze in its frozen format: it carries no label, and its analysis_role field holds the frozen harness string. The ledgers under timing/ have the frozen harness formats as well. The label of Section 0.2 for these files is carried by this record, run_record_start.json, run_record.json and results/revision_2026_12/README.md.",
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "planned_measured_pairs": {
+  "mirp": 144,
+  "pyradiomics": 144
+ },
+ "planned_warmup_pairs": {
+  "mirp": 144,
+  "pyradiomics": 144
+ },
+ "private_manifest": "PRIV/cropped_inputs.json (frozen, read only)",
+ "private_manifest_sha256": "da4341633c9b21487052f51130d14b735637d4f066d50b88adde74cef4b1b6b3",
+ "schema": "radaccord-revision-e4-plan-record-1",
+ "source_plan": "protocol/prospective_operational/coverage_plan.json",
+ "source_plan_sha256": "5cb2e34b41c2217f8dea91ddabd411f05478702b75222d530319826f0003a983",
+ "statement": "written before the first worker of E4",
+ "throughput_job_executions": 960,
+ "throughput_jobs_per_run": 48,
+ "throughput_plan": "results/revision_2026_12/E4/plan/throughput_plan.json",
+ "throughput_plan_sha256": "8d875ceb5e29e432b0d29fb34291cca3184de047bd973323d0a18a9c929340f8",
+ "throughput_runs": 20,
+ "timing_freeze": "results/revision_2026_12/E4/plan/timing_freeze.json",
+ "timing_freeze_sha256": "b9627671563c54db400dafbf7db1f10709d1ad0f9d5a8b2403902788d39fee45",
+ "timing_plan": "results/revision_2026_12/E4/plan/timing_plan.json",
+ "timing_plan_sha256": "ebc7a3ef883ad50801b98e28d7fb0f9617f4b9bbeb6b8da2cc6d246231af76f0",
+ "written_utc": "2026-12-06T03:57:00.987341+00:00"
+}

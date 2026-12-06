@@ -1,0 +1,655 @@
+{
+  "batch_order_within_pool": {
+    "pass_1": [
+      "native_only",
+      "audited_only"
+    ],
+    "pass_2": [
+      "audited_only",
+      "native_only"
+    ]
+  },
+  "batches": {
+    "audited_only": {
+      "arm": "B",
+      "role": "audited extraction (construction, execution, checking, report)"
+    },
+    "native_only": {
+      "arm": "A",
+      "role": "native extraction only"
+    }
+  },
+  "experiment": "E4c",
+  "job_order": "plan input order; PyRadiomics then MIRP for each source; the same order in every batch",
+  "jobs": [
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "178b3211a11b360bfd9ca7472da7f63d2bfdfaeaf830346235d76cfaf3a52e06",
+      "engine": "pyradiomics",
+      "input_id": "Task02_Heart_la_014",
+      "job": 0,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task02_Heart_la_014",
+      "job": 1,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "178b3211a11b360bfd9ca7472da7f63d2bfdfaeaf830346235d76cfaf3a52e06",
+      "engine": "pyradiomics",
+      "input_id": "Task02_Heart_la_007",
+      "job": 2,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task02_Heart_la_007",
+      "job": 3,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "178b3211a11b360bfd9ca7472da7f63d2bfdfaeaf830346235d76cfaf3a52e06",
+      "engine": "pyradiomics",
+      "input_id": "Task02_Heart_la_029",
+      "job": 4,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task02_Heart_la_029",
+      "job": 5,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "178b3211a11b360bfd9ca7472da7f63d2bfdfaeaf830346235d76cfaf3a52e06",
+      "engine": "pyradiomics",
+      "input_id": "Task02_Heart_la_009",
+      "job": 6,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task02_Heart_la_009",
+      "job": 7,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "178b3211a11b360bfd9ca7472da7f63d2bfdfaeaf830346235d76cfaf3a52e06",
+      "engine": "pyradiomics",
+      "input_id": "Task02_Heart_la_003",
+      "job": 8,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task02_Heart_la_003",
+      "job": 9,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "178b3211a11b360bfd9ca7472da7f63d2bfdfaeaf830346235d76cfaf3a52e06",
+      "engine": "pyradiomics",
+      "input_id": "Task02_Heart_la_017",
+      "job": 10,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task02_Heart_la_017",
+      "job": 11,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "178b3211a11b360bfd9ca7472da7f63d2bfdfaeaf830346235d76cfaf3a52e06",
+      "engine": "pyradiomics",
+      "input_id": "Task02_Heart_la_011",
+      "job": 12,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task02_Heart_la_011",
+      "job": 13,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "178b3211a11b360bfd9ca7472da7f63d2bfdfaeaf830346235d76cfaf3a52e06",
+      "engine": "pyradiomics",
+      "input_id": "Task02_Heart_la_030",
+      "job": 14,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task02_Heart_la_030",
+      "job": 15,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "178b3211a11b360bfd9ca7472da7f63d2bfdfaeaf830346235d76cfaf3a52e06",
+      "engine": "pyradiomics",
+      "input_id": "Task02_Heart_la_020",
+      "job": 16,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task02_Heart_la_020",
+      "job": 17,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "178b3211a11b360bfd9ca7472da7f63d2bfdfaeaf830346235d76cfaf3a52e06",
+      "engine": "pyradiomics",
+      "input_id": "Task02_Heart_la_021",
+      "job": 18,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task02_Heart_la_021",
+      "job": 19,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "178b3211a11b360bfd9ca7472da7f63d2bfdfaeaf830346235d76cfaf3a52e06",
+      "engine": "pyradiomics",
+      "input_id": "Task02_Heart_la_026",
+      "job": 20,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task02_Heart_la_026",
+      "job": 21,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "178b3211a11b360bfd9ca7472da7f63d2bfdfaeaf830346235d76cfaf3a52e06",
+      "engine": "pyradiomics",
+      "input_id": "Task02_Heart_la_023",
+      "job": 22,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task02_Heart",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task02_Heart_la_023",
+      "job": 23,
+      "modality": "mr",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "dd75d9e06408cb1ac58d8e83856d389045e9c4284e4a5fa347ea40a583999e72",
+      "engine": "pyradiomics",
+      "input_id": "Task06_Lung_lung_037",
+      "job": 24,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task06_Lung_lung_037",
+      "job": 25,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "dd75d9e06408cb1ac58d8e83856d389045e9c4284e4a5fa347ea40a583999e72",
+      "engine": "pyradiomics",
+      "input_id": "Task06_Lung_lung_029",
+      "job": 26,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task06_Lung_lung_029",
+      "job": 27,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "dd75d9e06408cb1ac58d8e83856d389045e9c4284e4a5fa347ea40a583999e72",
+      "engine": "pyradiomics",
+      "input_id": "Task06_Lung_lung_074",
+      "job": 28,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task06_Lung_lung_074",
+      "job": 29,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "dd75d9e06408cb1ac58d8e83856d389045e9c4284e4a5fa347ea40a583999e72",
+      "engine": "pyradiomics",
+      "input_id": "Task06_Lung_lung_095",
+      "job": 30,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task06_Lung_lung_095",
+      "job": 31,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "dd75d9e06408cb1ac58d8e83856d389045e9c4284e4a5fa347ea40a583999e72",
+      "engine": "pyradiomics",
+      "input_id": "Task06_Lung_lung_038",
+      "job": 32,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task06_Lung_lung_038",
+      "job": 33,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "dd75d9e06408cb1ac58d8e83856d389045e9c4284e4a5fa347ea40a583999e72",
+      "engine": "pyradiomics",
+      "input_id": "Task06_Lung_lung_078",
+      "job": 34,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task06_Lung_lung_078",
+      "job": 35,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "dd75d9e06408cb1ac58d8e83856d389045e9c4284e4a5fa347ea40a583999e72",
+      "engine": "pyradiomics",
+      "input_id": "Task06_Lung_lung_028",
+      "job": 36,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task06_Lung_lung_028",
+      "job": 37,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "dd75d9e06408cb1ac58d8e83856d389045e9c4284e4a5fa347ea40a583999e72",
+      "engine": "pyradiomics",
+      "input_id": "Task06_Lung_lung_020",
+      "job": 38,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task06_Lung_lung_020",
+      "job": 39,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "dd75d9e06408cb1ac58d8e83856d389045e9c4284e4a5fa347ea40a583999e72",
+      "engine": "pyradiomics",
+      "input_id": "Task06_Lung_lung_025",
+      "job": 40,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task06_Lung_lung_025",
+      "job": 41,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "dd75d9e06408cb1ac58d8e83856d389045e9c4284e4a5fa347ea40a583999e72",
+      "engine": "pyradiomics",
+      "input_id": "Task06_Lung_lung_073",
+      "job": 42,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task06_Lung_lung_073",
+      "job": 43,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "dd75d9e06408cb1ac58d8e83856d389045e9c4284e4a5fa347ea40a583999e72",
+      "engine": "pyradiomics",
+      "input_id": "Task06_Lung_lung_069",
+      "job": 44,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task06_Lung_lung_069",
+      "job": 45,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "dd75d9e06408cb1ac58d8e83856d389045e9c4284e4a5fa347ea40a583999e72",
+      "engine": "pyradiomics",
+      "input_id": "Task06_Lung_lung_070",
+      "job": 46,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    },
+    {
+      "collection": "Task06_Lung",
+      "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+      "engine": "mirp",
+      "input_id": "Task06_Lung_lung_070",
+      "job": 47,
+      "modality": "ct",
+      "workflow": "cubic_2_ct"
+    }
+  ],
+  "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+  "makespan": "time.perf_counter from the first job launch to the end of the last job of the batch",
+  "passes": [
+    {
+      "pass": 1,
+      "pool_order": "ascending"
+    },
+    {
+      "pass": 2,
+      "pool_order": "descending"
+    }
+  ],
+  "per_job_memory": "PeakWorkingSetSize of the job interpreter process (revision_harness.peak_memory); for a job terminated at its timeout, the sum over its process tree read before termination",
+  "protocol_id": "radaccord-revision-2026-12",
+  "protocol_section": "9.1",
+  "runs": [
+    {
+      "arm": "A",
+      "batch": "native_only",
+      "pass": 1,
+      "pool_order": "ascending",
+      "run": 0,
+      "workers": 1
+    },
+    {
+      "arm": "B",
+      "batch": "audited_only",
+      "pass": 1,
+      "pool_order": "ascending",
+      "run": 1,
+      "workers": 1
+    },
+    {
+      "arm": "A",
+      "batch": "native_only",
+      "pass": 1,
+      "pool_order": "ascending",
+      "run": 2,
+      "workers": 2
+    },
+    {
+      "arm": "B",
+      "batch": "audited_only",
+      "pass": 1,
+      "pool_order": "ascending",
+      "run": 3,
+      "workers": 2
+    },
+    {
+      "arm": "A",
+      "batch": "native_only",
+      "pass": 1,
+      "pool_order": "ascending",
+      "run": 4,
+      "workers": 4
+    },
+    {
+      "arm": "B",
+      "batch": "audited_only",
+      "pass": 1,
+      "pool_order": "ascending",
+      "run": 5,
+      "workers": 4
+    },
+    {
+      "arm": "A",
+      "batch": "native_only",
+      "pass": 1,
+      "pool_order": "ascending",
+      "run": 6,
+      "workers": 8
+    },
+    {
+      "arm": "B",
+      "batch": "audited_only",
+      "pass": 1,
+      "pool_order": "ascending",
+      "run": 7,
+      "workers": 8
+    },
+    {
+      "arm": "A",
+      "batch": "native_only",
+      "pass": 1,
+      "pool_order": "ascending",
+      "run": 8,
+      "workers": 12
+    },
+    {
+      "arm": "B",
+      "batch": "audited_only",
+      "pass": 1,
+      "pool_order": "ascending",
+      "run": 9,
+      "workers": 12
+    },
+    {
+      "arm": "B",
+      "batch": "audited_only",
+      "pass": 2,
+      "pool_order": "descending",
+      "run": 10,
+      "workers": 12
+    },
+    {
+      "arm": "A",
+      "batch": "native_only",
+      "pass": 2,
+      "pool_order": "descending",
+      "run": 11,
+      "workers": 12
+    },
+    {
+      "arm": "B",
+      "batch": "audited_only",
+      "pass": 2,
+      "pool_order": "descending",
+      "run": 12,
+      "workers": 8
+    },
+    {
+      "arm": "A",
+      "batch": "native_only",
+      "pass": 2,
+      "pool_order": "descending",
+      "run": 13,
+      "workers": 8
+    },
+    {
+      "arm": "B",
+      "batch": "audited_only",
+      "pass": 2,
+      "pool_order": "descending",
+      "run": 14,
+      "workers": 4
+    },
+    {
+      "arm": "A",
+      "batch": "native_only",
+      "pass": 2,
+      "pool_order": "descending",
+      "run": 15,
+      "workers": 4
+    },
+    {
+      "arm": "B",
+      "batch": "audited_only",
+      "pass": 2,
+      "pool_order": "descending",
+      "run": 16,
+      "workers": 2
+    },
+    {
+      "arm": "A",
+      "batch": "native_only",
+      "pass": 2,
+      "pool_order": "descending",
+      "run": 17,
+      "workers": 2
+    },
+    {
+      "arm": "B",
+      "batch": "audited_only",
+      "pass": 2,
+      "pool_order": "descending",
+      "run": 18,
+      "workers": 1
+    },
+    {
+      "arm": "A",
+      "batch": "native_only",
+      "pass": 2,
+      "pool_order": "descending",
+      "run": 19,
+      "workers": 1
+    }
+  ],
+  "schema": "radaccord-revision-e4-throughput-plan-1",
+  "session_rules": {
+    "batch_launch": "revision_harness.e4_launch_gate: AC line online (30-s steps until AC, then a further 120 s), idle fraction over 5 s, below 80 % 10-s steps for up to 120 s, then launch and flag the batch",
+    "job_launch": "GetSystemPowerStatus before every further job launch; not online: refusal and revision_harness.e4_restore_ac, the wait and its start and end within the batch recorded",
+    "job_launch_idle_fraction": "recorded before every job launch without delaying it: idle fraction over the 5 s before the launch (GetSystemTimes sampled every 0.5 s), with the jobs of the batch running and the fraction of logical processors they occupy",
+    "makespan_validity": "a batch with a refused job launch has controller waiting time inside its makespan; its makespan is recorded and is not a valid T(W)",
+    "power_compromised": "a job whose post-job check is not online; a batch with such a job or with a refused launch after its first job"
+  },
+  "speedup": "S(W) = T(1)/T(W), T the median over the two passes of the valid batch makespans",
+  "timeout_seconds_per_job": 300,
+  "timer_scope": "as frozen: loading and copying excluded; construction, execution, checking (audited arm) and report construction included; no warm-up (cold process per job)",
+  "timing_plan_sha256": "ebc7a3ef883ad50801b98e28d7fb0f9617f4b9bbeb6b8da2cc6d246231af76f0",
+  "worker_pools": [
+    1,
+    2,
+    4,
+    8,
+    12
+  ],
+  "workflow": "cubic 2 mm: the frozen cubic workflow of each source modality"
+}
