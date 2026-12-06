@@ -1479,16 +1479,32 @@ def part_binding(scratch):
     printed entry and block, and a read-only git smoke test on the clone."""
     digest = analysis.readings_sha256()
     deviations_text = (ROOT/analysis.DEVIATIONS_FILE).read_text(encoding='utf-8')
-    entry = analysis.amendment_text(deviations_text, utc='2026-12-08T09:00:00Z')
-    block = analysis.clarification_block(deviations_text+'\n'+entry)
-    number = f'D{plans.next_entry_number(deviations_text)}'
+    recorded_entry = plans.amendment_recorded(deviations_text, analysis.ANALYSIS_READINGS, digest)
+    unbound = deviations_text
+    if recorded_entry is not None:
+        # Once DEVIATIONS.md records the readings, the recorded entry must be exactly what --print-amendment printed
+        # from the file before it, and the printed entry and block below are tested on the file without that entry.
+        recorded_block = plans.deviation_block(deviations_text, recorded_entry)
+        stamp = re.search(r'^- UTC time: (\S+)$', recorded_block, re.MULTILINE)
+        recorded_clarification = analysis.clarification_block(deviations_text)
+        section = plans.clarification_section((ROOT/analysis.CLARIFICATIONS_FILE).read_text(encoding='utf-8'))
+        check(stamp is not None and recorded_block.rstrip('\n')+'\n' == analysis.amendment_text(
+                  deviations_text[:deviations_text.index(recorded_block)], utc=stamp.group(1)) and
+              f'{recorded_entry} in `DEVIATIONS.md`' in recorded_clarification and section is not None and
+              recorded_clarification in section,
+              f'DEVIATIONS.md records the readings in {recorded_entry} exactly as --print-amendment printed them, and the '
+              'E2 section of CLARIFICATIONS.md holds the --print-clarification block that cites it')
+        unbound = deviations_text.replace(recorded_block, '', 1)
+    entry = analysis.amendment_text(unbound, utc='2026-12-08T09:00:00Z')
+    block = analysis.clarification_block(unbound+'\n'+entry)
+    number = f'D{plans.next_entry_number(unbound)}'
     check(digest in entry and digest in block and not analysis.PATH_PATTERN.search(entry+block) and
           entry.startswith(f'### {number}: {analysis.READINGS_TITLE}\n') and
           f'- Outcome of the affected arm seen before the change: {plans.OUTCOME_PARTLY}' in entry and
           block.startswith('**Analysis (scripts/revision_2026_12/analysis/e2_analysis.py).**') and
           f'{number} in `DEVIATIONS.md`' in block and not any(line.startswith('## ') for line in block.splitlines()),
           '--print-amendment and --print-clarification: path-free, with the SHA-256, title, outcome and entry number')
-    check(plans.amendment_recorded(deviations_text+'\n'+entry, analysis.ANALYSIS_READINGS, digest) == number and
+    check(plans.amendment_recorded(unbound+'\n'+entry, analysis.ANALYSIS_READINGS, digest) == number and
           all(line.startswith('    ') and line.strip() and '\r' not in line
               for reading in analysis.ANALYSIS_READINGS for line in reading['rule'].split('\n')[1:]) and
           [reading['id'] for reading in analysis.ANALYSIS_READINGS if '\n' in reading['rule']] ==
