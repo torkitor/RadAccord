@@ -1,0 +1,161 @@
+{
+ "attempt": "technical_retry_1",
+ "attempt_starts_sha256": "af6a831d8809b8bdb43290002277121225e433fae981b933b4b5065565c516d1",
+ "cases_sha256": "09446a3bc0bffa4de196995f8d8e235677a6957cb4b908a778367d899681d062",
+ "code_and_plan_unchanged_during_run": true,
+ "experiment": "E6b",
+ "final_states": {
+  "completed": 156,
+  "failed": 0,
+  "not_attempted": 0,
+  "not_constructible": 0,
+  "started_without_record": 0,
+  "timeout": 0,
+  "unstarted": 0
+ },
+ "final_states_by_case_and_version": {
+  "xyz|2.4.1": {
+   "completed": 12,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 0
+  },
+  "xyz|2.4.2": {
+   "completed": 12,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 0
+  },
+  "z00|2.4.1": {
+   "completed": 12,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 0
+  },
+  "z00|2.4.2": {
+   "completed": 12,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 0
+  },
+  "z02|2.4.1": {
+   "completed": 12,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 0
+  },
+  "z02|2.4.2": {
+   "completed": 12,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 0
+  },
+  "z05|2.4.1": {
+   "completed": 12,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 0
+  },
+  "z05|2.4.2": {
+   "completed": 12,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 0
+  },
+  "z10|2.4.1": {
+   "completed": 12,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 0
+  },
+  "z10|2.4.2": {
+   "completed": 12,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 0
+  },
+  "z20|2.4.1": {
+   "completed": 12,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 0
+  },
+  "z20|2.4.2": {
+   "completed": 12,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 0
+  }
+ },
+ "final_states_by_kind": {
+  "export": {
+   "completed": 144,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 0
+  },
+  "source_extraction": {
+   "completed": 12,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 0
+  }
+ },
+ "finished_utc": "2026-12-06T00:36:03.450595+00:00",
+ "interrupted": false,
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "ledger_units_unique": true,
+ "mode": "study",
+ "planned_units": 156,
+ "reporting_label": "Constructed propagation scenario for a documented, corrected defect; not an incident analysis or an estimate of how often such pipelines occur.",
+ "retained_units": 156,
+ "run_inputs_changed_after_last_stage": [],
+ "schema": "radaccord-revision-e6b-summary-1",
+ "started_utc": "2026-12-06T00:15:15.938876+00:00",
+ "stop": null,
+ "stray_files_in_working_directories": 0,
+ "subprocesses_run": 300,
+ "subprocesses_with_ac_line_not_online": 0
+}

@@ -1,0 +1,34 @@
+# T-E6.2. Dose-response of the MIRP 2.4.1 writer regression over constructed obliquity (E6b)
+
+| Obliquity | MIRP | Completed / planned | Excluded by gates | Verdict S / V / I / U | Corner error, mm | Dice | Centroid shift, mm | Empty mapped ROI / extraction failed | Features ≥ 0.10 IQR (2.4.1 vs 2.4.2), fraction | Sources (fraction) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 0° | 2.4.1 | 12 / 12 | 0 | 12 / 0 / 0 / 0 | 0 (0–0) | 1.000 (1.000–1.000) | 0 (0–0) | 0 / 0 | 0.000 (0.000–0.000) | 12 |
+| 0° | 2.4.2 | 12 / 12 | 0 | 12 / 0 / 0 / 0 | 0 (0–0) | 1.000 (1.000–1.000) | 0 (0–0) | 0 / 0 |  |  |
+| 2° | 2.4.1 | 12 / 12 | 0 | 0 / 12 / 0 / 0 | 8.21 (6.92–8.82) | 0.827 (0.782–0.855) | 4.06 (3.59–4.93) | 0 / 0 | 0.827 (0.785–0.869) | 12 |
+| 2° | 2.4.2 | 12 / 12 | 0 | 12 / 0 / 0 / 0 | 4.04e-06 (3.4e-06–4.34e-06) | 1.000 (1.000–1.000) | 0 (0–0) | 0 / 0 |  |  |
+| 5° | 2.4.1 | 12 / 12 | 0 | 0 / 12 / 0 / 0 | 20.5 (17.3–22) | 0.621 (0.528–0.671) | 10.2 (8.94–12.3) | 0 / 0 | 0.855 (0.794–0.888) | 12 |
+| 5° | 2.4.2 | 12 / 12 | 0 | 12 / 0 / 0 / 0 | 5.63e-06 (4.75e-06–6.05e-06) | 1.000 (1.000–1.000) | 0 (0–0) | 0 / 0 |  |  |
+| 10° | 2.4.1 | 12 / 12 | 0 | 0 / 12 / 0 / 0 | 40.8 (34.4–43.9) | 0.367 (0.247–0.440) | 20 (17.4–24.2) | 0 / 0 | 0.897 (0.850–0.953) | 12 |
+| 10° | 2.4.2 | 12 / 12 | 0 | 12 / 0 / 0 / 0 | 2.87e-06 (2.42e-06–3.08e-06) | 1.000 (1.000–1.000) | 0 (0–0) | 0 / 0 |  |  |
+| 20° | 2.4.1 | 12 / 12 | 0 | 0 / 12 / 0 / 0 | 80.5 (67.8–86.4) | 0.073 (0.008–0.149) | 31.6 (24.8–37.2) | 0 / 0 | 0.981 (0.963–0.991) | 12 |
+| 20° | 2.4.2 | 12 / 12 | 0 | 12 / 0 / 0 / 0 | 3.54e-06 (2.99e-06–3.8e-06) | 1.000 (1.000–1.000) | 0 (0–0) | 0 / 0 |  |  |
+| xyz | 2.4.1 | 12 / 12 | 0 | 0 / 12 / 0 / 0 | 74.6 (62.9–80.2) | 0.161 (0.070–0.217) | 28.7 (22.2–33.6) | 0 / 0 | 0.972 (0.935–0.981) | 12 |
+| xyz | 2.4.2 | 12 / 12 | 0 | 12 / 0 / 0 / 0 | 1.06e-05 (9.42e-06–1.19e-05) | 1.000 (1.000–1.000) | 0 (0–0) | 0 / 0 |  |  |
+
+Pairs of exports (MIRP 2.4.1 versus MIRP 2.4.2, one source and obliquity):
+
+| Obliquity | Pairs | Excluded by gates | 2.4.1 affine identical to 2.4.2 / compared | 2.4.1 affine displaced | Analysed (features in both) | Analysed, displaced | Without features | Any feature ≥ 0.10 IQR | Unclassifiable changes |
+|---|---|---|---|---|---|---|---|---|---|
+| 0° | 12 | 0 | 12 / 12 | 0 | 12 | 0 | 0 | 0 | 0 |
+| 2° | 12 | 0 | 0 / 12 | 12 | 12 | 12 | 0 | 12 | 0 |
+| 5° | 12 | 0 | 0 / 12 | 12 | 12 | 12 | 0 | 12 | 0 |
+| 10° | 12 | 0 | 0 / 12 | 12 | 12 | 12 | 0 | 12 | 0 |
+| 20° | 12 | 0 | 0 / 12 | 12 | 12 | 12 | 0 | 12 | 0 |
+| xyz | 12 | 0 | 0 / 12 | 12 | 12 | 12 | 0 | 12 | 0 |
+
+Revision-stage, post hoc relative to the original frozen evaluation. (designed after peer review and after the frozen results were known; prespecified in the revision protocol, SHA-256 e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be, before its own execution; author-run) Constructed propagation scenario for a documented, corrected defect; not an incident analysis or an estimate of how often such pipelines occur.
+Values are median (range) over sources. S / V / I / U: RadAccord 1.3.0rc1 verdicts satisfied, violated, indeterminate and unavailable (verify_operation with the identity declaration of scripts/reproduce_mirp_nifti_regression.py); corner error: max_corner_error_mm. Obliquity: rotation of the image affine about world z, or the three-axis case xyz (x = 0.23, y = −0.17, z = 0.31 rad; R = Rz·Ry·Rx); arrays unchanged. Dice and centroid shift compare the independent mask resampled onto the exported grid (SimpleITK, nearest neighbour, identity transform, default 0) with the source mask on the common voxel grid; empty mapped ROI and failed extraction count exports whose mapping completed. Features: the 107 PyRadiomics 3.0.1 features of the frozen identity_mr configuration; IQR over the 12 sources at 0° exported by MIRP 2.4.2 (numpy.percentile, linear). Pairs: the MIRP 2.4.1 and 2.4.2 exports of one source and obliquity; displaced: corner error of the 2.4.1 export against the declared affine > 0.0001 mm; unclassifiable change: a feature value that differs between the versions with an undefined ratio (for example finite in one version and NaN in the other).
+Control gates: the 2.4.2 control did not pass for 0 of 72 source × obliquity combinations (0 of them because a private record was unavailable); 2.4.1 at 0° differed from 2.4.2 at 0°, or could not be compared, for 0 of 12 sources. Units failing a gate are reported and not analysed.
+Observed in the 60 oblique source × obliquity pairs compared (not excluded by a gate): the MIRP 2.4.1 affine was displaced in 60; MIRP 2.4.1 wrote the same affine as MIRP 2.4.2 (bitwise) in 0, with identical mapped masks and features in 0 of these (2°: 12 displaced, 0 identical, of 12; 5°: 12 displaced, 0 identical, of 12; 10°: 12 displaced, 0 identical, of 12; 20°: 12 displaced, 0 identical, of 12; xyz: 12 displaced, 0 identical, of 12). Interpretation: the MIRP 2.4.1 defect transposes the direction matrix of the image; transposing the (LPS) direction matrix of the declared constructed affine would move no corner by more than 0.0001 mm in 0 of these pairs (a matrix symmetric to that tolerance), of which 0 had identical affines and 0 a displaced 2.4.1 affine; in the other 60 pairs it would, and 60 had a displaced 2.4.1 affine.
+At least one feature reached 0.10 IQR in 60 of the 72 analysed pairs.
+Attempts (Section 1.5 item 2): the first attempt was interrupted (the launcher was terminated without writing its summary; close-out reason: “Operator shutdown of the host from the Windows Start menu at 2026-12-05T20:36:18Z (Windows System log, event 1074) during the first attempt; an infrastructure interruption unrelated to any unit.”) with the final states of its 156 planned units (87 completed, 0 failed, 0 timeout, 0 not constructible, 1 started without record, 68 unstarted, 0 not attempted), was closed out from its ledgers and is retained unchanged and reported. The endpoints come from technical retry 1 (reason: “Operator shutdown of the host from the Windows Start menu at 2026-12-05T20:36:18Z during the first attempt (Windows System log, event 1074); an infrastructure interruption unrelated to any unit.”), which ran the complete plan again in new folders with identical inputs, worker code and configuration (only e6b_analysis.py and run_e6b.py, which the workers do not run, differ from the first attempt, a deviation recorded in DEVIATIONS.md; the run path of the launcher is unchanged). Of the 87 units completed in both the first attempt and technical retry 1, 87 were identical and 0 differed in RadAccord verdict, export or source-array digests, feature vector, Dice or centroid shift; of the 87 units with an outcome (completed, failed, timeout or not constructible) in both attempts, 0 had a different final state or reason code; 69 units had an outcome only in technical retry 1 (reproducibility.json).

@@ -1,0 +1,262 @@
+{
+ "attempt": "technical_retry_1",
+ "experiment": "E6b",
+ "first_attempt_plan_private_sha256": "490faa43d3b18bde548ef0817d628d9b2d135c8a35a513e2e54e3d746e0131f2",
+ "first_attempt_plan_sha256": "8e063a55b2f90d56aa569ac6a20f7bc26ecfc20de726af090babf20c30442651",
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "mode": "study",
+ "plan_comparison": {
+  "code_files_differing_from_first_attempt": [
+   "scripts/revision_2026_12/analysis/e6b_analysis.py",
+   "scripts/revision_2026_12/run_e6b.py"
+  ],
+  "identical_inputs_worker_code_and_configuration": true,
+  "launcher_run_path": {
+   "first_attempt_launcher_read_from": "code commit f98c4da64fc656d4a95f37c2988395bac8ea1dda of the first attempt",
+   "first_attempt_launcher_sha256": "4264e0175a7023558a414d87caf1eee7dbdd26300ce34a5e2ab259a24003d100",
+   "launcher_definitions_added": [
+    "CLOSE_OUT_STATEMENT",
+    "CLOSE_OUT_STATEMENT_LAUNCHER_SUMMARY",
+    "EMAIL",
+    "FINAL_STATES_RULE",
+    "INTERRUPTION_STOPS",
+    "LAUNCHER_FILE",
+    "LAUNCHER_MARKER",
+    "LAUNCHER_RUN_PATH_RULE",
+    "NOT_RUN_BY_WORKERS",
+    "PLAN_COMPARISON_RULE",
+    "REASON_MAX_CHARACTERS",
+    "RETAINED_STATEMENT",
+    "RETRY_LABEL",
+    "RETRY_RULE",
+    "RETRY_STOPS_LAUNCHER",
+    "SELFTEST_ROOT_OPTION",
+    "STOP_TERMINATED",
+    "TEMPORARY_SUFFIX",
+    "WORKER_MARKERS",
+    "WORKER_RUN_FILES",
+    "attempt_folders",
+    "attempt_label",
+    "blocking_processes",
+    "build_private_plan",
+    "close_out",
+    "closed_attempt_state",
+    "compare_plans",
+    "compare_private_plans",
+    "cut_short_by_interruption",
+    "execution_record_from_folders",
+    "first_attempt_launcher",
+    "git_head",
+    "json_object_or_none",
+    "launcher_definitions",
+    "launcher_may_write",
+    "launcher_run_path_differences",
+    "launcher_run_path_record",
+    "launcher_selftest_root",
+    "launcher_summary_kept",
+    "ledger_fingerprint",
+    "main_run_path",
+    "names_folder",
+    "names_host",
+    "names_stop",
+    "normalised",
+    "own_process_tree",
+    "private_plan_identity",
+    "public_text_files_path_free",
+    "python_processes",
+    "read_ledger",
+    "reason_problem",
+    "retained_name",
+    "retry_folders_on_disk",
+    "retry_public",
+    "script_name",
+    "settled_python_processes",
+    "sha256_or_none",
+    "technical_retry_state",
+    "write_complete"
+   ],
+   "launcher_functions_changed_outside_the_run_path": [
+    "main"
+   ],
+   "launcher_run_path_identical_to_first_attempt": true,
+   "rule": "every module-level function and assignment of the first attempt's launcher except main() is present unchanged, and main() is unchanged from its run_code statement to the end (run loop, worker commands, timeouts, stop rules, ledger, summary and run record) apart from 'attempt' entries; syntax trees compared (ast.dump)"
+  },
+  "private_plan": {
+   "equal": true,
+   "excluded_fields": [
+    "public_plan_path",
+    "public_plan_sha256",
+    "units.*.unit_dir",
+    "code_sha256.scripts/revision_2026_12/analysis/e6b_analysis.py",
+    "code_sha256.scripts/revision_2026_12/run_e6b.py"
+   ],
+   "fields": {
+    "code_sha256": "equal",
+    "interpreters": "equal",
+    "label_value": "equal",
+    "pyradiomics_config": "equal",
+    "pyradiomics_config_sha256": "equal",
+    "schema": "equal",
+    "units": "equal"
+   },
+   "fields_differing": [],
+   "units_differing": []
+  },
+  "public_plan": {
+   "code_files_not_run_by_workers": [
+    "scripts/revision_2026_12/analysis/e6b_analysis.py",
+    "scripts/revision_2026_12/run_e6b.py"
+   ],
+   "code_sha256": {
+    "scripts/reproduce_mirp_nifti_regression.py": {
+     "equal": true,
+     "first_attempt": "7d7ce0ec09978a29c31042c78f3949dd8a08930a3b317774d3a4db97209ea6fb",
+     "now": "7d7ce0ec09978a29c31042c78f3949dd8a08930a3b317774d3a4db97209ea6fb",
+     "run_by_workers": true
+    },
+    "scripts/revision_2026_12/analysis/e6b_analysis.py": {
+     "equal": false,
+     "first_attempt": "68a3f039c4bb29af6f6cfa5a6f0ff27eea7ce0f6659ed67b222202d5ba4e6ac8",
+     "now": "5cad9a8cadc85e079ce43e60cfdabc2696a125c080e4d394e7c4b86cea278a32",
+     "run_by_workers": false
+    },
+    "scripts/revision_2026_12/e6b_common.py": {
+     "equal": true,
+     "first_attempt": "cbf13f22b521646aa486e4d71269a8ee459ae01473e5d4d1b6ddca057cc89439",
+     "now": "cbf13f22b521646aa486e4d71269a8ee459ae01473e5d4d1b6ddca057cc89439",
+     "run_by_workers": true
+    },
+    "scripts/revision_2026_12/e6b_mirp_worker.py": {
+     "equal": true,
+     "first_attempt": "d3b90fe750b887f9404db652882c46d5c701550f5f0656596e82c3da2bad85ab",
+     "now": "d3b90fe750b887f9404db652882c46d5c701550f5f0656596e82c3da2bad85ab",
+     "run_by_workers": true
+    },
+    "scripts/revision_2026_12/e6b_pyradiomics_worker.py": {
+     "equal": true,
+     "first_attempt": "3b6df44ee3628d6fa2998e3831e0d540efff48ef0a0c231494c54eb77cdb1c2a",
+     "now": "3b6df44ee3628d6fa2998e3831e0d540efff48ef0a0c231494c54eb77cdb1c2a",
+     "run_by_workers": true
+    },
+    "scripts/revision_2026_12/preflight.py": {
+     "equal": true,
+     "first_attempt": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88",
+     "now": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88",
+     "run_by_workers": true
+    },
+    "scripts/revision_2026_12/revision_harness.py": {
+     "equal": true,
+     "first_attempt": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27",
+     "now": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27",
+     "run_by_workers": true
+    },
+    "scripts/revision_2026_12/run_e6b.py": {
+     "equal": false,
+     "first_attempt": "4264e0175a7023558a414d87caf1eee7dbdd26300ce34a5e2ab259a24003d100",
+     "now": "e624fd3aa6801bc5810e43d7c340b9502248654a2daa5de974e36a3118143367",
+     "run_by_workers": false
+    },
+    "scripts/run_native_study.py": {
+     "equal": true,
+     "first_attempt": "92ad72160a04673bfaa8c1e30a44ae79494d4a022dc9fd9328b5d08a61f83130",
+     "now": "92ad72160a04673bfaa8c1e30a44ae79494d4a022dc9fd9328b5d08a61f83130",
+     "run_by_workers": true
+    }
+   },
+   "equal": true,
+   "fields": {
+    "code_sha256": "equal_except_files_not_run_by_workers",
+    "concurrency": "equal",
+    "counts": "equal",
+    "experiment": "equal",
+    "export_calls": "equal",
+    "frozen_script_sha256": "equal",
+    "label": "equal",
+    "mask_mapping": "equal",
+    "mirp_versions": "equal",
+    "mode": "equal",
+    "native_threads": "equal",
+    "obliquity_cases": "equal",
+    "operator_checker_sha256": "equal",
+    "protocol_id": "equal",
+    "protocol_section": "equal",
+    "pyradiomics": "equal",
+    "reporting_label": "equal",
+    "retry": "equal",
+    "rotation": "equal",
+    "run_code_files": "equal",
+    "schema": "equal",
+    "sources": "equal",
+    "stop_rules": "equal",
+    "stored_regression_records_sha256": "equal",
+    "threshold_iqr_fraction": "equal",
+    "timeout_seconds_per_subprocess": "equal",
+    "units": "equal",
+    "verdict": "equal",
+    "working_directory": "equal"
+   },
+   "fields_differing": []
+  },
+  "rule": "the plan built now must equal the first attempt's plan.json in every field except the code_sha256 entries of the files the workers do not run; the private plan must equal the first attempt's except for the fields naming its own folders (unit_dir, public_plan_path) and the hash of its own public plan"
+ },
+ "plan_private_sha256": "f46201cf48734b244bde5aace8b921886576155ad8b8f1e0cadd4e6e0b07914b",
+ "plan_sha256": "10941d7d50bd3afe47fce109e261629a2df5a87377d0e2384673dabebfa60a6c",
+ "planned_exports": 144,
+ "planned_source_extractions": 12,
+ "planned_units": 156,
+ "schema": "radaccord-revision-e6b-run-metadata-1",
+ "started_utc": "2026-12-06T00:15:15.938876+00:00",
+ "technical_retry": {
+  "attempt": "technical_retry_1",
+  "code_files_not_run_by_workers": [
+   "scripts/revision_2026_12/analysis/e6b_analysis.py",
+   "scripts/revision_2026_12/run_e6b.py"
+  ],
+  "earlier_attempts": [
+   {
+    "attempt": "first",
+    "attempt_starts_sha256": "84096a89133efd5aaff2f078aaac7a7ab1c70ba9d5d2a3604e0681b57419cf22",
+    "cases_sha256": "c3ce7c474861a97a3a473e4ca60e79f26e1cea8b4764b0e6bb823eceb8088f69",
+    "close_out_utc": "2026-12-06T00:14:48.364903+00:00",
+    "closed_out": true,
+    "final_states": {
+     "completed": 87,
+     "failed": 0,
+     "not_attempted": 0,
+     "not_constructible": 0,
+     "started_without_record": 1,
+     "timeout": 0,
+     "unstarted": 68
+    },
+    "folder": "E6b",
+    "interrupted": true,
+    "plan_private_sha256": "490faa43d3b18bde548ef0817d628d9b2d135c8a35a513e2e54e3d746e0131f2",
+    "plan_sha256": "8e063a55b2f90d56aa569ac6a20f7bc26ecfc20de726af090babf20c30442651",
+    "planned_units": 156,
+    "retained_units": 87,
+    "run_record_sha256": "69e2b252daaf29771b6601fe200ea95b34fd7ccfa9b0dc5f14fe25867a585f52",
+    "stop_reason": "launcher_terminated",
+    "summary_sha256": "a6d3f53f33b584471ffb2f5f9deb3c3831d6879a386e134649ffdec19554a947",
+    "summary_written_by": "close-out",
+    "units_left_without_outcome_by_the_interruption": 69
+   }
+  ],
+  "first_attempt_code_commit": "f98c4da64fc656d4a95f37c2988395bac8ea1dda",
+  "first_attempt_plan_private_sha256": "490faa43d3b18bde548ef0817d628d9b2d135c8a35a513e2e54e3d746e0131f2",
+  "first_attempt_plan_sha256": "8e063a55b2f90d56aa569ac6a20f7bc26ecfc20de726af090babf20c30442651",
+  "number": 1,
+  "reason": "Operator shutdown of the host from the Windows Start menu at 2026-12-05T20:36:18Z during the first attempt (Windows System log, event 1074); an infrastructure interruption unrelated to any unit.",
+  "rule": "Section 1.5 item 2: a technical retry after an infrastructure failure unrelated to the units runs the complete plan in new folders with identical inputs, worker code, launcher run path and configuration and is labelled separately; only the launcher outside its run path and the analysis code may differ from the first attempt, a deviation recorded in DEVIATIONS.md; earlier attempts are retained unchanged and reported",
+  "worker_code_sha256_equal_to_first_attempt": {
+   "scripts/reproduce_mirp_nifti_regression.py": "7d7ce0ec09978a29c31042c78f3949dd8a08930a3b317774d3a4db97209ea6fb",
+   "scripts/revision_2026_12/e6b_common.py": "cbf13f22b521646aa486e4d71269a8ee459ae01473e5d4d1b6ddca057cc89439",
+   "scripts/revision_2026_12/e6b_mirp_worker.py": "d3b90fe750b887f9404db652882c46d5c701550f5f0656596e82c3da2bad85ab",
+   "scripts/revision_2026_12/e6b_pyradiomics_worker.py": "3b6df44ee3628d6fa2998e3831e0d540efff48ef0a0c231494c54eb77cdb1c2a",
+   "scripts/revision_2026_12/preflight.py": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88",
+   "scripts/revision_2026_12/revision_harness.py": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27",
+   "scripts/run_native_study.py": "92ad72160a04673bfaa8c1e30a44ae79494d4a022dc9fd9328b5d08a61f83130"
+  }
+ },
+ "technical_retry_reason": "Operator shutdown of the host from the Windows Start menu at 2026-12-05T20:36:18Z during the first attempt (Windows System log, event 1074); an infrastructure interruption unrelated to any unit.",
+ "timeout_seconds_per_subprocess": 300
+}
