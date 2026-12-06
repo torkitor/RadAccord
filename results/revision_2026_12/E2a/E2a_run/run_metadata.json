@@ -1,0 +1,898 @@
+{
+ "arm_folder": "E2a",
+ "attempt": "first",
+ "automatic_retry": "none (Sections 0.4 and 1.5 item 2); technical retries only under E2-L06",
+ "binding": {
+  "clarifications": {
+   "committed": true,
+   "file": "protocol/revision_2026-12/CLARIFICATIONS.md",
+   "file_sha256": "1429907326a7292f4593d32d8c16a3a3fb81dda5b105ac4e24cc8b9a52033143",
+   "pushed": true,
+   "records_sha256": true,
+   "section": "E2 \u2014 Coverage extension (Section 7)",
+   "section_found": true
+  },
+  "clarifications_sha256": "1429907326a7292f4593d32d8c16a3a3fb81dda5b105ac4e24cc8b9a52033143",
+  "deviations": {
+   "committed": true,
+   "file": "protocol/revision_2026-12/DEVIATIONS.md",
+   "file_sha256": "85eabf53e114af4cffe2861510065da1556a8cf2f1d11a5ad77165bf0e439abe",
+   "pushed": true
+  },
+  "deviations_file_sha256": "85eabf53e114af4cffe2861510065da1556a8cf2f1d11a5ad77165bf0e439abe",
+  "passed": true,
+  "reading": "E2-L12",
+  "readings": [
+   "E2-L01",
+   "E2-L02",
+   "E2-L03",
+   "E2-L04",
+   "E2-L05",
+   "E2-L06",
+   "E2-L07",
+   "E2-L08",
+   "E2-L09",
+   "E2-L10",
+   "E2-L11",
+   "E2-L12"
+  ],
+  "readings_entry": "D12",
+  "readings_sha256": "cde89a0cf3fc40418acdc29195ec56df45c6f2acd665e32295518e4a3e3204ba"
+ },
+ "checked_from_utc": "2026-12-06T09:48:02.570244+00:00",
+ "checked_until_utc": "2026-12-06T09:48:08.858871+00:00",
+ "clarifications_sha256": "1429907326a7292f4593d32d8c16a3a3fb81dda5b105ac4e24cc8b9a52033143",
+ "code_commit": "538f2789fccd88de08d219b3797e086d967a8708",
+ "code_files_sha256": {
+  "scripts/revision_2026_12/README.md": "44e84fa2a1d69405eb11e9c9ee4a46eb45bf0feac2553de99ce7e97982a73e11",
+  "scripts/revision_2026_12/analysis/e0b_gate.py": "07593892f321a482d0b3412f740173a5fceb5e48dabb420051d483ba0f5b8059",
+  "scripts/revision_2026_12/analysis/e1_analysis.py": "032e419d748cfea9ce103dab417e9cd56cc7780e435c3a9af5126989d2c6c3e7",
+  "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+  "scripts/revision_2026_12/analysis/e3_analysis.py": "a68a00846ad9e0abf6578abe0e14fe495cb9c23da27ace7889ccad421c156228",
+  "scripts/revision_2026_12/analysis/e4_analysis.py": "bef9d04fdf1d25f387a6999ef73b67f47b16c316cb51e1bfce60e0ab2253fdf7",
+  "scripts/revision_2026_12/analysis/e4_complexity.json": "600476520ecb5e4e2d8843a656926d871ee9a8e2186d1deb7283130587b25f58",
+  "scripts/revision_2026_12/analysis/e4_complexity.md": "461e8817045a89292cd0f87b6399e0b509a4b87daffe594869df0bdf7cd2d268",
+  "scripts/revision_2026_12/analysis/e5_analysis.py": "30747e9f8b7b70a13361dbad1e85615ac922648e96fb3664fbbacee072e244d2",
+  "scripts/revision_2026_12/analysis/e6a_compare.py": "736873184e641c255f501680ee82017e492d2e591472d0660e52993267c70f95",
+  "scripts/revision_2026_12/analysis/e6b_analysis.py": "5cad9a8cadc85e079ce43e60cfdabc2696a125c080e4d394e7c4b86cea278a32",
+  "scripts/revision_2026_12/bounds.py": "415e9ec5d37de9483ec99a42243fbeecfa9e7ac6346286d43e35088025afcbd5",
+  "scripts/revision_2026_12/challenge_bounds.py": "3d1f40dfbb685caf704489836d30fdf1f2eda597e9fdd302604969a6ed0bf49d",
+  "scripts/revision_2026_12/e1_worker.py": "548ad62b5a9d330381238a98715a853b1ee5b63a8e1f99074d8e200dcb7855c8",
+  "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06",
+  "scripts/revision_2026_12/e2_prepare_crops.py": "37b961f43deeb955ef75a4730f91b8f6c6494f84f397b20268d5e7f2f85b0b1f",
+  "scripts/revision_2026_12/e2e_prepare.py": "7c1eed55b3af43e0ffc0cc58db0ddd4091b78e5c92a0d0adb748ad3be4976700",
+  "scripts/revision_2026_12/e3_checks.py": "0ba1446609193102258e8d1298d30bcb5ee23ec500fb4fd2b311a2f4cafbe3b2",
+  "scripts/revision_2026_12/e3_design.py": "fba0549163a0704b61433e2004f6230197ee678696921dac1f5b673cec27df6d",
+  "scripts/revision_2026_12/e3_synthetic.py": "566442471c0a74d3aa5ad30b174891c72bd1d407274319473a1428c901a18709",
+  "scripts/revision_2026_12/e3_worker.py": "12af31b6c509159abfbfc96f23397b536fee14c26c4f2da6968fdc6be94c838b",
+  "scripts/revision_2026_12/e4_throughput.py": "78ed0779bd07dfc5b782ff66fccb9fc561f7038784a499451682d9aa2e812e44",
+  "scripts/revision_2026_12/e4_throughput_worker.py": "4906be14c4567ec78c4b203112193e93d9d39e36be9da7fb9330ad40cb1b639b",
+  "scripts/revision_2026_12/e5_common.py": "4d7eadc34873241f89e74d38ab8f7971c44937079a9122cbaa50008329695cdd",
+  "scripts/revision_2026_12/e5_spv.py": "127265486bdadbca84f2a93023d072ac321c27ba0a1499a0781132b1608d9be6",
+  "scripts/revision_2026_12/e6a_regression_launcher.py": "66d23d14a154692906270a0a5c3b650ea246790ac9f35d1ee825591b86efe88b",
+  "scripts/revision_2026_12/e6b_common.py": "cbf13f22b521646aa486e4d71269a8ee459ae01473e5d4d1b6ddca057cc89439",
+  "scripts/revision_2026_12/e6b_mirp_worker.py": "d3b90fe750b887f9404db652882c46d5c701550f5f0656596e82c3da2bad85ab",
+  "scripts/revision_2026_12/e6b_pyradiomics_worker.py": "3b6df44ee3628d6fa2998e3831e0d540efff48ef0a0c231494c54eb77cdb1c2a",
+  "scripts/revision_2026_12/predict_states.py": "9a4fbbf325c49ee7bbac56dbbe41d87ae357251abbf6da3535bab8171b983e65",
+  "scripts/revision_2026_12/preflight.py": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88",
+  "scripts/revision_2026_12/producers/__init__.py": "c5f72f6b09776ee5969909d26034b355423a0e7e91301f098b101fb06bfc2411",
+  "scripts/revision_2026_12/producers/common.py": "14d330af42e25b2c6947fd93f4e18efe2cf1d1cbf277aee8fd2e7d0b482e3969",
+  "scripts/revision_2026_12/producers/monai_producer.py": "ceb3410648df3be63193db996b9c2b986f0fd7f05aa4f6d493d666f5fc7feb06",
+  "scripts/revision_2026_12/producers/nibabel_producer.py": "11ace90aecb9042cb0da3614d53086b32d0a95071ba864d32022ba1019e677ef",
+  "scripts/revision_2026_12/producers/scipy_producer.py": "894fda0315b784a784f16f21bec1dba88d300a59a6f097236ef3837d16e378dc",
+  "scripts/revision_2026_12/producers/sitk_producer.py": "e13a655b3db6179c6c515e653125c8e06b3b1533d3cea0bb05dbaa39426c5079",
+  "scripts/revision_2026_12/producers/torchio_producer.py": "3813129c3ae0148adb59fd54874cae6842f7367b1123d7b9557f5e9770a543f8",
+  "scripts/revision_2026_12/revision_harness.diff": "7f1ddf5385e03d926e2466fc0c0bf53466aa73c2d82c1ceadd7acb5887d92e07",
+  "scripts/revision_2026_12/revision_harness.py": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27",
+  "scripts/revision_2026_12/run_e0b.py": "b54eda5118859a71dc64bf1cbcc14d702a52a8c6e2b6239b144b222a3ee66ee4",
+  "scripts/revision_2026_12/run_e1.py": "55b92301632caa0590151859aa51fd755c3961b9ecbdf96b83cdfc17ee27bfcd",
+  "scripts/revision_2026_12/run_e2.py": "77522dcd9f06bcbc9045a97dab1182f9e346472598c21a2e5d0743a7275cd676",
+  "scripts/revision_2026_12/run_e3.py": "e518d3ea73cf705375a7afc2174f4d5f3b204818bc4ba6d3624d381674796da9",
+  "scripts/revision_2026_12/run_e4.py": "3bdbeea65277a8978bab00a17426c320265afe8a7393a62f89b3ef31c89fa753",
+  "scripts/revision_2026_12/run_e5.py": "2a8e23ceeab6b02c387d5cf72947af535af177163d3b12c430ae8f0173e17386",
+  "scripts/revision_2026_12/run_e6a.py": "0e7c626d9bba6d00df336436210bb2175dd8b3f2b90f401b945b1a25c9cf510e",
+  "scripts/revision_2026_12/run_e6b.py": "e624fd3aa6801bc5810e43d7c340b9502248654a2daa5de974e36a3118143367",
+  "scripts/revision_2026_12/selftest_e1.py": "b1eab4f3fc7199011fa919501522887a6411f134f8c556564c892d2053e1b840",
+  "scripts/revision_2026_12/selftest_e2_analysis.py": "589f974e1396de883e3df80569fdd469db5c7110676abc6c4f6ca18fcd9909b9",
+  "scripts/revision_2026_12/selftest_e2_launcher.py": "5e2dc33faf9d64b688cb4f44dba0754b1064e91af2038a913d05a2d5d1ed215e",
+  "scripts/revision_2026_12/selftest_e2_plans.py": "d771a395aa84878f80550d44bd6455375c5f5036a2399cc0f56a3f6deb80cb09",
+  "scripts/revision_2026_12/selftest_e2_prepare_crops.py": "17207fb41e6cf64877a4913b2f8401e9477ff690011dc2ee3478f86965eb4ff7",
+  "scripts/revision_2026_12/selftest_e2e_prepare.py": "43c65b0bd7c04ef7a85b8988536a56b0ef41f13fa1bb7128026321557588a7f5",
+  "scripts/revision_2026_12/selftest_e2p.py": "9b8dd3e7fc40ac6cd6c93c87dad420d08ac572abc1e31379bcef0fc08aa680b5",
+  "scripts/revision_2026_12/selftest_e3.py": "89a4c13bd42672f587f9251c02bcd76e4cead64d6845061a36851a6712a3aaaa",
+  "scripts/revision_2026_12/selftest_e4.py": "64bc22ee583e73b736239f0fb1748d6bbe36aa5575aae64a0aabdb4db659b605",
+  "scripts/revision_2026_12/selftest_e5.py": "1c3b3767f22192f411300cc65e06bf1f87ed10df18a63c19615b6e71361f9b33",
+  "scripts/revision_2026_12/selftest_e6b.py": "719b8b7c92ae8c9083030f1f7b82749a1c2ff5d19bca6e48a62f7f13dc5df266",
+  "scripts/revision_2026_12/selftest_revision_harness.py": "b7455b194595c43ad66d548a9d5f4365f7bc60016f5699e82aae68b6376a9c76",
+  "scripts/revision_2026_12/timing_model.py": "7ed0a5685d4e5d151b563a97a92ceb93538c11493bfd81dd9369e1c482d9befd"
+ },
+ "code_freeze": {
+  "covered_by": {},
+  "current_e2_files_sha256": {
+   "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+   "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06",
+   "scripts/revision_2026_12/e2_prepare_crops.py": "37b961f43deeb955ef75a4730f91b8f6c6494f84f397b20268d5e7f2f85b0b1f",
+   "scripts/revision_2026_12/e2e_prepare.py": "7c1eed55b3af43e0ffc0cc58db0ddd4091b78e5c92a0d0adb748ad3be4976700",
+   "scripts/revision_2026_12/predict_states.py": "9a4fbbf325c49ee7bbac56dbbe41d87ae357251abbf6da3535bab8171b983e65",
+   "scripts/revision_2026_12/preflight.py": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88",
+   "scripts/revision_2026_12/revision_harness.py": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27",
+   "scripts/revision_2026_12/run_e2.py": "77522dcd9f06bcbc9045a97dab1182f9e346472598c21a2e5d0743a7275cd676",
+   "scripts/revision_2026_12/selftest_e2_analysis.py": "589f974e1396de883e3df80569fdd469db5c7110676abc6c4f6ca18fcd9909b9",
+   "scripts/revision_2026_12/selftest_e2_launcher.py": "5e2dc33faf9d64b688cb4f44dba0754b1064e91af2038a913d05a2d5d1ed215e",
+   "scripts/revision_2026_12/selftest_e2_plans.py": "d771a395aa84878f80550d44bd6455375c5f5036a2399cc0f56a3f6deb80cb09",
+   "scripts/revision_2026_12/selftest_e2_prepare_crops.py": "17207fb41e6cf64877a4913b2f8401e9477ff690011dc2ee3478f86965eb4ff7",
+   "scripts/revision_2026_12/selftest_e2e_prepare.py": "43c65b0bd7c04ef7a85b8988536a56b0ef41f13fa1bb7128026321557588a7f5",
+   "scripts/revision_2026_12/selftest_e2p.py": "9b8dd3e7fc40ac6cd6c93c87dad420d08ac572abc1e31379bcef0fc08aa680b5"
+  },
+  "deviations": [],
+  "differing": {},
+  "passed": true,
+  "reading": "E2-L07",
+  "records": [
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2c/prepare_preflight.json",
+    "kind": "preparation_preflight",
+    "sha256": "41461fbc6df60fa312f12b43166f20264b0232d86c8212494c05153e44ee8390",
+    "utc": "2026-12-06T07:05:53.088456+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2d/prepare_preflight.json",
+    "kind": "preparation_preflight",
+    "sha256": "d9526b73813ce0075e994e7d39a2b2a496479faa5ecb23f502e5400f961035de",
+    "utc": "2026-12-06T06:58:00.473484+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2e/hippocampus_preflight_20261206T070501087765Z.json",
+    "kind": "preparation_preflight",
+    "sha256": "fc6866224f874ea443ca9bbf8fbb9adcb699a247bed3136bfa169918746a136b",
+    "utc": "2026-12-06T07:05:01.149182+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2e/prostate_download_preflight_20261206T070503778806Z.json",
+    "kind": "preparation_preflight",
+    "sha256": "72547f4dad20971eb6f97a41b5abaa9bb8ba5f78a09f2c483100153c953f104c",
+    "utc": "2026-12-06T07:05:03.839094+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2e/prostate_extract_preflight_20261206T070531515662Z.json",
+    "kind": "preparation_preflight",
+    "sha256": "53219a3303610314aac37b151486f8d03b33cfdff8dfb04ee58e7219db4eb33b",
+    "utc": "2026-12-06T07:05:31.578379+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2e/prostate_prepare_preflight_20261206T070534065285Z.json",
+    "kind": "preparation_preflight",
+    "sha256": "952d531cfa0ba3c4ed94f2cb3e4055db0105c9cbe4fd24198f97a74affae2ca5",
+    "utc": "2026-12-06T07:05:34.130720+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2a/plans/E2a_plan_index.json",
+    "kind": "plan_index",
+    "sha256": "b8d3f2c3666a92b31bca951c0bf985531bda44f86aab5d5c358726b26af2ccef",
+    "utc": "2026-12-06T07:09:33.431365+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2b/plans/E2b_plan_index.json",
+    "kind": "plan_index",
+    "sha256": "a4b9606534ef8c48458eb7e8308786d0e0781aa45be48079472a811989bc2f64",
+    "utc": "2026-12-06T07:09:38.077246+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2c/plans/E2c_plan_index.json",
+    "kind": "plan_index",
+    "sha256": "bebbad88b3ddedf07059aa8c2e8927808b17a96c7813e540b433ca490fc69d46",
+    "utc": "2026-12-06T07:09:42.017431+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2c/plans/E2c_full_plan_index.json",
+    "kind": "plan_index",
+    "sha256": "30bb5f41a8cd2dd40d3a4d74c48d62d94544ecbc002d837cd803cb5a5ff68b4b",
+    "utc": "2026-12-06T07:09:46.925048+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2d/plans/E2d_plan_index.json",
+    "kind": "plan_index",
+    "sha256": "129ad11e3d6a1a28b9ce029e4ec72f207d1d678ad351f7a9cf040cc7dfcc97d4",
+    "utc": "2026-12-06T07:09:51.666651+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2e/plans/E2e_hippocampus_plan_index.json",
+    "kind": "plan_index",
+    "sha256": "aa0818905ce4b2ecf7dc2bc81b994d2f973850ef248ea75a0a2173ff7b355fb3",
+    "utc": "2026-12-06T07:09:55.708306+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2e/plans/E2e_prostate_plan_index.json",
+    "kind": "plan_index",
+    "sha256": "2206465d60e469b951c89cfd2726525845f05e1090f0759b1493c992e837efd0",
+    "utc": "2026-12-06T07:09:59.872448+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2P/predictions.json",
+    "kind": "predictions",
+    "sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+    "utc": "2026-12-06T08:38:23.887242+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2d/E2d_run/run_metadata.json",
+    "kind": "run_metadata",
+    "sha256": "eddb603aa512bae5dcc2a6f3d4e6e4117e09712cb44ff3dd21ebebc235c4f27f",
+    "utc": "2026-12-06T08:38:41.625321+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2e/E2e_hippocampus_run/run_metadata.json",
+    "kind": "run_metadata",
+    "sha256": "a89cdb956558ca6921c80c9abbe0c8f7240bcbc68ab55694871cbd385a9a34f4",
+    "utc": "2026-12-06T09:02:54.294980+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2e/E2e_prostate_run/run_metadata.json",
+    "kind": "run_metadata",
+    "sha256": "3675a59dc602345f1d6a29151a5c7aaf97158693e2751b7a98f2591e0e1b4b9c",
+    "utc": "2026-12-06T09:08:33.994910+00:00"
+   }
+  ]
+ },
+ "code_rule": {
+  "analysis_scripts": [
+   "scripts/revision_2026_12/analysis/e2_analysis.py"
+  ],
+  "passed": true,
+  "required_files": [
+   "scripts/revision_2026_12/analysis/e2_analysis.py",
+   "scripts/revision_2026_12/e2_plans.py",
+   "scripts/revision_2026_12/e2_prepare_crops.py",
+   "scripts/revision_2026_12/e2e_prepare.py",
+   "scripts/revision_2026_12/predict_states.py",
+   "scripts/revision_2026_12/preflight.py",
+   "scripts/revision_2026_12/revision_harness.py",
+   "scripts/revision_2026_12/run_e2.py",
+   "scripts/revision_2026_12/selftest_e2_analysis.py",
+   "scripts/revision_2026_12/selftest_e2_launcher.py",
+   "scripts/revision_2026_12/selftest_e2_plans.py",
+   "scripts/revision_2026_12/selftest_e2_prepare_crops.py",
+   "scripts/revision_2026_12/selftest_e2e_prepare.py",
+   "scripts/revision_2026_12/selftest_e2p.py"
+  ]
+ },
+ "concurrency": {
+  "first_controller_alone": false,
+  "max_concurrent_controllers": 1,
+  "rule": "one controller at a time in the order of the plan index; full-volume and context-series slots run one at a time (Section 1.5 item 5)"
+ },
+ "controller_order": [
+  "E2a_heart_pyradiomics",
+  "E2a_heart_mirp",
+  "E2a_lung_pyradiomics",
+  "E2a_lung_mirp"
+ ],
+ "controllers": [
+  {
+   "attempt_outputs": {
+    "native_vectors": "REVPRIV/E2a/vectors/E2a_heart_pyradiomics",
+    "private_logs": "REVPRIV/E2a/logs_private/E2a_heart_pyradiomics",
+    "public": "results/revision_2026_12/E2a/E2a_heart_pyradiomics"
+   },
+   "collection": "Task02_Heart",
+   "command": [
+    "<ENV_PYR>",
+    "-I",
+    "-X",
+    "utf8",
+    "-B",
+    "scripts/revision_2026_12/revision_harness.py",
+    "--engine",
+    "pyradiomics",
+    "--plan",
+    "results/revision_2026_12/E2a/plans/E2a_heart_pyradiomics_plan.json",
+    "--freeze",
+    "results/revision_2026_12/E2a/plans/E2a_heart_pyradiomics_freeze.json",
+    "--private-inputs",
+    "REVPRIV/E2a/plans/E2a_heart_pyradiomics_inputs.json",
+    "--output",
+    "results/revision_2026_12/E2a/E2a_heart_pyradiomics",
+    "--private-log-dir",
+    "REVPRIV/E2a/logs_private/E2a_heart_pyradiomics",
+    "--vector-dir",
+    "REVPRIV/E2a/vectors/E2a_heart_pyradiomics",
+    "--memory-cap-mib",
+    "12288"
+   ],
+   "context_mm": null,
+   "engine": "pyradiomics",
+   "environment": "ENV_PYR",
+   "flags": [
+    {
+     "flag": "Section 3 item 1: the full-volume identity probe on la_014 (PyRadiomics) printed the pair state, checkpoint states, ambiguity counts, preservation, feature count, timings and memory before the protocol; no feature value was printed and crop-versus-full equality was not computed.",
+     "input_id": "Task02_Heart_la_014_full",
+     "workflows": null
+    }
+   ],
+   "freeze": "results/revision_2026_12/E2a/plans/E2a_heart_pyradiomics_freeze.json",
+   "freeze_files_watched": 26,
+   "freeze_sha256": "92b2bcf1da20225f2b6cb7c2100a18745f8852542b314f5ef2c749181719fec7",
+   "harness_input_manifest": "REVPRIV/E2a/plans/E2a_heart_pyradiomics_inputs.json",
+   "harness_input_manifest_sha256": "29d2efa5935eb58bb0294cd61e00bd87176dc7b7d85ed1ba99a22d38df572c9a",
+   "inputs": 12,
+   "intention_to_evaluate_pairs": 12,
+   "kind": "full_volume",
+   "not_attempted_pairs": 0,
+   "not_constructible_pairs": 0,
+   "order": 1,
+   "outputs": {
+    "native_vectors": "REVPRIV/E2a/vectors/E2a_heart_pyradiomics",
+    "private_logs": "REVPRIV/E2a/logs_private/E2a_heart_pyradiomics",
+    "public": "results/revision_2026_12/E2a/E2a_heart_pyradiomics"
+   },
+   "plan": "results/revision_2026_12/E2a/plans/E2a_heart_pyradiomics_plan.json",
+   "plan_id": "E2a_heart_pyradiomics",
+   "plan_sha256": "661e65c29f6f760c2e85137ddea4155424cab59b6a8ab51261210c1f4cc73b31",
+   "planned_slots": 12,
+   "roi_label": 1,
+   "run_settings": {
+    "harness_options": [
+     "--vector-dir",
+     "<vector_dir>",
+     "--memory-cap-mib",
+     "12288"
+    ],
+    "max_concurrent_workers": 1,
+    "memory_cap_mib": 12288,
+    "retain_native_vectors": true,
+    "roi_label": 1,
+    "timeout_seconds_per_pair": 1800
+   },
+   "workflows": [
+    "identity_mr"
+   ]
+  },
+  {
+   "attempt_outputs": {
+    "native_vectors": "REVPRIV/E2a/vectors/E2a_heart_mirp",
+    "private_logs": "REVPRIV/E2a/logs_private/E2a_heart_mirp",
+    "public": "results/revision_2026_12/E2a/E2a_heart_mirp"
+   },
+   "collection": "Task02_Heart",
+   "command": [
+    "<ENV_MIRP_B>",
+    "-I",
+    "-X",
+    "utf8",
+    "-B",
+    "scripts/revision_2026_12/revision_harness.py",
+    "--engine",
+    "mirp",
+    "--plan",
+    "results/revision_2026_12/E2a/plans/E2a_heart_mirp_plan.json",
+    "--freeze",
+    "results/revision_2026_12/E2a/plans/E2a_heart_mirp_freeze.json",
+    "--private-inputs",
+    "REVPRIV/E2a/plans/E2a_heart_mirp_inputs.json",
+    "--output",
+    "results/revision_2026_12/E2a/E2a_heart_mirp",
+    "--private-log-dir",
+    "REVPRIV/E2a/logs_private/E2a_heart_mirp",
+    "--vector-dir",
+    "REVPRIV/E2a/vectors/E2a_heart_mirp",
+    "--memory-cap-mib",
+    "12288"
+   ],
+   "context_mm": null,
+   "engine": "mirp",
+   "environment": "ENV_MIRP_B",
+   "flags": [
+    {
+     "flag": "Section 3 item 2 (byte-identical image): the released image of la_026 has the same SHA-256 as that of la_005 (Appendix C.3). The timing-only full-volume scoping probe on la_005 under MIRP identity printed timings, memory, the ROI voxel count and the declared grid shapes for the la_005 image and label before the protocol; no decision state or feature value was printed. The memory and duration endpoints of this slot were therefore partly exposed through the identical image.",
+     "input_id": "Task02_Heart_la_026_full",
+     "workflows": [
+      "identity_mr"
+     ]
+    }
+   ],
+   "freeze": "results/revision_2026_12/E2a/plans/E2a_heart_mirp_freeze.json",
+   "freeze_files_watched": 26,
+   "freeze_sha256": "e359875a84d63aa3454ac8274173ee4bc03cd3cd915186ea6192638e3d22431a",
+   "harness_input_manifest": "REVPRIV/E2a/plans/E2a_heart_mirp_inputs.json",
+   "harness_input_manifest_sha256": "29d2efa5935eb58bb0294cd61e00bd87176dc7b7d85ed1ba99a22d38df572c9a",
+   "inputs": 12,
+   "intention_to_evaluate_pairs": 12,
+   "kind": "full_volume",
+   "not_attempted_pairs": 0,
+   "not_constructible_pairs": 0,
+   "order": 2,
+   "outputs": {
+    "native_vectors": "REVPRIV/E2a/vectors/E2a_heart_mirp",
+    "private_logs": "REVPRIV/E2a/logs_private/E2a_heart_mirp",
+    "public": "results/revision_2026_12/E2a/E2a_heart_mirp"
+   },
+   "plan": "results/revision_2026_12/E2a/plans/E2a_heart_mirp_plan.json",
+   "plan_id": "E2a_heart_mirp",
+   "plan_sha256": "f96d9f2689ed907440689e40cb8b8caf3f177e25d2002024ba476cdc66e08233",
+   "planned_slots": 12,
+   "roi_label": 1,
+   "run_settings": {
+    "harness_options": [
+     "--vector-dir",
+     "<vector_dir>",
+     "--memory-cap-mib",
+     "12288"
+    ],
+    "max_concurrent_workers": 1,
+    "memory_cap_mib": 12288,
+    "retain_native_vectors": true,
+    "roi_label": 1,
+    "timeout_seconds_per_pair": 1800
+   },
+   "workflows": [
+    "identity_mr"
+   ]
+  },
+  {
+   "attempt_outputs": {
+    "native_vectors": "REVPRIV/E2a/vectors/E2a_lung_pyradiomics",
+    "private_logs": "REVPRIV/E2a/logs_private/E2a_lung_pyradiomics",
+    "public": "results/revision_2026_12/E2a/E2a_lung_pyradiomics"
+   },
+   "collection": "Task06_Lung",
+   "command": [
+    "<ENV_PYR>",
+    "-I",
+    "-X",
+    "utf8",
+    "-B",
+    "scripts/revision_2026_12/revision_harness.py",
+    "--engine",
+    "pyradiomics",
+    "--plan",
+    "results/revision_2026_12/E2a/plans/E2a_lung_pyradiomics_plan.json",
+    "--freeze",
+    "results/revision_2026_12/E2a/plans/E2a_lung_pyradiomics_freeze.json",
+    "--private-inputs",
+    "REVPRIV/E2a/plans/E2a_lung_pyradiomics_inputs.json",
+    "--output",
+    "results/revision_2026_12/E2a/E2a_lung_pyradiomics",
+    "--private-log-dir",
+    "REVPRIV/E2a/logs_private/E2a_lung_pyradiomics",
+    "--vector-dir",
+    "REVPRIV/E2a/vectors/E2a_lung_pyradiomics",
+    "--memory-cap-mib",
+    "12288"
+   ],
+   "context_mm": null,
+   "engine": "pyradiomics",
+   "environment": "ENV_PYR",
+   "flags": [],
+   "freeze": "results/revision_2026_12/E2a/plans/E2a_lung_pyradiomics_freeze.json",
+   "freeze_files_watched": 26,
+   "freeze_sha256": "518b5f431faee8ddefb39e3b4fa22c3bbeae01135deeae8c8b73675a2bd3b022",
+   "harness_input_manifest": "REVPRIV/E2a/plans/E2a_lung_pyradiomics_inputs.json",
+   "harness_input_manifest_sha256": "e98be3a8186e4035ec4adbd1a3b04f0bf104c37ca791582aeec3ca454c0a74e0",
+   "inputs": 12,
+   "intention_to_evaluate_pairs": 12,
+   "kind": "full_volume",
+   "not_attempted_pairs": 0,
+   "not_constructible_pairs": 0,
+   "order": 3,
+   "outputs": {
+    "native_vectors": "REVPRIV/E2a/vectors/E2a_lung_pyradiomics",
+    "private_logs": "REVPRIV/E2a/logs_private/E2a_lung_pyradiomics",
+    "public": "results/revision_2026_12/E2a/E2a_lung_pyradiomics"
+   },
+   "plan": "results/revision_2026_12/E2a/plans/E2a_lung_pyradiomics_plan.json",
+   "plan_id": "E2a_lung_pyradiomics",
+   "plan_sha256": "bc85076a9c85b67f99412a930a9867773baba40474cab415c618c05b1a28f75b",
+   "planned_slots": 12,
+   "roi_label": 1,
+   "run_settings": {
+    "harness_options": [
+     "--vector-dir",
+     "<vector_dir>",
+     "--memory-cap-mib",
+     "12288"
+    ],
+    "max_concurrent_workers": 1,
+    "memory_cap_mib": 12288,
+    "retain_native_vectors": true,
+    "roi_label": 1,
+    "timeout_seconds_per_pair": 1800
+   },
+   "workflows": [
+    "identity_ct"
+   ]
+  },
+  {
+   "attempt_outputs": {
+    "native_vectors": "REVPRIV/E2a/vectors/E2a_lung_mirp",
+    "private_logs": "REVPRIV/E2a/logs_private/E2a_lung_mirp",
+    "public": "results/revision_2026_12/E2a/E2a_lung_mirp"
+   },
+   "collection": "Task06_Lung",
+   "command": [
+    "<ENV_MIRP_B>",
+    "-I",
+    "-X",
+    "utf8",
+    "-B",
+    "scripts/revision_2026_12/revision_harness.py",
+    "--engine",
+    "mirp",
+    "--plan",
+    "results/revision_2026_12/E2a/plans/E2a_lung_mirp_plan.json",
+    "--freeze",
+    "results/revision_2026_12/E2a/plans/E2a_lung_mirp_freeze.json",
+    "--private-inputs",
+    "REVPRIV/E2a/plans/E2a_lung_mirp_inputs.json",
+    "--output",
+    "results/revision_2026_12/E2a/E2a_lung_mirp",
+    "--private-log-dir",
+    "REVPRIV/E2a/logs_private/E2a_lung_mirp",
+    "--vector-dir",
+    "REVPRIV/E2a/vectors/E2a_lung_mirp",
+    "--memory-cap-mib",
+    "12288"
+   ],
+   "context_mm": null,
+   "engine": "mirp",
+   "environment": "ENV_MIRP_B",
+   "flags": [],
+   "freeze": "results/revision_2026_12/E2a/plans/E2a_lung_mirp_freeze.json",
+   "freeze_files_watched": 26,
+   "freeze_sha256": "971b6e832964bf13c2feb0bd7f32429dc1be8f4c2ded863a9fb35a31a189cf99",
+   "harness_input_manifest": "REVPRIV/E2a/plans/E2a_lung_mirp_inputs.json",
+   "harness_input_manifest_sha256": "cee901d2ea14c95ce244638505792a1e7ba87c32ec11a4520ca1c1a06d7ecf37",
+   "inputs": 8,
+   "intention_to_evaluate_pairs": 12,
+   "kind": "full_volume",
+   "not_attempted_pairs": 4,
+   "not_constructible_pairs": 0,
+   "order": 4,
+   "outputs": {
+    "native_vectors": "REVPRIV/E2a/vectors/E2a_lung_mirp",
+    "private_logs": "REVPRIV/E2a/logs_private/E2a_lung_mirp",
+    "public": "results/revision_2026_12/E2a/E2a_lung_mirp"
+   },
+   "plan": "results/revision_2026_12/E2a/plans/E2a_lung_mirp_plan.json",
+   "plan_id": "E2a_lung_mirp",
+   "plan_sha256": "698794a70665bdc26698bf5523a4a5f3309233186fddc6a9f4ed8de965ae9303",
+   "planned_slots": 8,
+   "roi_label": 1,
+   "run_settings": {
+    "harness_options": [
+     "--vector-dir",
+     "<vector_dir>",
+     "--memory-cap-mib",
+     "12288"
+    ],
+    "max_concurrent_workers": 1,
+    "memory_cap_mib": 12288,
+    "retain_native_vectors": true,
+    "roi_label": 1,
+    "timeout_seconds_per_pair": 1800
+   },
+   "workflows": [
+    "identity_ct"
+   ]
+  }
+ ],
+ "cutoff": {
+  "allowed_by": null,
+  "before_cutoff": true,
+  "checked_utc": "2026-12-06T09:48:02.749627+00:00",
+  "cutoff_utc": "2027-01-04T23:59:00+00:00",
+  "other_parts_started_utc": {},
+  "passed": true,
+  "reading": "E2-L11"
+ },
+ "deviations": [],
+ "deviations_file_sha256": "85eabf53e114af4cffe2861510065da1556a8cf2f1d11a5ad77165bf0e439abe",
+ "deviations_md_sha256_at_start": "85eabf53e114af4cffe2861510065da1556a8cf2f1d11a5ad77165bf0e439abe",
+ "e2_analysis_scripts": [
+  "scripts/revision_2026_12/analysis/e2_analysis.py"
+ ],
+ "e2_files_sha256": {
+  "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+  "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06",
+  "scripts/revision_2026_12/e2_prepare_crops.py": "37b961f43deeb955ef75a4730f91b8f6c6494f84f397b20268d5e7f2f85b0b1f",
+  "scripts/revision_2026_12/e2e_prepare.py": "7c1eed55b3af43e0ffc0cc58db0ddd4091b78e5c92a0d0adb748ad3be4976700",
+  "scripts/revision_2026_12/predict_states.py": "9a4fbbf325c49ee7bbac56dbbe41d87ae357251abbf6da3535bab8171b983e65",
+  "scripts/revision_2026_12/preflight.py": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88",
+  "scripts/revision_2026_12/revision_harness.py": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27",
+  "scripts/revision_2026_12/run_e2.py": "77522dcd9f06bcbc9045a97dab1182f9e346472598c21a2e5d0743a7275cd676",
+  "scripts/revision_2026_12/selftest_e2_analysis.py": "589f974e1396de883e3df80569fdd469db5c7110676abc6c4f6ca18fcd9909b9",
+  "scripts/revision_2026_12/selftest_e2_launcher.py": "5e2dc33faf9d64b688cb4f44dba0754b1064e91af2038a913d05a2d5d1ed215e",
+  "scripts/revision_2026_12/selftest_e2_plans.py": "d771a395aa84878f80550d44bd6455375c5f5036a2399cc0f56a3f6deb80cb09",
+  "scripts/revision_2026_12/selftest_e2_prepare_crops.py": "17207fb41e6cf64877a4913b2f8401e9477ff690011dc2ee3478f86965eb4ff7",
+  "scripts/revision_2026_12/selftest_e2e_prepare.py": "43c65b0bd7c04ef7a85b8988536a56b0ef41f13fa1bb7128026321557588a7f5",
+  "scripts/revision_2026_12/selftest_e2p.py": "9b8dd3e7fc40ac6cd6c93c87dad420d08ac572abc1e31379bcef0fc08aa680b5"
+ },
+ "environments": {
+  "ENV_MIRP_B": {
+   "equal_to_freeze": true,
+   "inventory_sha256": "e5c860cd54e9dc4266eeaa2cb8ef665dfa3cff46a28329b915f00a9b1a8f0bcf",
+   "n_packages": 34,
+   "python": "3.13.5"
+  },
+  "ENV_PYR": {
+   "equal_to_freeze": true,
+   "inventory_sha256": "2b642d7bd81b2f5a006456df734c98e2e59554714cf1d3fbf58489eb841d214f",
+   "n_packages": 16,
+   "python": "3.10.11"
+  },
+  "ENV_TOOLS": {
+   "equal_to_freeze": true,
+   "inventory_sha256": "f746061201104de29528ecc6b7d33fa5d50c120ebb95b87b3a97cc8a3f75817b",
+   "n_packages": 542,
+   "python": "3.13.17"
+  }
+ },
+ "experiment": "E2",
+ "head_at_checks": {
+  "branch": "revision-2026-12",
+  "commit": "538f2789fccd88de08d219b3797e086d967a8708"
+ },
+ "host_at_start": {
+  "other_revision_processes": []
+ },
+ "inventory_probe_sha256": "d372a078e259985336b90aae2c0492732ef7687be4de93d678ee694f585b4759",
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "later_items_with_attempt": [],
+ "launch_readings_sha256": "cde89a0cf3fc40418acdc29195ec56df45c6f2acd665e32295518e4a3e3204ba",
+ "launched_after": [
+  "E5",
+  "E6b",
+  "E3",
+  "E4",
+  "E2d",
+  "E2e_hippocampus",
+  "E2e_prostate"
+ ],
+ "launcher": {
+  "file": "scripts/revision_2026_12/run_e2.py",
+  "interpreter_environment": "ENV_TOOLS",
+  "python_version": "3.13.17",
+  "sha256": "77522dcd9f06bcbc9045a97dab1182f9e346472598c21a2e5d0743a7275cd676"
+ },
+ "operator_rule": "nothing in this repository is edited, committed, stashed or cleaned while the arm runs",
+ "order": {
+  "E2d": {
+   "attempts": {
+    "first": {
+     "file": "results/revision_2026_12/E2d/E2d_run/run_record.json",
+     "interrupted": null,
+     "run_record_sha256": "074d9fc23a3b869a403ecde4330a2f687cca0bb238a5b49a5be7c20c967dad30"
+    }
+   },
+   "run_record_sha256": "074d9fc23a3b869a403ecde4330a2f687cca0bb238a5b49a5be7c20c967dad30",
+   "status": "run_record"
+  },
+  "E2e_hippocampus": {
+   "attempts": {
+    "first": {
+     "file": "results/revision_2026_12/E2e/E2e_hippocampus_run/run_record.json",
+     "interrupted": null,
+     "run_record_sha256": "dc1ebfa69dd00338bc34a2184ae1dd5b119a6f107a6770b855d62e9f631d2ed9"
+    }
+   },
+   "run_record_sha256": "dc1ebfa69dd00338bc34a2184ae1dd5b119a6f107a6770b855d62e9f631d2ed9",
+   "status": "run_record"
+  },
+  "E2e_prostate": {
+   "attempts": {
+    "first": {
+     "file": "results/revision_2026_12/E2e/E2e_prostate_run/run_record.json",
+     "interrupted": null,
+     "run_record_sha256": "17dc89670becd6583e273fc95dd8d542e4296d3d0c63b1ba3faa2581e403f91f"
+    }
+   },
+   "run_record_sha256": "17dc89670becd6583e273fc95dd8d542e4296d3d0c63b1ba3faa2581e403f91f",
+   "status": "run_record"
+  },
+  "E3": {
+   "cites": "D6",
+   "file": "results/revision_2026_12/E3/run_record.json",
+   "run_record_sha256": "2bdba7d37425663f90b4f9800c6a4a5b4556988bef325f416b7f9d896dc351e1",
+   "status": "run_record"
+  },
+  "E4": {
+   "cites": "D6",
+   "file": "results/revision_2026_12/E4/run_record.json",
+   "run_record_sha256": "e3b26ebcbf68e6e762a7d43a6c0de3d80cfa0d380555ec8c4df5b9e65fcd2083",
+   "status": "run_record"
+  },
+  "E5": {
+   "cites": "D6",
+   "file": "results/revision_2026_12/E5/run_record.json",
+   "run_record_sha256": "02bd798fa57d92bd13611c9501b29e205f7bcf989acc08c71c5715d2cc1f4253",
+   "status": "run_record"
+  },
+  "E6b": {
+   "cites": "D6",
+   "file": "results/revision_2026_12/E6b/run_record.json",
+   "run_record_sha256": "69e2b252daaf29771b6601fe200ea95b34fd7ccfa9b0dc5f14fe25867a585f52",
+   "status": "run_record"
+  }
+ },
+ "order_exceptions": {},
+ "order_rule": "Section 4 as amended by D6 and D7: E5, E6b, E3 and E4 have their run records before any E2 arm; then E2d, E2e Hippocampus, E2e Prostate, E2a, E2b, E2c (context series) and E2c_full in this order. An earlier item without its run records refuses the launch unless it is named with --order-exception ITEM=D<k> (a committed DEVIATIONS.md entry that names the item) or ITEM=absent (an E2 plan set that predictions.json records as absent); a later item that already has an attempt refuses it unless it is named with ITEM=D<k>.",
+ "plan_set": "E2a",
+ "plans": {
+  "denominators": {
+   "by_plan": {
+    "E2a_heart_mirp": {
+     "collection": "Task02_Heart",
+     "context_mm": null,
+     "engine": "mirp",
+     "intention_to_evaluate_pairs": 12,
+     "kind": "full_volume",
+     "not_attempted_pairs": 0,
+     "not_constructible_pairs": 0,
+     "not_planned_pairs": 0,
+     "planned_pairs": 12,
+     "roi_label": 1
+    },
+    "E2a_heart_pyradiomics": {
+     "collection": "Task02_Heart",
+     "context_mm": null,
+     "engine": "pyradiomics",
+     "intention_to_evaluate_pairs": 12,
+     "kind": "full_volume",
+     "not_attempted_pairs": 0,
+     "not_constructible_pairs": 0,
+     "not_planned_pairs": 0,
+     "planned_pairs": 12,
+     "roi_label": 1
+    },
+    "E2a_lung_mirp": {
+     "collection": "Task06_Lung",
+     "context_mm": null,
+     "engine": "mirp",
+     "intention_to_evaluate_pairs": 12,
+     "kind": "full_volume",
+     "not_attempted_pairs": 4,
+     "not_constructible_pairs": 0,
+     "not_planned_pairs": 4,
+     "planned_pairs": 8,
+     "roi_label": 1
+    },
+    "E2a_lung_pyradiomics": {
+     "collection": "Task06_Lung",
+     "context_mm": null,
+     "engine": "pyradiomics",
+     "intention_to_evaluate_pairs": 12,
+     "kind": "full_volume",
+     "not_attempted_pairs": 0,
+     "not_constructible_pairs": 0,
+     "not_planned_pairs": 0,
+     "planned_pairs": 12,
+     "roi_label": 1
+    }
+   },
+   "intention_to_evaluate_pairs": 48,
+   "not_attempted_pairs": 4,
+   "not_constructible_pairs": 0,
+   "not_planned_pairs": 4,
+   "planned_pairs": 44
+  },
+  "generator": {
+   "file": "scripts/revision_2026_12/e2_plans.py",
+   "sha256": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+  },
+  "harness": {
+   "file": "scripts/revision_2026_12/revision_harness.py",
+   "plan_and_freeze_functions": "identical to scripts/run_operational_benchmark.py (SHA-256 6f59270cbb718fdcc54b9704354daba9e6afa19d370df8efbc9c74252e75caa5)",
+   "sha256": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27"
+  },
+  "index": "results/revision_2026_12/E2a/plans/E2a_plan_index.json",
+  "index_sha256": "b8d3f2c3666a92b31bca951c0bf985531bda44f86aab5d5c358726b26af2ccef",
+  "not_created": [],
+  "not_planned_record": {
+   "file": "results/revision_2026_12/E2a/plans/E2a_not_planned.json",
+   "sha256": "dbfec4174486eaf4f62742b630809976d0e9189d1c4df1465d4b9ff8d8961d98"
+  },
+  "private_record_sha256": "817e4c69cd524740b8c0cadeff384f8779ea530ed6e83d30c2915559a211762d",
+  "verified_plans": 4
+ },
+ "power_at_start": {
+  "ac_line": "online",
+  "available": true,
+  "battery_percent": 100,
+  "battery_saver": false,
+  "power_mode_overlay": {
+   "guid": "ded574b5-45a0-4f42-8737-46345c09c238",
+   "name": "Best performance"
+  },
+  "power_scheme": {
+   "guid": "27fa6203-3987-4dcc-918d-748559d549ec",
+   "name": "custom"
+  },
+  "utc": "2026-12-06T09:48:08.897275+00:00"
+ },
+ "predictions": {
+  "arm_planned_slots": 44,
+  "arm_plans_covered": 4,
+  "arm_slots_covered": 44,
+  "arm_slots_covered_without_prediction": {
+   "not_attempted": 1
+  },
+  "arm_slots_predicted": 43,
+  "committed_and_unmodified": true,
+  "coverage_by_plan": {
+   "E2a_heart_mirp": {
+    "covered": 12,
+    "covered_without_prediction": {},
+    "planned_slots": 12,
+    "predicted": 12
+   },
+   "E2a_heart_pyradiomics": {
+    "covered": 12,
+    "covered_without_prediction": {},
+    "planned_slots": 12,
+    "predicted": 12
+   },
+   "E2a_lung_mirp": {
+    "covered": 8,
+    "covered_without_prediction": {},
+    "planned_slots": 8,
+    "predicted": 8
+   },
+   "E2a_lung_pyradiomics": {
+    "covered": 12,
+    "covered_without_prediction": {
+     "not_attempted": 1
+    },
+    "planned_slots": 12,
+    "predicted": 11
+   }
+  },
+  "file": "results/revision_2026_12/E2P/predictions.json",
+  "first_e2_launch": false,
+  "last_commit": "f0c1de9d94158fb9b49983a25f076d0a7cb4ab0a",
+  "plan_sets_with_index_at_first_launch": null,
+  "plans_checked": 4,
+  "recorded_by_earlier_attempts": {
+   "E2d": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+   "E2e_hippocampus": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+   "E2e_prostate": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+  },
+  "schema": "radaccord-revision-e2p-predictions-1",
+  "sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+ },
+ "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+ "preflight_passed": true,
+ "protocol_files_sha256_at_start": {
+  "protocol/revision_2026-12/DEVIATIONS.md": "85eabf53e114af4cffe2861510065da1556a8cf2f1d11a5ad77165bf0e439abe",
+  "protocol/revision_2026-12/REVISION_PROTOCOL.md": "36a487de43183fd0a0bd66da45f43834a08c466ce6bb44829b128e0556662b9a",
+  "protocol/revision_2026-12/revision_protocol.json": "3ba9f915448a584dcd068ca7a58fece01a01176fbc682062ff101f4fe111f68b"
+ },
+ "protocol_id": "radaccord-revision-2026-12",
+ "protocol_section": "7.2",
+ "public_push_state": {
+  "note": "as last fetched or pushed; a push recorded by the repository host is the public timestamp",
+  "remote_branches_containing_head": [
+   "github/revision-2026-12"
+  ]
+ },
+ "readings_entry": "D12",
+ "recorded_before_first_worker_utc": "2026-12-06T09:48:08.913451+00:00",
+ "revision_freeze_sha256": "e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be",
+ "schema": "radaccord-revision-e2-run-metadata-1",
+ "status_label": null,
+ "technical_retry": null
+}
