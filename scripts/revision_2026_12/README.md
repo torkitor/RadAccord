@@ -43,6 +43,13 @@ All code of the revision protocol lives here (`protocol/revision_2026-12/REVISIO
 | `producers/` | E3 producers: SimpleITK, nibabel and nibabel.processing, scipy.ndimage, MONAI, TorchIO. |
 | `analysis/e3_analysis.py` | E3 tables T-E3.1 to T-E3.3. |
 | `e3_synthetic.py`, `selftest_e3.py` | E3 synthetic inputs and self-test. |
+| `e2_prepare_crops.py` | E2 input preparation (Sections 7.4 and 7.5): the Lung 30- and 60-mm context crops (E2c), after a replication of the frozen 10-mm crops, and the 10-mm crops of the 59 never-used sources (E2d), with the frozen selector and crop procedure. |
+| `e2e_prepare.py` | E2e preparation of the multilabel sources (Section 7.6): Hippocampus label eligibility; Task05_Prostate download (MD5-verified), T2 extraction and eligibility. |
+| `e2_plans.py` | E2 plans, freezes and harness input manifests for the seven plan sets (E2a, E2b, E2c, E2c_full, E2d, E2e_hippocampus, E2e_prostate), with the not-planned records of the memory rule and the eligibility rules; preparation readings and their amendment. |
+| `predict_states.py` | E2-P (Section 7.1): source-only prediction of the checkpoint and pair states of every planned E2 slot, computed and committed before any E2 extraction; one fresh worker per slot, memory classes, written-once `predictions.json`. |
+| `run_e2.py` | E2 extraction launcher (Sections 7.2-7.6): one subcommand per arm in the order of Section 4 as amended by D6, with the E2-P gate, plan verification, close-out and technical retry. |
+| `analysis/e2_analysis.py` | E2 tables T-E2.1 to T-E2.5 and F-E2, including the scoring of E2-P. |
+| `selftest_e2_prepare_crops.py`, `selftest_e2e_prepare.py`, `selftest_e2_plans.py`, `selftest_e2p.py`, `selftest_e2_launcher.py`, `selftest_e2_analysis.py` | E2 self-tests on synthetic inputs; Part H of `selftest_e2p.py` also checks the E2-P worker on the 144 frozen slots (`--roots`). |
 
 Each experiment's execution code and analysis script is committed before that experiment starts; its run record lists the commit and the SHA-256 of every file in this folder.
 
