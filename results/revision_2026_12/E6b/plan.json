@@ -1,0 +1,3031 @@
+{
+ "code_sha256": {
+  "scripts/reproduce_mirp_nifti_regression.py": "7d7ce0ec09978a29c31042c78f3949dd8a08930a3b317774d3a4db97209ea6fb",
+  "scripts/revision_2026_12/analysis/e6b_analysis.py": "68a3f039c4bb29af6f6cfa5a6f0ff27eea7ce0f6659ed67b222202d5ba4e6ac8",
+  "scripts/revision_2026_12/e6b_common.py": "cbf13f22b521646aa486e4d71269a8ee459ae01473e5d4d1b6ddca057cc89439",
+  "scripts/revision_2026_12/e6b_mirp_worker.py": "d3b90fe750b887f9404db652882c46d5c701550f5f0656596e82c3da2bad85ab",
+  "scripts/revision_2026_12/e6b_pyradiomics_worker.py": "3b6df44ee3628d6fa2998e3831e0d540efff48ef0a0c231494c54eb77cdb1c2a",
+  "scripts/revision_2026_12/preflight.py": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88",
+  "scripts/revision_2026_12/revision_harness.py": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27",
+  "scripts/revision_2026_12/run_e6b.py": "4264e0175a7023558a414d87caf1eee7dbdd26300ce34a5e2ab259a24003d100",
+  "scripts/run_native_study.py": "92ad72160a04673bfaa8c1e30a44ae79494d4a022dc9fd9328b5d08a61f83130"
+ },
+ "concurrency": "serial",
+ "counts": {
+  "exports": 144,
+  "source_extractions": 12,
+  "subprocesses_if_all_complete": 300,
+  "units": 156
+ },
+ "experiment": "E6b",
+ "export_calls": "import_image(image=constructed, image_modality=\"mr\")[0] -> read_image(to_numpy=False) -> .write(directory, file_name=\"exported\", file_format=\"nifti\")",
+ "frozen_script_sha256": "7d7ce0ec09978a29c31042c78f3949dd8a08930a3b317774d3a4db97209ea6fb",
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "mask_mapping": {
+  "environment": "ENV_PYR",
+  "method": "sitk.Resample(independent mask, exported image, identity transform, sitkNearestNeighbor, default 0, mask pixel type)"
+ },
+ "mirp_versions": [
+  {
+   "environment": "ENV_HIST_241",
+   "mirp_version": "2.4.1"
+  },
+  {
+   "environment": "ENV_HIST_242",
+   "mirp_version": "2.4.2"
+  }
+ ],
+ "mode": "study",
+ "native_threads": 1,
+ "obliquity_cases": [
+  {
+   "case": "z00",
+   "degrees_about_world_z": 0,
+   "kind": "about_world_z",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "case": "z02",
+   "degrees_about_world_z": 2,
+   "kind": "about_world_z",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ]
+  },
+  {
+   "case": "z05",
+   "degrees_about_world_z": 5,
+   "kind": "about_world_z",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ]
+  },
+  {
+   "case": "z10",
+   "degrees_about_world_z": 10,
+   "kind": "about_world_z",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ]
+  },
+  {
+   "case": "z20",
+   "degrees_about_world_z": 20,
+   "kind": "about_world_z",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ]
+  },
+  {
+   "case": "xyz",
+   "degrees_about_world_z": null,
+   "kind": "three_axis",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ]
+  }
+ ],
+ "operator_checker_sha256": "fe2ee69516be4f3abd265ea5f5d199ef97397f9dec222173f778fabfe66eb8b7",
+ "protocol_id": "radaccord-revision-2026-12",
+ "protocol_section": "11.2",
+ "pyradiomics": {
+  "config": {
+   "imageType": {
+    "Original": {}
+   },
+   "setting": {
+    "binCount": 32
+   }
+  },
+  "config_sha256": "0cdd4e187fda8840c3dd60df917dce1040f27fabe2b4ff7ca74a6a6a88488faa",
+  "environment": "ENV_PYR",
+  "expected_feature_count": 107,
+  "label": 1,
+  "workflow": "identity_mr"
+ },
+ "reporting_label": "Constructed propagation scenario for a documented, corrected defect; not an incident analysis or an estimate of how often such pipelines occur.",
+ "retry": "none",
+ "rotation": "R = _rotation(x, y, z) = Rz Ry Rx of scripts/reproduce_mirp_nifti_regression.py; A_theta[:3, :3] = R A[:3, :3]; A_theta[:3, 3] = A[:3, 3]; arrays unchanged; written with the frozen _write_input (NiBabel; sform = qform = A_theta, codes 1, mm)",
+ "run_code_files": [
+  "scripts/revision_2026_12/run_e6b.py",
+  "scripts/revision_2026_12/e6b_common.py",
+  "scripts/revision_2026_12/e6b_mirp_worker.py",
+  "scripts/revision_2026_12/e6b_pyradiomics_worker.py",
+  "scripts/revision_2026_12/preflight.py",
+  "scripts/revision_2026_12/revision_harness.py",
+  "scripts/reproduce_mirp_nifti_regression.py",
+  "scripts/run_native_study.py"
+ ],
+ "schema": "radaccord-revision-e6b-plan-1",
+ "sources": [
+  {
+   "collection": "Task02_Heart",
+   "id": "Task02_Heart_la_014",
+   "image_sha256": "517491ea1e39878550477ac38b8fa67d5ca25add9c24f3aef64616466c3935bb",
+   "mask_sha256": "e677363b98d7ad91390f1b162d9fcce00ec9973efe2e8b7340b35c1792d2ce8d",
+   "modality": "mr",
+   "selection_rank": 1
+  },
+  {
+   "collection": "Task02_Heart",
+   "id": "Task02_Heart_la_007",
+   "image_sha256": "b6b907dd83372f952fa1c45dcf0abaf7c238249d8b427fac46e380d86bd2d197",
+   "mask_sha256": "a8bf626bdba452053b0760dda17a51716228d2b58f198271a7d3f356c3ba5b98",
+   "modality": "mr",
+   "selection_rank": 2
+  },
+  {
+   "collection": "Task02_Heart",
+   "id": "Task02_Heart_la_029",
+   "image_sha256": "46ff56c6b66d2b688b849f30d4996c2d964027306cd6eef61e80b6f24d61012d",
+   "mask_sha256": "566bd19d2960620012d5d8ca9b5950098b738be99f5ffc5c3afe1120113dac0d",
+   "modality": "mr",
+   "selection_rank": 3
+  },
+  {
+   "collection": "Task02_Heart",
+   "id": "Task02_Heart_la_009",
+   "image_sha256": "58de6c73322f6d96a61608db4abb304b3c2f93c1443e9e616d7bbe811394d0ab",
+   "mask_sha256": "b9ea53aae9df98dbd4635712d66cdfc507d51f7c22f4223f9611f1759abaaf94",
+   "modality": "mr",
+   "selection_rank": 4
+  },
+  {
+   "collection": "Task02_Heart",
+   "id": "Task02_Heart_la_003",
+   "image_sha256": "478c7043dffc0fafd14969974c2b66ce05f698aa5d7752a9933ca96504afa268",
+   "mask_sha256": "fb58fc836b30a1d490151964d6ef4be7b801e8d443a166574747ff9e4d9665d0",
+   "modality": "mr",
+   "selection_rank": 5
+  },
+  {
+   "collection": "Task02_Heart",
+   "id": "Task02_Heart_la_017",
+   "image_sha256": "c1ac3623c9fe41322a314fff3f5db393e61697524ad438561cb00c58c84a9502",
+   "mask_sha256": "bffb925824954bb96abafd4ea05707a43f5d626760c38874b37a44ee6e827369",
+   "modality": "mr",
+   "selection_rank": 6
+  },
+  {
+   "collection": "Task02_Heart",
+   "id": "Task02_Heart_la_011",
+   "image_sha256": "146173f90234d0dcccec3e6508116b8e3b59c5606c2ae41df0696e5c7169f938",
+   "mask_sha256": "e5b1d98f9f071362ea4d4b8594c34c62aab50eca992cdbb17b6191884d4fcaf8",
+   "modality": "mr",
+   "selection_rank": 7
+  },
+  {
+   "collection": "Task02_Heart",
+   "id": "Task02_Heart_la_030",
+   "image_sha256": "30a1edccadcca7effdd712f0667674074b9a177281d52f6910a9ff628d7ce613",
+   "mask_sha256": "04d35cd5acc1e5868c757e6821670f5eef81b81de4bbed985def526feac31035",
+   "modality": "mr",
+   "selection_rank": 8
+  },
+  {
+   "collection": "Task02_Heart",
+   "id": "Task02_Heart_la_020",
+   "image_sha256": "aa994bdc15431345d4021426b6649ab7cd320917cee29b65bd8875b7040a5c8b",
+   "mask_sha256": "0c4f774d4f5c18b4118cafd567183661d64880fd0ac1cd562757f410c1e58e8f",
+   "modality": "mr",
+   "selection_rank": 9
+  },
+  {
+   "collection": "Task02_Heart",
+   "id": "Task02_Heart_la_021",
+   "image_sha256": "149498cc797783dbff28c9ac745259c3a57c906d95305b69bb0f43f737d918f0",
+   "mask_sha256": "c7a9b2090a7d4c97f8a978b8cd1d07578c7e25b53fad60fb359002b8c84d7ef5",
+   "modality": "mr",
+   "selection_rank": 10
+  },
+  {
+   "collection": "Task02_Heart",
+   "id": "Task02_Heart_la_026",
+   "image_sha256": "1397c608d6c328c479140cdade32ed92e084ec9296d688e51ac461d280ea9880",
+   "mask_sha256": "99708a02231baa844c0fa06a3b68239c43314a3b1500e7d9800c8c798ddc7e7c",
+   "modality": "mr",
+   "selection_rank": 11
+  },
+  {
+   "collection": "Task02_Heart",
+   "id": "Task02_Heart_la_023",
+   "image_sha256": "2963135851c71d1b552b8dc966e389a0eb58475e4f8a87aa6ac53914cea4fa6c",
+   "mask_sha256": "4c62e2fae33ae476640070bb90260f133712d5b00c50079bf79031e104d65283",
+   "modality": "mr",
+   "selection_rank": 12
+  }
+ ],
+ "stop_rules": "The run stops, keeping every unit not yet run as unstarted with the stop reason, if a worker reports an identity mismatch (Section 1.2) or if a file of run_code_files or a plan file differs from its SHA-256 before a stage.",
+ "stored_regression_records_sha256": {
+  "2.4.1": "3ebdb595ecf4676f3ea41eeb3af95d53ae6c14abd21b97f2ad3569b85e917f33",
+  "2.4.2": "86a18030ca12ac1fc46c44fd4d9d7c6f15d0c0ecb64ae335f120ea41cc5238f4"
+ },
+ "threshold_iqr_fraction": 0.1,
+ "timeout_seconds_per_subprocess": 300,
+ "units": [
+  {
+   "case": null,
+   "environment": null,
+   "kind": "source_extraction",
+   "mirp_version": null,
+   "rotation_radians": null,
+   "source_id": "Task02_Heart_la_014",
+   "stages": [
+    "pyradiomics_source"
+   ],
+   "unit": "Task02_Heart_la_014.source",
+   "unit_index": 0
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_014",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_014.z00.mirp241",
+   "unit_index": 1
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_014",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_014.z00.mirp242",
+   "unit_index": 2
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_014",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_014.z02.mirp241",
+   "unit_index": 3
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_014",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_014.z02.mirp242",
+   "unit_index": 4
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_014",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_014.z05.mirp241",
+   "unit_index": 5
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_014",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_014.z05.mirp242",
+   "unit_index": 6
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_014",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_014.z10.mirp241",
+   "unit_index": 7
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_014",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_014.z10.mirp242",
+   "unit_index": 8
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_014",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_014.z20.mirp241",
+   "unit_index": 9
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_014",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_014.z20.mirp242",
+   "unit_index": 10
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_014",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_014.xyz.mirp241",
+   "unit_index": 11
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_014",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_014.xyz.mirp242",
+   "unit_index": 12
+  },
+  {
+   "case": null,
+   "environment": null,
+   "kind": "source_extraction",
+   "mirp_version": null,
+   "rotation_radians": null,
+   "source_id": "Task02_Heart_la_007",
+   "stages": [
+    "pyradiomics_source"
+   ],
+   "unit": "Task02_Heart_la_007.source",
+   "unit_index": 13
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_007",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_007.z00.mirp241",
+   "unit_index": 14
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_007",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_007.z00.mirp242",
+   "unit_index": 15
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_007",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_007.z02.mirp241",
+   "unit_index": 16
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_007",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_007.z02.mirp242",
+   "unit_index": 17
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_007",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_007.z05.mirp241",
+   "unit_index": 18
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_007",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_007.z05.mirp242",
+   "unit_index": 19
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_007",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_007.z10.mirp241",
+   "unit_index": 20
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_007",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_007.z10.mirp242",
+   "unit_index": 21
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_007",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_007.z20.mirp241",
+   "unit_index": 22
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_007",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_007.z20.mirp242",
+   "unit_index": 23
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_007",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_007.xyz.mirp241",
+   "unit_index": 24
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_007",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_007.xyz.mirp242",
+   "unit_index": 25
+  },
+  {
+   "case": null,
+   "environment": null,
+   "kind": "source_extraction",
+   "mirp_version": null,
+   "rotation_radians": null,
+   "source_id": "Task02_Heart_la_029",
+   "stages": [
+    "pyradiomics_source"
+   ],
+   "unit": "Task02_Heart_la_029.source",
+   "unit_index": 26
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_029",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_029.z00.mirp241",
+   "unit_index": 27
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_029",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_029.z00.mirp242",
+   "unit_index": 28
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_029",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_029.z02.mirp241",
+   "unit_index": 29
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_029",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_029.z02.mirp242",
+   "unit_index": 30
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_029",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_029.z05.mirp241",
+   "unit_index": 31
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_029",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_029.z05.mirp242",
+   "unit_index": 32
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_029",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_029.z10.mirp241",
+   "unit_index": 33
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_029",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_029.z10.mirp242",
+   "unit_index": 34
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_029",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_029.z20.mirp241",
+   "unit_index": 35
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_029",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_029.z20.mirp242",
+   "unit_index": 36
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_029",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_029.xyz.mirp241",
+   "unit_index": 37
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_029",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_029.xyz.mirp242",
+   "unit_index": 38
+  },
+  {
+   "case": null,
+   "environment": null,
+   "kind": "source_extraction",
+   "mirp_version": null,
+   "rotation_radians": null,
+   "source_id": "Task02_Heart_la_009",
+   "stages": [
+    "pyradiomics_source"
+   ],
+   "unit": "Task02_Heart_la_009.source",
+   "unit_index": 39
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_009",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_009.z00.mirp241",
+   "unit_index": 40
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_009",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_009.z00.mirp242",
+   "unit_index": 41
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_009",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_009.z02.mirp241",
+   "unit_index": 42
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_009",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_009.z02.mirp242",
+   "unit_index": 43
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_009",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_009.z05.mirp241",
+   "unit_index": 44
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_009",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_009.z05.mirp242",
+   "unit_index": 45
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_009",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_009.z10.mirp241",
+   "unit_index": 46
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_009",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_009.z10.mirp242",
+   "unit_index": 47
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_009",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_009.z20.mirp241",
+   "unit_index": 48
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_009",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_009.z20.mirp242",
+   "unit_index": 49
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_009",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_009.xyz.mirp241",
+   "unit_index": 50
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_009",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_009.xyz.mirp242",
+   "unit_index": 51
+  },
+  {
+   "case": null,
+   "environment": null,
+   "kind": "source_extraction",
+   "mirp_version": null,
+   "rotation_radians": null,
+   "source_id": "Task02_Heart_la_003",
+   "stages": [
+    "pyradiomics_source"
+   ],
+   "unit": "Task02_Heart_la_003.source",
+   "unit_index": 52
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_003",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_003.z00.mirp241",
+   "unit_index": 53
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_003",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_003.z00.mirp242",
+   "unit_index": 54
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_003",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_003.z02.mirp241",
+   "unit_index": 55
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_003",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_003.z02.mirp242",
+   "unit_index": 56
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_003",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_003.z05.mirp241",
+   "unit_index": 57
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_003",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_003.z05.mirp242",
+   "unit_index": 58
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_003",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_003.z10.mirp241",
+   "unit_index": 59
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_003",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_003.z10.mirp242",
+   "unit_index": 60
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_003",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_003.z20.mirp241",
+   "unit_index": 61
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_003",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_003.z20.mirp242",
+   "unit_index": 62
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_003",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_003.xyz.mirp241",
+   "unit_index": 63
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_003",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_003.xyz.mirp242",
+   "unit_index": 64
+  },
+  {
+   "case": null,
+   "environment": null,
+   "kind": "source_extraction",
+   "mirp_version": null,
+   "rotation_radians": null,
+   "source_id": "Task02_Heart_la_017",
+   "stages": [
+    "pyradiomics_source"
+   ],
+   "unit": "Task02_Heart_la_017.source",
+   "unit_index": 65
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_017",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_017.z00.mirp241",
+   "unit_index": 66
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_017",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_017.z00.mirp242",
+   "unit_index": 67
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_017",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_017.z02.mirp241",
+   "unit_index": 68
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_017",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_017.z02.mirp242",
+   "unit_index": 69
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_017",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_017.z05.mirp241",
+   "unit_index": 70
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_017",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_017.z05.mirp242",
+   "unit_index": 71
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_017",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_017.z10.mirp241",
+   "unit_index": 72
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_017",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_017.z10.mirp242",
+   "unit_index": 73
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_017",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_017.z20.mirp241",
+   "unit_index": 74
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_017",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_017.z20.mirp242",
+   "unit_index": 75
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_017",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_017.xyz.mirp241",
+   "unit_index": 76
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_017",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_017.xyz.mirp242",
+   "unit_index": 77
+  },
+  {
+   "case": null,
+   "environment": null,
+   "kind": "source_extraction",
+   "mirp_version": null,
+   "rotation_radians": null,
+   "source_id": "Task02_Heart_la_011",
+   "stages": [
+    "pyradiomics_source"
+   ],
+   "unit": "Task02_Heart_la_011.source",
+   "unit_index": 78
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_011",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_011.z00.mirp241",
+   "unit_index": 79
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_011",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_011.z00.mirp242",
+   "unit_index": 80
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_011",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_011.z02.mirp241",
+   "unit_index": 81
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_011",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_011.z02.mirp242",
+   "unit_index": 82
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_011",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_011.z05.mirp241",
+   "unit_index": 83
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_011",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_011.z05.mirp242",
+   "unit_index": 84
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_011",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_011.z10.mirp241",
+   "unit_index": 85
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_011",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_011.z10.mirp242",
+   "unit_index": 86
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_011",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_011.z20.mirp241",
+   "unit_index": 87
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_011",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_011.z20.mirp242",
+   "unit_index": 88
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_011",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_011.xyz.mirp241",
+   "unit_index": 89
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_011",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_011.xyz.mirp242",
+   "unit_index": 90
+  },
+  {
+   "case": null,
+   "environment": null,
+   "kind": "source_extraction",
+   "mirp_version": null,
+   "rotation_radians": null,
+   "source_id": "Task02_Heart_la_030",
+   "stages": [
+    "pyradiomics_source"
+   ],
+   "unit": "Task02_Heart_la_030.source",
+   "unit_index": 91
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_030",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_030.z00.mirp241",
+   "unit_index": 92
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_030",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_030.z00.mirp242",
+   "unit_index": 93
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_030",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_030.z02.mirp241",
+   "unit_index": 94
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_030",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_030.z02.mirp242",
+   "unit_index": 95
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_030",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_030.z05.mirp241",
+   "unit_index": 96
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_030",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_030.z05.mirp242",
+   "unit_index": 97
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_030",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_030.z10.mirp241",
+   "unit_index": 98
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_030",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_030.z10.mirp242",
+   "unit_index": 99
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_030",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_030.z20.mirp241",
+   "unit_index": 100
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_030",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_030.z20.mirp242",
+   "unit_index": 101
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_030",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_030.xyz.mirp241",
+   "unit_index": 102
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_030",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_030.xyz.mirp242",
+   "unit_index": 103
+  },
+  {
+   "case": null,
+   "environment": null,
+   "kind": "source_extraction",
+   "mirp_version": null,
+   "rotation_radians": null,
+   "source_id": "Task02_Heart_la_020",
+   "stages": [
+    "pyradiomics_source"
+   ],
+   "unit": "Task02_Heart_la_020.source",
+   "unit_index": 104
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_020",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_020.z00.mirp241",
+   "unit_index": 105
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_020",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_020.z00.mirp242",
+   "unit_index": 106
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_020",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_020.z02.mirp241",
+   "unit_index": 107
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_020",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_020.z02.mirp242",
+   "unit_index": 108
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_020",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_020.z05.mirp241",
+   "unit_index": 109
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_020",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_020.z05.mirp242",
+   "unit_index": 110
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_020",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_020.z10.mirp241",
+   "unit_index": 111
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_020",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_020.z10.mirp242",
+   "unit_index": 112
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_020",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_020.z20.mirp241",
+   "unit_index": 113
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_020",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_020.z20.mirp242",
+   "unit_index": 114
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_020",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_020.xyz.mirp241",
+   "unit_index": 115
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_020",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_020.xyz.mirp242",
+   "unit_index": 116
+  },
+  {
+   "case": null,
+   "environment": null,
+   "kind": "source_extraction",
+   "mirp_version": null,
+   "rotation_radians": null,
+   "source_id": "Task02_Heart_la_021",
+   "stages": [
+    "pyradiomics_source"
+   ],
+   "unit": "Task02_Heart_la_021.source",
+   "unit_index": 117
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_021",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_021.z00.mirp241",
+   "unit_index": 118
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_021",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_021.z00.mirp242",
+   "unit_index": 119
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_021",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_021.z02.mirp241",
+   "unit_index": 120
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_021",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_021.z02.mirp242",
+   "unit_index": 121
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_021",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_021.z05.mirp241",
+   "unit_index": 122
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_021",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_021.z05.mirp242",
+   "unit_index": 123
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_021",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_021.z10.mirp241",
+   "unit_index": 124
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_021",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_021.z10.mirp242",
+   "unit_index": 125
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_021",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_021.z20.mirp241",
+   "unit_index": 126
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_021",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_021.z20.mirp242",
+   "unit_index": 127
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_021",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_021.xyz.mirp241",
+   "unit_index": 128
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_021",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_021.xyz.mirp242",
+   "unit_index": 129
+  },
+  {
+   "case": null,
+   "environment": null,
+   "kind": "source_extraction",
+   "mirp_version": null,
+   "rotation_radians": null,
+   "source_id": "Task02_Heart_la_026",
+   "stages": [
+    "pyradiomics_source"
+   ],
+   "unit": "Task02_Heart_la_026.source",
+   "unit_index": 130
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_026",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_026.z00.mirp241",
+   "unit_index": 131
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_026",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_026.z00.mirp242",
+   "unit_index": 132
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_026",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_026.z02.mirp241",
+   "unit_index": 133
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_026",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_026.z02.mirp242",
+   "unit_index": 134
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_026",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_026.z05.mirp241",
+   "unit_index": 135
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_026",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_026.z05.mirp242",
+   "unit_index": 136
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_026",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_026.z10.mirp241",
+   "unit_index": 137
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_026",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_026.z10.mirp242",
+   "unit_index": 138
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_026",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_026.z20.mirp241",
+   "unit_index": 139
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_026",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_026.z20.mirp242",
+   "unit_index": 140
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_026",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_026.xyz.mirp241",
+   "unit_index": 141
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_026",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_026.xyz.mirp242",
+   "unit_index": 142
+  },
+  {
+   "case": null,
+   "environment": null,
+   "kind": "source_extraction",
+   "mirp_version": null,
+   "rotation_radians": null,
+   "source_id": "Task02_Heart_la_023",
+   "stages": [
+    "pyradiomics_source"
+   ],
+   "unit": "Task02_Heart_la_023.source",
+   "unit_index": 143
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_023",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_023.z00.mirp241",
+   "unit_index": 144
+  },
+  {
+   "case": "z00",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source_id": "Task02_Heart_la_023",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_023.z00.mirp242",
+   "unit_index": 145
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_023",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_023.z02.mirp241",
+   "unit_index": 146
+  },
+  {
+   "case": "z02",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.03490658503988659
+   ],
+   "source_id": "Task02_Heart_la_023",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_023.z02.mirp242",
+   "unit_index": 147
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_023",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_023.z05.mirp241",
+   "unit_index": 148
+  },
+  {
+   "case": "z05",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.08726646259971647
+   ],
+   "source_id": "Task02_Heart_la_023",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_023.z05.mirp242",
+   "unit_index": 149
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_023",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_023.z10.mirp241",
+   "unit_index": 150
+  },
+  {
+   "case": "z10",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.17453292519943295
+   ],
+   "source_id": "Task02_Heart_la_023",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_023.z10.mirp242",
+   "unit_index": 151
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_023",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_023.z20.mirp241",
+   "unit_index": 152
+  },
+  {
+   "case": "z20",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.0,
+    0.0,
+    0.3490658503988659
+   ],
+   "source_id": "Task02_Heart_la_023",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_023.z20.mirp242",
+   "unit_index": 153
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_241",
+   "kind": "export",
+   "mirp_version": "2.4.1",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_023",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_023.xyz.mirp241",
+   "unit_index": 154
+  },
+  {
+   "case": "xyz",
+   "environment": "ENV_HIST_242",
+   "kind": "export",
+   "mirp_version": "2.4.2",
+   "rotation_radians": [
+    0.23,
+    -0.17,
+    0.31
+   ],
+   "source_id": "Task02_Heart_la_023",
+   "stages": [
+    "mirp_export",
+    "pyradiomics_mapped"
+   ],
+   "unit": "Task02_Heart_la_023.xyz.mirp242",
+   "unit_index": 155
+  }
+ ],
+ "verdict": {
+  "candidate": "exported image array and affine (NiBabel), independent mask array",
+  "exception": "an exception raised by verify_operation is recorded as status \"raised\"; the export stage still completes",
+  "function": "radaccord.operators.verify_operation (RadAccord 1.3.0rc1, imported from this repository)",
+  "identity_spec_of_frozen_script": {
+   "candidate_shape": "shape of the source arrays",
+   "index_boundary_atol": 1e-09,
+   "index_map": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "intensity_atol": 0.0001,
+   "interpolation": "nearest",
+   "output_dtype": "float64",
+   "outside_value": 0.0,
+   "position_atol_mm": 0.0001
+  },
+  "source": "source arrays with the declared affine A_theta"
+ },
+ "working_directory": "a new, empty folder per subprocess"
+}

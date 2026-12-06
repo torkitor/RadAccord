@@ -1,0 +1,1381 @@
+{
+ "attempt": "first",
+ "attempt_starts_sha256": "84096a89133efd5aaff2f078aaac7a7ab1c70ba9d5d2a3604e0681b57419cf22",
+ "cases_sha256": "c3ce7c474861a97a3a473e4ca60e79f26e1cea8b4764b0e6bb823eceb8088f69",
+ "close_out_reason": "Operator shutdown of the host from the Windows Start menu at 2026-12-05T20:36:18Z (Windows System log, event 1074) during the first attempt; an infrastructure interruption unrelated to any unit.",
+ "close_out_statement": "The close-out ran no unit and started no worker. It read cases.jsonl and attempt_starts.jsonl and changed neither (their SHA-256 values are those of the files as the launcher left them, equal before and after the close-out); it wrote only summary.json, run_record.json and the private execution record.",
+ "close_out_utc": "2026-12-06T00:14:48.364903+00:00",
+ "closed_out": true,
+ "code_and_plan_check": "the launcher checked the run code and plan files before every stage and each worker checked the run code before it ran (no stop is recorded); the check after the last stage did not run because the launcher was terminated",
+ "code_and_plan_unchanged_during_run": null,
+ "damaged_last_ledger_lines": {
+  "attempt_starts.jsonl": 0,
+  "cases.jsonl": 0
+ },
+ "experiment": "E6b",
+ "final_states": {
+  "completed": 87,
+  "failed": 0,
+  "not_attempted": 0,
+  "not_constructible": 0,
+  "started_without_record": 1,
+  "timeout": 0,
+  "unstarted": 68
+ },
+ "final_states_by_case_and_version": {
+  "xyz|2.4.1": {
+   "completed": 6,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 6
+  },
+  "xyz|2.4.2": {
+   "completed": 6,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 6
+  },
+  "z00|2.4.1": {
+   "completed": 7,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 5
+  },
+  "z00|2.4.2": {
+   "completed": 7,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 5
+  },
+  "z02|2.4.1": {
+   "completed": 7,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 5
+  },
+  "z02|2.4.2": {
+   "completed": 7,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 5
+  },
+  "z05|2.4.1": {
+   "completed": 7,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 5
+  },
+  "z05|2.4.2": {
+   "completed": 7,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 5
+  },
+  "z10|2.4.1": {
+   "completed": 7,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 5
+  },
+  "z10|2.4.2": {
+   "completed": 7,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 5
+  },
+  "z20|2.4.1": {
+   "completed": 6,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 1,
+   "timeout": 0,
+   "unstarted": 5
+  },
+  "z20|2.4.2": {
+   "completed": 6,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 6
+  }
+ },
+ "final_states_by_kind": {
+  "export": {
+   "completed": 80,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 1,
+   "timeout": 0,
+   "unstarted": 63
+  },
+  "source_extraction": {
+   "completed": 7,
+   "failed": 0,
+   "not_attempted": 0,
+   "not_constructible": 0,
+   "started_without_record": 0,
+   "timeout": 0,
+   "unstarted": 5
+  }
+ },
+ "final_states_by_unit": {
+  "Task02_Heart_la_003.source": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_003.xyz.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_003.xyz.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_003.z00.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_003.z00.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_003.z02.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_003.z02.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_003.z05.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_003.z05.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_003.z10.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_003.z10.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_003.z20.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_003.z20.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_007.source": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_007.xyz.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_007.xyz.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_007.z00.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_007.z00.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_007.z02.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_007.z02.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_007.z05.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_007.z05.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_007.z10.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_007.z10.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_007.z20.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_007.z20.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_009.source": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_009.xyz.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_009.xyz.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_009.z00.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_009.z00.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_009.z02.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_009.z02.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_009.z05.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_009.z05.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_009.z10.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_009.z10.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_009.z20.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_009.z20.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_011.source": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_011.xyz.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_011.xyz.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_011.z00.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_011.z00.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_011.z02.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_011.z02.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_011.z05.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_011.z05.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_011.z10.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_011.z10.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_011.z20.mirp241": {
+   "final_state": "started_without_record",
+   "reason_code": "no_ledger_record",
+   "recorded_by": "attempt_start_without_ledger_line"
+  },
+  "Task02_Heart_la_011.z20.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_014.source": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_014.xyz.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_014.xyz.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_014.z00.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_014.z00.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_014.z02.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_014.z02.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_014.z05.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_014.z05.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_014.z10.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_014.z10.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_014.z20.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_014.z20.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_017.source": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_017.xyz.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_017.xyz.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_017.z00.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_017.z00.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_017.z02.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_017.z02.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_017.z05.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_017.z05.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_017.z10.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_017.z10.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_017.z20.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_017.z20.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_020.source": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_020.xyz.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_020.xyz.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_020.z00.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_020.z00.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_020.z02.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_020.z02.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_020.z05.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_020.z05.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_020.z10.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_020.z10.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_020.z20.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_020.z20.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_021.source": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_021.xyz.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_021.xyz.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_021.z00.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_021.z00.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_021.z02.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_021.z02.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_021.z05.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_021.z05.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_021.z10.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_021.z10.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_021.z20.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_021.z20.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_023.source": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_023.xyz.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_023.xyz.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_023.z00.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_023.z00.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_023.z02.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_023.z02.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_023.z05.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_023.z05.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_023.z10.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_023.z10.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_023.z20.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_023.z20.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_026.source": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_026.xyz.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_026.xyz.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_026.z00.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_026.z00.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_026.z02.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_026.z02.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_026.z05.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_026.z05.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_026.z10.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_026.z10.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_026.z20.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_026.z20.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_029.source": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_029.xyz.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_029.xyz.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_029.z00.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_029.z00.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_029.z02.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_029.z02.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_029.z05.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_029.z05.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_029.z10.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_029.z10.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_029.z20.mirp241": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_029.z20.mirp242": {
+   "final_state": "completed",
+   "reason_code": null,
+   "recorded_by": "ledger"
+  },
+  "Task02_Heart_la_030.source": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_030.xyz.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_030.xyz.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_030.z00.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_030.z00.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_030.z02.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_030.z02.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_030.z05.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_030.z05.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_030.z10.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_030.z10.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_030.z20.mirp241": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  },
+  "Task02_Heart_la_030.z20.mirp242": {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "recorded_by": "never_started"
+  }
+ },
+ "final_states_rule": "every planned unit: the state of its ledger line; a unit with an attempt start but no ledger line is started_without_record and any other unit unstarted (e6b_common.derive_final_states)",
+ "finished_utc": null,
+ "incomplete_files_retained": {
+  "private": {},
+  "public": {}
+ },
+ "interrupted": true,
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "last_attempt_start_utc": "2026-12-05T20:36:10.047833+00:00",
+ "last_stage_finished_utc": "2026-12-05T20:36:09.994567+00:00",
+ "ledger_units_unique": true,
+ "mode": "study",
+ "planned_units": 156,
+ "reporting_label": "Constructed propagation scenario for a documented, corrected defect; not an incident analysis or an estimate of how often such pipelines occur.",
+ "retained_units": 87,
+ "run_inputs_changed_after_last_stage": null,
+ "schema": "radaccord-revision-e6b-summary-1",
+ "started_utc": "2026-12-05T20:22:37.729554+00:00",
+ "stop": {
+  "changed": [],
+  "exception_type": null,
+  "reason": "launcher_terminated",
+  "stage": null,
+  "unit": "Task02_Heart_la_011.z20.mirp241"
+ },
+ "stray_files_in_working_directories": 0,
+ "subprocesses_run": 167,
+ "subprocesses_with_ac_line_not_online": 0,
+ "units_without_ledger_line": [
+  {
+   "final_state": "started_without_record",
+   "reason_code": "no_ledger_record",
+   "unit": "Task02_Heart_la_011.z20.mirp241",
+   "unit_index": 87
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_011.z20.mirp242",
+   "unit_index": 88
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_011.xyz.mirp241",
+   "unit_index": 89
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_011.xyz.mirp242",
+   "unit_index": 90
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_030.source",
+   "unit_index": 91
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_030.z00.mirp241",
+   "unit_index": 92
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_030.z00.mirp242",
+   "unit_index": 93
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_030.z02.mirp241",
+   "unit_index": 94
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_030.z02.mirp242",
+   "unit_index": 95
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_030.z05.mirp241",
+   "unit_index": 96
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_030.z05.mirp242",
+   "unit_index": 97
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_030.z10.mirp241",
+   "unit_index": 98
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_030.z10.mirp242",
+   "unit_index": 99
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_030.z20.mirp241",
+   "unit_index": 100
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_030.z20.mirp242",
+   "unit_index": 101
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_030.xyz.mirp241",
+   "unit_index": 102
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_030.xyz.mirp242",
+   "unit_index": 103
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_020.source",
+   "unit_index": 104
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_020.z00.mirp241",
+   "unit_index": 105
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_020.z00.mirp242",
+   "unit_index": 106
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_020.z02.mirp241",
+   "unit_index": 107
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_020.z02.mirp242",
+   "unit_index": 108
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_020.z05.mirp241",
+   "unit_index": 109
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_020.z05.mirp242",
+   "unit_index": 110
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_020.z10.mirp241",
+   "unit_index": 111
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_020.z10.mirp242",
+   "unit_index": 112
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_020.z20.mirp241",
+   "unit_index": 113
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_020.z20.mirp242",
+   "unit_index": 114
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_020.xyz.mirp241",
+   "unit_index": 115
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_020.xyz.mirp242",
+   "unit_index": 116
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_021.source",
+   "unit_index": 117
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_021.z00.mirp241",
+   "unit_index": 118
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_021.z00.mirp242",
+   "unit_index": 119
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_021.z02.mirp241",
+   "unit_index": 120
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_021.z02.mirp242",
+   "unit_index": 121
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_021.z05.mirp241",
+   "unit_index": 122
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_021.z05.mirp242",
+   "unit_index": 123
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_021.z10.mirp241",
+   "unit_index": 124
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_021.z10.mirp242",
+   "unit_index": 125
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_021.z20.mirp241",
+   "unit_index": 126
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_021.z20.mirp242",
+   "unit_index": 127
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_021.xyz.mirp241",
+   "unit_index": 128
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_021.xyz.mirp242",
+   "unit_index": 129
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_026.source",
+   "unit_index": 130
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_026.z00.mirp241",
+   "unit_index": 131
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_026.z00.mirp242",
+   "unit_index": 132
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_026.z02.mirp241",
+   "unit_index": 133
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_026.z02.mirp242",
+   "unit_index": 134
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_026.z05.mirp241",
+   "unit_index": 135
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_026.z05.mirp242",
+   "unit_index": 136
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_026.z10.mirp241",
+   "unit_index": 137
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_026.z10.mirp242",
+   "unit_index": 138
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_026.z20.mirp241",
+   "unit_index": 139
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_026.z20.mirp242",
+   "unit_index": 140
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_026.xyz.mirp241",
+   "unit_index": 141
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_026.xyz.mirp242",
+   "unit_index": 142
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_023.source",
+   "unit_index": 143
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_023.z00.mirp241",
+   "unit_index": 144
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_023.z00.mirp242",
+   "unit_index": 145
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_023.z02.mirp241",
+   "unit_index": 146
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_023.z02.mirp242",
+   "unit_index": 147
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_023.z05.mirp241",
+   "unit_index": 148
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_023.z05.mirp242",
+   "unit_index": 149
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_023.z10.mirp241",
+   "unit_index": 150
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_023.z10.mirp242",
+   "unit_index": 151
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_023.z20.mirp241",
+   "unit_index": 152
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_023.z20.mirp242",
+   "unit_index": 153
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_023.xyz.mirp241",
+   "unit_index": 154
+  },
+  {
+   "final_state": "unstarted",
+   "reason_code": "not_reached",
+   "unit": "Task02_Heart_la_023.xyz.mirp242",
+   "unit_index": 155
+  }
+ ]
+}

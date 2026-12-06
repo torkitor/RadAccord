@@ -1,0 +1,13 @@
+{
+ "experiment": "E6b",
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "mode": "study",
+ "plan_private_sha256": "490faa43d3b18bde548ef0817d628d9b2d135c8a35a513e2e54e3d746e0131f2",
+ "plan_sha256": "8e063a55b2f90d56aa569ac6a20f7bc26ecfc20de726af090babf20c30442651",
+ "planned_exports": 144,
+ "planned_source_extractions": 12,
+ "planned_units": 156,
+ "schema": "radaccord-revision-e6b-run-metadata-1",
+ "started_utc": "2026-12-05T20:22:37.729554+00:00",
+ "timeout_seconds_per_subprocess": 300
+}
