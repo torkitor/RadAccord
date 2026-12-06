@@ -8,6 +8,26 @@ Run with ENV_TOOLS. It writes only into a new folder REVPRIV/selftest/e6b_<UTC t
      lossless storage, the full label, the frozen hashes of the stored regression records, the code-file
      lists and their change detection, the bitwise array comparison, and the launcher's stop rules and
      ledger completion after a stop or an interruption;
+ 1c. attempts, on constructed records in this self-test's folder (no worker): attempt labels and folder names
+     (E6b_technical_retry_<n>; public_technical_retry_<n> in a self-test; launcher and analysis agree), the
+     field-by-field plan and private-plan comparisons, the process rules (which launcher, worker or unreadable
+     process blocks a close-out or a retry of which attempt; this process tree excluded), close-out refusals
+     (no attempt, a run record present, a running launcher or worker, an unreadable process, no process listing,
+     an invalid reason, also one holding a backslash, an e-mail address or this host's name, plan hash, damaged
+     or duplicated ledger lines) and its records (final states, stop reason launcher_terminated, ledgers
+     unchanged, a last line cut short), partial ends that a close-out completes (a close-out cut short before its
+     run record, a summary left unreadable, a complete launcher summary without its run record, which is kept;
+     incomplete files retained under other names), technical-retry refusals (no first attempt; a first attempt
+     not closed out, not interrupted, stopped by a stop rule, with a ledger line recording an identity mismatch
+     or the stop of a stop rule whose summary a termination prevented, with no unit that the interruption left
+     without an outcome, or whose ledgers or close-out records do not
+     match; a worker file whose SHA-256 differs from the first attempt's plan; a first-attempt launcher that
+     cannot be read; retry folders that hold a run, unexpected retry folders, a running worker, an invalid
+     reason) and its numbering, the launcher run-path comparison (syntax trees, main() from its run_code
+     statement on), and the analysis: closed-out records checked unit by unit, the plan identity on two plans,
+     the reproducibility comparison (exact equality of every compared field, NaN positions, signed zero and
+     feature names; state differences; every unit's status) and the attempts statement (every final state, the
+     code files that differ, state differences, a retry that was itself interrupted);
   2. in ENV_HIST_241 and ENV_HIST_242 (this file re-run there with --check-mirp-environment): the worker's
      identity checks (including run-code hashes and the stored record's hash), the frozen rotation, and
      construction, native export and verdict by the worker's own function on synthetic sources of several
@@ -31,12 +51,32 @@ Run with ENV_TOOLS. It writes only into a new folder REVPRIV/selftest/e6b_<UTC t
   6. refusals and failure states: existing output folders, a launch refused before its first unit (wrong
      source hash) that does not block a later launch, outputs or sources outside REVPRIV/selftest, worker
      identity mismatches (MIRP version, run-code hash) with exit code 3, a launcher run stopped end to end
-     by a worker identity mismatch (later units unstarted) and the analysis of that stopped run, tampered
+     by a worker identity mismatch (later units unstarted), the analysis of that stopped run and a technical
+     retry of it refused (a stop rule is not an infrastructure interruption), tampered
      plan, source or record hashes, timeouts, an interrupted ledger (refused without --launcher-terminated),
      a ledger that differs from its summary, a tampered feature vector, analysis code that differs from the
      plan (refused without --deviation-recorded) and misuse of both flags;
+ 6b. close-out and technical retry end to end on one synthetic source: a close-out refused while the launcher
+     of the attempt runs; a host shutdown reproduced on the finished run's records (summary, run record and
+     private execution record removed, ledgers cut after unit 7 with unit 8 in flight, run_metadata.json without
+     an attempt label, as the study's first attempt has it); a technical retry refused before the close-out;
+     close-out refusals and the close-out (states, stop reason, ledgers unchanged, the schema of a launcher end),
+     refused a second time; e6b_analysis.py --attempt first on a copy of the closed-out attempt; then, as in the
+     study, the first attempt's plan records the launcher of its code commit and another analysis script:
+     --attempt first refused (analysis code differs from the plan of the analysed attempt); a technical retry
+     refused (recorded under not_started/) when its plan differs from the first attempt's; the technical retry of
+     the complete plan in public_technical_retry_1/private_technical_retry_1 with its records (only files the
+     workers do not run differ; launcher run path identical), the first attempt unchanged; a second retry
+     refused; e6b_analysis.py --attempt technical_retry_1 (analysis code checked against the retry's plan) with
+     its reproducibility comparison, CSV and attempts statement; in process, every compared field filled and a
+     changed export digest and feature value found exactly; analysis refusals (unknown or missing attempt, a
+     first attempt whose summary differs from the one the retry recorded, code files that differ while
+     DEVIATIONS.md is unchanged since the first attempt started);
   7. hygiene: no __pycache__ in the repository, no file written in the frozen trees, nothing written to
-     results/, and no absolute path in the E6b code or public outputs.
+     results/revision_2026_12/E6b* or REVPRIV/E6b* (names, sizes and modification times compared before and
+     after; contents never read), and no absolute path in the E6b code or public outputs. The launcher and
+     the analysis are only ever started with --selftest-root, and the in-process close-out and retry checks
+     only on folders of this self-test.
 """
 import sys
 
@@ -44,11 +84,14 @@ if __name__ == '__main__' and not (sys.flags.isolated and sys.dont_write_bytecod
     raise SystemExit('Run with python -I -B -X utf8 (Section 1.2: isolated mode, no __pycache__).')
 
 import argparse  # noqa: E402
+import csv  # noqa: E402
 from datetime import datetime, timezone  # noqa: E402
+import io  # noqa: E402
 import json  # noqa: E402
 import math  # noqa: E402
 import os  # noqa: E402
 from pathlib import Path  # noqa: E402
+import platform  # noqa: E402
 import re  # noqa: E402
 import shutil  # noqa: E402
 import subprocess  # noqa: E402
@@ -81,10 +124,31 @@ def child_environment():
     return environment
 
 
+def selftest_only(arguments):
+    """The E6b launcher and analysis are started only on a self-test root (never on the study's E6b folders)."""
+    arguments = [str(value) for value in arguments]
+    if arguments and Path(arguments[0]).name in ('run_e6b.py', 'e6b_analysis.py') and '--selftest-root' not in arguments:
+        raise RuntimeError('The self-test starts the E6b launcher and analysis only with --selftest-root.')
+    return arguments
+
+
 def run_python(interpreter, arguments, cwd, timeout=3600):
-    return subprocess.run([str(interpreter), '-I', '-B', '-X', 'utf8', *[str(value) for value in arguments]], cwd=str(cwd),
+    return subprocess.run([str(interpreter), '-I', '-B', '-X', 'utf8', *selftest_only(arguments)], cwd=str(cwd),
                           env=child_environment(), capture_output=True, text=True, encoding='utf-8', errors='replace',
                           timeout=timeout)
+
+
+def study_e6b_snapshot(roots):
+    """Names, sizes and modification times (never contents) of the study's E6b folders: results/revision_2026_12/E6b*
+    and REVPRIV/E6b*."""
+    folders = sorted([*(ROOT/'results'/'revision_2026_12').glob(f'{common.EXPERIMENT}*'),
+                      *Path(roots['roots']['REVPRIV']).glob(f'{common.EXPERIMENT}*')])
+    state = {}
+    for folder in folders:
+        state[str(folder)] = 'folder'
+        for path in folder.rglob('*'):
+            state[str(path)] = (path.stat().st_size, path.stat().st_mtime_ns) if path.is_file() else 'folder'
+    return state
 
 
 # ---------------------------------------------------------------- synthetic sources (no study data)
@@ -329,7 +393,868 @@ def part_rules(work):
           'launch records: launches that never started block nothing; any other entry marks an existing run')
 
 
-# ---------------------------------------------------------------- 2. MIRP environments
+# ---------------------------------------------------------------- 1c. attempts: close-out and technical retry
+
+def synthetic_attempt(root, launcher, ledger_units=5, failed_index=2, failed_reason='synthetic_failure'):
+    """The records a host shutdown leaves of a launcher run: preflight, plan, private plan, run metadata, a ledger of
+    the first ledger_units units and an attempt start for the next one (in flight, if any unit is left), no summary or
+    run record. Constructed: no worker runs and no source file exists."""
+    public, private = root/'public', root/'private'
+    source_ids = ['s0', 's1']
+    units = common.planned_units(source_ids)
+    sources = [{'id': source, 'selection_rank': rank, 'collection': 'synthetic_selftest', 'modality': 'mr',
+                'image_sha256': '0'*64, 'mask_sha256': '1'*64} for rank, source in enumerate(source_ids, start=1)]
+    code = common.code_hashes(ROOT, sorted(set(common.RUN_CODE_FILES) | set(common.ANALYSIS_CODE_FILES)))
+    plan = {'schema': common.PLAN_SCHEMA, 'protocol_id': common.PROTOCOL_ID, 'experiment': common.EXPERIMENT,
+            'label': common.LABEL, 'mode': 'selftest', 'sources': sources, 'code_sha256': code,
+            'run_code_files': list(common.RUN_CODE_FILES), 'timeout_seconds_per_subprocess': 300, 'units': units}
+    plan_sha256 = common.write_json(public/'plan.json', plan, public=True)
+    private_units = {unit['unit']: {**unit, 'unit_dir': str(private/'units'/f"{unit['unit_index']:04d}_{unit['unit']}")}
+                     for unit in units}
+    private_sha256 = common.write_json(private/'plan_private.json', {
+        'schema': common.PRIVATE_PLAN_SCHEMA, 'public_plan_path': str(public/'plan.json'),
+        'public_plan_sha256': plan_sha256, 'code_sha256': code, 'interpreters': {}, 'units': private_units}, public=False)
+    common.write_json(public/'preflight.json', {'label': common.LABEL, 'protocol_id': common.PROTOCOL_ID,
+                                                'code_commit': '0'*40, 'passed': False, 'environments': {}}, public=True)
+    common.write_json(public/'run_metadata.json', {
+        'schema': 'radaccord-revision-e6b-run-metadata-1', 'experiment': common.EXPERIMENT, 'label': common.LABEL,
+        'mode': 'selftest', 'plan_sha256': plan_sha256, 'plan_private_sha256': private_sha256,
+        'planned_units': len(units), 'started_utc': '2026-12-01T00:00:00+00:00', 'timeout_seconds_per_subprocess': 300,
+        'attempt': 'first'}, public=True)
+    window = {'finished_utc': '2026-12-01T00:01:00+00:00', 'power_before': {'ac_line': 'online'},
+              'power_after': {'ac_line': 'online'}, 'stray_files_in_working_directory': 0, 'record': None}
+    source_by_id = {source['id']: source for source in sources}
+    lines = []
+    for unit in units[:ledger_units]:
+        failed = unit['unit_index'] == failed_index
+        stages = {stage: dict(window, state='failed' if failed else 'completed',
+                              reason_code=failed_reason if failed else None) for stage in unit['stages'][:1]}
+        stages.update({stage: {'state': 'not_attempted', 'reason_code': 'export_unavailable'} if failed else
+                       dict(window, state='completed', reason_code=None) for stage in unit['stages'][1:]})
+        final = ('failed', f"{unit['stages'][0]}:{failed_reason}") if failed else ('completed', None)
+        lines.append(json.dumps(launcher.unit_row(unit, source_by_id, *final, stages), sort_keys=True))
+    (public/'cases.jsonl').write_text(''.join(line+'\n' for line in lines), encoding='utf-8', newline='\n')
+    starts = [json.dumps({'unit': unit['unit'], 'unit_index': unit['unit_index'], 'label': common.LABEL,
+                          'attempt_started_utc': '2026-12-01T00:00:01+00:00'}, sort_keys=True)
+              for unit in units[:ledger_units+1]]
+    (public/'attempt_starts.jsonl').write_text(''.join(line+'\n' for line in starts), encoding='utf-8', newline='\n')
+    if ledger_units < len(units):
+        in_flight = units[ledger_units]
+        directory = Path(private_units[in_flight['unit']]['unit_dir'])
+        directory.mkdir(parents=True)
+        (directory/f"{in_flight['stages'][0]}.started.json").write_text(
+            json.dumps({'unit': in_flight['unit'], 'pid': 1, 'started_utc': '2026-12-01T00:00:02+00:00'})+'\n',
+            encoding='utf-8')
+    return units
+
+
+def launcher_end(root, launcher, units, stop_reason, finished=True):
+    """What a launcher writes when it ends after an interruption (Ctrl+C) of a constructed attempt: the ledger lines of
+    every planned unit without one (remaining_rows), then summary.json computed from the ledger file as main() does;
+    with finished, also run_record.json. Constructed: no worker runs."""
+    public = root/'public'
+    rows = load_jsonl(public/'cases.jsonl')
+    starts = load_jsonl(public/'attempt_starts.jsonl')
+    source_by_id = {source: {'selection_rank': rank} for rank, source in enumerate(['s0', 's1'], start=1)}
+    written, attempted = {row['unit'] for row in rows}, {row['unit'] for row in starts}
+    with (public/'cases.jsonl').open('a', encoding='utf-8', newline='\n') as handle:
+        for row in launcher.remaining_rows(units, written, attempted, None, source_by_id, stop_reason):
+            launcher.emit(handle, row)
+    rows = load_jsonl(public/'cases.jsonl')
+    in_flight = next((unit['unit'] for unit in units if unit['unit'] in attempted - written), None)
+    summary = {'schema': 'radaccord-revision-e6b-summary-1', 'experiment': common.EXPERIMENT, 'label': common.LABEL,
+               'reporting_label': common.REPORTING_LABEL, 'mode': 'selftest', 'attempt': 'first',
+               'planned_units': len(units), 'retained_units': len(rows), 'ledger_units_unique': True,
+               'final_states': {state: sum(row['final_state'] == state for row in rows) for state in common.STATES},
+               'cases_sha256': common.sha256_file(public/'cases.jsonl'),
+               'attempt_starts_sha256': common.sha256_file(public/'attempt_starts.jsonl'),
+               'started_utc': '2026-12-01T00:00:00+00:00', 'finished_utc': '2026-12-01T00:02:00+00:00',
+               'interrupted': True, 'stop': {'reason': stop_reason, 'unit': in_flight, 'stage': None, 'changed': [],
+                                             'exception_type': 'KeyboardInterrupt'},
+               'code_and_plan_unchanged_during_run': True, 'run_inputs_changed_after_last_stage': [],
+               'stray_files_in_working_directories': 0}
+    common.write_json(public/'summary.json', summary, public=True)
+    if finished:
+        metadata = json.loads((public/'run_metadata.json').read_text(encoding='utf-8'))
+        common.write_json(public/'run_record.json', {
+            'schema': 'radaccord-revision-run-record-1', 'experiment': common.EXPERIMENT, 'label': common.LABEL,
+            'mode': 'selftest', 'attempt': 'first', 'started': True, 'plan_sha256': metadata['plan_sha256'],
+            'plan_private_sha256': metadata['plan_private_sha256'], 'final_states': summary['final_states'],
+            'started_utc': summary['started_utc'], 'finished_utc': summary['finished_utc'], 'interrupted': True,
+            'stop': summary['stop'], 'cases_sha256': summary['cases_sha256'],
+            'attempt_starts_sha256': summary['attempt_starts_sha256']}, public=True)
+    return summary
+
+
+def part_attempt_rules(work, roots_path):
+    print('\n== 1c. attempts: close-out and technical-retry rules (constructed records, no worker)', flush=True)
+    import run_e6b as launcher
+    sys.path.insert(0, str(HERE/'analysis'))
+    import e6b_analysis as analysis
+    roots = json.loads(Path(roots_path).read_text(encoding='utf-8'))
+    revpriv = Path(roots['roots']['REVPRIV'])
+    work.mkdir(parents=True)
+    code_directory = common.CODE_DIRECTORY
+
+    def guarded(root):
+        """In-process close-outs and retries run only on folders of this self-test, never on the study folders."""
+        if work.resolve() not in Path(root).resolve().parents:
+            raise RuntimeError('The self-test closes out or retries only its own constructed attempts.')
+        return Path(root).resolve()
+
+    def refused(call, *needles):
+        try:
+            call()
+        except SystemExit as error:
+            return all(needle in str(error) for needle in needles)
+        return False
+
+    check(launcher.attempt_label('first') == 'first' and launcher.attempt_label('technical_retry_12') == 'technical_retry_12'
+          and all(refused(lambda text=text: launcher.attempt_label(text), 'Unknown E6b attempt')
+                  for text in ('technical_retry_0', 'technical_retry_01', 'retry_1', 'technical_retry_', 'second', None))
+          and refused(lambda: analysis.attempt_label('technical_retry_01'), 'Unknown E6b attempt'),
+          'attempt labels: first or technical_retry_<n> (n >= 1, no leading zero); anything else is refused')
+    naming = work/'naming'
+    check(launcher.attempt_folders(roots, 'first', naming) == (naming.resolve()/'public', naming.resolve()/'private')
+          and launcher.attempt_folders(roots, 'technical_retry_2', naming) ==
+          (naming.resolve()/'public_technical_retry_2', naming.resolve()/'private_technical_retry_2')
+          and launcher.attempt_folders(roots, 'first') == (ROOT/'results'/'revision_2026_12'/'E6b', revpriv/'E6b')
+          and launcher.attempt_folders(roots, 'technical_retry_1') ==
+          (ROOT/'results'/'revision_2026_12'/'E6b_technical_retry_1', revpriv/'E6b_technical_retry_1')
+          and all(analysis.attempt_folders(roots, label, naming.resolve()) == launcher.attempt_folders(roots, label, naming)
+                  and analysis.attempt_folders(roots, label) == launcher.attempt_folders(roots, label)
+                  for label in ('first', 'technical_retry_1', 'technical_retry_3')) and not naming.exists(),
+          'attempt folders: results/revision_2026_12/E6b[_technical_retry_<n>] and REVPRIV/E6b[_technical_retry_<n>]; '
+          'self-test <root>/public[_technical_retry_<n>] and private[_technical_retry_<n>]; launcher and analysis agree')
+    check(set(launcher.WORKER_RUN_FILES) == set(common.RUN_CODE_FILES)-{f'{code_directory}/run_e6b.py'}
+          and launcher.NOT_RUN_BY_WORKERS == (f'{code_directory}/analysis/e6b_analysis.py', f'{code_directory}/run_e6b.py'),
+          'technical retry: every run code file except run_e6b.py must keep its SHA-256; run_e6b.py and the analysis '
+          'script, which the workers do not run, may differ')
+
+    code = common.code_hashes(ROOT, sorted(set(common.RUN_CODE_FILES) | set(common.ANALYSIS_CODE_FILES)))
+    base_plan = {'schema': common.PLAN_SCHEMA, 'mode': 'selftest', 'timeout_seconds_per_subprocess': 300,
+                 'threshold_iqr_fraction': 0.1, 'units': common.planned_units(['s0']), 'code_sha256': dict(code),
+                 'sources': [{'id': 's0', 'image_sha256': '0'*64}]}
+
+    def plan_variant(change):
+        plan = json.loads(json.dumps(base_plan))
+        change(plan)
+        return launcher.compare_plans(base_plan, plan)
+    same = plan_variant(lambda plan: None)
+    launcher_only = plan_variant(lambda plan: plan['code_sha256'].update({f'{code_directory}/run_e6b.py': '5'*64,
+                                                                          f'{code_directory}/analysis/e6b_analysis.py': '6'*64}))
+    worker = plan_variant(lambda plan: plan['code_sha256'].update({f'{code_directory}/e6b_common.py': '7'*64}))
+    timeout = plan_variant(lambda plan: plan.update(timeout_seconds_per_subprocess=120.0))
+    fewer = plan_variant(lambda plan: plan['units'].pop())
+    added = plan_variant(lambda plan: plan.update(extra=1))
+    ulp = plan_variant(lambda plan: plan.update(threshold_iqr_fraction=float(math.nextafter(0.1, 1.0))))
+    check(same['equal'] and set(same['fields'].values()) == {'equal'}
+          and launcher_only['equal'] and launcher_only['fields']['code_sha256'] == 'equal_except_files_not_run_by_workers'
+          and launcher_only['code_sha256'][f'{code_directory}/run_e6b.py'] ==
+          {'first_attempt': code[f'{code_directory}/run_e6b.py'], 'now': '5'*64, 'equal': False, 'run_by_workers': False}
+          and not worker['equal'] and worker['fields_differing'] == ['code_sha256']
+          and timeout['fields_differing'] == ['timeout_seconds_per_subprocess'] and fewer['fields_differing'] == ['units']
+          and added['fields']['extra'] == 'absent_in_first_attempt' and not added['equal']
+          and ulp['fields_differing'] == ['threshold_iqr_fraction'],
+          'plan comparison, field by field: equal; only run_e6b.py and the analysis script differ (accepted); a worker '
+          'file, the timeout, the units, an added field or a value one ulp away differ (refused)')
+    first_private = {'schema': common.PRIVATE_PLAN_SCHEMA, 'public_plan_path': 'first', 'public_plan_sha256': 'a'*64,
+                     'label_value': 1, 'pyradiomics_config': {'x': 1}, 'pyradiomics_config_sha256': 'b'*64,
+                     'code_sha256': dict(code), 'interpreters': {'ENV_PYR': 'p'},
+                     'units': {unit['unit']: {**unit, 'source_image': 'image', 'unit_dir': 'first/'+unit['unit']}
+                               for unit in base_plan['units']}}
+
+    def private_variant(change):
+        plan = json.loads(json.dumps(first_private))
+        change(plan)
+        return launcher.compare_private_plans(first_private, plan)
+
+    def moved(plan):
+        plan.update(public_plan_path='retry', public_plan_sha256='c'*64)
+        plan['code_sha256'][f'{code_directory}/run_e6b.py'] = '5'*64
+        for unit in plan['units'].values():
+            unit['unit_dir'] = 'retry/'+unit['unit']
+    relocated = private_variant(moved)
+    source = private_variant(lambda plan: plan['units']['s0.z05.mirp241'].update(source_image='other'))
+    interpreter = private_variant(lambda plan: plan['interpreters'].update(ENV_PYR='q'))
+    check(relocated['equal'] and not source['equal'] and source['fields_differing'] == ['units']
+          and source['units_differing'] == ['s0.z05.mirp241'] and interpreter['fields_differing'] == ['interpreters'],
+          'private plan comparison: its own folders, public plan and launcher hash may differ; a source path or an '
+          'interpreter may not')
+
+    # Process rules, on constructed process listings.
+    terminated = work/'terminated'
+    units = synthetic_attempt(terminated, launcher)
+    root = guarded(terminated)
+    python, script, roots_text = str(Path(sys.executable)), str(HERE/'run_e6b.py'), str(roots_path)
+
+    def command(*parts):
+        return ' '.join(f'"{part}"' if ' ' in str(part) else str(part) for part in parts)
+
+    def listing(*commands):
+        return lambda: [{'pid': 900001+index, 'parent': 1, 'command': text} for index, text in enumerate(commands)]
+    own_root = command(python, '-I', '-B', '-X', 'utf8', script, '--roots', roots_text, '--selftest-sources',
+                       root/'sources.json', '--selftest-root', root)
+    commands = {
+        'launcher, same root': own_root,
+        'launcher, --selftest-root=': command(python, script, '--roots', roots_text, f'--selftest-root={root}'),
+        'launcher, abbreviated option': command(python, script, '--roots', roots_text, '--selftest-ro', root),
+        'launcher, relative root': command(python, script, '--roots', roots_text, '--selftest-root', 'relative_folder'),
+        'launcher, other root': command(python, script, '--roots', roots_text, '--selftest-root', work/'other_root'),
+        'launcher, study': command(python, script, '--roots', roots_text, '--technical-retry', 'reason'),
+        'worker of the attempt': command(python, HERE/'e6b_mirp_worker.py', '--plan-private',
+                                         root/'private'/'plan_private.json', '--unit', 'u'),
+        'worker of retry 1': command(python, HERE/'e6b_mirp_worker.py', '--plan-private',
+                                     root/'private_technical_retry_1'/'plan_private.json'),
+        'E3 launcher': command(python, HERE/'run_e3.py', '--roots', roots_text),
+        'E6b analysis': command(python, HERE/'analysis'/'e6b_analysis.py', '--roots', roots_text, '--selftest-root', root)}
+    folders = list(launcher.attempt_folders(roots, 'first', root))
+    blocks = {name: bool(launcher.blocking_processes(folders, root, lister=listing(text))) for name, text in commands.items()}
+    check(blocks == {'launcher, same root': True, 'launcher, --selftest-root=': True, 'launcher, abbreviated option': True,
+                     'launcher, relative root': True, 'launcher, other root': False, 'launcher, study': False,
+                     'worker of the attempt': True, 'worker of retry 1': False, 'E3 launcher': False, 'E6b analysis': False},
+          f'self-test attempt: E6b launchers that may write its root and workers naming its folders block; others do not {blocks}')
+    study_folders = list(launcher.attempt_folders(roots, 'first'))
+    study_blocks = {name: bool(launcher.blocking_processes(study_folders, None, lister=listing(commands[name])))
+                    for name in ('launcher, study', 'launcher, same root', 'E3 launcher')}
+    retry_folders = folders+list(launcher.attempt_folders(roots, 'technical_retry_1', root))
+    check(study_blocks == {'launcher, study': True, 'launcher, same root': False, 'E3 launcher': False}
+          and bool(launcher.blocking_processes(retry_folders, root, lister=listing(commands['worker of retry 1']))),
+          f'study attempt: every study launcher blocks, a self-test launcher does not; a worker of a retry blocks once its '
+          f'folders are checked {study_blocks}')
+    own = os.getpid()
+    unreadable = launcher.blocking_processes(folders, root, lister=lambda: [{'pid': 900001, 'parent': 1, 'command': None}])
+    tree = launcher.blocking_processes(folders, root, lister=lambda: [
+        {'pid': own, 'parent': 900010, 'command': own_root}, {'pid': 900010, 'parent': 900011, 'command': own_root},
+        {'pid': 900012, 'parent': own, 'command': commands['worker of the attempt']},
+        {'pid': 900011, 'parent': 1, 'command': command(python, HERE/'selftest_e6b.py', '--roots', roots_text)}])
+    check(unreadable == [{'pid': 900001, 'script': 'command line not readable'}]
+          and launcher.blocking_processes(folders, root, lister=lambda: None) is None and tree == [],
+          'an unreadable command line blocks; an unavailable listing is reported (None); this process, its children and '
+          'its interpreter redirector are excluded')
+
+    # Close-out refusals and records.
+    reason = 'Operator host shutdown (constructed self-test records); infrastructure failure unrelated to the units.'
+    benign = listing(commands['E3 launcher'], commands['launcher, other root'], commands['launcher, study'],
+                     commands['E6b analysis'])
+    public, private = root/'public', root/'private'
+    copies = {}
+    for name in ('plan_changed', 'damaged_line', 'twice', 'cut_short', 'not_closed', 'partial_close_out',
+                 'unreadable_summary', 'launcher_summary', 'launcher_summary_execution'):
+        copies[name] = work/f'terminated_{name}'
+        shutil.copytree(terminated, copies[name])
+    ledgers = {name: ((public/name).read_bytes(), (public/name).stat().st_mtime_ns)
+               for name in ('cases.jsonl', 'attempt_starts.jsonl')}
+
+    def untouched():
+        return not any((public/name).exists() for name in ('summary.json', 'run_record.json')) \
+            and not (private/'execution_private.json').exists() and ledgers == {
+                name: ((public/name).read_bytes(), (public/name).stat().st_mtime_ns) for name in ledgers}
+
+    def close(folder, text=reason, lister=benign, label='first'):
+        return launcher.close_out(roots, label, text, guarded(folder), lister=lister)
+
+    def retry(folder, text=reason, lister=benign):
+        return launcher.technical_retry_state(roots, text, guarded(folder), lister=lister)
+
+    def accepted(call):
+        """The result of a call expected to be accepted; None (the refusal printed) if it refuses."""
+        try:
+            return call()
+        except SystemExit as error:
+            print(f'     refused: {error}', flush=True)
+            return None
+
+    def rewrite(path, **changes):
+        path.write_text(json.dumps(dict(json.loads(path.read_text(encoding='utf-8')), **changes)), encoding='utf-8')
+
+    def bytes_or_none(path):
+        return path.read_bytes() if path.is_file() else None
+
+    def json_or_empty(path):
+        return json.loads(path.read_text(encoding='utf-8')) if path.is_file() else {}
+    check(refused(lambda: close(work/'no_attempt'), 'no unit of it was started') and not (work/'no_attempt').exists()
+          and refused(lambda: close(terminated, label='technical_retry_1'), 'no unit of it was started') and untouched(),
+          'close-out refused: no attempt (no run metadata, plan or private plan); nothing written')
+    check(all(refused(lambda text=text: close(terminated, text), 'Nothing was written')
+              for text in ('', '   ', f'host shutdown, see {work/"notes.txt"}', 'x'*501, None)) and untouched(),
+          'close-out refused: a reason that is empty, not path-free or longer than 500 characters')
+    # A reason goes into public records (summary, run record, footnote, caption). The host name is read at run time and
+    # never printed.
+    host, reverse_solidus = platform.node(), '\N{REVERSE SOLIDUS}'
+    typed = (f'Shutdown requested by WORKSTATION{reverse_solidus}operator (constructed)',
+             'Shutdown requested by operator'+'@'+'example.org (constructed)',
+             f'Shutdown of {host} requested by the operator (constructed)',
+             f'Shutdown of {host.swapcase()} requested by the operator (constructed)')
+    check(bool(host) and all(refused(lambda text=text: close(terminated, text), 'no backslash, e-mail address or host name')
+                             for text in typed) and untouched(),
+          'close-out refused: a reason holding a backslash, an e-mail address or the name of this host (in any case; '
+          'read at run time, not printed); nothing written')
+    check(refused(lambda: close(terminated, lister=listing(own_root)), 'may still be running', 'run_e6b.py')
+          and refused(lambda: close(terminated, lister=listing(commands['worker of the attempt'])), 'e6b_mirp_worker.py')
+          and refused(lambda: close(terminated, lister=lambda: [{'pid': 900001, 'parent': 1, 'command': None}]),
+                      'command line not readable')
+          and refused(lambda: close(terminated, lister=lambda: None), 'process listing is unavailable') and untouched(),
+          'close-out refused while a launcher or worker of the attempt may run, a Python process cannot be inspected or '
+          'the process listing is unavailable; nothing written, ledgers unchanged')
+    changed_plan = copies['plan_changed']/'public'/'plan.json'
+    changed_plan.write_bytes(changed_plan.read_bytes()+b'\n')
+    lines = (public/'cases.jsonl').read_text(encoding='utf-8').splitlines(keepends=True)
+    (copies['damaged_line']/'public'/'cases.jsonl').write_text(''.join([lines[0], lines[1][:25]+'\n', *lines[2:]]),
+                                                               encoding='utf-8', newline='')
+    (copies['twice']/'public'/'cases.jsonl').write_text(''.join(lines+lines[:1]), encoding='utf-8', newline='')
+    (copies['cut_short']/'public'/'cases.jsonl').write_text(''.join(lines[:-1])+lines[-1][:40], encoding='utf-8', newline='')
+    check(refused(lambda: close(copies['plan_changed']), 'differs from the SHA-256 recorded in run_metadata.json')
+          and refused(lambda: close(copies['damaged_line']), 'a line other than the last does not parse')
+          and refused(lambda: close(copies['twice']), 'a unit twice')
+          and not any((copies[name]/'public'/'summary.json').exists() for name in ('plan_changed', 'damaged_line', 'twice')),
+          'close-out refused: a plan file whose SHA-256 differs from run_metadata.json, a damaged ledger line other than '
+          'the last, a unit twice in a ledger; nothing written')
+    summary, record = close(terminated)
+    disk_summary = json.loads((public/'summary.json').read_text(encoding='utf-8'))
+    disk_record = json.loads((public/'run_record.json').read_text(encoding='utf-8'))
+    execution = json.loads((private/'execution_private.json').read_text(encoding='utf-8'))
+    expected = {'completed': 4, 'failed': 1, 'timeout': 0, 'started_without_record': 1, 'unstarted': len(units)-6,
+                'not_attempted': 0, 'not_constructible': 0}
+    without = disk_summary.get('units_without_ledger_line') or []
+    check(disk_summary.get('final_states') == expected == disk_record.get('final_states')
+          and [entry['unit'] for entry in without] == [unit['unit'] for unit in units[5:]]
+          and (without[0]['final_state'], without[0]['reason_code']) == ('started_without_record', 'no_ledger_record')
+          and all((entry['final_state'], entry['reason_code']) == ('unstarted', 'not_reached') for entry in without[1:])
+          and disk_summary.get('retained_units') == 5 and disk_summary.get('planned_units') == len(units)
+          and list(disk_summary.get('final_states_by_unit') or {}) == sorted(unit['unit'] for unit in units)
+          and all(disk_summary['final_states_by_unit'][unit['unit']] == {
+              'final_state': 'failed' if unit['unit_index'] == 2 else 'completed' if unit['unit_index'] < 5 else
+              'started_without_record' if unit['unit_index'] == 5 else 'unstarted',
+              'reason_code': f"{unit['stages'][0]}:synthetic_failure" if unit['unit_index'] == 2 else
+              None if unit['unit_index'] < 5 else 'no_ledger_record' if unit['unit_index'] == 5 else 'not_reached',
+              'recorded_by': 'ledger' if unit['unit_index'] < 5 else 'attempt_start_without_ledger_line'
+              if unit['unit_index'] == 5 else 'never_started'} for unit in units),
+          'close-out states: ledger units keep their state, the unit with an attempt start but no ledger line is '
+          'started_without_record, every other unit unstarted')
+    check(disk_summary.get('stop') == {'reason': 'launcher_terminated', 'unit': units[5]['unit'], 'stage': None,
+                                       'changed': [], 'exception_type': None} == disk_record.get('stop')
+          and disk_summary.get('interrupted') is True and disk_record.get('interrupted') is True
+          and disk_summary.get('closed_out') is True and disk_record.get('closed_out') is True
+          and disk_summary.get('close_out_reason') == reason == disk_record.get('close_out_reason')
+          and bool(disk_summary.get('close_out_utc')) and disk_summary.get('close_out_utc') == disk_record.get('close_out_utc')
+          and disk_summary.get('finished_utc') is None and disk_summary.get('attempt') == 'first'
+          and 'ran no unit' in disk_record.get('close_out_statement', '') and disk_record.get('started') is True
+          and disk_record.get('summary_written_by') == 'close-out'
+          and disk_record.get('execution_record_written_by') == 'close-out'
+          and disk_summary.get('incomplete_files_retained') == {'public': {}, 'private': {}}
+          == disk_record.get('incomplete_files_retained')
+          and not [path.name for folder in (public, private) for path in folder.iterdir()
+                   if path.name.endswith(launcher.TEMPORARY_SUFFIX)],
+          'close-out records: stop reason launcher_terminated, interrupted, closed_out, close-out time and reason, '
+          'statement that it ran no unit and changed no ledger; summary and private execution record written by the '
+          'close-out, nothing retained, no temporary file left')
+    check(untouched() is False and ledgers == {name: ((public/name).read_bytes(), (public/name).stat().st_mtime_ns)
+                                               for name in ledgers}
+          and disk_summary.get('cases_sha256') == common.sha256_file(public/'cases.jsonl') == disk_record.get('cases_sha256')
+          and disk_summary.get('attempt_starts_sha256') == common.sha256_file(public/'attempt_starts.jsonl')
+          == disk_record.get('attempt_starts_sha256') and disk_record.get('ledgers_unchanged_by_close_out') is True
+          and disk_record.get('summary_sha256') == common.sha256_file(public/'summary.json'),
+          'close-out leaves cases.jsonl and attempt_starts.jsonl unchanged (bytes and modification time) and records '
+          'their SHA-256')
+    check(re.fullmatch(r'[0-9a-f]{40}', disk_record.get('code_commit_at_close_out') or '') is not None
+          and disk_record.get('code_commit') == '0'*40 and disk_record.get('code_sha256_at_close_out') == code
+          and disk_record.get('run_code_files_differing_from_plan_at_close_out') == []
+          and disk_record.get('public_outputs_path_free') is True
+          and all(common.path_free(path.read_text(encoding='utf-8')) for path in public.rglob('*') if path.is_file())
+          and execution.get('closed_out') is True and execution.get('attempt') == 'first'
+          and [entry['unit'] for entry in execution.get('units', [])] == [units[5]['unit']]
+          and (execution['units'][0]['stages'][units[5]['stages'][0]]['started'] or {}).get('pid') == 1,
+          'close-out run record: code commit and code SHA-256 at close-out, the run code unchanged against the plan, '
+          'path-free; private execution record rebuilt from the unit folders (stage start of the unit in flight)')
+    check(refused(lambda: close(terminated), 'already has its run record'),
+          'close-out refused once run_record.json exists')
+    cut = close(copies['cut_short'])[0]
+    cut_rows, cut_damaged = analysis.load_ledger(copies['cut_short']/'public'/'cases.jsonl')
+    check(cut['damaged_last_ledger_lines'] == {'cases.jsonl': 1, 'attempt_starts.jsonl': 0}
+          and cut['final_states']['completed'] == 3 and cut['final_states']['started_without_record'] == 2
+          and cut['retained_units'] == 4 and (len(cut_rows), cut_damaged) == (4, 1)
+          and refused(lambda: analysis.load_ledger(copies['damaged_line']/'public'/'cases.jsonl'), 'other than the last'),
+          'a last ledger line cut short by the termination is not used and is counted (close-out and analysis alike); '
+          'its unit is started_without_record')
+
+    # Partial ends: a summary.json without run_record.json never blocks an attempt; a close-out completes it.
+    partial = copies['partial_close_out']
+    temporary = 'run_record.json'+launcher.TEMPORARY_SUFFIX
+    write_complete = launcher.write_complete
+
+    def cut_off_write(path, value, public):
+        """A close-out cut short while it writes run_record.json (a second shutdown, a failed write)."""
+        if Path(path).name == 'run_record.json':
+            Path(path).with_name(temporary).write_text('{"schema": "radaccord-revision-run-rec', encoding='utf-8')
+            raise OSError('synthetic failure while writing run_record.json')
+        return write_complete(path, value, public=public)
+    launcher.write_complete = cut_off_write
+    try:
+        close(partial)
+        cut_off = False
+    except OSError:
+        cut_off = True
+    finally:
+        launcher.write_complete = write_complete
+    left_summary = bytes_or_none(partial/'public'/'summary.json')
+    left_execution = bytes_or_none(partial/'private'/'execution_private.json')
+    check(cut_off and left_summary is not None and left_execution is not None
+          and not (partial/'public'/'run_record.json').exists() and (partial/'public'/temporary).is_file()
+          and refused(lambda: retry(partial), 'close it out first')
+          and refused(lambda: analysis.Run(partial/'public', partial/'private'), 'summary.json or run_record.json is missing'),
+          'a close-out cut short while writing its run record leaves summary.json, the private execution record and a '
+          'temporary file but no run_record.json; the retry and the analysis refuse the attempt until it is closed out')
+    completed = accepted(lambda: close(partial)) or ({}, {})
+    retained = completed[1].get('incomplete_files_retained') or {}
+    renamed = {**{name: partial/'public'/new for name, new in (retained.get('public') or {}).items()},
+               **{name: partial/'private'/new for name, new in (retained.get('private') or {}).items()}}
+    check(set(retained.get('public') or {}) == {'summary.json', temporary}
+          and set(retained.get('private') or {}) == {'execution_private.json'}
+          and bytes_or_none(renamed.get('summary.json', partial/'missing')) == left_summary
+          and bytes_or_none(renamed.get('execution_private.json', partial/'missing')) == left_execution
+          and all('_incomplete_retained_' in path.name for path in renamed.values())
+          and not [path.name for folder in ('public', 'private') for path in (partial/folder).iterdir()
+                   if path.name.endswith(launcher.TEMPORARY_SUFFIX)]
+          and completed[0].get('incomplete_files_retained') == retained and completed[0].get('final_states') == expected
+          and completed[1].get('summary_written_by') == 'close-out'
+          and 'renamed, never deleted' in completed[1].get('close_out_statement', '')
+          and (accepted(lambda: retry(partial)) or {}).get('number') == 1
+          and accepted(lambda: analysis.Run(partial/'public', partial/'private')) is not None,
+          'a second close-out completes it: the incomplete summary, private execution record and temporary file are '
+          'renamed (retained, bytes unchanged, listed in incomplete_files_retained) and the records are written from the '
+          'ledgers; the retry and the analysis then accept the attempt')
+    unreadable = copies['unreadable_summary']
+    cut_summary = b'{"schema": "radaccord-revision-e6b-summary-1", "experiment": "E6'
+    (unreadable/'public'/'summary.json').write_bytes(cut_summary)
+    unread = accepted(lambda: close(unreadable)) or ({}, {})
+    retained = unread[1].get('incomplete_files_retained') or {}
+    check(set(retained.get('public') or {}) == {'summary.json'} and retained.get('private') == {}
+          and bytes_or_none(unreadable/'public'/(retained.get('public') or {}).get('summary.json', 'missing')) == cut_summary
+          and unread[1].get('summary_written_by') == 'close-out' and unread[0].get('final_states') == expected
+          and (accepted(lambda: retry(unreadable)) or {}).get('number') == 1
+          and accepted(lambda: analysis.Run(unreadable/'public', unreadable/'private')) is not None,
+          'a summary.json the launcher left unreadable is renamed (retained, bytes unchanged) and the close-out is made '
+          'from the ledgers; the retry and the analysis then accept the attempt')
+    kept_root, kept_execution = copies['launcher_summary'], copies['launcher_summary_execution']
+    written = launcher_end(kept_root, launcher, units, launcher.STOP_INTERRUPTED, finished=False)
+    summary_bytes = bytes_or_none(kept_root/'public'/'summary.json')
+    kept_records = accepted(lambda: close(kept_root)) or ({}, {})
+    earlier_kept = ((accepted(lambda: retry(kept_root)) or {}).get('earlier_attempts') or [{}])[0]
+    kept_run = accepted(lambda: analysis.Run(kept_root/'public', kept_root/'private'))
+    check(bytes_or_none(kept_root/'public'/'summary.json') == summary_bytes and kept_records[0] == written
+          and kept_records[1].get('summary_written_by') == 'launcher'
+          and kept_records[1].get('execution_record_written_by') == 'close-out'
+          and kept_records[1].get('summary_sha256') == common.sha256_file(kept_root/'public'/'summary.json')
+          and kept_records[1].get('closed_out') is True and kept_records[1].get('interrupted') is True
+          and kept_records[1].get('stop') == written['stop'] and kept_records[1].get('final_states') == written['final_states']
+          and kept_records[1].get('incomplete_files_retained') == {'public': {}, 'private': {}}
+          and 'The launcher had written summary.json' in kept_records[1].get('close_out_statement', '')
+          and json_or_empty(kept_root/'private'/'execution_private.json').get('closed_out') is True
+          and earlier_kept.get('summary_written_by') == 'launcher' and earlier_kept.get('closed_out') is True
+          and earlier_kept.get('stop_reason') == 'launcher_interrupted'
+          and earlier_kept.get('units_left_without_outcome_by_the_interruption') == len(units)-5
+          and kept_run is not None and kept_run.run_state.get('summary_written_by') == 'launcher'
+          and kept_run.checks.get('closed_out_run_record_of_the_launcher_summary') is True,
+          'a complete launcher summary without its run record (an interrupted launcher ended before run_record.json) is '
+          'kept unchanged; the close-out writes only run_record.json (summary_written_by launcher, with its stop, '
+          'interruption and final states) and the private execution record; the retry and the analysis accept it')
+    launcher_end(kept_execution, launcher, units, launcher.STOP_EXCEPTION, finished=False)
+    common.write_json(kept_execution/'private'/'execution_private.json',
+                      {'schema': 'radaccord-revision-execution-private-1', 'attempt': 'first', 'units': []}, public=False)
+    execution_bytes = bytes_or_none(kept_execution/'private'/'execution_private.json')
+    with_execution = (accepted(lambda: close(kept_execution)) or ({}, {}))[1]
+    check(with_execution.get('summary_written_by') == 'launcher'
+          and with_execution.get('execution_record_written_by') == 'launcher'
+          and bytes_or_none(kept_execution/'private'/'execution_private.json') == execution_bytes
+          and (with_execution.get('stop') or {}).get('reason') == 'launcher_exception'
+          and (accepted(lambda: retry(kept_execution)) or {}).get('number') == 1,
+          'with a readable private execution record of the launcher, the close-out writes only run_record.json; an '
+          'attempt stopped by a launcher exception is retried')
+
+    # Technical-retry refusals and numbering.
+    check(refused(lambda: retry(work/'retry_none'), 'There is no first E6b attempt') and not (work/'retry_none').exists(),
+          'technical retry refused: no first attempt')
+    check(refused(lambda: retry(copies['not_closed']), 'has no summary.json and run_record.json', 'close it out first')
+          and not (copies['not_closed']/'public_technical_retry_1').exists(),
+          'technical retry refused: first attempt without summary.json and run_record.json (terminated, not closed out)')
+    state = retry(terminated)
+    check(state['number'] == 1 and state['attempt'] == 'technical_retry_1'
+          and (state['public'], state['private']) == (root/'public_technical_retry_1', root/'private_technical_retry_1')
+          and not state['public'].exists() and not state['private'].exists()
+          and state['earlier_attempts'][0]['closed_out'] is True
+          and state['earlier_attempts'][0]['stop_reason'] == 'launcher_terminated'
+          and state['earlier_attempts'][0]['summary_written_by'] == 'close-out'
+          and state['earlier_attempts'][0]['units_left_without_outcome_by_the_interruption'] == len(units)-5
+          and state['first_plan_sha256'] == common.sha256_file(public/'plan.json')
+          and state['earlier_attempts'][0]['summary_sha256'] == common.sha256_file(public/'summary.json')
+          and state['first_attempt_code_commit'] == '0'*40
+          and state['launcher_run_path']['launcher_run_path_identical_to_first_attempt'] is True
+          and state['launcher_run_path']['first_attempt_launcher_read_from'].startswith('this file'),
+          'technical retry accepted after a closed-out first attempt: n = 1, folders public_technical_retry_1 and '
+          'private_technical_retry_1, the units the interruption left without an outcome counted, the launcher '
+          "byte-identical to the first attempt's (nothing written by the checks)")
+    check(refused(lambda: retry(terminated, ''), 'technical-retry reason') and
+          refused(lambda: retry(terminated, f'see {work/"notes.txt"}'), 'path-free')
+          and all(refused(lambda text=text: retry(terminated, text), 'no backslash, e-mail address or host name')
+                  for text in typed)
+          and refused(lambda: retry(terminated, lister=listing(commands['worker of the attempt'])), 'may still be running')
+          and refused(lambda: retry(terminated, lister=lambda: None), 'process listing unavailable'),
+          "technical retry refused: invalid reason (also one with a backslash, an e-mail address or this host's name), "
+          'a worker of the first attempt running, no process listing')
+
+    def constructed(name, stop=None, **options):
+        """A constructed attempt; with stop, also the records its launcher writes when it ends on that stop."""
+        folder = work/name
+        made = synthetic_attempt(folder, launcher, **options)
+        if stop is not None:
+            launcher_end(folder, launcher, made, stop)
+        return folder
+    stopped_identity = constructed('stopped_identity_mismatch', launcher.STOP_IDENTITY)
+    stopped_inputs = constructed('stopped_inputs_changed', launcher.STOP_INPUTS)
+    operator = constructed('interrupted_by_operator', launcher.STOP_INTERRUPTED)
+    interrupted_all = constructed('interrupted_after_every_unit', launcher.STOP_INTERRUPTED, ledger_units=len(units))
+    closed_all = constructed('closed_after_every_unit', ledger_units=len(units))
+    identity_failed = constructed('closed_identity_check_failed', failed_reason='identity_check_failed')
+    # A changed run code file stopped the run (Section 1.4) and the launcher was terminated while it wrote the ledger
+    # lines of the units left (remaining_rows): two of them reached the ledger, the summary was never written.
+    rule_cut_short = constructed('closed_stop_rule_cut_short')
+    rule_rows, rule_starts = (load_jsonl(rule_cut_short/'public'/name) for name in ('cases.jsonl', 'attempt_starts.jsonl'))
+    with (rule_cut_short/'public'/'cases.jsonl').open('a', encoding='utf-8', newline='\n') as handle:
+        for row in launcher.remaining_rows(units, {row['unit'] for row in rule_rows}, {row['unit'] for row in rule_starts},
+                                           None, {'s0': {'selection_rank': 1}, 's1': {'selection_rank': 2}},
+                                           launcher.STOP_INPUTS)[:2]:
+            launcher.emit(handle, row)
+    for folder in (closed_all, identity_failed, rule_cut_short):
+        close(folder)
+    ledger_changed, disagreeing = work/'closed_ledger_changed', work/'closed_disagreeing'
+    for folder in (ledger_changed, disagreeing):
+        shutil.copytree(terminated, folder)
+    with (ledger_changed/'public'/'attempt_starts.jsonl').open('a', encoding='utf-8', newline='\n') as handle:
+        handle.write('\n')
+    rewrite(disagreeing/'public'/'run_record.json', closed_out=False)
+    by_operator = ((accepted(lambda: retry(operator)) or {}).get('earlier_attempts') or [{}])[0]
+    check(refused(lambda: retry(stopped_identity), "stop reason 'run_stopped_identity_mismatch'", 'Section 1.2')
+          and refused(lambda: retry(stopped_inputs), "stop reason 'run_stopped_run_inputs_changed'", 'Section 1.4')
+          and refused(lambda: retry(identity_failed), 'records a worker identity mismatch')
+          and refused(lambda: retry(rule_cut_short), '2 ledger line(s) of the E6b attempt first record the stop of a stop '
+                      'rule', 'CLARIFICATIONS.md E6b item 10')
+          and refused(lambda: retry(closed_all), 'has an outcome of its own in the ledger', 'nothing to retry')
+          and refused(lambda: retry(interrupted_all), 'has an outcome of its own in the ledger')
+          and refused(lambda: retry(ledger_changed), 'The ledgers of the E6b attempt first differ from the SHA-256')
+          and refused(lambda: retry(disagreeing), 'disagree on its close-out')
+          and by_operator.get('stop_reason') == 'launcher_interrupted' and by_operator.get('closed_out') is False
+          and by_operator.get('summary_written_by') == 'launcher'
+          and by_operator.get('units_left_without_outcome_by_the_interruption') == len(units)-5,
+          'technical retry refused after a stop rule (a worker identity mismatch, Section 1.2; a changed run code or plan '
+          'file, Section 1.4), after a ledger line recording an identity mismatch, after ledger lines recording the stop '
+          'of a stop rule whose summary a termination prevented (closed out), when the interruption left every unit '
+          'with an outcome of its own (closed out, or ended by the launcher), when a ledger differs from the SHA-256 in '
+          'its summary and run record, or when they disagree on the close-out; accepted after an operator interruption '
+          'whose launcher wrote its records')
+    variants = {}
+    for name in ('complete', 'worker_changed', 'launcher_at_commit', 'launcher_unreadable', 'launcher_no_commit',
+                 'retry_held', 'retry_interrupted', 'retry_complete', 'retry_not_started', 'retry_unexpected',
+                 'retry_noncanonical'):
+        variants[name] = work/f'closed_{name}'
+        shutil.copytree(terminated, variants[name])
+    for name in ('summary.json', 'run_record.json'):
+        rewrite(variants['complete']/'public'/name, interrupted=False)
+
+    def change_code(folder, relative, value='0'*64):
+        plan_path = folder/'public'/'plan.json'
+        plan = json.loads(plan_path.read_text(encoding='utf-8'))
+        plan['code_sha256'][relative] = value
+        plan_path.write_text(json.dumps(plan), encoding='utf-8')
+        for name in ('run_metadata.json', 'run_record.json'):
+            rewrite(folder/'public'/name, plan_sha256=common.sha256_file(plan_path))
+    launcher_relative, analysis_relative = launcher.LAUNCHER_FILE, f'{code_directory}/analysis/e6b_analysis.py'
+    head = subprocess.run(['git', '-C', str(ROOT), 'rev-parse', 'HEAD'], capture_output=True, text=True,
+                          check=True).stdout.strip()
+    head_sha256 = common.sha256_bytes(subprocess.run(['git', '-C', str(ROOT), 'show', f'HEAD:{launcher_relative}'],
+                                                     capture_output=True, check=True).stdout)
+    from_git = head_sha256 != common.sha256_file(ROOT/launcher_relative)
+    change_code(variants['worker_changed'], f'{code_directory}/e6b_mirp_worker.py')
+    change_code(variants['launcher_at_commit'], launcher_relative, head_sha256)
+    rewrite(variants['launcher_at_commit']/'public'/'preflight.json', code_commit=head)
+    change_code(variants['launcher_unreadable'], launcher_relative)
+    change_code(variants['launcher_no_commit'], launcher_relative)
+    rewrite(variants['launcher_no_commit']/'public'/'preflight.json', code_commit=None)
+    at_commit = accepted(lambda: retry(variants['launcher_at_commit'])) or {}
+    run_path = at_commit.get('launcher_run_path') or {}
+    check(refused(lambda: retry(variants['complete']), 'was not interrupted', 'nothing to retry')
+          and refused(lambda: retry(variants['worker_changed']), 'e6b_mirp_worker.py', 'byte-identical worker code')
+          and at_commit.get('number') == 1 and at_commit.get('first_attempt_code_commit') == head
+          and run_path.get('launcher_run_path_identical_to_first_attempt') is True
+          and run_path.get('first_attempt_launcher_sha256') == head_sha256
+          and run_path.get('first_attempt_launcher_read_from') == (
+              f'code commit {head} of the first attempt' if from_git else "this file (byte-identical to the first attempt's)")
+          and refused(lambda: retry(variants['launcher_unreadable']), 'cannot be compared', 'git cannot show')
+          and refused(lambda: retry(variants['launcher_no_commit']), 'cannot be compared', 'records no code commit'),
+          'technical retry refused: first attempt complete (not interrupted); a worker file whose SHA-256 differs from '
+          "the first attempt's plan.json; a first-attempt launcher that cannot be read (no file with its plan's SHA-256 "
+          'at the code commit of its preflight.json, or no code commit). Accepted when the first attempt ran the '
+          'launcher of the code commit in its preflight.json, whose run path this launcher keeps (read from '
+          + ('git' if from_git else 'this file, byte-identical') + ')')
+
+    # The launcher run path (Section 1.5 item 2), on edited copies of this launcher's text (nothing written).
+    text = (HERE/'run_e6b.py').read_text(encoding='utf-8')
+
+    def edited(old, new):
+        return text.replace(old, new) if text.count(old) == 1 else None
+    run_code_line = '    run_code = {relative: code_sha256[relative] for relative in common.RUN_CODE_FILES}\n'
+    edits = {'unchanged': text,
+             'constant': edited('REASON_MAX_CHARACTERS = 500\n', 'REASON_MAX_CHARACTERS = 501\n'),
+             'function': edited('def child_environment():\n', 'def child_environment():\n    pass\n'),
+             'run path of main': edited(run_code_line, run_code_line+'    run_code = dict(run_code)\n'),
+             'main before its run path': edited('    parser = argparse.ArgumentParser()\n',
+                                                '    parser = argparse.ArgumentParser()\n    parser.prog = parser.prog\n'),
+             'attempt entry': edited("'mode': plan['mode'], 'attempt': base_record['attempt'],",
+                                     "'mode': plan['mode'], 'attempt': 'changed',"),
+             'added function': text+'\n\ndef added_helper():\n    return None\n',
+             'renamed function': edited('def power_reading():\n', 'def power_reading_renamed():\n')}
+    found = {name: None if value is None else launcher.launcher_run_path_differences(text, value)
+             for name, value in edits.items()}
+    check({name: None if value is None else (value['differing'], value['functions_changed_outside_the_run_path'],
+                                             value['definitions_added']) for name, value in found.items()} == {
+        'unchanged': ([], [], []), 'constant': (['REASON_MAX_CHARACTERS'], [], []),
+        'function': (['child_environment'], [], []),
+        'run path of main': (['main (from its run_code statement to the end)'], ['main'], []),
+        'main before its run path': ([], ['main'], []), 'attempt entry': ([], ['main'], []),
+        'added function': ([], [], ['added_helper']),
+        'renamed function': (['power_reading'], [], ['power_reading_renamed'])},
+          'launcher run path (syntax trees): a changed constant or function, a statement of main() from its run_code '
+          'statement on, or a function removed differs; main() changed before its run path, a changed attempt entry or '
+          'an added function does not')
+    held = variants['retry_held']
+    (held/'public_technical_retry_1').mkdir()
+    shutil.copy2(held/'public'/'plan.json', held/'public_technical_retry_1'/'plan.json')
+    for name, interrupted in (('retry_interrupted', True), ('retry_complete', False)):
+        folder = variants[name]
+        shutil.copytree(folder/'public', folder/'public_technical_retry_1')
+        shutil.copytree(folder/'private', folder/'private_technical_retry_1')
+        for record_name in ('summary.json', 'run_record.json'):
+            rewrite(folder/'public_technical_retry_1'/record_name, interrupted=interrupted)
+    (variants['retry_not_started']/'public_technical_retry_1'/'not_started'/'20261205T000000000000Z').mkdir(parents=True)
+    (variants['retry_unexpected']/'private_technical_retry_3').mkdir()
+    (variants['retry_noncanonical']/'public_technical_retry_01').mkdir()
+    check(refused(lambda: retry(held), 'technical_retry_1 hold a run without run_metadata.json')
+          and retry(variants['retry_interrupted'])['attempt'] == 'technical_retry_2'
+          and refused(lambda: retry(variants['retry_complete']), 'technical_retry_1 was not interrupted')
+          and retry(variants['retry_not_started'])['attempt'] == 'technical_retry_1'
+          and refused(lambda: retry(variants['retry_unexpected']), 'Unexpected E6b technical-retry folders')
+          and refused(lambda: retry(variants['retry_noncanonical']), 'Unexpected E6b technical-retry folders')
+          and not (variants['retry_interrupted']/'public_technical_retry_2').exists(),
+          'retry folders: refused when they hold a run (incomplete, or complete and not interrupted) or are unexpected; '
+          'numbered 2 after an interrupted retry 1; a refused launch under not_started/ blocks nothing')
+
+    # Analysis: closed-out records, plan identity, reproducibility comparison and attempts statement.
+    from types import SimpleNamespace
+    closed_run = accepted(lambda: analysis.Run(public, private))
+    tampered = work/'closed_by_unit_tampered'
+    shutil.copytree(terminated, tampered)
+    tampered_summary = json_or_empty(tampered/'public'/'summary.json')
+    tampered_summary['final_states_by_unit'][units[3]['unit']]['reason_code'] = 'mirp_export:synthetic_failure'
+    (tampered/'public'/'summary.json').write_text(json.dumps(tampered_summary), encoding='utf-8')
+    check(closed_run is not None and all(closed_run.checks.values()) and closed_run.run_state['closed_out'] is True
+          and closed_run.run_state['summary_written_by'] == 'close-out'
+          and closed_run.run_state['close_out_reason'] == reason
+          and refused(lambda: analysis.Run(tampered/'public', tampered/'private'), 'closed_out_final_states_equal_ledgers'),
+          'analysis: the closed-out attempt is accepted with its close-out; a close-out summary whose state or reason code '
+          'of one unit differs from the ledgers is refused although every count is right')
+
+    def identity_variant(change_plan=None, change_private=None):
+        first = SimpleNamespace(plan=json.loads(json.dumps(base_plan)), private_plan=json.loads(json.dumps(first_private)))
+        run = SimpleNamespace(plan=json.loads(json.dumps(base_plan)), private_plan=json.loads(json.dumps(first_private)))
+        for change, value in ((change_plan, run.plan), (change_private, run.private_plan)):
+            if change is not None:
+                change(value)
+        return analysis.plan_identity(first, run)
+    allowed = identity_variant(lambda plan: plan['code_sha256'].update({launcher_relative: '5'*64,
+                                                                        analysis_relative: '6'*64}), moved)
+    check(allowed == {'plan_fields_differing': [], 'code_files_differing': sorted([analysis_relative, launcher_relative]),
+                      'worker_code_files_differing': [], 'private_plan_fields_differing': []}
+          and identity_variant(lambda plan: plan['code_sha256'].update({f'{code_directory}/e6b_common.py': '7'*64}))[
+              'worker_code_files_differing'] == [f'{code_directory}/e6b_common.py']
+          and identity_variant(lambda plan: plan.update(timeout_seconds_per_subprocess=120.0))['plan_fields_differing']
+          == ['timeout_seconds_per_subprocess']
+          and identity_variant(lambda plan: plan['code_sha256'].pop(launcher_relative))['plan_fields_differing']
+          == ['code_sha256 (files listed)']
+          and identity_variant(change_private=lambda plan: plan['interpreters'].update(ENV_PYR='q'))[
+              'private_plan_fields_differing'] == ['interpreters']
+          and analysis.NOT_RUN_BY_WORKERS == launcher.NOT_RUN_BY_WORKERS,
+          'plan identity checked by the analysis on the two plans: only the launcher and analysis code may differ (the '
+          'same files listed) and the private plans only in their own folders; a worker file, the timeout, an unlisted '
+          'code file or an interpreter is reported; the files not run by the workers are those of the launcher')
+    plan_units = common.planned_units(['s0'])
+
+    def row(unit, state='completed', dice=0.9, status='satisfied'):
+        if unit['kind'] == 'export':
+            stages = {'mirp_export': {'record': {
+                'verdict': {'status': status, 'max_corner_error_mm': 1e-6},
+                'construction': {key: 'c' for key in analysis.CONSTRUCTION_DIGESTS},
+                'export': {key: 'e' for key in analysis.EXPORT_DIGESTS}}},
+                'pyradiomics_mapped': {'record': {
+                    'arrays': {key: 'a' for key in analysis.ARRAY_DIGESTS}, 'mapped_mask_file': {'sha256': 'm'},
+                    'mask_metrics': {'dice': dice, 'centroid_shift_mm': 0.5},
+                    'features': {'digest': 'd', 'count': 2, 'sha256': 'v'}}}}
+        else:
+            stages = {'pyradiomics_source': {'record': {'source_arrays': {'image_array_sha256': 'i'},
+                                                        'features': {'digest': 'd', 'count': 2, 'sha256': 'v'}}}}
+        return {'unit': unit['unit'], 'kind': unit['kind'], 'final_state': state,
+                'reason_code': None if state == 'completed' else 'mirp_export:synthetic', 'stages': stages}
+    first_ledger = {unit['unit']: row(unit) for unit in plan_units[:6]}
+    first_ledger[plan_units[3]['unit']] = row(plan_units[3], state='failed')
+    retry_ledger = {unit['unit']: row(unit) for unit in plan_units}
+    retry_ledger[plan_units[1]['unit']] = row(plan_units[1], dice=0.9000000000000001)
+    retry_ledger[plan_units[2]['unit']] = row(plan_units[2], status='violated')
+    first_features = {unit['unit']: {'f0': 1.0, 'f1': float('nan')} for unit in plan_units}
+    retry_features = {name: dict(values) for name, values in first_features.items()}
+    retry_features[plan_units[4]['unit']]['f0'] = math.nextafter(1.0, 2.0)
+    first_features[plan_units[5]['unit']] = None
+    first_states = {unit['unit']: (first_ledger[unit['unit']]['final_state'], first_ledger[unit['unit']]['reason_code'])
+                    if unit['unit'] in first_ledger else (('started_without_record', 'no_ledger_record')
+                                                          if unit['unit_index'] == 6 else ('unstarted', 'not_reached'))
+                    for unit in plan_units}
+    retry_states = {unit['unit']: ('completed', None) for unit in plan_units}
+    record, private_values = analysis.compare_attempts(plan_units, first_states, retry_states, first_ledger, retry_ledger,
+                                                       first_features, retry_features)
+    statuses = {item['unit']: (item['status'], item['fields_differing']) for item in record['by_unit']}
+    names = [unit['unit'] for unit in plan_units]
+    check(record['units_completed_in_both'] == 5 and (record['identical'], record['different'],
+                                                       record['feature_values_unavailable']) == (1, 3, 1)
+          and statuses == {names[0]: ('identical', []), names[1]: ('different', ['dice']),
+                           names[2]: ('different', ['verdict']), names[3]: ('state_differs', ['state']),
+                           names[4]: ('different', ['feature_values']), names[5]: ('feature_values_unavailable', []),
+                           **{name: ('outcome_in_technical_retry_only', []) for name in names[6:]}}
+          and record['differences'][0]['fields']['dice'] == {'first_attempt': 0.9, 'technical_retry': 0.9000000000000001}
+          and private_values == {names[4]: {'f0': [1.0, math.nextafter(1.0, 2.0)]}}
+          and record['states_first_attempt_vs_retry'] == {'completed|completed': 5, 'failed|completed': 1,
+                                                          'started_without_record|completed': 1, 'unstarted|completed': 6}
+          and (record['units_with_an_outcome_in_both'], record['different_state'],
+               record['units_with_an_outcome_in_the_technical_retry_only'],
+               record['units_with_an_outcome_in_the_first_attempt_only'], record['units_with_an_outcome_in_neither'])
+          == (6, 1, 7, 0, 0)
+          and [item['unit'] for item in record['units_with_an_outcome_in_both_and_a_different_state']] == [names[3]],
+          'reproducibility: units completed in both compared exactly (a Dice one ulp away, another verdict, a feature '
+          'value one ulp away differ; NaN positions equal; an unavailable vector is not a difference); a unit failed in '
+          'the first attempt and completed in the retry is a state difference; every planned unit listed with its status')
+    units_two = common.planned_units(['s0', 's1'])
+    exports_two = [unit['unit'] for unit in units_two if unit['kind'] == 'export']
+    cases = {'nan_position': exports_two[0], 'signed_zero': exports_two[1], 'extra_name': exports_two[2],
+             'exported_sha256': exports_two[3], 'centroid_shift_mm': exports_two[4],
+             'feature_vector_digest': exports_two[5], 'reason_code': exports_two[6], 'same_timeout': exports_two[7],
+             'first_only': exports_two[8], 'neither': exports_two[9], 'source_array_digests': 's1.source'}
+    first_two = {unit['unit']: row(unit) for unit in units_two}
+    retry_two = {unit['unit']: row(unit) for unit in units_two}
+    retry_two[cases['exported_sha256']]['stages']['mirp_export']['record']['export']['exported_sha256'] = 'x'
+    retry_two[cases['centroid_shift_mm']]['stages']['pyradiomics_mapped']['record']['mask_metrics'][
+        'centroid_shift_mm'] = math.nextafter(0.5, 1.0)
+    retry_two[cases['feature_vector_digest']]['stages']['pyradiomics_mapped']['record']['features']['sha256'] = 'w'
+    retry_two[cases['source_array_digests']]['stages']['pyradiomics_source']['record']['source_arrays'][
+        'image_array_sha256'] = 'j'
+    first_vectors = {unit['unit']: {'f0': 1.0, 'f1': float('nan')} for unit in units_two}
+    retry_vectors = {name: dict(values) for name, values in first_vectors.items()}
+    retry_vectors[cases['nan_position']]['f1'] = 0.0
+    first_vectors[cases['signed_zero']]['f0'] = 0.0
+    retry_vectors[cases['signed_zero']]['f0'] = -0.0
+    retry_vectors[cases['extra_name']]['f2'] = 2.0
+    states_first = {unit['unit']: ('completed', None) for unit in units_two}
+    states_retry = dict(states_first)
+    states_first[cases['reason_code']] = ('failed', 'mirp_export:synthetic')
+    states_retry[cases['reason_code']] = ('failed', 'mirp_export:other')
+    states_first[cases['same_timeout']] = states_retry[cases['same_timeout']] = ('timeout', 'mirp_export:worker_timeout')
+    states_retry[cases['first_only']] = ('unstarted', 'not_reached')
+    states_first[cases['neither']] = states_retry[cases['neither']] = ('unstarted', 'not_reached')
+    two, two_private = analysis.compare_attempts(units_two, states_first, states_retry, first_two, retry_two,
+                                                 first_vectors, retry_vectors)
+    reported = {item['unit']: item['fields'] for item in two['differences']}
+    extra = reported.get(cases['extra_name'], {}).get('feature_values') or {}
+    check({item['unit']: (item['status'], item['fields_differing']) for item in two['by_unit']} == {
+        **{unit['unit']: ('identical', []) for unit in units_two},
+        **{cases[key]: ('different', ['feature_values']) for key in ('nan_position', 'signed_zero', 'extra_name')},
+        **{cases[key]: ('different', [key]) for key in ('centroid_shift_mm', 'feature_vector_digest',
+                                                        'source_array_digests')},
+        cases['exported_sha256']: ('different', ['export_digests']),
+        cases['reason_code']: ('state_differs', ['state']), cases['same_timeout']: ('same_state_not_completed', []),
+        cases['first_only']: ('outcome_in_first_attempt_only', []), cases['neither']: ('outcome_in_neither', [])}
+          and (reported.get(cases['nan_position'], {}).get('feature_values') or {}).get('differing_features') == ['f1']
+          and (reported.get(cases['signed_zero'], {}).get('feature_values') or {}).get('differing_features') == ['f0']
+          and (extra.get('n_unmatched_names'), extra.get('unmatched_names'), extra.get('differing_features')) == (1, ['f2'], [])
+          and sorted(two_private) == sorted(cases[key] for key in ('nan_position', 'signed_zero', 'extra_name'))
+          and two_private.get(cases['extra_name']) == {'f2': [None, 2.0]}
+          and [analysis.bits(value) for value in (two_private.get(cases['signed_zero']) or {}).get('f0', [])]
+          == [analysis.bits(0.0), analysis.bits(-0.0)]
+          and (two['units_with_the_same_outcome_not_completed_in_both'], two['units_with_an_outcome_in_the_first_attempt_only'],
+               two['units_with_an_outcome_in_neither'], two['different_state'], two['identical'], two['different'])
+          == (1, 1, 1, 1, len(units_two)-11, 7),
+          'reproducibility, exact equality: a NaN against a number, -0.0 against 0.0 and a name in one vector only '
+          '(listed) differ in the feature values; one exported digest, a centroid shift one ulp away, the feature-vector '
+          'digest and a source-array digest differ in their own field; the same state with another reason code is a '
+          'state difference; the same timeout, an outcome in the first attempt only and in neither are counted')
+    retry_run = SimpleNamespace(metadata={
+        'technical_retry_reason': 'operator host shutdown', 'first_attempt_plan_sha256': 'f'*64, 'plan_sha256': 'e'*64,
+        'plan_comparison': {'identical_inputs_worker_code_and_configuration': True, 'public_plan': {
+            'fields_differing': [], 'fields': {'code_sha256': 'equal_except_files_not_run_by_workers'}}}},
+        run_state={'interrupted': False, 'launcher_terminated_without_summary': False, 'stop': None}, states=retry_states)
+    first_counts = {'completed': 85, 'failed': 1, 'timeout': 1, 'started_without_record': 1, 'unstarted': 68,
+                    'not_attempted': 0, 'not_constructible': 0}
+    earlier = [{'attempt': 'first', 'folder': 'E6b', 'plan_sha256': 'f'*64, 'summary_sha256': 'a'*64,
+                'run_record_sha256': 'b'*64, 'summary': {
+                    'stop': {'reason': 'launcher_terminated'}, 'closed_out': True, 'interrupted': True,
+                    'close_out_reason': 'Operator host shutdown', 'final_states': first_counts, 'planned_units': 156},
+                'run_record': {'closed_out': True, 'close_out_reason': 'Operator host shutdown'}}]
+    identity = {'code_files_differing': sorted([analysis_relative, launcher_relative]),
+                'plan_identity_verified_by_analysis': True}
+    attempts = analysis.attempts_record('technical_retry_1', retry_run, earlier, record, identity)
+    check(attempts['statement'] == (
+        'Attempts (Section 1.5 item 2): the first attempt was interrupted (the launcher was terminated without writing '
+        'its summary; close-out reason: “Operator host shutdown”) with the final states of its 156 planned units (85 '
+        'completed, 1 failed, 1 timeout, 0 not constructible, 1 started without record, 68 unstarted, 0 not attempted), '
+        'was closed out from its ledgers and is retained unchanged and reported. The endpoints come from technical retry '
+        '1 (reason: “operator host shutdown”), which ran the complete plan again in new folders with identical inputs, '
+        'worker code and configuration (only e6b_analysis.py and run_e6b.py, which the workers do not run, differ from '
+        'the first attempt, a deviation recorded in DEVIATIONS.md; the run path of the launcher is unchanged). Of the 5 '
+        'units completed in both the first attempt and technical retry 1, 1 were identical and 3 differed in RadAccord '
+        'verdict, export or source-array digests, feature vector, Dice or centroid shift; the feature values of 1 could '
+        'not be compared; of the 6 units with an outcome (completed, failed, timeout or not constructible) in both '
+        f'attempts, 1 had a different final state or reason code (failed → completed: {names[3]}); 7 units had an '
+        'outcome only in technical retry 1 (reproducibility.json).')
+          and attempts['endpoints_from'] == 'technical_retry_1' and attempts['earlier_attempts'][0]['retained'] is True
+          and attempts['endpoint_attempt_interrupted'] is False
+          and attempts['identical_inputs_worker_code_and_configuration'] is True
+          and attempts['plan_identity_checked_by_analysis'] == identity and common.path_free(attempts['statement']),
+          'attempts statement: the first attempt interrupted (stop and close-out reasons) with every final state, closed '
+          'out, retained and reported; endpoints from the retry; the code files that differ (checked by the analysis); '
+          'reproducibility counts, the state difference (failed → completed) and the units with an outcome in one only')
+    cut_run = SimpleNamespace(metadata=retry_run.metadata, run_state={
+        'interrupted': True, 'stop': {'reason': 'launcher_terminated'}, 'launcher_terminated_without_summary': False},
+        states={name: ('completed', None) if index < 4 else ('unstarted', 'not_reached') for index, name in enumerate(names)})
+    cut_statement = analysis.attempts_record('technical_retry_1', cut_run, earlier, record, identity)
+    launcher_written = [dict(earlier[0], summary={'stop': {'reason': 'launcher_interrupted'}, 'interrupted': True,
+                                                  'final_states': first_counts, 'planned_units': 156},
+                             run_record={'closed_out': True, 'close_out_reason': 'Operator host shutdown'})]
+    by_launcher = analysis.attempts_record('technical_retry_1', retry_run, launcher_written, record, identity)
+    check('which was launched to run the complete plan again in new folders with identical inputs, worker code and '
+          'configuration (only e6b_analysis.py and run_e6b.py' in cut_statement['statement']
+          and 'and was itself interrupted (the launcher was terminated without writing its summary; 4 of 13 planned units '
+              'completed)' in cut_statement['statement']
+          and 'ran the complete plan again' not in cut_statement['statement']
+          and cut_statement['endpoint_attempt_interrupted'] is True
+          and by_launcher['statement'].startswith(
+              'Attempts (Section 1.5 item 2): the first attempt was interrupted (interrupted by the operator; its run '
+              'record was written by the close-out, reason: “Operator host shutdown”) with the final states of its 156 '
+              'planned units (85 completed,')
+          and 'was closed out from its ledgers' not in by_launcher['statement']
+          and by_launcher['earlier_attempts'][0]['closed_out'] is True
+          and by_launcher['earlier_attempts'][0]['summary_written_by'] == 'launcher',
+          'attempts statement: a retry that was itself interrupted is not said to have run the complete plan; an earlier '
+          'attempt whose launcher wrote its summary and whose run record the close-out wrote is described as such')
+    check(bool(host) and analysis.names_host(f'shutdown of {host.swapcase()} (constructed)')
+          and launcher.names_host(f'({host})') and not analysis.names_host(reason) and not launcher.names_host(reason),
+          'launcher and analysis detect the name of this host as a whole token in any case (the analysis refuses it in '
+          'the reasons it publishes)')
+
 
 def check_mirp_environment(work, environment, version):
     """Runs inside ENV_HIST_241 or ENV_HIST_242."""
@@ -933,6 +1858,384 @@ def snapshot(folder):
     return {path: path.stat().st_mtime_ns for path in Path(folder).rglob('*') if path.is_file()}
 
 
+def part_attempts_end_to_end(args, work, interpreters, launcher, run_summary, run_record, code_now):
+    """6b. Close-out, technical retry and the analysis of attempts on one synthetic source (sources_one.json)."""
+    print('\n== 6b. close-out, technical retry and the analysis of attempts, end to end', flush=True)
+    tools, analysis_script = interpreters['ENV_TOOLS'], HERE/'analysis'/'e6b_analysis.py'
+    attempts_root = work/'run_attempts'
+    public, private = attempts_root/'public', attempts_root/'private'
+    retry_public, retry_private = attempts_root/'public_technical_retry_1', attempts_root/'private_technical_retry_1'
+    sources_one = work/'sources_one.json'
+    shutdown = ('Operator host shutdown ended the launcher (synthetic self-test scenario); an infrastructure failure '
+                'unrelated to the units.')
+    retry_reason = ('Operator host shutdown interrupted the first attempt (synthetic self-test scenario); an '
+                    'infrastructure failure unrelated to the units.')
+    launcher_relative = f'{common.CODE_DIRECTORY}/run_e6b.py'
+    analysis_relative = f'{common.CODE_DIRECTORY}/analysis/e6b_analysis.py'
+
+    def read_or_empty(path):
+        return json.loads(path.read_text(encoding='utf-8')) if path.is_file() else {}
+
+    def write_record(path, value):
+        """A record of this self-test's attempt rewritten in the layout of e6b_common.write_json."""
+        path.write_text(json.dumps(value, indent=1, sort_keys=True)+'\n', encoding='utf-8', newline='\n')
+
+    def output(process):
+        return process.stdout+process.stderr
+
+    def first_attempt_files():
+        return {path: (path.stat().st_size, path.stat().st_mtime_ns) for folder in (public, private)
+                for path in folder.rglob('*') if path.is_file()}
+    plan_one = common.planned_units(['synthetic_A'])
+
+    # A close-out is refused while the launcher of the attempt runs (real process listing; nothing is stopped).
+    command = [str(tools), '-I', '-B', '-X', 'utf8', *selftest_only([launcher, '--roots', args.roots, '--selftest-sources',
+                                                                     sources_one, '--selftest-root', attempts_root])]
+    t0 = time.perf_counter()
+    with (work/'run_attempts_stdout.txt').open('w', encoding='utf-8') as log:
+        running = subprocess.Popen(command, cwd=str(work), env=child_environment(), stdout=log, stderr=subprocess.STDOUT)
+        deadline = time.time()+900
+        while running.poll() is None and not (public/'run_metadata.json').is_file() and time.time() < deadline:
+            time.sleep(0.5)
+        during = run_python(tools, [launcher, '--roots', args.roots, '--close-out', '--selftest-root', attempts_root,
+                                    '--reason', shutdown], work)
+        running_during = running.poll() is None
+        running.wait(timeout=3600)
+    launched_summary = read_or_empty(public/'summary.json')
+    check(running_during and during.returncode != 0 and 'may still be running' in output(during)
+          and 'run_e6b.py' in output(during) and running.returncode == 0 and 'closed_out' not in launched_summary
+          and 'closed_out' not in read_or_empty(private/'execution_private.json'),
+          f'close-out refused while the launcher of the attempt was running (real process listing); the launcher then '
+          f'finished on its own ({time.perf_counter()-t0:.0f} s) and its records are its own')
+
+    # A host shutdown, reproduced on the finished run: the launcher's summary, run record and private execution record
+    # are removed and the ledgers end after unit 7, with unit 8 attempted and in flight. The study's first attempt was
+    # launched before attempts were labelled, so its run_metadata.json has no 'attempt' entry; neither has this one.
+    rows_full = (public/'cases.jsonl').read_text(encoding='utf-8').splitlines(keepends=True)
+    starts_full = (public/'attempt_starts.jsonl').read_text(encoding='utf-8').splitlines(keepends=True)
+    kept = 7
+    check(len(rows_full) == len(starts_full) == 13 and all(json.loads(line)['final_state'] == 'completed' for line in rows_full),
+          'base run of the attempts test: 13 units, all completed')
+    for path in (public/'summary.json', public/'run_record.json', private/'execution_private.json'):
+        path.unlink(missing_ok=True)
+    (public/'cases.jsonl').write_text(''.join(rows_full[:kept]), encoding='utf-8', newline='')
+    (public/'attempt_starts.jsonl').write_text(''.join(starts_full[:kept+1]), encoding='utf-8', newline='')
+    write_record(public/'run_metadata.json', {key: value for key, value in read_or_empty(public/'run_metadata.json').items()
+                                              if key != 'attempt'})
+    process = run_python(tools, [launcher, '--roots', args.roots, '--selftest-sources', sources_one, '--selftest-root',
+                                 attempts_root, '--technical-retry', retry_reason], work)
+    check(process.returncode != 0 and 'close it out first' in output(process) and not retry_public.exists()
+          and not retry_private.exists(),
+          'technical retry refused while the first attempt has no summary.json and run_record.json; nothing written')
+    no_reason = run_python(tools, [launcher, '--roots', args.roots, '--close-out', '--selftest-root', attempts_root], work)
+    wrong = run_python(tools, [launcher, '--roots', args.roots, '--close-out', '--attempt', 'technical_retry_1',
+                               '--selftest-root', attempts_root, '--reason', shutdown], work)
+    misuse = run_python(tools, [launcher, '--roots', args.roots, '--selftest-root', attempts_root, '--reason', shutdown], work)
+    check(no_reason.returncode != 0 and 'Give the close-out reason' in output(no_reason)
+          and wrong.returncode != 0 and 'no unit of it was started' in output(wrong)
+          and misuse.returncode != 0 and 'apply only to --close-out' in output(misuse)
+          and not (public/'summary.json').exists() and not (public/'run_record.json').exists(),
+          'close-out refused without a reason or for an attempt that does not exist; --reason only with --close-out')
+    ledgers = {name: ((public/name).read_bytes(), (public/name).stat().st_mtime_ns) for name in ('cases.jsonl',
+                                                                                                  'attempt_starts.jsonl')}
+    process = run_python(tools, [launcher, '--roots', args.roots, '--close-out', '--selftest-root', attempts_root,
+                                 '--reason', shutdown], work)
+    if process.returncode:
+        print(output(process)[-3000:], flush=True)
+    closed_summary, closed_record = read_or_empty(public/'summary.json'), read_or_empty(public/'run_record.json')
+    without = closed_summary.get('units_without_ledger_line') or []
+    check(process.returncode == 0 and closed_summary.get('final_states') == {
+        'completed': kept, 'failed': 0, 'timeout': 0, 'started_without_record': 1, 'unstarted': 13-kept-1,
+        'not_attempted': 0, 'not_constructible': 0} == closed_record.get('final_states')
+          and [(entry['unit'], entry['final_state']) for entry in without] ==
+          [(unit['unit'], 'started_without_record' if unit['unit_index'] == kept else 'unstarted') for unit in plan_one[kept:]]
+          and [(name, entry['final_state']) for name, entry in sorted((closed_summary.get('final_states_by_unit') or {}).items())]
+          == sorted((unit['unit'], 'completed' if unit['unit_index'] < kept else 'started_without_record'
+                     if unit['unit_index'] == kept else 'unstarted') for unit in plan_one)
+          and closed_summary.get('stop') == {'reason': 'launcher_terminated', 'unit': plan_one[kept]['unit'], 'stage': None,
+                                             'changed': [], 'exception_type': None}
+          and closed_summary.get('interrupted') is True and closed_record.get('interrupted') is True
+          and closed_summary.get('closed_out') is True and closed_record.get('close_out_reason') == shutdown
+          and closed_summary.get('attempt') == 'first' == closed_record.get('attempt')
+          and 'attempt' not in read_or_empty(public/'run_metadata.json'),
+          'close-out: 7 ledger units completed, unit 8 started_without_record, 5 unstarted; stop reason '
+          'launcher_terminated; interrupted and closed out with its reason; attempt first recorded although the run '
+          'metadata carries no attempt label')
+    check(ledgers == {name: ((public/name).read_bytes(), (public/name).stat().st_mtime_ns) for name in ledgers}
+          and closed_record.get('ledgers_unchanged_by_close_out') is True
+          and closed_summary.get('cases_sha256') == common.sha256_file(public/'cases.jsonl') == closed_record.get('cases_sha256')
+          and set(run_summary) <= set(closed_summary) and set(run_record) <= set(closed_record)
+          and closed_record.get('code_sha256_at_close_out') == code_now
+          and closed_record.get('run_code_files_differing_from_plan_at_close_out') == []
+          and closed_record.get('summary_written_by') == 'close-out'
+          and read_or_empty(private/'execution_private.json').get('closed_out') is True and not scan_public(public),
+          'close-out: ledgers unchanged; summary.json and run_record.json in the schema of a launcher end (every key of '
+          'the main run present); code at close-out recorded; private execution record; public outputs labelled, path-free')
+    process = run_python(tools, [launcher, '--roots', args.roots, '--close-out', '--selftest-root', attempts_root,
+                                 '--reason', shutdown], work)
+    check(process.returncode != 0 and 'already has its run record' in output(process),
+          'a second close-out of the same attempt is refused')
+
+    # The closed-out first attempt is analysed on a copy of its public records and private plan (its unit folders are
+    # read where they are), since the plan of this tree is changed below.
+    first_copy = work/'run_attempts_first_copy'
+    shutil.copytree(public, first_copy/'public')
+    (first_copy/'private').mkdir(parents=True)
+    shutil.copy2(private/'plan_private.json', first_copy/'private'/'plan_private.json')
+    process = run_python(tools, [analysis_script, '--roots', args.roots, '--selftest-root', first_copy], work)
+    if process.returncode:
+        print(output(process)[-3000:], flush=True)
+    first_analysis = read_or_empty(first_copy/'public'/'analysis'/'analysis.json')
+    first_table_path = first_copy/'public'/'analysis'/'T-E6.2.md'
+    first_table = first_table_path.read_text(encoding='utf-8') if first_table_path.is_file() else ''
+    run_state = first_analysis.get('run_state') or {}
+    check(process.returncode == 0 and first_analysis.get('attempt') == 'first' and run_state.get('closed_out') is True
+          and run_state.get('interrupted') is True and (run_state.get('stop') or {}).get('reason') == 'launcher_terminated'
+          and run_state.get('summary_written_by') == 'close-out'
+          and first_analysis['final_states_by_unit'][plan_one[kept]['unit']]['state'] == 'started_without_record'
+          and first_analysis['final_states']['unstarted'] == 5
+          and first_analysis['inputs']['checks'].get('closed_out_final_states_equal_ledgers') is True
+          and first_analysis['inputs']['checks'].get('attempt_equals_run_metadata') is True
+          and first_analysis['analysis_code']['equal_to_run'] is True and first_analysis.get('attempts') is None
+          and 'written afterwards from the ledgers by the close-out' in first_table and shutdown in first_table
+          and not scan_public(first_copy/'public'),
+          'e6b_analysis.py accepts the closed-out attempt (default --attempt first, no flag, no attempt label in its run '
+          'metadata) and reports the close-out')
+
+    # As in the study: the first attempt's plan records the launcher of the code commit in its preflight.json and an
+    # analysis script that is not the one now (both are files the workers do not run). Its run metadata and run record
+    # bind the changed plan, and DEVIATIONS.md is taken to have changed since the first attempt started.
+    head_launcher = subprocess.run(['git', '-C', str(ROOT), 'show', f'HEAD:{launcher_relative}'], capture_output=True,
+                                   check=True).stdout
+    first_plan = read_or_empty(public/'plan.json')
+    first_plan['code_sha256'].update({launcher_relative: common.sha256_bytes(head_launcher), analysis_relative: '0'*64})
+    write_record(public/'plan.json', first_plan)
+    plan_sha256 = common.sha256_file(public/'plan.json')
+    write_record(public/'run_metadata.json', dict(read_or_empty(public/'run_metadata.json'), plan_sha256=plan_sha256))
+    write_record(public/'run_record.json', dict(read_or_empty(public/'run_record.json'), plan_sha256=plan_sha256,
+                                                deviations_md_sha256_at_start='0'*64))
+    expected_unequal = sorted({analysis_relative} | ({launcher_relative} if common.sha256_bytes(head_launcher)
+                                                      != code_now[launcher_relative] else set()))
+    changed_names = sorted(relative.rsplit('/', 1)[-1] for relative in expected_unequal)
+    changed_text = (f"only {' and '.join(changed_names)}, which the workers do not run, "
+                    f"{'differ' if len(changed_names) > 1 else 'differs'} from the first attempt")
+    process = run_python(tools, [analysis_script, '--roots', args.roots, '--selftest-root', attempts_root], work)
+    check(process.returncode != 0 and 'The analysis code differs from the SHA-256 recorded in the plan' in output(process)
+          and not (public/'analysis').exists() and not (private/'analysis_private').exists(),
+          'e6b_analysis.py --attempt first refused when the analysis code differs from the SHA-256 in the plan of the '
+          'analysed attempt (without --deviation-recorded); nothing written')
+
+    files_before_retry = first_attempt_files()
+    process = run_python(tools, [launcher, '--roots', args.roots, '--selftest-sources', sources_one, '--selftest-root',
+                                 attempts_root, '--selftest-timeout', '120', '--technical-retry', retry_reason], work)
+    refusals = sorted((retry_public/'not_started').glob('*/run_record.json'))
+    refusal = json.loads(refusals[0].read_text(encoding='utf-8')) if len(refusals) == 1 else {}
+    comparison = refusal.get('plan_comparison') or {}
+    check(process.returncode != 0 and refusal.get('started') is False and refusal.get('attempt') == 'technical_retry_1'
+          and 'differs from the first attempt' in refusal.get('not_started_reason', '')
+          and (comparison.get('public_plan') or {}).get('fields_differing') == ['timeout_seconds_per_subprocess']
+          and comparison.get('identical_inputs_worker_code_and_configuration') is False
+          and comparison.get('code_files_differing_from_first_attempt') == expected_unequal
+          and not (retry_public/'plan.json').exists() and not (retry_private/'units').exists(),
+          'technical retry refused before its first unit when the plan built now differs from the first attempt (timeout '
+          '120 s, not 300 s); the field-by-field comparison is recorded under not_started/')
+    t0 = time.perf_counter()
+    process = run_python(tools, [launcher, '--roots', args.roots, '--selftest-sources', sources_one, '--selftest-root',
+                                 attempts_root, '--technical-retry', retry_reason], work)
+    (work/'run_attempts_retry_stdout.txt').write_text(output(process), encoding='utf-8')
+    if process.returncode:
+        print(output(process)[-3000:], flush=True)
+    retry_rows = load_jsonl(retry_public/'cases.jsonl') if (retry_public/'cases.jsonl').is_file() else []
+    retry_metadata = read_or_empty(retry_public/'run_metadata.json')
+    retry_summary, retry_record = read_or_empty(retry_public/'summary.json'), read_or_empty(retry_public/'run_record.json')
+    retry_private_plan = read_or_empty(retry_private/'plan_private.json')
+    comparison = retry_metadata.get('plan_comparison') or {}
+    check(process.returncode == 0 and [row['unit'] for row in retry_rows] == [unit['unit'] for unit in plan_one]
+          and all(row['final_state'] == 'completed' for row in retry_rows) and retry_summary.get('interrupted') is False
+          and retry_summary.get('attempt') == 'technical_retry_1',
+          f'technical retry ran the complete plan again (13 units in the plan order, all completed; '
+          f'{time.perf_counter()-t0:.0f} s)')
+    public_fields = (comparison.get('public_plan') or {}).get('fields') or {}
+    unequal = sorted(relative for relative, entry in ((comparison.get('public_plan') or {}).get('code_sha256') or {}).items()
+                     if not entry.get('equal'))
+    check(retry_metadata.get('attempt') == 'technical_retry_1' and retry_metadata.get('technical_retry_reason') == retry_reason
+          and retry_metadata.get('first_attempt_plan_sha256') == common.sha256_file(public/'plan.json')
+          and comparison.get('identical_inputs_worker_code_and_configuration') is True
+          and public_fields.get('code_sha256') == 'equal_except_files_not_run_by_workers' and len(public_fields) > 1
+          and all(value == 'equal' for key, value in public_fields.items() if key != 'code_sha256')
+          and unequal == expected_unequal == comparison.get('code_files_differing_from_first_attempt')
+          and (comparison.get('launcher_run_path') or {}).get('launcher_run_path_identical_to_first_attempt') is True
+          and (comparison.get('private_plan') or {}).get('equal') is True
+          and retry_record.get('attempt') == 'technical_retry_1' and retry_record.get('technical_retry_reason') == retry_reason
+          and retry_record.get('first_attempt_plan_sha256') == retry_metadata.get('first_attempt_plan_sha256')
+          and retry_record.get('plan_comparison') == comparison
+          and (retry_record.get('technical_retry') or {}).get('earlier_attempts', [{}])[0].get('closed_out') is True
+          and (retry_record.get('technical_retry') or {}).get('first_attempt_code_commit')
+          == read_or_empty(public/'preflight.json').get('code_commit'),
+          'technical retry records: attempt label, reason, first-attempt plan SHA-256 and code commit, and the '
+          'field-by-field plan comparison in run_metadata.json and run_record.json: every field equal except the code '
+          f"SHA-256 of {' and '.join(changed_names)} (not run by the workers); the launcher run path identical")
+    retry_plan = read_or_empty(retry_public/'plan.json')
+    check(retry_plan.get('code_sha256') == code_now
+          and {key: value for key, value in retry_plan.items() if key != 'code_sha256'}
+          == {key: value for key, value in read_or_empty(public/'plan.json').items() if key != 'code_sha256'}
+          and all(Path(unit['unit_dir']).parent.resolve() == (retry_private/'units').resolve()
+                  for unit in retry_private_plan.get('units', {}).values())
+          and first_attempt_files() == files_before_retry
+          and len(list((retry_public/'not_started').glob('*/run_record.json'))) == 1 and not scan_public(retry_public),
+          "the retry's plan.json equals the first attempt's in every field but the code SHA-256, which it records as it "
+          'is now; its unit folders lie in private_technical_retry_1; the first attempt is unchanged; the refused retry '
+          'stays under not_started/')
+    process = run_python(tools, [launcher, '--roots', args.roots, '--selftest-sources', sources_one, '--selftest-root',
+                                 attempts_root, '--technical-retry', retry_reason], work)
+    check(process.returncode != 0 and 'technical_retry_1 was not interrupted' in output(process)
+          and not (attempts_root/'public_technical_retry_2').exists()
+          and not (attempts_root/'private_technical_retry_2').exists(),
+          'a further technical retry is refused: technical retry 1 completed without interruption; nothing written')
+
+    process = run_python(tools, [analysis_script, '--roots', args.roots, '--selftest-root', attempts_root,
+                                 '--attempt', 'technical_retry_1'], work)
+    if process.returncode:
+        print(output(process)[-3000:], flush=True)
+    retry_analysis = read_or_empty(retry_public/'analysis'/'analysis.json')
+    reproducibility = read_or_empty(retry_public/'analysis'/'reproducibility.json')
+    retry_table = (retry_public/'analysis'/'T-E6.2.md').read_text(encoding='utf-8') \
+        if (retry_public/'analysis'/'T-E6.2.md').is_file() else ''
+    retry_caption = (retry_public/'analysis'/'F-E6_caption.txt').read_text(encoding='utf-8') \
+        if (retry_public/'analysis'/'F-E6_caption.txt').is_file() else ''
+    csv_path = retry_public/'analysis'/'reproducibility_by_unit.csv'
+    csv_rows = list(csv.DictReader(io.StringIO(csv_path.read_text(encoding='utf-8').split('\n', 1)[1]))) \
+        if csv_path.is_file() else []
+    statement = reproducibility.get('statement') or ''
+    files = (retry_analysis.get('analysis_code') or {}).get('files') or {}
+    checked = (retry_analysis.get('attempts') or {}).get('plan_identity_checked_by_analysis') or {}
+    statuses = sorted((unit['unit'], 'identical' if unit['unit_index'] < kept else 'outcome_in_technical_retry_only')
+                      for unit in plan_one)
+    check(process.returncode == 0 and retry_analysis.get('attempt') == 'technical_retry_1'
+          and retry_analysis.get('attempt_folder') == 'public_technical_retry_1'
+          and (retry_analysis.get('analysis_code') or {}).get('equal_to_run') is True
+          and sorted(files) == sorted(common.ANALYSIS_CODE_FILES)
+          and all(entry.get('recorded_in_plan') == (retry_plan.get('code_sha256') or {}).get(relative)
+                  == code_now[relative] != '0'*64 for relative, entry in files.items())
+          and checked.get('code_files_differing') == expected_unequal and checked.get('worker_code_files_differing') == []
+          and checked.get('plan_fields_differing') == [] and checked.get('plan_identity_verified_by_analysis') is True
+          and (reproducibility.get('units_completed_in_both'), reproducibility.get('identical'),
+               reproducibility.get('different')) == (kept, kept, 0) and reproducibility.get('differences') == []
+          and (reproducibility.get('units_with_an_outcome_in_both'), reproducibility.get('different_state'),
+               reproducibility.get('units_with_an_outcome_in_the_technical_retry_only')) == (kept, 0, 13-kept)
+          and reproducibility.get('states_first_attempt_vs_retry') == {
+              'completed|completed': kept, 'started_without_record|completed': 1, 'unstarted|completed': 13-kept-1}
+          and sorted((item.get('unit'), item.get('status')) for item in reproducibility.get('by_unit') or []) == statuses
+          and sorted((row.get('unit'), row.get('status')) for row in csv_rows) == statuses
+          and (retry_private/'analysis_private'/'analysis_private.json').is_file(),
+          "e6b_analysis.py --attempt technical_retry_1: analysis code checked against the retry's own plan (not the first "
+          "attempt's); plan identity checked on the two plans; reproducibility over the 7 units completed in both "
+          'attempts: 7 identical, 0 different, no state difference; every unit with its status in reproducibility.json '
+          'and reproducibility_by_unit.csv')
+    check(all(text in statement for text in ('the first attempt was interrupted', shutdown, 'closed out from its ledgers',
+                                             'with the final states of its 13 planned units (7 completed, 0 failed, 0 '
+                                             'timeout, 0 not constructible, 1 started without record, 5 unstarted, 0 not '
+                                             'attempted)', 'is retained unchanged and reported',
+                                             'The endpoints come from technical retry 1', 'which ran the complete plan',
+                                             changed_text, '0 had a different final state or reason code',
+                                             '6 units had an outcome only in technical retry 1'))
+          and statement in retry_table and statement in retry_caption
+          and (retry_analysis.get('attempts') or {}).get('statement') == statement
+          and first_attempt_files() == files_before_retry and not scan_public(retry_public),
+          'outputs of the retry state that the first attempt was interrupted by an operator host shutdown, with every '
+          'final state, closed out, retained and reported, that the endpoints come from the retry and which code files, '
+          'not run by the workers, differ (analysis.json, T-E6.2 footnote, F-E6 caption, reproducibility.json); the '
+          'first attempt unchanged')
+
+    # In process, on the two attempts' records: every compared field is filled, and a changed export digest and a
+    # feature value one ulp away are found exactly (in-memory copies; nothing written).
+    sys.path.insert(0, str(HERE/'analysis'))
+    import e6b_analysis as analysis
+    try:
+        first_run = analysis.Run(public, private, attempt='first')
+        retry_run = analysis.Run(retry_public, retry_private, attempt='technical_retry_1')
+    except SystemExit as error:
+        print(f'     refused: {error}', flush=True)
+        first_run = retry_run = None
+
+    def none_leaves(value, prefix=''):
+        if isinstance(value, dict):
+            return [leaf for key, item in value.items() for leaf in none_leaves(item, f'{prefix}.{key}' if prefix else key)]
+        return [prefix] if value is None else []
+    compared = [unit['unit'] for unit in plan_one[:kept]]
+    holes, found = None, None
+    if first_run is not None:
+        holes = {name: [none_leaves(analysis.outcome_fields(attempt.ledger[name])) for attempt in (first_run, retry_run)]
+                 for name in compared}
+        first_vectors = {name: item['features'] for name, item in first_run.info.items()}
+        retry_vectors = {name: None if item['features'] is None else dict(item['features'])
+                         for name, item in retry_run.info.items()}
+        moved_ledger = json.loads(json.dumps(retry_run.ledger))
+        export_unit = next(name for name in compared if moved_ledger[name]['kind'] == 'export')
+        vector_unit = next(name for name in compared if name != export_unit and first_vectors.get(name)
+                           and retry_vectors.get(name))
+        feature = next(key for key in sorted(retry_vectors[vector_unit]) if math.isfinite(retry_vectors[vector_unit][key]))
+        moved_ledger[export_unit]['stages']['mirp_export']['record']['export']['exported_sha256'] = '0'*64
+        retry_vectors[vector_unit][feature] = math.nextafter(retry_vectors[vector_unit][feature], math.inf)
+        record, values = analysis.compare_attempts(plan_one, first_run.states, retry_run.states, first_run.ledger,
+                                                   moved_ledger, first_vectors, retry_vectors)
+        expected_differences = sorted([(export_unit, ['export_digests']), (vector_unit, ['feature_values'])],
+                                      key=lambda pair: compared.index(pair[0]))
+        found = [(item['unit'], sorted(item['fields'])) for item in record['differences']] == expected_differences \
+            and record['identical'] == kept-2 and sorted(values) == [vector_unit] \
+            and sorted(values.get(vector_unit) or {}) == [feature]
+    check(holes is not None and len(holes) == kept and all(value == [['state.reason_code']]*2 for value in holes.values())
+          and found is True,
+          'in process: every compared outcome field of the 7 units completed in both attempts is filled in both ledgers '
+          '(no empty value but the reason code of a completed unit); with one exported digest and one feature value one '
+          'ulp away changed in memory, exactly those two units and fields are reported')
+
+    missing = run_python(tools, [analysis_script, '--roots', args.roots, '--selftest-root', attempts_root,
+                                 '--attempt', 'technical_retry_2'], work)
+    unknown = run_python(tools, [analysis_script, '--roots', args.roots, '--selftest-root', attempts_root,
+                                 '--attempt', 'technical_retry_01'], work)
+    check(missing.returncode != 0 and 'There is no E6b attempt technical_retry_2' in output(missing)
+          and unknown.returncode != 0 and 'Unknown E6b attempt' in output(unknown),
+          'analysis refused for an attempt that does not exist or an unknown attempt label')
+
+    def copy_attempts(target):
+        """Both attempts' public records and private plans (their unit folders are read where they are)."""
+        shutil.copytree(public, target/'public', ignore=shutil.ignore_patterns('analysis'))
+        shutil.copytree(retry_public, target/'public_technical_retry_1', ignore=shutil.ignore_patterns('analysis'))
+        for source, folder in ((private, target/'private'), (retry_private, target/'private_technical_retry_1')):
+            folder.mkdir(parents=True)
+            shutil.copy2(source/'plan_private.json', folder/'plan_private.json')
+    altered = work/'run_attempts_first_summary_changed'
+    copy_attempts(altered)
+    altered_summary = altered/'public'/'summary.json'
+    altered_summary.write_bytes(altered_summary.read_bytes()+b'\n')
+    process = run_python(tools, [analysis_script, '--roots', args.roots, '--selftest-root', altered,
+                                 '--attempt', 'technical_retry_1'], work)
+    check(process.returncode != 0 and 'recorded at its launch' in output(process)
+          and not (altered/'public_technical_retry_1'/'analysis').exists()
+          and not [path.name for path in (altered/'public_technical_retry_1').iterdir() if '.partial-' in path.name],
+          "analysis of a retry refused when the first attempt's summary differs from the SHA-256 the retry recorded; "
+          'nothing written')
+    # Code files that differ between the attempts are a deviation after execution began: with DEVIATIONS.md unchanged
+    # since the first attempt started (records edited consistently in a copy), the analysis of the retry refuses.
+    unrecorded = work/'run_attempts_deviation_unrecorded'
+    copy_attempts(unrecorded)
+    first_record_path = unrecorded/'public'/'run_record.json'
+    write_record(first_record_path, dict(read_or_empty(first_record_path), deviations_md_sha256_at_start=common.sha256_file(
+        ROOT/'protocol'/'revision_2026-12'/'DEVIATIONS.md')))
+    retry_metadata_path = unrecorded/'public_technical_retry_1'/'run_metadata.json'
+    unrecorded_metadata = read_or_empty(retry_metadata_path)
+    unrecorded_metadata['technical_retry']['earlier_attempts'][0]['run_record_sha256'] = common.sha256_file(first_record_path)
+    write_record(retry_metadata_path, unrecorded_metadata)
+    process = run_python(tools, [analysis_script, '--roots', args.roots, '--selftest-root', unrecorded,
+                                 '--attempt', 'technical_retry_1'], work)
+    check(process.returncode != 0 and 'DEVIATIONS.md is unchanged since the first attempt started' in output(process)
+          and not (unrecorded/'public_technical_retry_1'/'analysis').exists()
+          and not [path.name for path in (unrecorded/'public_technical_retry_1').iterdir() if '.partial-' in path.name],
+          'analysis of a retry refused when code files differ from the first attempt and DEVIATIONS.md is unchanged '
+          'since the first attempt started (Section 0.4); nothing written')
+
+
 def orchestrate(args):
     roots = json.loads(args.roots.read_text(encoding='utf-8'))
     interpreters = {name: Path(roots['environments'][name]) for name in common.ENVIRONMENTS}
@@ -944,10 +2247,12 @@ def orchestrate(args):
     started = time.time()
     frozen = [Path(roots['roots']['VAL']), Path(roots['roots']['UPG']).parent, Path(roots['roots']['INTL'])/'work'/'historical_mirp']
     caches_before = sorted(str(path) for path in ROOT.rglob('__pycache__'))
+    e6b_before = study_e6b_snapshot(roots)
     print(f'E6b self-test; synthetic data only; private folder {work.name}', flush=True)
 
     part_shared()
     part_rules(work/'rules')
+    part_attempt_rules(work/'attempts_rules', args.roots)
 
     print('\n== 2. MIRP environments', flush=True)
     for version, environment in common.VERSIONS:
@@ -1305,6 +2610,14 @@ def orchestrate(args):
           and not scan_public(stop_public),
           'analysis of the stopped run: the stop is reported, unstarted units are kept, the negative wording is withheld '
           'and the public outputs are labelled and path-free')
+    process = run_python(interpreters['ENV_TOOLS'], [launcher, '--roots', args.roots, '--selftest-sources',
+                                                     work/'sources_one.json', '--selftest-root', stop_root,
+                                                     '--technical-retry', 'Operator host shutdown (synthetic self-test '
+                                                                          'scenario).'], work)
+    check(process.returncode != 0 and "stop reason 'run_stopped_identity_mismatch'" in process.stdout+process.stderr
+          and not (stop_root/'public_technical_retry_1').exists() and not (stop_root/'private_technical_retry_1').exists(),
+          'a technical retry of the run stopped on a worker identity mismatch is refused end to end (Section 1.2: a stop '
+          'rule, not an infrastructure interruption); nothing written')
 
     def analyse_copy(root, *flags):
         process = run_python(interpreters['ENV_TOOLS'], [HERE/'analysis'/'e6b_analysis.py', '--roots', args.roots,
@@ -1400,12 +2713,19 @@ def orchestrate(args):
     check(process.returncode != 0 and result is None and not (tampered_root/'public'/'analysis').exists() and not partial,
           'analysis refuses records inconsistent with their run metadata')
 
+    part_attempts_end_to_end(args, work, interpreters, launcher, run_summary, run_record, code_now)
+
     print('\n== 7. hygiene', flush=True)
     caches_after = sorted(str(path) for path in ROOT.rglob('__pycache__'))
     check(caches_after == caches_before == [], 'no __pycache__ anywhere in the repository')
     written = [str(path) for tree in frozen for path, mtime in snapshot(tree).items() if mtime/1e9 >= started]
     check(not written, f'no file written in the frozen trees during the self-test ({written[:5]})')
-    check(not (ROOT/'results'/'revision_2026_12'/common.EXPERIMENT).exists(), 'nothing written to results/revision_2026_12/E6b')
+    e6b_after = study_e6b_snapshot(roots)
+    check(e6b_after == e6b_before,
+          f'nothing written to results/revision_2026_12/E6b* or REVPRIV/E6b* (the study attempts; '
+          f'{sum(value == "folder" for value in e6b_before.values())} folders and '
+          f'{sum(value != "folder" for value in e6b_before.values())} files, names, sizes and modification times '
+          'unchanged; contents not read)')
     code_problems = []
     for name in E6B_FILES:
         # The line that defines the path pattern necessarily contains what it detects.
