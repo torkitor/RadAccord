@@ -1,0 +1,2361 @@
+{
+  "schema_version": "operational-benchmark-1",
+  "analysis_role": "controlled_operational_benchmark",
+  "engine": "pyradiomics",
+  "engine_version": "3.0.1",
+  "python_version": "3.10.11",
+  "numpy_version": "1.23.5",
+  "started_utc": "2026-12-06T09:08:34.619259+00:00",
+  "finished_utc": "2026-12-06T09:17:58.720921+00:00",
+  "plan_sha256": "253455956c3fc98e816585805ee00072660f101699803c1ec49b14d797ae73ba",
+  "freeze_sha256": "b709a5b8836e8ab1fd9d8312770e768f4aa62f8baa8a45ab0e9e8bdac06c436c",
+  "records_sha256": "1e73befc1d20654d8f20f230c2f004ca308fb93c39b591b9ac8a05f1ca668ff7",
+  "mode": "coverage",
+  "planned": 96,
+  "completed": 91,
+  "unchanged": 91,
+  "volume_workflow_summaries": [
+    {
+      "input_id": "Task05_Prostate_prostate_00",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 117456896.0,
+        "q1": 117456896.0,
+        "q3": 117456896.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_00",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 0,
+      "unchanged": 0,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 0,
+        "median": null,
+        "q1": null,
+        "q3": null
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_00",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 117235712.0,
+        "q1": 117235712.0,
+        "q3": 117235712.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_01",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 280240128.0,
+        "q1": 280240128.0,
+        "q3": 280240128.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_01",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 175251456.0,
+        "q1": 175251456.0,
+        "q3": 175251456.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_01",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 241782784.0,
+        "q1": 241782784.0,
+        "q3": 241782784.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_02",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 318701568.0,
+        "q1": 318701568.0,
+        "q3": 318701568.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_02",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 190971904.0,
+        "q1": 190971904.0,
+        "q3": 190971904.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_02",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 273334272.0,
+        "q1": 273334272.0,
+        "q3": 273334272.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_04",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 116260864.0,
+        "q1": 116260864.0,
+        "q3": 116260864.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_04",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 0,
+      "unchanged": 0,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 0,
+        "median": null,
+        "q1": null,
+        "q3": null
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_04",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 118358016.0,
+        "q1": 118358016.0,
+        "q3": 118358016.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_06",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 279523328.0,
+        "q1": 279523328.0,
+        "q3": 279523328.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_06",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 174895104.0,
+        "q1": 174895104.0,
+        "q3": 174895104.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_06",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 240181248.0,
+        "q1": 240181248.0,
+        "q3": 240181248.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_07",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 278376448.0,
+        "q1": 278376448.0,
+        "q3": 278376448.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_07",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 175435776.0,
+        "q1": 175435776.0,
+        "q3": 175435776.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_07",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 237158400.0,
+        "q1": 237158400.0,
+        "q3": 237158400.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_10",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 279740416.0,
+        "q1": 279740416.0,
+        "q3": 279740416.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_10",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 175579136.0,
+        "q1": 175579136.0,
+        "q3": 175579136.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_10",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 241479680.0,
+        "q1": 241479680.0,
+        "q3": 241479680.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_13",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 278556672.0,
+        "q1": 278556672.0,
+        "q3": 278556672.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_13",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 175853568.0,
+        "q1": 175853568.0,
+        "q3": 175853568.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_13",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 240992256.0,
+        "q1": 240992256.0,
+        "q3": 240992256.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_14",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 278360064.0,
+        "q1": 278360064.0,
+        "q3": 278360064.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_14",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 175812608.0,
+        "q1": 175812608.0,
+        "q3": 175812608.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_14",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 239218688.0,
+        "q1": 239218688.0,
+        "q3": 239218688.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_16",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 277741568.0,
+        "q1": 277741568.0,
+        "q3": 277741568.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_16",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 175443968.0,
+        "q1": 175443968.0,
+        "q3": 175443968.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_16",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 242499584.0,
+        "q1": 242499584.0,
+        "q3": 242499584.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_17",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 278986752.0,
+        "q1": 278986752.0,
+        "q3": 278986752.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_17",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 175435776.0,
+        "q1": 175435776.0,
+        "q3": 175435776.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_17",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 239620096.0,
+        "q1": 239620096.0,
+        "q3": 239620096.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_18",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 198230016.0,
+        "q1": 198230016.0,
+        "q3": 198230016.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_18",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 146911232.0,
+        "q1": 146911232.0,
+        "q3": 146911232.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_18",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 182804480.0,
+        "q1": 182804480.0,
+        "q3": 182804480.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_20",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 281284608.0,
+        "q1": 281284608.0,
+        "q3": 281284608.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_20",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 176246784.0,
+        "q1": 176246784.0,
+        "q3": 176246784.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_20",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 242454528.0,
+        "q1": 242454528.0,
+        "q3": 242454528.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_21",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 278851584.0,
+        "q1": 278851584.0,
+        "q3": 278851584.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_21",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 176365568.0,
+        "q1": 176365568.0,
+        "q3": 176365568.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_21",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 240267264.0,
+        "q1": 240267264.0,
+        "q3": 240267264.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_24",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 278642688.0,
+        "q1": 278642688.0,
+        "q3": 278642688.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_24",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 175955968.0,
+        "q1": 175955968.0,
+        "q3": 175955968.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_24",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 244531200.0,
+        "q1": 244531200.0,
+        "q3": 244531200.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_25",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 270487552.0,
+        "q1": 270487552.0,
+        "q3": 270487552.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_25",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 172716032.0,
+        "q1": 172716032.0,
+        "q3": 172716032.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_25",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 234065920.0,
+        "q1": 234065920.0,
+        "q3": 234065920.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_28",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 238174208.0,
+        "q1": 238174208.0,
+        "q3": 238174208.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_28",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 159223808.0,
+        "q1": 159223808.0,
+        "q3": 159223808.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_28",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 207937536.0,
+        "q1": 207937536.0,
+        "q3": 207937536.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_29",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 230735872.0,
+        "q1": 230735872.0,
+        "q3": 230735872.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_29",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 158187520.0,
+        "q1": 158187520.0,
+        "q3": 158187520.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_29",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 204939264.0,
+        "q1": 204939264.0,
+        "q3": 204939264.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_31",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 130961408.0,
+        "q1": 130961408.0,
+        "q3": 130961408.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_31",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 0,
+      "unchanged": 0,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 0,
+        "median": null,
+        "q1": null,
+        "q3": null
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_31",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 130002944.0,
+        "q1": 130002944.0,
+        "q3": 130002944.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_32",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 278786048.0,
+        "q1": 278786048.0,
+        "q3": 278786048.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_32",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 175091712.0,
+        "q1": 175091712.0,
+        "q3": 175091712.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_32",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 242393088.0,
+        "q1": 242393088.0,
+        "q3": 242393088.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_34",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 117723136.0,
+        "q1": 117723136.0,
+        "q3": 117723136.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_34",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 0,
+      "unchanged": 0,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 0,
+        "median": null,
+        "q1": null,
+        "q3": null
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_34",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 117895168.0,
+        "q1": 117895168.0,
+        "q3": 117895168.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_35",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 278384640.0,
+        "q1": 278384640.0,
+        "q3": 278384640.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_35",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 175230976.0,
+        "q1": 175230976.0,
+        "q3": 175230976.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_35",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 242786304.0,
+        "q1": 242786304.0,
+        "q3": 242786304.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_37",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 102264832.0,
+        "q1": 102264832.0,
+        "q3": 102264832.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_37",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 102699008.0,
+        "q1": 102699008.0,
+        "q3": 102699008.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_37",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 102223872.0,
+        "q1": 102223872.0,
+        "q3": 102223872.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_38",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 283496448.0,
+        "q1": 283496448.0,
+        "q3": 283496448.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_38",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 175439872.0,
+        "q1": 175439872.0,
+        "q3": 175439872.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_38",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 247070720.0,
+        "q1": 247070720.0,
+        "q3": 247070720.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_39",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 229515264.0,
+        "q1": 229515264.0,
+        "q3": 229515264.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_39",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 156844032.0,
+        "q1": 156844032.0,
+        "q3": 156844032.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_39",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 201170944.0,
+        "q1": 201170944.0,
+        "q3": 201170944.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_40",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 277102592.0,
+        "q1": 277102592.0,
+        "q3": 277102592.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_40",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 176459776.0,
+        "q1": 176459776.0,
+        "q3": 176459776.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_40",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 240795648.0,
+        "q1": 240795648.0,
+        "q3": 240795648.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_41",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 194768896.0,
+        "q1": 194768896.0,
+        "q3": 194768896.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_41",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 145338368.0,
+        "q1": 145338368.0,
+        "q3": 145338368.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_41",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 173641728.0,
+        "q1": 173641728.0,
+        "q3": 173641728.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_42",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 135421952.0,
+        "q1": 135421952.0,
+        "q3": 135421952.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_42",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 0,
+      "unchanged": 0,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 0,
+        "median": null,
+        "q1": null,
+        "q3": null
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_42",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 135454720.0,
+        "q1": 135454720.0,
+        "q3": 135454720.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_43",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 280162304.0,
+        "q1": 280162304.0,
+        "q3": 280162304.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_43",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 175538176.0,
+        "q1": 175538176.0,
+        "q3": 175538176.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_43",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 243765248.0,
+        "q1": 243765248.0,
+        "q3": 243765248.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_44",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 277848064.0,
+        "q1": 277848064.0,
+        "q3": 277848064.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_44",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 174788608.0,
+        "q1": 174788608.0,
+        "q3": 174788608.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_44",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 241770496.0,
+        "q1": 241770496.0,
+        "q3": 241770496.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_46",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 279003136.0,
+        "q1": 279003136.0,
+        "q3": 279003136.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_46",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 175644672.0,
+        "q1": 175644672.0,
+        "q3": 175644672.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_46",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 238800896.0,
+        "q1": 238800896.0,
+        "q3": 238800896.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_47",
+      "workflow": "cubic_2_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 1,
+        "BA": 0
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 281116672.0,
+        "q1": 281116672.0,
+        "q3": 281116672.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_47",
+      "workflow": "identity_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 175235072.0,
+        "q1": 175235072.0,
+        "q3": 175235072.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 1,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 0
+      }
+    },
+    {
+      "input_id": "Task05_Prostate_prostate_47",
+      "workflow": "linear_1p5_mr",
+      "planned": 1,
+      "completed": 1,
+      "unchanged": 1,
+      "orders": {
+        "AB": 0,
+        "BA": 1
+      },
+      "pair_lifetime_peak_bytes": {
+        "n": 1,
+        "median": 242114560.0,
+        "q1": 242114560.0,
+        "q3": 242114560.0
+      },
+      "relationship_outcomes": {
+        "satisfied": 0,
+        "violated": 0,
+        "indeterminate": 0,
+        "unavailable": 1
+      }
+    }
+  ],
+  "constructed_tasks": {
+    "recorded_tasks": 64,
+    "active_faults": 64,
+    "restored_relationships": 64,
+    "task_errors": 0,
+    "comparators": {
+      "paired_geometry": {
+        "valid_control": {
+          "satisfied": 64,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        },
+        "fault": {
+          "satisfied": 64,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        },
+        "correction": {
+          "satisfied": 64,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        }
+      },
+      "source_aware_geometry": {
+        "valid_control": {
+          "satisfied": 64,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        },
+        "fault": {
+          "satisfied": 32,
+          "violated": 32,
+          "indeterminate": 0,
+          "unavailable": 0
+        },
+        "correction": {
+          "satisfied": 64,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        }
+      },
+      "radaccord": {
+        "valid_control": {
+          "satisfied": 64,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        },
+        "fault": {
+          "satisfied": 0,
+          "violated": 64,
+          "indeterminate": 0,
+          "unavailable": 0
+        },
+        "correction": {
+          "satisfied": 64,
+          "violated": 0,
+          "indeterminate": 0,
+          "unavailable": 0
+        }
+      }
+    }
+  },
+  "memory_scope": "Process lifetime high-water mark including both arms and any warmup; not per-arm incremental memory.",
+  "inference_scope": "Coverage and exact-output preservation; no overhead estimate.",
+  "revision": {
+    "protocol_id": "radaccord-revision-2026-12",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "harness": "scripts/revision_2026_12/revision_harness.py",
+    "harness_sha256": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27",
+    "revision_freeze_sha256": "e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be",
+    "environment": {
+      "environment": "ENV_PYR",
+      "python": "3.10.11",
+      "n_packages": 16,
+      "inventory_sha256": "2b642d7bd81b2f5a006456df734c98e2e59554714cf1d3fbf58489eb841d214f",
+      "probe_sha256": "d372a078e259985336b90aae2c0492732ef7687be4de93d678ee694f585b4759"
+    },
+    "checker": {
+      "files_checked": 13,
+      "all_equal": true
+    },
+    "frozen_helpers": {
+      "files_checked": 3,
+      "all_equal": true,
+      "reference": "Appendix C.1, read from revision_protocol.json (bound in the revision freeze)"
+    },
+    "imports": {
+      "radaccord": {
+        "inside_repository": true,
+        "relative_path": "radaccord/__init__.py"
+      },
+      "run_native_study": {
+        "inside_repository": true,
+        "relative_path": "scripts/run_native_study.py"
+      }
+    },
+    "timeout_seconds_per_pair": 300,
+    "native_vectors_retained": false,
+    "options": {
+      "label": 1,
+      "memory_cap_mib": 12288.0,
+      "e4_session": false,
+      "perturbation": null,
+      "partner_map_sha256": null,
+      "memory_watchdog": {
+        "cap_mib": 12288,
+        "sample_interval_seconds": 0.1,
+        "tested_quantity": "sum of PeakWorkingSetSize (GetProcessMemoryInfo) over the verified worker process tree; a member that exited since the previous sample contributes its final value once",
+        "tree_membership": "a process listed as the child of a member is accepted only if, on its own handle, it names that member as its parent and was created no earlier than it",
+        "checks": [
+          "every sample while the worker runs (the worker is terminated at once)",
+          "a final sample of the members still held after the worker process exited",
+          "the worker's own PeakWorkingSetSize (pair_peak_memory_after)"
+        ],
+        "action": "a cap exceedance found by any check: slot recorded as failed with reason code memory_cap"
+      }
+    },
+    "workers_with_ac_line_not_online": 0,
+    "native_vectors_completed": 0,
+    "native_vector_arms_reproducing_record_digest": 0,
+    "memory_watchdog": {
+      "memory_cap_slots": 0,
+      "terminated_while_running": 0,
+      "found_after_exit": 0,
+      "slots_with_incomplete_samples": 0,
+      "rejected_candidates": 0
+    }
+  }
+}
