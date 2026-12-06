@@ -1,0 +1,66 @@
+{
+ "schema": "radaccord-revision-e2-preparation-public-record-1",
+ "protocol_id": "radaccord-revision-2026-12",
+ "arm": "E2d",
+ "protocol_section": "7.5",
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "selftest": false,
+ "mode": "study",
+ "attempt": 1,
+ "technical_retry": null,
+ "record_unavailable_sources": false,
+ "started_utc": "2026-12-06T06:58:00.473484+00:00",
+ "finished_utc": "2026-12-06T07:04:59.304630+00:00",
+ "outcome": "completed",
+ "stop": null,
+ "code_sha256": {
+  "scripts/revision_2026_12/e2_prepare_crops.py": "37b961f43deeb955ef75a4730f91b8f6c6494f84f397b20268d5e7f2f85b0b1f",
+  "scripts/revision_2026_12/preflight.py": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88",
+  "scripts/prepare_clinical_crops.py": "58316ab3cb29addb366b44fd109ab91484f77a9837489e65a4ca85c043119f99",
+  "scripts/select_msd_validation.py": "e619e7b32c58f6a1ead5dbdaaccbbab1666c613c83ccbe488e18ba9a9d21a304"
+ },
+ "outputs_sha256": {
+  "prepared_receipt.json": "44fab0cd31a42b5a241c942e1fd21ce09352a7abe512c5329c2a1a79ed4ff7e1",
+  "prepared_manifest.json": "149fea8de6cd7b2cebf15d3299582db7c92e8bd6a68c063929e6a1c405366eb8",
+  "prepare_preflight.json": "d9526b73813ce0075e994e7d39a2b2a496479faa5ecb23f502e5400f961035de",
+  "preparation/prepare_preflight_private.json": "1f5ed4bce1f4063d9deca391e911e20b7ef188f5150c838670e355012c17470c",
+  "preparation/selected_inputs.jsonl": "681b4c8fc191861d2a7926f8223bd3ee2022fbc3b2fd46e149bedd1ad1b3c0fa",
+  "preparation/source_eligibility.json": "b24e156b8e3529aec5f7c38987a468a8eb05bf08200c3a658ce57584355f579a",
+  "preparation/crop_receipt.json": "c92c351ae0e5f69644e06e14e0606c2d15fb1244c75aef990da32abe0ab3c604",
+  "preparation/cropped_inputs.json": "d3d03b21f0b10eb9db8d5b02ef74f8b4256a84e670c418d7e1e9238d73dfb278"
+ },
+ "partial_outputs_renamed": [],
+ "power_state_start": {
+  "utc": "2026-12-06T06:58:00.473498+00:00",
+  "available": true,
+  "ac_line": "online",
+  "battery_percent": 100,
+  "battery_saver": false,
+  "power_scheme": {
+   "guid": "27fa6203-3987-4dcc-918d-748559d549ec",
+   "name": "custom"
+  },
+  "power_mode_overlay": {
+   "guid": "ded574b5-45a0-4f42-8737-46345c09c238",
+   "name": "Best performance"
+  }
+ },
+ "power_state_end": {
+  "utc": "2026-12-06T07:04:59.353634+00:00",
+  "available": true,
+  "ac_line": "online",
+  "battery_percent": 100,
+  "battery_saver": false,
+  "power_scheme": {
+   "guid": "27fa6203-3987-4dcc-918d-748559d549ec",
+   "name": "custom"
+  },
+  "power_mode_overlay": {
+   "guid": "ded574b5-45a0-4f42-8737-46345c09c238",
+   "name": "Best performance"
+  }
+ },
+ "python": "3.13.17",
+ "private_run_record": "preparation/preparation_record.json",
+ "private_run_record_sha256": "bd7f5557f66602bde0e1b2ec2e941097b679188925205dd31655e6e8382580f4"
+}

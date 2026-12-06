@@ -1,0 +1,192 @@
+{
+  "counts": {
+    "E2a_heart_mirp": {
+      "collection": "Task02_Heart",
+      "context_mm": null,
+      "engine": "mirp",
+      "intention_to_evaluate_pairs": 12,
+      "kind": "full_volume",
+      "not_attempted_pairs": 0,
+      "not_constructible_pairs": 0,
+      "not_planned_pairs": 0,
+      "planned_pairs": 12,
+      "roi_label": 1
+    },
+    "E2a_heart_pyradiomics": {
+      "collection": "Task02_Heart",
+      "context_mm": null,
+      "engine": "pyradiomics",
+      "intention_to_evaluate_pairs": 12,
+      "kind": "full_volume",
+      "not_attempted_pairs": 0,
+      "not_constructible_pairs": 0,
+      "not_planned_pairs": 0,
+      "planned_pairs": 12,
+      "roi_label": 1
+    },
+    "E2a_lung_mirp": {
+      "collection": "Task06_Lung",
+      "context_mm": null,
+      "engine": "mirp",
+      "intention_to_evaluate_pairs": 12,
+      "kind": "full_volume",
+      "not_attempted_pairs": 4,
+      "not_constructible_pairs": 0,
+      "not_planned_pairs": 4,
+      "planned_pairs": 8,
+      "roi_label": 1
+    },
+    "E2a_lung_pyradiomics": {
+      "collection": "Task06_Lung",
+      "context_mm": null,
+      "engine": "pyradiomics",
+      "intention_to_evaluate_pairs": 12,
+      "kind": "full_volume",
+      "not_attempted_pairs": 0,
+      "not_constructible_pairs": 0,
+      "not_planned_pairs": 0,
+      "planned_pairs": 12,
+      "roi_label": 1
+    }
+  },
+  "experiment": "E2",
+  "final_state_rule": "Section 1.5 item 1: each listed slot keeps the final state given with it and stays in its intention-to-evaluate denominator: not_attempted for a pre-specified rule of the protocol (the Appendix B.4 memory rule, the frozen source eligibility of Sections 7.5 and 7.6 for E2d and Task05_Prostate, the Section 7.6 label eligibility) and not_constructible when its input could not be prepared and verified. Source ineligibility, preparation failure and native failure remain distinct. The rules cited in this record are listed below with the text of this plan set.",
+  "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+  "plan_set": "E2a",
+  "protocol_id": "radaccord-revision-2026-12",
+  "protocol_section": "7.2",
+  "rules": {
+    "memory_rule_appendix_B4": {
+      "final_state": "not_attempted",
+      "rule": "Appendix B.4 and Section 7.2: predicted peak = slope x source megavoxels (product of the NIfTI header dimensions / 1e6); attempted if and only if the prediction is at most 12,288 MiB; resampled workflows use the cubic-probe slopes."
+    }
+  },
+  "schema": "radaccord-revision-e2-not-planned-1",
+  "slots": [
+    {
+      "cap_mib": 12288,
+      "collection": "Task06_Lung",
+      "context_mm": null,
+      "engine": "mirp",
+      "extent": "full_volume",
+      "final_state": "not_attempted",
+      "flags": [],
+      "header_dimensions": [
+        512,
+        512,
+        369
+      ],
+      "input_id": "Task06_Lung_lung_074_full",
+      "plan_id": "E2a_lung_mirp",
+      "plan_set": "E2a",
+      "predicted_peak_mib": 16821.641281536,
+      "reason": "not_attempted: predicted to exceed host memory",
+      "reason_code": null,
+      "roi_label": 1,
+      "rule": "memory_rule_appendix_B4",
+      "selection_rank": 3,
+      "slope_mib_per_mvox": 173.901,
+      "source_basename": "lung_074.nii.gz",
+      "source_eligible": true,
+      "source_id": "Task06_Lung_lung_074",
+      "source_mvox": 96.731136,
+      "workflow": "identity_ct"
+    },
+    {
+      "cap_mib": 12288,
+      "collection": "Task06_Lung",
+      "context_mm": null,
+      "engine": "mirp",
+      "extent": "full_volume",
+      "final_state": "not_attempted",
+      "flags": [],
+      "header_dimensions": [
+        512,
+        512,
+        314
+      ],
+      "input_id": "Task06_Lung_lung_020_full",
+      "plan_id": "E2a_lung_mirp",
+      "plan_set": "E2a",
+      "predicted_peak_mib": 14314.350575616,
+      "reason": "not_attempted: predicted to exceed host memory",
+      "reason_code": null,
+      "roi_label": 1,
+      "rule": "memory_rule_appendix_B4",
+      "selection_rank": 8,
+      "slope_mib_per_mvox": 173.901,
+      "source_basename": "lung_020.nii.gz",
+      "source_eligible": true,
+      "source_id": "Task06_Lung_lung_020",
+      "source_mvox": 82.313216,
+      "workflow": "identity_ct"
+    },
+    {
+      "cap_mib": 12288,
+      "collection": "Task06_Lung",
+      "context_mm": null,
+      "engine": "mirp",
+      "extent": "full_volume",
+      "final_state": "not_attempted",
+      "flags": [],
+      "header_dimensions": [
+        512,
+        512,
+        376
+      ],
+      "input_id": "Task06_Lung_lung_025_full",
+      "plan_id": "E2a_lung_mirp",
+      "plan_set": "E2a",
+      "predicted_peak_mib": 17140.751007744,
+      "reason": "not_attempted: predicted to exceed host memory",
+      "reason_code": null,
+      "roi_label": 1,
+      "rule": "memory_rule_appendix_B4",
+      "selection_rank": 9,
+      "slope_mib_per_mvox": 173.901,
+      "source_basename": "lung_025.nii.gz",
+      "source_eligible": true,
+      "source_id": "Task06_Lung_lung_025",
+      "source_mvox": 98.566144,
+      "workflow": "identity_ct"
+    },
+    {
+      "cap_mib": 12288,
+      "collection": "Task06_Lung",
+      "context_mm": null,
+      "engine": "mirp",
+      "extent": "full_volume",
+      "final_state": "not_attempted",
+      "flags": [],
+      "header_dimensions": [
+        512,
+        512,
+        493
+      ],
+      "input_id": "Task06_Lung_lung_073_full",
+      "plan_id": "E2a_lung_mirp",
+      "plan_set": "E2a",
+      "predicted_peak_mib": 22474.442145792,
+      "reason": "not_attempted: predicted to exceed host memory",
+      "reason_code": null,
+      "roi_label": 1,
+      "rule": "memory_rule_appendix_B4",
+      "selection_rank": 10,
+      "slope_mib_per_mvox": 173.901,
+      "source_basename": "lung_073.nii.gz",
+      "source_eligible": true,
+      "source_id": "Task06_Lung_lung_073",
+      "source_mvox": 129.236992,
+      "workflow": "identity_ct"
+    }
+  ],
+  "sources": null,
+  "status_label": null,
+  "totals": {
+    "intention_to_evaluate_pairs": 48,
+    "not_attempted_pairs": 4,
+    "not_constructible_pairs": 0,
+    "not_planned_pairs": 4,
+    "planned_pairs": 44
+  }
+}

@@ -1,0 +1,436 @@
+{
+  "inputs": [
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_037_ctx30",
+      "image_sha256": "62ca6786eb55ebcdedb841c466e4e90ea667dea6291b8e518cbcf92bbc01d243",
+      "kind": "image",
+      "mask_sha256": "2533005daec76fc887b75b026b081e64be789e41f93edddeab72db910a90656b",
+      "modality": "ct",
+      "selection_rank": 1
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_029_ctx30",
+      "image_sha256": "d639ac2ac2873cbfa05f816928696dc0474357a0f71d9848f4192f52e7b9ec1d",
+      "kind": "image",
+      "mask_sha256": "eabfed6acb30c452ce8130317d4930dd6898763c6ac73e371e31745d2011e7be",
+      "modality": "ct",
+      "selection_rank": 2
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_074_ctx30",
+      "image_sha256": "5755f686a38a42ff16da698238d702a7de54469e53444c850de360b74577f98d",
+      "kind": "image",
+      "mask_sha256": "f9d7efc7581959566dceb098fb804c671051bcb4f9756709f4dce1b32de4962b",
+      "modality": "ct",
+      "selection_rank": 3
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_095_ctx30",
+      "image_sha256": "cd01a7576b1315d4d12b92a42e25f79638d4a1488f01c15eef045684dbe44245",
+      "kind": "image",
+      "mask_sha256": "f37d194fd9c5a4a8c12a6ad9b456ac48e72c59841a8cbcb1dc835f774bca43da",
+      "modality": "ct",
+      "selection_rank": 4
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_038_ctx30",
+      "image_sha256": "63b17e2741b4c6e3fe820914cbcf408d7dd9480b485a96fc62009bb479576fc4",
+      "kind": "image",
+      "mask_sha256": "7dca4ad455a3c09fbe1259ad76e5789fb2badefaf30bd74ccfe42569403ed741",
+      "modality": "ct",
+      "selection_rank": 5
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_078_ctx30",
+      "image_sha256": "b4e43595e3a6cf189da7a09a1c6d3caf27bb35fcc2ccb67cdad81c348d89db51",
+      "kind": "image",
+      "mask_sha256": "f68555aafe05d1d0406975e2673f458f1fba32ac562beb3da69c14dd696272db",
+      "modality": "ct",
+      "selection_rank": 6
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_028_ctx30",
+      "image_sha256": "90c987bef10fe738d270165159bf2856cfc83b1ea9a90c1e09b68c969d33a886",
+      "kind": "image",
+      "mask_sha256": "1734bdf1390f9d00e6d163e4e62a679e6fa5cff7c8fc499185a54022127991f3",
+      "modality": "ct",
+      "selection_rank": 7
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_020_ctx30",
+      "image_sha256": "0a7de4c170fff6505d1c16f941cad9d4b9340542a875f8bd6eb8d8099917d0ab",
+      "kind": "image",
+      "mask_sha256": "bbd3113bb0b48b8aef3f8244fc196aaf9ae0067b262e2bfc394e1913725a2428",
+      "modality": "ct",
+      "selection_rank": 8
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_025_ctx30",
+      "image_sha256": "4012f6adcc5682b36d50158bf6e94a61ec6ce64991cf522411e8f05c102af486",
+      "kind": "image",
+      "mask_sha256": "38a44fa165dde2b197821a43d328e0616404a7a8efc166a4408cd96a66c05abd",
+      "modality": "ct",
+      "selection_rank": 9
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_073_ctx30",
+      "image_sha256": "c3a983fbf57c7898bf6ae14ce257e85cdb1d7e94ddc30fda4b5f4bb1620c2b0c",
+      "kind": "image",
+      "mask_sha256": "1114c7d327b27531ab827bb6287864ecdc51a3ccbe3a3d8f069837469b5b904d",
+      "modality": "ct",
+      "selection_rank": 10
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_069_ctx30",
+      "image_sha256": "88d14e5b4590fdca7518b9d51aa3c60f76a5ae2b3b83d364dd289e2cf8386423",
+      "kind": "image",
+      "mask_sha256": "7ffb8bc388de09e0e1dc31f18f2f483dcdf7c1fdb20252a601e34ba893fa3aec",
+      "modality": "ct",
+      "selection_rank": 11
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_070_ctx30",
+      "image_sha256": "574675a04af0d432f6f44f9455e67620430782a6af2f921c1fcc83154057cf66",
+      "kind": "image",
+      "mask_sha256": "38443e3c2c6049d8c3292c77ddb9ca8a58df821cb1ac26d4d39c090ac1546a24",
+      "modality": "ct",
+      "selection_rank": 12
+    }
+  ],
+  "intention_to_evaluate_pairs": 24,
+  "mode": "coverage",
+  "native_planned_pairs": 24,
+  "native_threads": 1,
+  "not_native_planned_pairs": 0,
+  "provenance": {
+    "bound_files_sha256": {
+      "protocol/new_cohort_selection.md": "b039bf2361e520ab1e45b4b3226be8bbdcefcc142352ce9f80fa16a2e00ac25c",
+      "protocol/prospective_operational/coverage_freeze.json": "a6aa681e92833019bb13124d62e6094013ffd115384cc754c613a2e9afba2b37",
+      "protocol/prospective_operational/coverage_plan.json": "5cb2e34b41c2217f8dea91ddabd411f05478702b75222d530319826f0003a983",
+      "protocol/revision_2026-12/REVISION_PROTOCOL.md": "36a487de43183fd0a0bd66da45f43834a08c466ce6bb44829b128e0556662b9a",
+      "protocol/revision_2026-12/revision_freeze.json": "e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be",
+      "protocol/revision_2026-12/revision_protocol.json": "3ba9f915448a584dcd068ca7a58fece01a01176fbc682062ff101f4fe111f68b",
+      "protocol/sources/heldout_clinical/crop_receipt.json": "9756050d585e1e0b0502c95526955ddddf66d98c180a8777c70acc97d8001387",
+      "protocol/sources/heldout_clinical/selected_source_eligibility.json": "78c5aa0e30137144963eb40ff1039985ec527eef32840e826c40bfe249d36040",
+      "protocol/sources/heldout_clinical/selection_order.json": "4d205d8edb72289f4eb50c708e15203b942b057b8a11ebc01b9a6dbb2cadd593",
+      "scripts/prepare_clinical_crops.py": "58316ab3cb29addb366b44fd109ab91484f77a9837489e65a4ca85c043119f99",
+      "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06",
+      "scripts/revision_2026_12/revision_harness.py": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27"
+    },
+    "environment_pins": {
+      "file": "protocol/prospective_operational/coverage_freeze.json",
+      "sha256": "a6aa681e92833019bb13124d62e6094013ffd115384cc754c613a2e9afba2b37"
+    },
+    "harness_input_manifest_sha256": "d79f35cf361626d2dc876dfcc4502e333b78a854f3034b32325c30bfcc32375a",
+    "not_planned_record": {
+      "file": "results/revision_2026_12/E2c/plans/E2c_not_planned.json",
+      "sha256": "bb0000c080bf34b83bea7380c52621ab7d43d058aabcc9ce05c4848f3d78f1f9"
+    },
+    "prepared_code_sha256": {
+      "scripts/prepare_clinical_crops.py": "58316ab3cb29addb366b44fd109ab91484f77a9837489e65a4ca85c043119f99",
+      "scripts/revision_2026_12/e2_prepare_crops.py": "37b961f43deeb955ef75a4730f91b8f6c6494f84f397b20268d5e7f2f85b0b1f",
+      "scripts/revision_2026_12/preflight.py": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88"
+    },
+    "prepared_manifest_sha256": "24d81f7a10aa36fe79b555dda2090f2df5fed338324fcfefcaec9dcf846bba15",
+    "prepared_receipt": {
+      "file": "results/revision_2026_12/E2c/prepared_receipt.json",
+      "sha256": "92a9067a83f0bf7b6702c34de27a5ae38dad0c0d8d53eac27a9bee859bc3b471"
+    },
+    "prepared_records_sha256": {},
+    "workflows": {
+      "config_sha256": {
+        "cubic_2_ct": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+        "linear_1p5_ct": "99bf0671940cde1ede7df547291f6a32563a9cb3e745bdaa6abdfae7610a842f"
+      },
+      "copied": "the frozen configuration of this engine, unchanged",
+      "file": "protocol/prospective_operational/coverage_plan.json",
+      "sha256": "5cb2e34b41c2217f8dea91ddabd411f05478702b75222d530319826f0003a983"
+    }
+  },
+  "repeats": 1,
+  "revision": {
+    "collection": "Task06_Lung",
+    "context_mm": 30,
+    "engine": "mirp",
+    "experiment": "E2",
+    "extent": "context_crop",
+    "flags": [],
+    "kind": "context_crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_implementation": null,
+    "not_planned": [],
+    "plan_id": "E2c_ctx30_mirp",
+    "plan_set": "E2c",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.4",
+    "roi_label": 1,
+    "run_settings": {
+      "engine": "mirp",
+      "environment": "ENV_MIRP_B",
+      "execution": "serial: one worker at a time, never alongside any other worker (Section 1.5 item 5)",
+      "harness": "scripts/revision_2026_12/revision_harness.py",
+      "harness_options": [
+        "--vector-dir",
+        "<vector_dir>"
+      ],
+      "max_concurrent_workers": 1,
+      "memory_cap_mib": null,
+      "mode": "coverage",
+      "native_threads": 1,
+      "repeats": 1,
+      "retain_native_vectors": true,
+      "roi_label": 1,
+      "timeout_seconds_per_pair": 1800,
+      "timeout_source": "the plan (timeout_seconds_per_pair); --timeout-seconds is not given",
+      "warmup_pairs_per_worker": 0
+    },
+    "status_label": null,
+    "units": [
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 30,
+        "extent": "context_crop",
+        "header_dimensions": [
+          98,
+          98,
+          30
+        ],
+        "input_id": "Task06_Lung_lung_037_ctx30",
+        "selection_rank": 1,
+        "source_basename": "lung_037.nii.gz",
+        "source_id": "Task06_Lung_lung_037",
+        "source_image_sha256": "8108470d127a2e5792cb55a4d8c9b22ae110e6d35b98d2bf3d31df4f5d113144",
+        "source_mask_sha256": "3c8b693ca29041667340edfef0d9ed3e9810ac61524784cb38cbe049202c954d"
+      },
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 30,
+        "extent": "context_crop",
+        "header_dimensions": [
+          100,
+          98,
+          67
+        ],
+        "input_id": "Task06_Lung_lung_029_ctx30",
+        "selection_rank": 2,
+        "source_basename": "lung_029.nii.gz",
+        "source_id": "Task06_Lung_lung_029",
+        "source_image_sha256": "6f5f3350cb37087a9a8f9c0bea516a1ced9f05dd93b9988d7727b34ba636da64",
+        "source_mask_sha256": "1ef21e3c9e281e275c6a15c0c2db8b28f68d7b27771937fd85db65707d26e5a2"
+      },
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 30,
+        "extent": "context_crop",
+        "header_dimensions": [
+          176,
+          236,
+          137
+        ],
+        "input_id": "Task06_Lung_lung_074_ctx30",
+        "selection_rank": 3,
+        "source_basename": "lung_074.nii.gz",
+        "source_id": "Task06_Lung_lung_074",
+        "source_image_sha256": "15ef7af033be9bb53cb409cfdbee6cc519af9ff79472ad3afbd14b32b783b271",
+        "source_mask_sha256": "655da2704a1096a1737aae8bf5b2ad3fc3ba4effbe2c4b0b298bc56770dcb08e"
+      },
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 30,
+        "extent": "context_crop",
+        "header_dimensions": [
+          112,
+          140,
+          63
+        ],
+        "input_id": "Task06_Lung_lung_095_ctx30",
+        "selection_rank": 4,
+        "source_basename": "lung_095.nii.gz",
+        "source_id": "Task06_Lung_lung_095",
+        "source_image_sha256": "d84c4f10bd8562c0d099feb121f5b09aab074b88b2273d154b294f6ddb6a36ab",
+        "source_mask_sha256": "a742a7d56e305c993d337f92666e58d9c0563e4ea45690348e20f8f0fa381799"
+      },
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 30,
+        "extent": "context_crop",
+        "header_dimensions": [
+          114,
+          149,
+          33
+        ],
+        "input_id": "Task06_Lung_lung_038_ctx30",
+        "selection_rank": 5,
+        "source_basename": "lung_038.nii.gz",
+        "source_id": "Task06_Lung_lung_038",
+        "source_image_sha256": "56540993f0df632e66f7ada2d96a6d9f87309a8a0b953b71e7e2a78d7a3a2828",
+        "source_mask_sha256": "c8b5fc964ac51acd2283de23162680a7697ad97d2cce747ab0e97786e3456a56"
+      },
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 30,
+        "extent": "context_crop",
+        "header_dimensions": [
+          169,
+          159,
+          35
+        ],
+        "input_id": "Task06_Lung_lung_078_ctx30",
+        "selection_rank": 6,
+        "source_basename": "lung_078.nii.gz",
+        "source_id": "Task06_Lung_lung_078",
+        "source_image_sha256": "47ae0d2b04bf4b11ddf320a1a2001383f88dd52572f280c5fa6b066db9e2a271",
+        "source_mask_sha256": "286a95b7b488fbb938ae79e813967c888bb1416f3f38edcd8a4f4ab97278fdc4"
+      },
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 30,
+        "extent": "context_crop",
+        "header_dimensions": [
+          145,
+          167,
+          128
+        ],
+        "input_id": "Task06_Lung_lung_028_ctx30",
+        "selection_rank": 7,
+        "source_basename": "lung_028.nii.gz",
+        "source_id": "Task06_Lung_lung_028",
+        "source_image_sha256": "1852f1f0a6d31cace0f370ec71ed2b1f1eecd03dddffdcaf904c91204876ed4c",
+        "source_mask_sha256": "5ca289a70d41ec40010d90e4ea7203f5fd03fb5fadd7c917c08bf5895784e9f4"
+      },
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 30,
+        "extent": "context_crop",
+        "header_dimensions": [
+          122,
+          131,
+          73
+        ],
+        "input_id": "Task06_Lung_lung_020_ctx30",
+        "selection_rank": 8,
+        "source_basename": "lung_020.nii.gz",
+        "source_id": "Task06_Lung_lung_020",
+        "source_image_sha256": "763fb3472d31c09b04e2a772da71effbba68f24fcd162e3aa82d289e52f26aab",
+        "source_mask_sha256": "dd3d6cab678e4982033af8723554f6ee7be2ac6532417a22ae3bb6d1b691caa7"
+      },
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 30,
+        "extent": "context_crop",
+        "header_dimensions": [
+          108,
+          106,
+          81
+        ],
+        "input_id": "Task06_Lung_lung_025_ctx30",
+        "selection_rank": 9,
+        "source_basename": "lung_025.nii.gz",
+        "source_id": "Task06_Lung_lung_025",
+        "source_image_sha256": "32a0923cdf587f650a41b8d9867d2ae2e0a83f80494c4a1b463abcbe4e90ec18",
+        "source_mask_sha256": "f96a3063eff9ef5b9a5ef96f43ef4057e7e462856ad75d8d9c78759ca7fea61b"
+      },
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 30,
+        "extent": "context_crop",
+        "header_dimensions": [
+          127,
+          144,
+          142
+        ],
+        "input_id": "Task06_Lung_lung_073_ctx30",
+        "selection_rank": 10,
+        "source_basename": "lung_073.nii.gz",
+        "source_id": "Task06_Lung_lung_073",
+        "source_image_sha256": "064cecb20318094f559fd765b337193a3c92f9932b21735a91621a17860841c0",
+        "source_mask_sha256": "697f013ed440ebcb874de9c4ee4d975b30c23481e8d2c28e3acec07dfc64453b"
+      },
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 30,
+        "extent": "context_crop",
+        "header_dimensions": [
+          95,
+          98,
+          65
+        ],
+        "input_id": "Task06_Lung_lung_069_ctx30",
+        "selection_rank": 11,
+        "source_basename": "lung_069.nii.gz",
+        "source_id": "Task06_Lung_lung_069",
+        "source_image_sha256": "317de69a4352bbba573ed3ac47e582b31f260ea3ceeb8fc2e816a940a217dd72",
+        "source_mask_sha256": "48607c9fbe5b6c27c84e887562d3f5e4019634fbf51f20072295b0bdb8ebbccd"
+      },
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 30,
+        "extent": "context_crop",
+        "header_dimensions": [
+          105,
+          107,
+          64
+        ],
+        "input_id": "Task06_Lung_lung_070_ctx30",
+        "selection_rank": 12,
+        "source_basename": "lung_070.nii.gz",
+        "source_id": "Task06_Lung_lung_070",
+        "source_image_sha256": "17a6f87f6a9837c9b55ba6a7d03228bbd89441cf47e3a51931f71ebbfb48e347",
+        "source_mask_sha256": "270f204f092444926a0ec44cdae9cac40d290beb3ea9397a5eb03ff8d0122432"
+      }
+    ]
+  },
+  "schema_version": "operational-benchmark-1",
+  "timeout_seconds_per_pair": 1800,
+  "warmup_pairs_per_worker": 0,
+  "workflows": [
+    {
+      "configs": {
+        "mirp": {
+          "anti_aliasing": true,
+          "base_discretisation_method": "fixed_bin_number",
+          "base_discretisation_n_bins": 32,
+          "base_feature_families": [
+            "all"
+          ],
+          "new_spacing": 1.5,
+          "spline_order": 1
+        }
+      },
+      "id": "linear_1p5_ct",
+      "modalities": [
+        "ct"
+      ]
+    },
+    {
+      "configs": {
+        "mirp": {
+          "anti_aliasing": true,
+          "base_discretisation_method": "fixed_bin_number",
+          "base_discretisation_n_bins": 32,
+          "base_feature_families": [
+            "all"
+          ],
+          "new_spacing": 2.0,
+          "spline_order": 3
+        }
+      },
+      "id": "cubic_2_ct",
+      "modalities": [
+        "ct"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,574 @@
+{
+  "inputs": [
+    {
+      "collection": "Task02_Heart",
+      "id": "Task02_Heart_la_014_full",
+      "image_sha256": "478c4347fa0dd5432ceb06674b411543b7ab65d44e76cf7ddc5421d495f98486",
+      "kind": "image",
+      "mask_sha256": "0a59d41146b4c1f68b4fa01199829636258123a8a5cd9eeaa15543b75f7e6667",
+      "modality": "mr",
+      "selection_rank": 1
+    },
+    {
+      "collection": "Task02_Heart",
+      "id": "Task02_Heart_la_007_full",
+      "image_sha256": "4ab0c2f2e1697b77a390660b4f647f4cc3b40a02532b55ce355f3736f911eff2",
+      "kind": "image",
+      "mask_sha256": "1d70e6ba71e8a06e462d27a4b81b25ee32b81a7d2f6b7839e853a3eceed3fffa",
+      "modality": "mr",
+      "selection_rank": 2
+    },
+    {
+      "collection": "Task02_Heart",
+      "id": "Task02_Heart_la_029_full",
+      "image_sha256": "a5ef5bd7ebf3cf04036f4a654ecd4875ab25833fab211d1fcf3bf279d4294d79",
+      "kind": "image",
+      "mask_sha256": "f90dcb604e7b5a14aaea4021640e7384f20e6211046251ce26f4ec9782c23355",
+      "modality": "mr",
+      "selection_rank": 3
+    },
+    {
+      "collection": "Task02_Heart",
+      "id": "Task02_Heart_la_009_full",
+      "image_sha256": "0f8606cd46ab9c46d22278c9b772c6e6678a3a94d80a41096ed92229cb82616d",
+      "kind": "image",
+      "mask_sha256": "a1dcc0b9d06f02a521271bf9ee94b94e9cc11a1e072ef89892ec13742fb73f61",
+      "modality": "mr",
+      "selection_rank": 4
+    },
+    {
+      "collection": "Task02_Heart",
+      "id": "Task02_Heart_la_003_full",
+      "image_sha256": "035de3923ffe7a8bd5e1d8ad8eefb57eeaf9a98074a8f70825aab88464e4e098",
+      "kind": "image",
+      "mask_sha256": "c91fea6782a75ae98de74bdbdd3a9ae4e68998e7dca65b2174cc4d0ecf16e913",
+      "modality": "mr",
+      "selection_rank": 5
+    },
+    {
+      "collection": "Task02_Heart",
+      "id": "Task02_Heart_la_017_full",
+      "image_sha256": "981d220f34111b6bd252c002debd54098a532f36ea26db02707a9db2287cc41b",
+      "kind": "image",
+      "mask_sha256": "82a4a515ec2c384eb9fd53d0185e778c34c78689509a82ffffc02c31e4d1894b",
+      "modality": "mr",
+      "selection_rank": 6
+    },
+    {
+      "collection": "Task02_Heart",
+      "id": "Task02_Heart_la_011_full",
+      "image_sha256": "f74304a7601d7178a8ab21553e152427f2da076c7ac8883e6c7338c589939131",
+      "kind": "image",
+      "mask_sha256": "65085606ccd8a3ea7e0e6beb6595679e009a3ee3c5463f337b1abd41f8a87ea0",
+      "modality": "mr",
+      "selection_rank": 7
+    },
+    {
+      "collection": "Task02_Heart",
+      "id": "Task02_Heart_la_030_full",
+      "image_sha256": "2fddf07fe1e6ce51ea70a4fcaf47662f454a7e0c9f0995bc2f63ccc4c24cf2a1",
+      "kind": "image",
+      "mask_sha256": "b4838f3ced97dd4861b1d8e56332d15464a34556d745938ac6012d20e077c271",
+      "modality": "mr",
+      "selection_rank": 8
+    },
+    {
+      "collection": "Task02_Heart",
+      "id": "Task02_Heart_la_020_full",
+      "image_sha256": "d09261de17cd568e82bce71c9fc9dd1b15ebd191e29e312e729f5d0dae1b5364",
+      "kind": "image",
+      "mask_sha256": "c09f40ba759955ae77d384d3c49ba6a28ed007f51707ee848c1cdcd0a9ae9e9f",
+      "modality": "mr",
+      "selection_rank": 9
+    },
+    {
+      "collection": "Task02_Heart",
+      "id": "Task02_Heart_la_021_full",
+      "image_sha256": "7f77e09d51e4343465b860b041790df3d56af8df507aa365f18a53a67173ca94",
+      "kind": "image",
+      "mask_sha256": "b50bd990c4212bce61f7482a70cd016247460cc52540a662c3365606a5dff66c",
+      "modality": "mr",
+      "selection_rank": 10
+    },
+    {
+      "collection": "Task02_Heart",
+      "id": "Task02_Heart_la_026_full",
+      "image_sha256": "b7788f025ddce3b1d44c50f18f6fa7cc8299c507d46e251b7245e17b361864d0",
+      "kind": "image",
+      "mask_sha256": "a65f46b2f09bb165aa0528ab54ce880f9eb4942fe14f7551de90bfce2c99212d",
+      "modality": "mr",
+      "selection_rank": 11
+    },
+    {
+      "collection": "Task02_Heart",
+      "id": "Task02_Heart_la_023_full",
+      "image_sha256": "3e23b9a8b24eaa1eef6367da1a1f8ea66ae09037169ee1be8c25fd681e97520b",
+      "kind": "image",
+      "mask_sha256": "fa59479b2e3afdabe94a89c431d3180599b1c8a485c14a5342b761e519335578",
+      "modality": "mr",
+      "selection_rank": 12
+    }
+  ],
+  "intention_to_evaluate_pairs": 12,
+  "mode": "coverage",
+  "native_planned_pairs": 12,
+  "native_threads": 1,
+  "not_native_planned_pairs": 0,
+  "provenance": {
+    "bound_files_sha256": {
+      "protocol/prospective_operational/coverage_freeze.json": "a6aa681e92833019bb13124d62e6094013ffd115384cc754c613a2e9afba2b37",
+      "protocol/prospective_operational/coverage_plan.json": "5cb2e34b41c2217f8dea91ddabd411f05478702b75222d530319826f0003a983",
+      "protocol/revision_2026-12/REVISION_PROTOCOL.md": "36a487de43183fd0a0bd66da45f43834a08c466ce6bb44829b128e0556662b9a",
+      "protocol/revision_2026-12/revision_freeze.json": "e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be",
+      "protocol/revision_2026-12/revision_protocol.json": "3ba9f915448a584dcd068ca7a58fece01a01176fbc682062ff101f4fe111f68b",
+      "protocol/sources/heldout_clinical/crop_receipt.json": "9756050d585e1e0b0502c95526955ddddf66d98c180a8777c70acc97d8001387",
+      "protocol/sources/heldout_clinical/selected_source_eligibility.json": "78c5aa0e30137144963eb40ff1039985ec527eef32840e826c40bfe249d36040",
+      "protocol/sources/heldout_clinical/selection_order.json": "4d205d8edb72289f4eb50c708e15203b942b057b8a11ebc01b9a6dbb2cadd593",
+      "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06",
+      "scripts/revision_2026_12/revision_harness.py": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27"
+    },
+    "environment_pins": {
+      "file": "protocol/prospective_operational/coverage_freeze.json",
+      "sha256": "a6aa681e92833019bb13124d62e6094013ffd115384cc754c613a2e9afba2b37"
+    },
+    "harness_input_manifest_sha256": "29d2efa5935eb58bb0294cd61e00bd87176dc7b7d85ed1ba99a22d38df572c9a",
+    "not_planned_record": {
+      "file": "results/revision_2026_12/E2a/plans/E2a_not_planned.json",
+      "sha256": "dbfec4174486eaf4f62742b630809976d0e9189d1c4df1465d4b9ff8d8961d98"
+    },
+    "prepared_code_sha256": null,
+    "prepared_manifest_sha256": null,
+    "prepared_receipt": null,
+    "prepared_records_sha256": null,
+    "workflows": {
+      "config_sha256": {
+        "identity_mr": "8965534a66c35246091191ffa9ba716d48484c58bc2c59b6a3a8569c5f7e4a9d"
+      },
+      "copied": "the frozen configuration of this engine, unchanged",
+      "file": "protocol/prospective_operational/coverage_plan.json",
+      "sha256": "5cb2e34b41c2217f8dea91ddabd411f05478702b75222d530319826f0003a983"
+    }
+  },
+  "repeats": 1,
+  "revision": {
+    "collection": "Task02_Heart",
+    "context_mm": null,
+    "engine": "mirp",
+    "experiment": "E2",
+    "extent": "full_volume",
+    "flags": [
+      {
+        "flag": "Section 3 item 2 (byte-identical image): the released image of la_026 has the same SHA-256 as that of la_005 (Appendix C.3). The timing-only full-volume scoping probe on la_005 under MIRP identity printed timings, memory, the ROI voxel count and the declared grid shapes for the la_005 image and label before the protocol; no decision state or feature value was printed. The memory and duration endpoints of this slot were therefore partly exposed through the identical image.",
+        "input_id": "Task02_Heart_la_026_full",
+        "workflows": [
+          "identity_mr"
+        ]
+      }
+    ],
+    "kind": "full_volume",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_implementation": null,
+    "not_planned": [],
+    "plan_id": "E2a_heart_mirp",
+    "plan_set": "E2a",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.2",
+    "roi_label": 1,
+    "run_settings": {
+      "engine": "mirp",
+      "environment": "ENV_MIRP_B",
+      "execution": "serial: one worker at a time, never alongside any other worker (Section 1.5 item 5)",
+      "harness": "scripts/revision_2026_12/revision_harness.py",
+      "harness_options": [
+        "--vector-dir",
+        "<vector_dir>",
+        "--memory-cap-mib",
+        "12288"
+      ],
+      "max_concurrent_workers": 1,
+      "memory_cap_mib": 12288,
+      "mode": "coverage",
+      "native_threads": 1,
+      "repeats": 1,
+      "retain_native_vectors": true,
+      "roi_label": 1,
+      "timeout_seconds_per_pair": 1800,
+      "timeout_source": "the plan (timeout_seconds_per_pair); --timeout-seconds is not given",
+      "warmup_pairs_per_worker": 0
+    },
+    "status_label": null,
+    "units": [
+      {
+        "attempted": {
+          "mirp_identity": true,
+          "mirp_resampled": true,
+          "pyradiomics_identity": true,
+          "pyradiomics_resampled": true
+        },
+        "collection": "Task02_Heart",
+        "context_mm": null,
+        "extent": "full_volume",
+        "header_dimensions": [
+          320,
+          320,
+          120
+        ],
+        "input_id": "Task02_Heart_la_014_full",
+        "predicted_peak_mib": {
+          "mirp_identity": 2136.895488,
+          "mirp_resampled": 2612.79744,
+          "pyradiomics_identity": 584.749056,
+          "pyradiomics_resampled": 1200.095232
+        },
+        "selection_rank": 1,
+        "source_basename": "la_014.nii.gz",
+        "source_id": "Task02_Heart_la_014",
+        "source_image_sha256": "478c4347fa0dd5432ceb06674b411543b7ab65d44e76cf7ddc5421d495f98486",
+        "source_mask_sha256": "0a59d41146b4c1f68b4fa01199829636258123a8a5cd9eeaa15543b75f7e6667",
+        "source_mvox": 12.288
+      },
+      {
+        "attempted": {
+          "mirp_identity": true,
+          "mirp_resampled": true,
+          "pyradiomics_identity": true,
+          "pyradiomics_resampled": true
+        },
+        "collection": "Task02_Heart",
+        "context_mm": null,
+        "extent": "full_volume",
+        "header_dimensions": [
+          320,
+          320,
+          130
+        ],
+        "input_id": "Task02_Heart_la_007_full",
+        "predicted_peak_mib": {
+          "mirp_identity": 2314.970112,
+          "mirp_resampled": 2830.53056,
+          "pyradiomics_identity": 633.478144,
+          "pyradiomics_resampled": 1300.103168
+        },
+        "selection_rank": 2,
+        "source_basename": "la_007.nii.gz",
+        "source_id": "Task02_Heart_la_007",
+        "source_image_sha256": "4ab0c2f2e1697b77a390660b4f647f4cc3b40a02532b55ce355f3736f911eff2",
+        "source_mask_sha256": "1d70e6ba71e8a06e462d27a4b81b25ee32b81a7d2f6b7839e853a3eceed3fffa",
+        "source_mvox": 13.312
+      },
+      {
+        "attempted": {
+          "mirp_identity": true,
+          "mirp_resampled": true,
+          "pyradiomics_identity": true,
+          "pyradiomics_resampled": true
+        },
+        "collection": "Task02_Heart",
+        "context_mm": null,
+        "extent": "full_volume",
+        "header_dimensions": [
+          320,
+          320,
+          109
+        ],
+        "input_id": "Task02_Heart_la_029_full",
+        "predicted_peak_mib": {
+          "mirp_identity": 1941.0134016,
+          "mirp_resampled": 2373.291008,
+          "pyradiomics_identity": 531.1470592,
+          "pyradiomics_resampled": 1090.0865024
+        },
+        "selection_rank": 3,
+        "source_basename": "la_029.nii.gz",
+        "source_id": "Task02_Heart_la_029",
+        "source_image_sha256": "a5ef5bd7ebf3cf04036f4a654ecd4875ab25833fab211d1fcf3bf279d4294d79",
+        "source_mask_sha256": "f90dcb604e7b5a14aaea4021640e7384f20e6211046251ce26f4ec9782c23355",
+        "source_mvox": 11.1616
+      },
+      {
+        "attempted": {
+          "mirp_identity": true,
+          "mirp_resampled": true,
+          "pyradiomics_identity": true,
+          "pyradiomics_resampled": true
+        },
+        "collection": "Task02_Heart",
+        "context_mm": null,
+        "extent": "full_volume",
+        "header_dimensions": [
+          320,
+          320,
+          100
+        ],
+        "input_id": "Task02_Heart_la_009_full",
+        "predicted_peak_mib": {
+          "mirp_identity": 1780.74624,
+          "mirp_resampled": 2177.3312,
+          "pyradiomics_identity": 487.29088,
+          "pyradiomics_resampled": 1000.07936
+        },
+        "selection_rank": 4,
+        "source_basename": "la_009.nii.gz",
+        "source_id": "Task02_Heart_la_009",
+        "source_image_sha256": "0f8606cd46ab9c46d22278c9b772c6e6678a3a94d80a41096ed92229cb82616d",
+        "source_mask_sha256": "a1dcc0b9d06f02a521271bf9ee94b94e9cc11a1e072ef89892ec13742fb73f61",
+        "source_mvox": 10.24
+      },
+      {
+        "attempted": {
+          "mirp_identity": true,
+          "mirp_resampled": true,
+          "pyradiomics_identity": true,
+          "pyradiomics_resampled": true
+        },
+        "collection": "Task02_Heart",
+        "context_mm": null,
+        "extent": "full_volume",
+        "header_dimensions": [
+          320,
+          320,
+          130
+        ],
+        "input_id": "Task02_Heart_la_003_full",
+        "predicted_peak_mib": {
+          "mirp_identity": 2314.970112,
+          "mirp_resampled": 2830.53056,
+          "pyradiomics_identity": 633.478144,
+          "pyradiomics_resampled": 1300.103168
+        },
+        "selection_rank": 5,
+        "source_basename": "la_003.nii.gz",
+        "source_id": "Task02_Heart_la_003",
+        "source_image_sha256": "035de3923ffe7a8bd5e1d8ad8eefb57eeaf9a98074a8f70825aab88464e4e098",
+        "source_mask_sha256": "c91fea6782a75ae98de74bdbdd3a9ae4e68998e7dca65b2174cc4d0ecf16e913",
+        "source_mvox": 13.312
+      },
+      {
+        "attempted": {
+          "mirp_identity": true,
+          "mirp_resampled": true,
+          "pyradiomics_identity": true,
+          "pyradiomics_resampled": true
+        },
+        "collection": "Task02_Heart",
+        "context_mm": null,
+        "extent": "full_volume",
+        "header_dimensions": [
+          320,
+          320,
+          120
+        ],
+        "input_id": "Task02_Heart_la_017_full",
+        "predicted_peak_mib": {
+          "mirp_identity": 2136.895488,
+          "mirp_resampled": 2612.79744,
+          "pyradiomics_identity": 584.749056,
+          "pyradiomics_resampled": 1200.095232
+        },
+        "selection_rank": 6,
+        "source_basename": "la_017.nii.gz",
+        "source_id": "Task02_Heart_la_017",
+        "source_image_sha256": "981d220f34111b6bd252c002debd54098a532f36ea26db02707a9db2287cc41b",
+        "source_mask_sha256": "82a4a515ec2c384eb9fd53d0185e778c34c78689509a82ffffc02c31e4d1894b",
+        "source_mvox": 12.288
+      },
+      {
+        "attempted": {
+          "mirp_identity": true,
+          "mirp_resampled": true,
+          "pyradiomics_identity": true,
+          "pyradiomics_resampled": true
+        },
+        "collection": "Task02_Heart",
+        "context_mm": null,
+        "extent": "full_volume",
+        "header_dimensions": [
+          320,
+          320,
+          120
+        ],
+        "input_id": "Task02_Heart_la_011_full",
+        "predicted_peak_mib": {
+          "mirp_identity": 2136.895488,
+          "mirp_resampled": 2612.79744,
+          "pyradiomics_identity": 584.749056,
+          "pyradiomics_resampled": 1200.095232
+        },
+        "selection_rank": 7,
+        "source_basename": "la_011.nii.gz",
+        "source_id": "Task02_Heart_la_011",
+        "source_image_sha256": "f74304a7601d7178a8ab21553e152427f2da076c7ac8883e6c7338c589939131",
+        "source_mask_sha256": "65085606ccd8a3ea7e0e6beb6595679e009a3ee3c5463f337b1abd41f8a87ea0",
+        "source_mvox": 12.288
+      },
+      {
+        "attempted": {
+          "mirp_identity": true,
+          "mirp_resampled": true,
+          "pyradiomics_identity": true,
+          "pyradiomics_resampled": true
+        },
+        "collection": "Task02_Heart",
+        "context_mm": null,
+        "extent": "full_volume",
+        "header_dimensions": [
+          320,
+          320,
+          110
+        ],
+        "input_id": "Task02_Heart_la_030_full",
+        "predicted_peak_mib": {
+          "mirp_identity": 1958.820864,
+          "mirp_resampled": 2395.06432,
+          "pyradiomics_identity": 536.019968,
+          "pyradiomics_resampled": 1100.087296
+        },
+        "selection_rank": 8,
+        "source_basename": "la_030.nii.gz",
+        "source_id": "Task02_Heart_la_030",
+        "source_image_sha256": "2fddf07fe1e6ce51ea70a4fcaf47662f454a7e0c9f0995bc2f63ccc4c24cf2a1",
+        "source_mask_sha256": "b4838f3ced97dd4861b1d8e56332d15464a34556d745938ac6012d20e077c271",
+        "source_mvox": 11.264
+      },
+      {
+        "attempted": {
+          "mirp_identity": true,
+          "mirp_resampled": true,
+          "pyradiomics_identity": true,
+          "pyradiomics_resampled": true
+        },
+        "collection": "Task02_Heart",
+        "context_mm": null,
+        "extent": "full_volume",
+        "header_dimensions": [
+          320,
+          320,
+          110
+        ],
+        "input_id": "Task02_Heart_la_020_full",
+        "predicted_peak_mib": {
+          "mirp_identity": 1958.820864,
+          "mirp_resampled": 2395.06432,
+          "pyradiomics_identity": 536.019968,
+          "pyradiomics_resampled": 1100.087296
+        },
+        "selection_rank": 9,
+        "source_basename": "la_020.nii.gz",
+        "source_id": "Task02_Heart_la_020",
+        "source_image_sha256": "d09261de17cd568e82bce71c9fc9dd1b15ebd191e29e312e729f5d0dae1b5364",
+        "source_mask_sha256": "c09f40ba759955ae77d384d3c49ba6a28ed007f51707ee848c1cdcd0a9ae9e9f",
+        "source_mvox": 11.264
+      },
+      {
+        "attempted": {
+          "mirp_identity": true,
+          "mirp_resampled": true,
+          "pyradiomics_identity": true,
+          "pyradiomics_resampled": true
+        },
+        "collection": "Task02_Heart",
+        "context_mm": null,
+        "extent": "full_volume",
+        "header_dimensions": [
+          320,
+          320,
+          100
+        ],
+        "input_id": "Task02_Heart_la_021_full",
+        "predicted_peak_mib": {
+          "mirp_identity": 1780.74624,
+          "mirp_resampled": 2177.3312,
+          "pyradiomics_identity": 487.29088,
+          "pyradiomics_resampled": 1000.07936
+        },
+        "selection_rank": 10,
+        "source_basename": "la_021.nii.gz",
+        "source_id": "Task02_Heart_la_021",
+        "source_image_sha256": "7f77e09d51e4343465b860b041790df3d56af8df507aa365f18a53a67173ca94",
+        "source_mask_sha256": "b50bd990c4212bce61f7482a70cd016247460cc52540a662c3365606a5dff66c",
+        "source_mvox": 10.24
+      },
+      {
+        "attempted": {
+          "mirp_identity": true,
+          "mirp_resampled": true,
+          "pyradiomics_identity": true,
+          "pyradiomics_resampled": true
+        },
+        "collection": "Task02_Heart",
+        "context_mm": null,
+        "extent": "full_volume",
+        "header_dimensions": [
+          320,
+          320,
+          120
+        ],
+        "input_id": "Task02_Heart_la_026_full",
+        "predicted_peak_mib": {
+          "mirp_identity": 2136.895488,
+          "mirp_resampled": 2612.79744,
+          "pyradiomics_identity": 584.749056,
+          "pyradiomics_resampled": 1200.095232
+        },
+        "released_image_shared_with": [
+          "Task02_Heart_la_005"
+        ],
+        "selection_rank": 11,
+        "source_basename": "la_026.nii.gz",
+        "source_id": "Task02_Heart_la_026",
+        "source_image_sha256": "b7788f025ddce3b1d44c50f18f6fa7cc8299c507d46e251b7245e17b361864d0",
+        "source_mask_sha256": "a65f46b2f09bb165aa0528ab54ce880f9eb4942fe14f7551de90bfce2c99212d",
+        "source_mvox": 12.288
+      },
+      {
+        "attempted": {
+          "mirp_identity": true,
+          "mirp_resampled": true,
+          "pyradiomics_identity": true,
+          "pyradiomics_resampled": true
+        },
+        "collection": "Task02_Heart",
+        "context_mm": null,
+        "extent": "full_volume",
+        "header_dimensions": [
+          320,
+          320,
+          110
+        ],
+        "input_id": "Task02_Heart_la_023_full",
+        "predicted_peak_mib": {
+          "mirp_identity": 1958.820864,
+          "mirp_resampled": 2395.06432,
+          "pyradiomics_identity": 536.019968,
+          "pyradiomics_resampled": 1100.087296
+        },
+        "selection_rank": 12,
+        "source_basename": "la_023.nii.gz",
+        "source_id": "Task02_Heart_la_023",
+        "source_image_sha256": "3e23b9a8b24eaa1eef6367da1a1f8ea66ae09037169ee1be8c25fd681e97520b",
+        "source_mask_sha256": "fa59479b2e3afdabe94a89c431d3180599b1c8a485c14a5342b761e519335578",
+        "source_mvox": 11.264
+      }
+    ]
+  },
+  "schema_version": "operational-benchmark-1",
+  "timeout_seconds_per_pair": 1800,
+  "warmup_pairs_per_worker": 0,
+  "workflows": [
+    {
+      "configs": {
+        "mirp": {
+          "base_discretisation_method": "fixed_bin_number",
+          "base_discretisation_n_bins": 32,
+          "base_feature_families": [
+            "all"
+          ]
+        }
+      },
+      "id": "identity_mr",
+      "modalities": [
+        "mr"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+ "schema": "radaccord-revision-e2-preparation-public-record-1",
+ "protocol_id": "radaccord-revision-2026-12",
+ "arm": "E2c",
+ "protocol_section": "7.4",
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "selftest": false,
+ "mode": "study",
+ "attempt": 1,
+ "technical_retry": null,
+ "record_unavailable_sources": false,
+ "started_utc": "2026-12-06T07:05:53.088456+00:00",
+ "finished_utc": "2026-12-06T07:09:27.875177+00:00",
+ "outcome": "completed",
+ "stop": null,
+ "code_sha256": {
+  "scripts/revision_2026_12/e2_prepare_crops.py": "37b961f43deeb955ef75a4730f91b8f6c6494f84f397b20268d5e7f2f85b0b1f",
+  "scripts/revision_2026_12/preflight.py": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88",
+  "scripts/prepare_clinical_crops.py": "58316ab3cb29addb366b44fd109ab91484f77a9837489e65a4ca85c043119f99"
+ },
+ "outputs_sha256": {
+  "prepared_receipt.json": "92a9067a83f0bf7b6702c34de27a5ae38dad0c0d8d53eac27a9bee859bc3b471",
+  "prepared_manifest.json": "24d81f7a10aa36fe79b555dda2090f2df5fed338324fcfefcaec9dcf846bba15",
+  "prepare_preflight.json": "41461fbc6df60fa312f12b43166f20264b0232d86c8212494c05153e44ee8390",
+  "preparation/prepare_preflight_private.json": "b44ec4acd89f9f426a3ab70cd4aa5c020981bcccd9c2e5ff53402f0f8ba46404",
+  "preparation/selected_inputs.jsonl": "a6902b6e670974c76ddcad4919fef48b025e453d7a46e28550f2a1e07811eab3",
+  "preparation/replication_check.json": "307e650c50f65d383082a33205b366c301143755b020f2a05e717d5b4b17967b",
+  "preparation/replication_10mm/crop_receipt.json": "b2b408b5bddedff5d6dab4a0b7484760e4ac38e24a4b51bf6fec67711a229e5a",
+  "preparation/replication_10mm/cropped_inputs.json": "1ce805665fc9899a69c14e7b914a360d13fb0cfc21a7f2eb6ce29a0a8c1c0d26",
+  "preparation/crop_receipt.json": "8ebef05641c3898271dbbba0bfe3d0e74061bee244ec3fb6113910e45db8c729",
+  "preparation/cropped_inputs.json": "85af5533ce39e184f086df4d61b368d20231cac4216c7741a5ca588e51304154"
+ },
+ "partial_outputs_renamed": [],
+ "power_state_start": {
+  "utc": "2026-12-06T07:05:53.088468+00:00",
+  "available": true,
+  "ac_line": "online",
+  "battery_percent": 100,
+  "battery_saver": false,
+  "power_scheme": {
+   "guid": "27fa6203-3987-4dcc-918d-748559d549ec",
+   "name": "custom"
+  },
+  "power_mode_overlay": {
+   "guid": "ded574b5-45a0-4f42-8737-46345c09c238",
+   "name": "Best performance"
+  }
+ },
+ "power_state_end": {
+  "utc": "2026-12-06T07:09:27.981757+00:00",
+  "available": true,
+  "ac_line": "online",
+  "battery_percent": 100,
+  "battery_saver": false,
+  "power_scheme": {
+   "guid": "27fa6203-3987-4dcc-918d-748559d549ec",
+   "name": "custom"
+  },
+  "power_mode_overlay": {
+   "guid": "ded574b5-45a0-4f42-8737-46345c09c238",
+   "name": "Best performance"
+  }
+ },
+ "python": "3.13.17",
+ "private_run_record": "preparation/preparation_record.json",
+ "private_run_record_sha256": "7609b335fb79e3b6f33d94d57e1aa79aa144f1b8faa0e943b9509934c817032f"
+}

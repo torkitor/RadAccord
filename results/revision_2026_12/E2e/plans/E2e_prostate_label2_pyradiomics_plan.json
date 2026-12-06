@@ -1,0 +1,1555 @@
+{
+  "inputs": [
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_00",
+      "image_sha256": "576fbfa22b4df016607eb2f0189410fc4a701258d7ffcd39b6eb2150ecaee9fe",
+      "kind": "image",
+      "mask_sha256": "7042ca5a80c783586060c1daa91469ec7123be9ba32dbbae3c3425e5a2e4f67d",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_01",
+      "image_sha256": "c111fad619c3e6cac04440a576e54e1fa8cfeaa7133c64d6b085e93cb130948e",
+      "kind": "image",
+      "mask_sha256": "3b147f038cce2b4b6bfef444d06a0c6562ada30c43d028a9be2ab6824ac0b6b0",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_02",
+      "image_sha256": "2e7b6403dc93db356b65ccd7e9ed9949bbb55c8f18155d1deb83c0dc7a41bb7f",
+      "kind": "image",
+      "mask_sha256": "207c20dedadc94b9dfb3f7dd3be50344dfaa3b79ebb27b317a9a46047c7e67f6",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_04",
+      "image_sha256": "c982db2ac4d94f2a73e4e0361642d4a5a1f713f112a1b5c294844ee442d79b8a",
+      "kind": "image",
+      "mask_sha256": "67f6f8252d79509f87e363d07822570531f4bcad54a4f84d52df7b0402ecfe87",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_06",
+      "image_sha256": "4af751e8f9c8958eb73002e4d682ff126413c48d72fb69ec9250a87151b8c345",
+      "kind": "image",
+      "mask_sha256": "4d9f34cd40e9a969eaee33c72cd6945c23801b21494973458cb55fb27e0e0c90",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_07",
+      "image_sha256": "899dd80c2f139537afc30fb9c8ad59b01125515003b54847168233694b445e3b",
+      "kind": "image",
+      "mask_sha256": "abe33e8af531582667fc25cbb8faf430fbf46ad2097d595914c8615de9dc7b31",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_10",
+      "image_sha256": "9a5e09e51edb1e3090a58bdb3866dff70d88ec5a35f3784cee61ff268307c620",
+      "kind": "image",
+      "mask_sha256": "fe1fd3a28d16074c2d01cce82f84f72b7f5b814b1e0d925b6473ee99473fc921",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_13",
+      "image_sha256": "9bb159274013da2939b5541bccf44c452626361b126bffd506ef9afa36f43109",
+      "kind": "image",
+      "mask_sha256": "9dd62778707e1f80f694656f5bb03102bc8c6a62ec31f0aebaef3adaad1f567b",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_14",
+      "image_sha256": "50dedec64e8c5925a7be6ec6d0ecef6f95589c53c1e1b150168b65b42ae045c8",
+      "kind": "image",
+      "mask_sha256": "237ad10e6f6b1aba36b13a2421c39893c6f484a6fd5ad6e0a897dc1ea345ea93",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_16",
+      "image_sha256": "e4d132fe2c92c73a1dbf88267ced54686b25e6ec62cb42b62ffbde7c2b8a0f3f",
+      "kind": "image",
+      "mask_sha256": "75fe81dc703eca4ad59f4e04faa61d2824a43dffcf52eeb2d0149f3bb8cc2386",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_17",
+      "image_sha256": "d9dfd71a17a7f6dfe7a352774627826f8736883c41791a7a771822df9cc0f78e",
+      "kind": "image",
+      "mask_sha256": "bf81ae64af678abbb92ea04068806b6978bba3b73e23367de5bc0d25e7efd8c7",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_20",
+      "image_sha256": "2923aa99ef9db5192786007958193c55ba0c58c3b3aab90f1fabc119a939ffdb",
+      "kind": "image",
+      "mask_sha256": "8172e39d7737b9e138b9ada51bd04de0598999ce6cf8e98580c15bf46887a5c3",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_21",
+      "image_sha256": "8e1ee95895cea295050b28263dff83ead1471df4fb1d7abd308cfd1816d7eee5",
+      "kind": "image",
+      "mask_sha256": "d7313d165544fc65a28f9e266ebb61cac958085648ac8253fcb7303a41f9dd4d",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_24",
+      "image_sha256": "44fe4725cdc0f73c96b4361965f78c1c8407e331d0f5acd5c3ffe3307e92510d",
+      "kind": "image",
+      "mask_sha256": "d832d08563d612220a5aef491de5ffb97d4508fa7923e25d978ce9826911e66f",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_25",
+      "image_sha256": "0a5b3febc6a09624b7d7462dcea9bca3ac63e7c11720505d547ade7be46f8505",
+      "kind": "image",
+      "mask_sha256": "bdeab2643b7c79e6ebe2d16dc8c752d0ec12d52431a4e42bd2bc3466cb5229ce",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_28",
+      "image_sha256": "0abf10476f4c62777621834cb7b93a2c28b6a1a2275fa096dd2ed01e3d800b5c",
+      "kind": "image",
+      "mask_sha256": "f4cd89d4534d2b789bf040dc98d4f7831434f36015eb616e8c7cc6e0e007d16b",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_29",
+      "image_sha256": "de76546722b3095d971f7c62705e962c353c642fc7e36c0e7ec43b5379cbffeb",
+      "kind": "image",
+      "mask_sha256": "417ea927885981403b82bb1102396b8ba1d9516a309be8d0a03994cd737cd8a1",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_31",
+      "image_sha256": "93b2ed09121dbbd881f4fbf631a3ba09ce29ef929c961d50635690fdac91472d",
+      "kind": "image",
+      "mask_sha256": "ab4456982adfbaf6c1a06882e875bc05eee1959eeffc0722e9b35e0454b66994",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_34",
+      "image_sha256": "a8fe916c34a8cb6c0963b7187f9b21ffbb449a443520d8ec7705253f424bce04",
+      "kind": "image",
+      "mask_sha256": "6e49b95941120933cedbf329ba498e81b8e6366600dad88aa6375838c99a4c37",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_35",
+      "image_sha256": "2127a8af579dca4abe8e2f63132fa20e9124de05d6bc3aca3e01c534b35c73bd",
+      "kind": "image",
+      "mask_sha256": "5698c205d3168d6e9b13323fb5f3061c7caede69e32bc778d6bd2355dd5ea01d",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_37",
+      "image_sha256": "e7b0fa9821e276b5eeccb274379e94b68e625139411be4705eccc8b99f9a66cc",
+      "kind": "image",
+      "mask_sha256": "92f138a74884fe590a9177cee88e4aa584f335ad85fb13fb93dce38d1f2090c4",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_38",
+      "image_sha256": "c9abd898bed993d1d1ddf752d9de3a30ed02567c08a78303055c714206cc04ed",
+      "kind": "image",
+      "mask_sha256": "f1e0b4add734645f187c1a01388330e21059fa35263970a0c71e30cd557fc52c",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_39",
+      "image_sha256": "f049d6db13b21da584b733bf2d63fd5d77b187402db5976e78566d265c1207cd",
+      "kind": "image",
+      "mask_sha256": "5d062702fea2755a695d6036dc16762d4fb76af1998109d953aaed60551cca51",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_40",
+      "image_sha256": "4d9fb751df7e96d4b802a057ae6fcf02340cc4da3e609c061fdbe19b3141482c",
+      "kind": "image",
+      "mask_sha256": "fbee3d1fe5d35e2f60e85c7b0e23c7798b59bbea2778163bc3ce5eff46e2feb4",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_41",
+      "image_sha256": "0de9cec904e543b09cfe97cdb226b890fbedb8d96d582799480a43b12821b714",
+      "kind": "image",
+      "mask_sha256": "4c8293a2ca551c0eed5ee5589e4474e5a5dfc36c213f08bf085a56f77f7c5101",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_42",
+      "image_sha256": "ba7bfb33ed159c1bc972e03e5bb080e6d6d17794c1ed7db59dab911927f0ea99",
+      "kind": "image",
+      "mask_sha256": "372317d37dd1694dc2c85969d4a47da45353fb761e724d47af64f31d515256cc",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_43",
+      "image_sha256": "5287c2ab93ffff7de935328e36b1e7f7548ec0bd254f44aecbe19c151b8a8fff",
+      "kind": "image",
+      "mask_sha256": "5d748174075f69081371e64bafa14d6605485ff856046f5d2a50697ad549af8c",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_44",
+      "image_sha256": "90653ed6bbf60b301dade9e1e8da7fb0e87645009b230a1c1d5530791a13a27f",
+      "kind": "image",
+      "mask_sha256": "7624e8c4ae264b084d7457c70bc8da609ccc37a1b0102f6cee52f1cf3e8dbb09",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_46",
+      "image_sha256": "53c7f23a4b6bf4ed9eaf087791909379800bdb5ca753da3386696e7089abb972",
+      "kind": "image",
+      "mask_sha256": "c5e55fd1d53eb4a57b8140299d35bcd977d34309dab1253cd3031e6e60c626d3",
+      "modality": "mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "id": "Task05_Prostate_prostate_47",
+      "image_sha256": "feec1d6805f7b63cd08b8866ca96c5d24d5d7738eef73fafe7c522f7d7042ac9",
+      "kind": "image",
+      "mask_sha256": "115b7eb97b071e4d991bd203e540bb19f75071f77f31422e1412e79ed550b2b0",
+      "modality": "mr"
+    }
+  ],
+  "intention_to_evaluate_pairs": 96,
+  "mode": "coverage",
+  "native_planned_pairs": 90,
+  "native_threads": 1,
+  "not_native_planned_pairs": 6,
+  "provenance": {
+    "bound_files_sha256": {
+      "protocol/prospective_operational/coverage_freeze.json": "a6aa681e92833019bb13124d62e6094013ffd115384cc754c613a2e9afba2b37",
+      "protocol/prospective_operational/coverage_plan.json": "5cb2e34b41c2217f8dea91ddabd411f05478702b75222d530319826f0003a983",
+      "protocol/revision_2026-12/REVISION_PROTOCOL.md": "36a487de43183fd0a0bd66da45f43834a08c466ce6bb44829b128e0556662b9a",
+      "protocol/revision_2026-12/revision_freeze.json": "e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be",
+      "protocol/revision_2026-12/revision_protocol.json": "3ba9f915448a584dcd068ca7a58fece01a01176fbc682062ff101f4fe111f68b",
+      "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06",
+      "scripts/revision_2026_12/revision_harness.py": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27"
+    },
+    "environment_pins": {
+      "file": "protocol/prospective_operational/coverage_freeze.json",
+      "sha256": "a6aa681e92833019bb13124d62e6094013ffd115384cc754c613a2e9afba2b37"
+    },
+    "harness_input_manifest_sha256": "5b1f4a0ffb3d49b7564dd353fc864a3a9043686b182075d89728259eb8825958",
+    "not_planned_record": {
+      "file": "results/revision_2026_12/E2e/plans/E2e_prostate_not_planned.json",
+      "sha256": "49e12d715ddb60a5386fe9a3447cbb0da6fd049b46d1a731eceb24d53d9e239c"
+    },
+    "prepared_code_sha256": {
+      "scripts/prepare_clinical_crops.py": "58316ab3cb29addb366b44fd109ab91484f77a9837489e65a4ca85c043119f99",
+      "scripts/revision_2026_12/e2e_prepare.py": "7c1eed55b3af43e0ffc0cc58db0ddd4091b78e5c92a0d0adb748ad3be4976700",
+      "scripts/revision_2026_12/preflight.py": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88",
+      "scripts/select_msd_validation.py": "e619e7b32c58f6a1ead5dbdaaccbbab1666c613c83ccbe488e18ba9a9d21a304"
+    },
+    "prepared_manifest_sha256": "cf4dd96052eb63f2634ddedfa23235555da6c9f1aa7978ea3571bc044f6ea3b7",
+    "prepared_receipt": {
+      "file": "results/revision_2026_12/E2e/prostate_prepared_receipt.json",
+      "sha256": "bb3099c8e1057425d0ac32bd487f5b6370097ac6feef6c041eecd176f86331b8"
+    },
+    "prepared_records_sha256": {
+      "results/revision_2026_12/E2e/prostate_download_record.json": "102c534e80aa1da7dad719157328ce9c7c5a114cbd9a16ad199f333aef258208",
+      "results/revision_2026_12/E2e/prostate_extraction_record.json": "5a9e3ba74b5094e6965f913108980643b8216a0588c2f05ff146e2747dec6544",
+      "results/revision_2026_12/E2e/prostate_inventory.json": "11c5ab472a4998da94e6866b9cf2221e68f039da57306c17566a23616a31626e",
+      "results/revision_2026_12/E2e/prostate_preparation_record.json": "8b4c628923bcb19c8f06c026c6e4ceb01d2e1b8995fe6455c5ad275be87397f0"
+    },
+    "workflows": {
+      "config_sha256": {
+        "cubic_2_mr": "178b3211a11b360bfd9ca7472da7f63d2bfdfaeaf830346235d76cfaf3a52e06",
+        "identity_mr": "0cdd4e187fda8840c3dd60df917dce1040f27fabe2b4ff7ca74a6a6a88488faa",
+        "linear_1p5_mr": "ce6fb861845095482367cc202dfc6cd1fd846d73408ba39543c465306e1ca461"
+      },
+      "copied": "the frozen configuration of this engine, unchanged",
+      "file": "protocol/prospective_operational/coverage_plan.json",
+      "sha256": "5cb2e34b41c2217f8dea91ddabd411f05478702b75222d530319826f0003a983"
+    }
+  },
+  "repeats": 1,
+  "revision": {
+    "collection": "Task05_Prostate",
+    "context_mm": null,
+    "engine": "pyradiomics",
+    "experiment": "E2",
+    "extent": "full_released_volume",
+    "flags": [],
+    "kind": "full_released_volume",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_implementation": "PyRadiomics receives the label natively in both arms; for MIRP the harness builds the binary mask from mask == label, so MIRP label handling is not exercised (Section 7.6).",
+    "not_planned": [
+      {
+        "final_state": "not_attempted",
+        "input_id": "Task05_Prostate_prostate_18",
+        "reason": "not_attempted: label ineligible (mask:foreground_fewer_than_8_voxels)"
+      },
+      {
+        "final_state": "not_attempted",
+        "input_id": "Task05_Prostate_prostate_32",
+        "reason": "not_attempted: label ineligible (mask:foreground_fewer_than_8_voxels)"
+      }
+    ],
+    "plan_id": "E2e_prostate_label2_pyradiomics",
+    "plan_set": "E2e_prostate",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "roi_label": 2,
+    "run_settings": {
+      "engine": "pyradiomics",
+      "environment": "ENV_PYR",
+      "execution": "up to 6 workers concurrently across controllers (Section 1.5 item 5); each controller runs its slots one at a time",
+      "harness": "scripts/revision_2026_12/revision_harness.py",
+      "harness_options": [
+        "--memory-cap-mib",
+        "12288",
+        "--label",
+        "2"
+      ],
+      "max_concurrent_workers": 6,
+      "memory_cap_mib": 12288,
+      "mode": "coverage",
+      "native_threads": 1,
+      "repeats": 1,
+      "retain_native_vectors": false,
+      "roi_label": 2,
+      "timeout_seconds_per_pair": 300,
+      "timeout_source": "the plan (timeout_seconds_per_pair); --timeout-seconds is not given",
+      "warmup_pairs_per_worker": 0
+    },
+    "status_label": null,
+    "units": [
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          15
+        ],
+        "input_id": "Task05_Prostate_prostate_00",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              75,
+              53,
+              11
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 5813
+          },
+          "2": {
+            "bbox_extent": [
+              76,
+              50,
+              14
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 27033
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_00.nii.gz",
+        "source_id": "Task05_Prostate_prostate_00",
+        "source_image_sha256": "3959533b046f533b72a78e31be1dcfc462cfe32aae8ae78ef174d4d41f5ab3c4",
+        "source_mask_sha256": "7042ca5a80c783586060c1daa91469ec7123be9ba32dbbae3c3425e5a2e4f67d"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          20
+        ],
+        "input_id": "Task05_Prostate_prostate_01",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              94,
+              55,
+              10
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 12273
+          },
+          "2": {
+            "bbox_extent": [
+              94,
+              66,
+              16
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 38380
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_01.nii.gz",
+        "source_id": "Task05_Prostate_prostate_01",
+        "source_image_sha256": "b36749886ac4e748c24be9741ffa5eeb5837785c6ec5bccac2db6c061dcc2632",
+        "source_mask_sha256": "3b147f038cce2b4b6bfef444d06a0c6562ada30c43d028a9be2ab6824ac0b6b0"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          24
+        ],
+        "input_id": "Task05_Prostate_prostate_02",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              89,
+              57,
+              11
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 14770
+          },
+          "2": {
+            "bbox_extent": [
+              83,
+              71,
+              18
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 35864
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_02.nii.gz",
+        "source_id": "Task05_Prostate_prostate_02",
+        "source_image_sha256": "d30f00430f5f2725cc9e1d0a26768fa556c8e63fd7972d118b68cb39bed9a79d",
+        "source_mask_sha256": "207c20dedadc94b9dfb3f7dd3be50344dfaa3b79ebb27b317a9a46047c7e67f6"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          15
+        ],
+        "input_id": "Task05_Prostate_prostate_04",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              104,
+              70,
+              9
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 10847
+          },
+          "2": {
+            "bbox_extent": [
+              104,
+              87,
+              14
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 64808
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_04.nii.gz",
+        "source_id": "Task05_Prostate_prostate_04",
+        "source_image_sha256": "6416275cf9c1b13bd1afd8ba5fdd5c3ddd27a7e6f202e2b5ee4eb2703a4eeaf0",
+        "source_mask_sha256": "67f6f8252d79509f87e363d07822570531f4bcad54a4f84d52df7b0402ecfe87"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          20
+        ],
+        "input_id": "Task05_Prostate_prostate_06",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              83,
+              58,
+              10
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 10730
+          },
+          "2": {
+            "bbox_extent": [
+              80,
+              64,
+              17
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 32557
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_06.nii.gz",
+        "source_id": "Task05_Prostate_prostate_06",
+        "source_image_sha256": "c3e24473a36be57c746afa7d287752aed86d9aa3e4c3b34bfaf3f541c7a2b035",
+        "source_mask_sha256": "4d9f34cd40e9a969eaee33c72cd6945c23801b21494973458cb55fb27e0e0c90"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          20
+        ],
+        "input_id": "Task05_Prostate_prostate_07",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              60,
+              48,
+              9
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 5746
+          },
+          "2": {
+            "bbox_extent": [
+              54,
+              44,
+              9
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 5653
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_07.nii.gz",
+        "source_id": "Task05_Prostate_prostate_07",
+        "source_image_sha256": "110fca948542369b64bb9ebc50e964a6bb5bdd37d1316a6b1a95de153fd2dc5c",
+        "source_mask_sha256": "abe33e8af531582667fc25cbb8faf430fbf46ad2097d595914c8615de9dc7b31"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          20
+        ],
+        "input_id": "Task05_Prostate_prostate_10",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              102,
+              49,
+              9
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 12719
+          },
+          "2": {
+            "bbox_extent": [
+              77,
+              49,
+              11
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 14751
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_10.nii.gz",
+        "source_id": "Task05_Prostate_prostate_10",
+        "source_image_sha256": "6e73ac20b536707937f3a76d13fffcf0a6f092ea056a6c27893fe6e5365b7bec",
+        "source_mask_sha256": "fe1fd3a28d16074c2d01cce82f84f72b7f5b814b1e0d925b6473ee99473fc921"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          20
+        ],
+        "input_id": "Task05_Prostate_prostate_13",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              74,
+              53,
+              11
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 8849
+          },
+          "2": {
+            "bbox_extent": [
+              73,
+              53,
+              12
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 15043
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_13.nii.gz",
+        "source_id": "Task05_Prostate_prostate_13",
+        "source_image_sha256": "73edbe06dd29512e1da92424ad1e434d47589f88775ba5ed2f25fb23d5d0530b",
+        "source_mask_sha256": "9dd62778707e1f80f694656f5bb03102bc8c6a62ec31f0aebaef3adaad1f567b"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          20
+        ],
+        "input_id": "Task05_Prostate_prostate_14",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              79,
+              59,
+              9
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 9701
+          },
+          "2": {
+            "bbox_extent": [
+              75,
+              59,
+              14
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 24729
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_14.nii.gz",
+        "source_id": "Task05_Prostate_prostate_14",
+        "source_image_sha256": "bb2dfbdfa8fe8d36db2cf890e58b5e29bd22f99d183675e0105d729b560d270d",
+        "source_mask_sha256": "237ad10e6f6b1aba36b13a2421c39893c6f484a6fd5ad6e0a897dc1ea345ea93"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          20
+        ],
+        "input_id": "Task05_Prostate_prostate_16",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              132,
+              40,
+              10
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 8264
+          },
+          "2": {
+            "bbox_extent": [
+              150,
+              129,
+              20
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 216023
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_16.nii.gz",
+        "source_id": "Task05_Prostate_prostate_16",
+        "source_image_sha256": "f6acdbd656333636a30dcfa0a2ad3cdd6c629ed26e8d45712623a89a87788c20",
+        "source_mask_sha256": "75fe81dc703eca4ad59f4e04faa61d2824a43dffcf52eeb2d0149f3bb8cc2386"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          20
+        ],
+        "input_id": "Task05_Prostate_prostate_17",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              72,
+              54,
+              9
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 13179
+          },
+          "2": {
+            "bbox_extent": [
+              57,
+              53,
+              13
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 11245
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_17.nii.gz",
+        "source_id": "Task05_Prostate_prostate_17",
+        "source_image_sha256": "9c0e81fabf6b0f078737c9149ab0222fc942fe4c7e9ce9ea14dd09db12da4ff3",
+        "source_mask_sha256": "bf81ae64af678abbb92ea04068806b6978bba3b73e23367de5bc0d25e7efd8c7"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          20
+        ],
+        "input_id": "Task05_Prostate_prostate_20",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              95,
+              63,
+              10
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 9786
+          },
+          "2": {
+            "bbox_extent": [
+              99,
+              74,
+              17
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 54898
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_20.nii.gz",
+        "source_id": "Task05_Prostate_prostate_20",
+        "source_image_sha256": "6fc5f773e9ede222ae6092d743ce0cafad6b947a52d0fbd06ac678a62d4541ae",
+        "source_mask_sha256": "8172e39d7737b9e138b9ada51bd04de0598999ce6cf8e98580c15bf46887a5c3"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          20
+        ],
+        "input_id": "Task05_Prostate_prostate_21",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              80,
+              58,
+              11
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 14387
+          },
+          "2": {
+            "bbox_extent": [
+              80,
+              56,
+              14
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 24185
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_21.nii.gz",
+        "source_id": "Task05_Prostate_prostate_21",
+        "source_image_sha256": "ca6d4f654a3030f377acd19b32268f4691d230b39ea2b3c168ffbfacef1e395e",
+        "source_mask_sha256": "d7313d165544fc65a28f9e266ebb61cac958085648ac8253fcb7303a41f9dd4d"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          20
+        ],
+        "input_id": "Task05_Prostate_prostate_24",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              89,
+              63,
+              15
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 5375
+          },
+          "2": {
+            "bbox_extent": [
+              91,
+              78,
+              18
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 70590
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_24.nii.gz",
+        "source_id": "Task05_Prostate_prostate_24",
+        "source_image_sha256": "8dab38aae3622e168e02e9d8e30d04cbea98158bae297acb0aa65b7d15d42fbf",
+        "source_mask_sha256": "d832d08563d612220a5aef491de5ffb97d4508fa7923e25d978ce9826911e66f"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          19
+        ],
+        "input_id": "Task05_Prostate_prostate_25",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              82,
+              51,
+              14
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 5635
+          },
+          "2": {
+            "bbox_extent": [
+              81,
+              68,
+              19
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 42130
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_25.nii.gz",
+        "source_id": "Task05_Prostate_prostate_25",
+        "source_image_sha256": "d9a534aff6b839fd78583f131d16138200e0a353a9911ae8737a129ce9433e70",
+        "source_mask_sha256": "bdeab2643b7c79e6ebe2d16dc8c752d0ec12d52431a4e42bd2bc3466cb5229ce"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          384,
+          384,
+          11
+        ],
+        "input_id": "Task05_Prostate_prostate_28",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              82,
+              69,
+              8
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 14398
+          },
+          "2": {
+            "bbox_extent": [
+              64,
+              75,
+              10
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 17965
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_28.nii.gz",
+        "source_id": "Task05_Prostate_prostate_28",
+        "source_image_sha256": "5297b11274745bae890a1f442871566681ca92d144504ee7c691720f458ea2bb",
+        "source_mask_sha256": "f4cd89d4534d2b789bf040dc98d4f7831434f36015eb616e8c7cc6e0e007d16b"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          15
+        ],
+        "input_id": "Task05_Prostate_prostate_29",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              109,
+              80,
+              8
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 17513
+          },
+          "2": {
+            "bbox_extent": [
+              102,
+              74,
+              14
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 51072
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_29.nii.gz",
+        "source_id": "Task05_Prostate_prostate_29",
+        "source_image_sha256": "82884c71dcc17cc2df1f12e916dd1a95d971f9075b892d69661044cd4ebf8145",
+        "source_mask_sha256": "417ea927885981403b82bb1102396b8ba1d9516a309be8d0a03994cd737cd8a1"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          20
+        ],
+        "input_id": "Task05_Prostate_prostate_31",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              86,
+              55,
+              12
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 10401
+          },
+          "2": {
+            "bbox_extent": [
+              81,
+              82,
+              16
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 37781
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_31.nii.gz",
+        "source_id": "Task05_Prostate_prostate_31",
+        "source_image_sha256": "c117b6fa4c206fe59a239b879f0abbd1c292725f57ca20c431080d939e12314a",
+        "source_mask_sha256": "ab4456982adfbaf6c1a06882e875bc05eee1959eeffc0722e9b35e0454b66994"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          15
+        ],
+        "input_id": "Task05_Prostate_prostate_34",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              89,
+              70,
+              10
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 15128
+          },
+          "2": {
+            "bbox_extent": [
+              85,
+              60,
+              13
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 28664
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_34.nii.gz",
+        "source_id": "Task05_Prostate_prostate_34",
+        "source_image_sha256": "9b0d2afdda78bb08be113bbedd41140314e3e0a85f0daaa39f8d570096369cbc",
+        "source_mask_sha256": "6e49b95941120933cedbf329ba498e81b8e6366600dad88aa6375838c99a4c37"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          20
+        ],
+        "input_id": "Task05_Prostate_prostate_35",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              93,
+              63,
+              9
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 6849
+          },
+          "2": {
+            "bbox_extent": [
+              94,
+              75,
+              18
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 60768
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_35.nii.gz",
+        "source_id": "Task05_Prostate_prostate_35",
+        "source_image_sha256": "ec978ff1e760efcb3f69f0e691334b94e29852a58517d32efad7a28bcb5038d5",
+        "source_mask_sha256": "5698c205d3168d6e9b13323fb5f3061c7caede69e32bc778d6bd2355dd5ea01d"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          256,
+          256,
+          15
+        ],
+        "input_id": "Task05_Prostate_prostate_37",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              70,
+              36,
+              11
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 2777
+          },
+          "2": {
+            "bbox_extent": [
+              70,
+              57,
+              15
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 27630
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_37.nii.gz",
+        "source_id": "Task05_Prostate_prostate_37",
+        "source_image_sha256": "670e7312679473410af69104d145eb337e0342800cdd7af1aaef9119afed7462",
+        "source_mask_sha256": "92f138a74884fe590a9177cee88e4aa584f335ad85fb13fb93dce38d1f2090c4"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          20
+        ],
+        "input_id": "Task05_Prostate_prostate_38",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              112,
+              65,
+              13
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 8844
+          },
+          "2": {
+            "bbox_extent": [
+              117,
+              108,
+              20
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 135048
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_38.nii.gz",
+        "source_id": "Task05_Prostate_prostate_38",
+        "source_image_sha256": "3401036091ebf1c96732b9ce3a330ff09fa828e2b2338bf1cb71e7dab8d7ac55",
+        "source_mask_sha256": "f1e0b4add734645f187c1a01388330e21059fa35263970a0c71e30cd557fc52c"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          15
+        ],
+        "input_id": "Task05_Prostate_prostate_39",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              82,
+              56,
+              8
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 5229
+          },
+          "2": {
+            "bbox_extent": [
+              79,
+              70,
+              15
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 34938
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_39.nii.gz",
+        "source_id": "Task05_Prostate_prostate_39",
+        "source_image_sha256": "70b7c96dba2c6f8ac180c636627551f162f6a09726fac67e29df4c91fa5a2ce7",
+        "source_mask_sha256": "5d062702fea2755a695d6036dc16762d4fb76af1998109d953aaed60551cca51"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          20
+        ],
+        "input_id": "Task05_Prostate_prostate_40",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              72,
+              61,
+              10
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 8229
+          },
+          "2": {
+            "bbox_extent": [
+              69,
+              61,
+              10
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 15818
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_40.nii.gz",
+        "source_id": "Task05_Prostate_prostate_40",
+        "source_image_sha256": "c155530e20b23a94b190731cd6ae4a4360cb1e67203e3d74c07e6340f6005767",
+        "source_mask_sha256": "fbee3d1fe5d35e2f60e85c7b0e23c7798b59bbea2778163bc3ce5eff46e2feb4"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          256,
+          256,
+          18
+        ],
+        "input_id": "Task05_Prostate_prostate_41",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              68,
+              49,
+              12
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 11608
+          },
+          "2": {
+            "bbox_extent": [
+              55,
+              41,
+              16
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 16715
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_41.nii.gz",
+        "source_id": "Task05_Prostate_prostate_41",
+        "source_image_sha256": "e5b3aace12ea17b731b7341b764ddc0f63ad5a8331f43222b5b9aec70910f0e7",
+        "source_mask_sha256": "4c8293a2ca551c0eed5ee5589e4474e5a5dfc36c213f08bf085a56f77f7c5101"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          22
+        ],
+        "input_id": "Task05_Prostate_prostate_42",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              83,
+              67,
+              10
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 10883
+          },
+          "2": {
+            "bbox_extent": [
+              82,
+              77,
+              19
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 52634
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_42.nii.gz",
+        "source_id": "Task05_Prostate_prostate_42",
+        "source_image_sha256": "65af61574af74dc1ee3da9d0655beb2b71851ad97201127d6f8055fdf9f1cb41",
+        "source_mask_sha256": "372317d37dd1694dc2c85969d4a47da45353fb761e724d47af64f31d515256cc"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          20
+        ],
+        "input_id": "Task05_Prostate_prostate_43",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              97,
+              73,
+              9
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 24021
+          },
+          "2": {
+            "bbox_extent": [
+              64,
+              51,
+              13
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 13578
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_43.nii.gz",
+        "source_id": "Task05_Prostate_prostate_43",
+        "source_image_sha256": "0d8c7cf43deddf9d1dd08fd98b506054442909ed40f7e527a663316e4af367b5",
+        "source_mask_sha256": "5d748174075f69081371e64bafa14d6605485ff856046f5d2a50697ad549af8c"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          20
+        ],
+        "input_id": "Task05_Prostate_prostate_44",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              80,
+              71,
+              8
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 14079
+          },
+          "2": {
+            "bbox_extent": [
+              78,
+              70,
+              11
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 16753
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_44.nii.gz",
+        "source_id": "Task05_Prostate_prostate_44",
+        "source_image_sha256": "e3f143d704a8ffff57ff9524021308c56a115ab1e6671eb3f37694cc13fc63c4",
+        "source_mask_sha256": "7624e8c4ae264b084d7457c70bc8da609ccc37a1b0102f6cee52f1cf3e8dbb09"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          20
+        ],
+        "input_id": "Task05_Prostate_prostate_46",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              75,
+              53,
+              8
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 10644
+          },
+          "2": {
+            "bbox_extent": [
+              70,
+              50,
+              11
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 14290
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_46.nii.gz",
+        "source_id": "Task05_Prostate_prostate_46",
+        "source_image_sha256": "3b39ea465c1981d06a41858996f3633eec0342e079d687850bd2385e330f236e",
+        "source_mask_sha256": "c5e55fd1d53eb4a57b8140299d35bcd977d34309dab1253cd3031e6e60c626d3"
+      },
+      {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          320,
+          320,
+          20
+        ],
+        "input_id": "Task05_Prostate_prostate_47",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              86,
+              77,
+              11
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 14677
+          },
+          "2": {
+            "bbox_extent": [
+              80,
+              70,
+              18
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 36929
+          }
+        },
+        "selection_rank": null,
+        "source_basename": "prostate_47.nii.gz",
+        "source_id": "Task05_Prostate_prostate_47",
+        "source_image_sha256": "49908ff469b94fffa1dbb72793035c11e5304ea7627d1a6a32b0f79ba29bb460",
+        "source_mask_sha256": "115b7eb97b071e4d991bd203e540bb19f75071f77f31422e1412e79ed550b2b0"
+      }
+    ]
+  },
+  "schema_version": "operational-benchmark-1",
+  "timeout_seconds_per_pair": 300,
+  "warmup_pairs_per_worker": 0,
+  "workflows": [
+    {
+      "configs": {
+        "pyradiomics": {
+          "imageType": {
+            "Original": {}
+          },
+          "setting": {
+            "binCount": 32
+          }
+        }
+      },
+      "id": "identity_mr",
+      "modalities": [
+        "mr"
+      ]
+    },
+    {
+      "configs": {
+        "pyradiomics": {
+          "imageType": {
+            "Original": {}
+          },
+          "setting": {
+            "binCount": 32,
+            "interpolator": "sitkLinear",
+            "resampledPixelSpacing": [
+              1.5,
+              1.5,
+              1.5
+            ]
+          }
+        }
+      },
+      "id": "linear_1p5_mr",
+      "modalities": [
+        "mr"
+      ]
+    },
+    {
+      "configs": {
+        "pyradiomics": {
+          "imageType": {
+            "Original": {}
+          },
+          "setting": {
+            "binCount": 32,
+            "interpolator": "sitkBSpline",
+            "resampledPixelSpacing": [
+              2.0,
+              2.0,
+              2.0
+            ]
+          }
+        }
+      },
+      "id": "cubic_2_mr",
+      "modalities": [
+        "mr"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4847 @@
+{
+ "arm": "E2e_prostate",
+ "code_sha256": {
+  "scripts/prepare_clinical_crops.py": "58316ab3cb29addb366b44fd109ab91484f77a9837489e65a4ca85c043119f99",
+  "scripts/revision_2026_12/e2e_prepare.py": "7c1eed55b3af43e0ffc0cc58db0ddd4091b78e5c92a0d0adb748ad3be4976700",
+  "scripts/revision_2026_12/preflight.py": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88",
+  "scripts/select_msd_validation.py": "e619e7b32c58f6a1ead5dbdaaccbbab1666c613c83ccbe488e18ba9a9d21a304"
+ },
+ "created_utc": "2026-12-06T07:05:50.433132+00:00",
+ "schema": "radaccord-revision-e2-prepared-1",
+ "sources": [
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_16",
+   "image_sha256": "e4d132fe2c92c73a1dbf88267ced54686b25e6ec62cb42b62ffbde7c2b8a0f3f",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      132,
+      40,
+      10
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 8264
+    },
+    "2": {
+     "bbox_extent": [
+      150,
+      129,
+      20
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 216023
+    }
+   },
+   "mask_sha256": "75fe81dc703eca4ad59f4e04faa61d2824a43dffcf52eeb2d0149f3bb8cc2386",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_16.nii.gz",
+   "source_image_sha256": "f6acdbd656333636a30dcfa0a2ad3cdd6c629ed26e8d45712623a89a87788c20",
+   "source_mask_sha256": "75fe81dc703eca4ad59f4e04faa61d2824a43dffcf52eeb2d0149f3bb8cc2386",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       20
+      ],
+      "image_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       20
+      ],
+      "mask_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 0,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      20
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      20,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_04",
+   "image_sha256": "c982db2ac4d94f2a73e4e0361642d4a5a1f713f112a1b5c294844ee442d79b8a",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      104,
+      70,
+      9
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 10847
+    },
+    "2": {
+     "bbox_extent": [
+      104,
+      87,
+      14
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 64808
+    }
+   },
+   "mask_sha256": "67f6f8252d79509f87e363d07822570531f4bcad54a4f84d52df7b0402ecfe87",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_04.nii.gz",
+   "source_image_sha256": "6416275cf9c1b13bd1afd8ba5fdd5c3ddd27a7e6f202e2b5ee4eb2703a4eeaf0",
+   "source_mask_sha256": "67f6f8252d79509f87e363d07822570531f4bcad54a4f84d52df7b0402ecfe87",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 6.88186639942619e-10,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 9.343452014711084e-06,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       15
+      ],
+      "image_spacing_mm": [
+       0.6000000238418579,
+       0.6000001719906626,
+       4.0000004302510295
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 1.3621087485437479e-09,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 9.321303984494165e-06,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       15
+      ],
+      "mask_spacing_mm": [
+       0.6000000238418579,
+       0.6000001122699988,
+       4.00000090801634
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 1.6385207352770215e-05
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 1,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      15
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      15,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_32",
+   "image_sha256": "f3506fb8f0d3f2b7423d7c6c2d83a31a6d9c7fa3d1ddc1b588824bf5c0247c8f",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      87,
+      58,
+      11
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 25688
+    },
+    "2": {
+     "bbox_extent": [
+      0,
+      0,
+      0
+     ],
+     "eligible": false,
+     "reason_code": "mask:foreground_fewer_than_8_voxels",
+     "voxels": 0
+    }
+   },
+   "mask_sha256": "844e6f22b96b4a14cc36687b2a7d3c8556221b8b190f64eaeabb539be4ea5b24",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_32.nii.gz",
+   "source_image_sha256": "a0e85f31a0763b07dab9e71f4446cef14cf6906626946bb5931a27276ccecd5c",
+   "source_mask_sha256": "844e6f22b96b4a14cc36687b2a7d3c8556221b8b190f64eaeabb539be4ea5b24",
+   "verification": {
+    "attempt_labels": [
+     1
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       20
+      ],
+      "image_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       20
+      ],
+      "mask_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": [
+       "mask:foreground_fewer_than_8_voxels"
+      ]
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 2,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      20
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      20,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_20",
+   "image_sha256": "2923aa99ef9db5192786007958193c55ba0c58c3b3aab90f1fabc119a939ffdb",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      95,
+      63,
+      10
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 9786
+    },
+    "2": {
+     "bbox_extent": [
+      99,
+      74,
+      17
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 54898
+    }
+   },
+   "mask_sha256": "8172e39d7737b9e138b9ada51bd04de0598999ce6cf8e98580c15bf46887a5c3",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_20.nii.gz",
+   "source_image_sha256": "6fc5f773e9ede222ae6092d743ce0cafad6b947a52d0fbd06ac678a62d4541ae",
+   "source_mask_sha256": "8172e39d7737b9e138b9ada51bd04de0598999ce6cf8e98580c15bf46887a5c3",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       20
+      ],
+      "image_spacing_mm": [
+       0.625,
+       0.625,
+       3.6000099182128906
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       20
+      ],
+      "mask_spacing_mm": [
+       0.625,
+       0.625,
+       3.6000099182128906
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 3,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      20
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      20,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_43",
+   "image_sha256": "5287c2ab93ffff7de935328e36b1e7f7548ec0bd254f44aecbe19c151b8a8fff",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      97,
+      73,
+      9
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 24021
+    },
+    "2": {
+     "bbox_extent": [
+      64,
+      51,
+      13
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 13578
+    }
+   },
+   "mask_sha256": "5d748174075f69081371e64bafa14d6605485ff856046f5d2a50697ad549af8c",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_43.nii.gz",
+   "source_image_sha256": "0d8c7cf43deddf9d1dd08fd98b506054442909ed40f7e527a663316e4af367b5",
+   "source_mask_sha256": "5d748174075f69081371e64bafa14d6605485ff856046f5d2a50697ad549af8c",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       20
+      ],
+      "image_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       20
+      ],
+      "mask_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 4,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      20
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      20,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_18",
+   "image_sha256": "3a77f6f8a06c273d84f2e8f320d931da1de38b1ab7e58f96a3a8541457e98453",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      78,
+      62,
+      17
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 45166
+    },
+    "2": {
+     "bbox_extent": [
+      0,
+      0,
+      0
+     ],
+     "eligible": false,
+     "reason_code": "mask:foreground_fewer_than_8_voxels",
+     "voxels": 0
+    }
+   },
+   "mask_sha256": "c0e7b5e35c7a526fee96db5ddaf2eaf2d971727151bbf1e9f5073e0a18bace26",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_18.nii.gz",
+   "source_image_sha256": "f3d1ef25b415667b7aaedcdb562a05847ba3e3bb9b616edb4d63da0c1228db27",
+   "source_mask_sha256": "c0e7b5e35c7a526fee96db5ddaf2eaf2d971727151bbf1e9f5073e0a18bace26",
+   "verification": {
+    "attempt_labels": [
+     1
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 8.428076532319833e-09,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 3.568130545832879e-06,
+      "image_sform_code": 1,
+      "image_shape": [
+       256,
+       256,
+       18
+      ],
+      "image_spacing_mm": [
+       0.75,
+       0.7499999952770301,
+       4.000000046778986
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 8.428076532319833e-09,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 3.568130545832879e-06,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       256,
+       256,
+       18
+      ],
+      "mask_spacing_mm": [
+       0.75,
+       0.7499999952770301,
+       4.000000046778986
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": [
+       "mask:foreground_fewer_than_8_voxels"
+      ]
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 5,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      256,
+      256,
+      18
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      256,
+      256,
+      18,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_06",
+   "image_sha256": "4af751e8f9c8958eb73002e4d682ff126413c48d72fb69ec9250a87151b8c345",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      83,
+      58,
+      10
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 10730
+    },
+    "2": {
+     "bbox_extent": [
+      80,
+      64,
+      17
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 32557
+    }
+   },
+   "mask_sha256": "4d9f34cd40e9a969eaee33c72cd6945c23801b21494973458cb55fb27e0e0c90",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_06.nii.gz",
+   "source_image_sha256": "c3e24473a36be57c746afa7d287752aed86d9aa3e4c3b34bfaf3f541c7a2b035",
+   "source_mask_sha256": "4d9f34cd40e9a969eaee33c72cd6945c23801b21494973458cb55fb27e0e0c90",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       20
+      ],
+      "image_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       20
+      ],
+      "mask_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 6,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      20
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      20,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_14",
+   "image_sha256": "50dedec64e8c5925a7be6ec6d0ecef6f95589c53c1e1b150168b65b42ae045c8",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      79,
+      59,
+      9
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 9701
+    },
+    "2": {
+     "bbox_extent": [
+      75,
+      59,
+      14
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 24729
+    }
+   },
+   "mask_sha256": "237ad10e6f6b1aba36b13a2421c39893c6f484a6fd5ad6e0a897dc1ea345ea93",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_14.nii.gz",
+   "source_image_sha256": "bb2dfbdfa8fe8d36db2cf890e58b5e29bd22f99d183675e0105d729b560d270d",
+   "source_mask_sha256": "237ad10e6f6b1aba36b13a2421c39893c6f484a6fd5ad6e0a897dc1ea345ea93",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       20
+      ],
+      "image_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       20
+      ],
+      "mask_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 7,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      20
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      20,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_41",
+   "image_sha256": "0de9cec904e543b09cfe97cdb226b890fbedb8d96d582799480a43b12821b714",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      68,
+      49,
+      12
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 11608
+    },
+    "2": {
+     "bbox_extent": [
+      55,
+      41,
+      16
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 16715
+    }
+   },
+   "mask_sha256": "4c8293a2ca551c0eed5ee5589e4474e5a5dfc36c213f08bf085a56f77f7c5101",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_41.nii.gz",
+   "source_image_sha256": "e5b3aace12ea17b731b7341b764ddc0f63ad5a8331f43222b5b9aec70910f0e7",
+   "source_mask_sha256": "4c8293a2ca551c0eed5ee5589e4474e5a5dfc36c213f08bf085a56f77f7c5101",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 2.220446049250313e-16,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 2.6030287672683394e-06,
+      "image_sform_code": 1,
+      "image_shape": [
+       256,
+       256,
+       18
+      ],
+      "image_spacing_mm": [
+       0.75,
+       0.7499996522347218,
+       2.999998608938887
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 2.220446049250313e-16,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 2.6030287672683394e-06,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       256,
+       256,
+       18
+      ],
+      "mask_spacing_mm": [
+       0.75,
+       0.7499996522347218,
+       2.999998608938887
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 8,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      256,
+      256,
+      18
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      256,
+      256,
+      18,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_34",
+   "image_sha256": "a8fe916c34a8cb6c0963b7187f9b21ffbb449a443520d8ec7705253f424bce04",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      89,
+      70,
+      10
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 15128
+    },
+    "2": {
+     "bbox_extent": [
+      85,
+      60,
+      13
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 28664
+    }
+   },
+   "mask_sha256": "6e49b95941120933cedbf329ba498e81b8e6366600dad88aa6375838c99a4c37",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_34.nii.gz",
+   "source_image_sha256": "9b0d2afdda78bb08be113bbedd41140314e3e0a85f0daaa39f8d570096369cbc",
+   "source_mask_sha256": "6e49b95941120933cedbf329ba498e81b8e6366600dad88aa6375838c99a4c37",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 6.886056860934941e-09,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 8.194102681522295e-06,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       15
+      ],
+      "image_spacing_mm": [
+       0.6000000238418579,
+       0.6000001684557293,
+       4.000000408157696
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 3.841267619597801e-09,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 8.200326230851438e-06,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       15
+      ],
+      "mask_spacing_mm": [
+       0.6000000238418579,
+       0.6000001087350656,
+       4.000000885039274
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 1.684653874526512e-05
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 9,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      15
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      15,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_38",
+   "image_sha256": "c9abd898bed993d1d1ddf752d9de3a30ed02567c08a78303055c714206cc04ed",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      112,
+      65,
+      13
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 8844
+    },
+    "2": {
+     "bbox_extent": [
+      117,
+      108,
+      20
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 135048
+    }
+   },
+   "mask_sha256": "f1e0b4add734645f187c1a01388330e21059fa35263970a0c71e30cd557fc52c",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_38.nii.gz",
+   "source_image_sha256": "3401036091ebf1c96732b9ce3a330ff09fa828e2b2338bf1cb71e7dab8d7ac55",
+   "source_mask_sha256": "f1e0b4add734645f187c1a01388330e21059fa35263970a0c71e30cd557fc52c",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       20
+      ],
+      "image_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       20
+      ],
+      "mask_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 10,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      20
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      20,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_10",
+   "image_sha256": "9a5e09e51edb1e3090a58bdb3866dff70d88ec5a35f3784cee61ff268307c620",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      102,
+      49,
+      9
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 12719
+    },
+    "2": {
+     "bbox_extent": [
+      77,
+      49,
+      11
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 14751
+    }
+   },
+   "mask_sha256": "fe1fd3a28d16074c2d01cce82f84f72b7f5b814b1e0d925b6473ee99473fc921",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_10.nii.gz",
+   "source_image_sha256": "6e73ac20b536707937f3a76d13fffcf0a6f092ea056a6c27893fe6e5365b7bec",
+   "source_mask_sha256": "fe1fd3a28d16074c2d01cce82f84f72b7f5b814b1e0d925b6473ee99473fc921",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       20
+      ],
+      "image_spacing_mm": [
+       0.625,
+       0.625,
+       3.599989891052246
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       20
+      ],
+      "mask_spacing_mm": [
+       0.625,
+       0.625,
+       3.599989891052246
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 11,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      20
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      20,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_02",
+   "image_sha256": "2e7b6403dc93db356b65ccd7e9ed9949bbb55c8f18155d1deb83c0dc7a41bb7f",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      89,
+      57,
+      11
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 14770
+    },
+    "2": {
+     "bbox_extent": [
+      83,
+      71,
+      18
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 35864
+    }
+   },
+   "mask_sha256": "207c20dedadc94b9dfb3f7dd3be50344dfaa3b79ebb27b317a9a46047c7e67f6",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_02.nii.gz",
+   "source_image_sha256": "d30f00430f5f2725cc9e1d0a26768fa556c8e63fd7972d118b68cb39bed9a79d",
+   "source_mask_sha256": "207c20dedadc94b9dfb3f7dd3be50344dfaa3b79ebb27b317a9a46047c7e67f6",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       24
+      ],
+      "image_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       24
+      ],
+      "mask_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 12,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      24
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      24,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_24",
+   "image_sha256": "44fe4725cdc0f73c96b4361965f78c1c8407e331d0f5acd5c3ffe3307e92510d",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      89,
+      63,
+      15
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 5375
+    },
+    "2": {
+     "bbox_extent": [
+      91,
+      78,
+      18
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 70590
+    }
+   },
+   "mask_sha256": "d832d08563d612220a5aef491de5ffb97d4508fa7923e25d978ce9826911e66f",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_24.nii.gz",
+   "source_image_sha256": "8dab38aae3622e168e02e9d8e30d04cbea98158bae297acb0aa65b7d15d42fbf",
+   "source_mask_sha256": "d832d08563d612220a5aef491de5ffb97d4508fa7923e25d978ce9826911e66f",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 1.1102230246251565e-16,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 1.330932662222587e-07,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       20
+      ],
+      "image_spacing_mm": [
+       0.6249998805515609,
+       0.6249998805515609,
+       3.5999999046325684
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 1.1102230246251565e-16,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 1.330932662222587e-07,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       20
+      ],
+      "mask_spacing_mm": [
+       0.6249998805515609,
+       0.6249998805515609,
+       3.5999999046325684
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 13,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      20
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      20,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_47",
+   "image_sha256": "feec1d6805f7b63cd08b8866ca96c5d24d5d7738eef73fafe7c522f7d7042ac9",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      86,
+      77,
+      11
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 14677
+    },
+    "2": {
+     "bbox_extent": [
+      80,
+      70,
+      18
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 36929
+    }
+   },
+   "mask_sha256": "115b7eb97b071e4d991bd203e540bb19f75071f77f31422e1412e79ed550b2b0",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_47.nii.gz",
+   "source_image_sha256": "49908ff469b94fffa1dbb72793035c11e5304ea7627d1a6a32b0f79ba29bb460",
+   "source_mask_sha256": "115b7eb97b071e4d991bd203e540bb19f75071f77f31422e1412e79ed550b2b0",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       20
+      ],
+      "image_spacing_mm": [
+       0.625,
+       0.625,
+       3.6000099182128906
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       20
+      ],
+      "mask_spacing_mm": [
+       0.625,
+       0.625,
+       3.6000099182128906
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 14,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      20
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      20,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_28",
+   "image_sha256": "0abf10476f4c62777621834cb7b93a2c28b6a1a2275fa096dd2ed01e3d800b5c",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      82,
+      69,
+      8
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 14398
+    },
+    "2": {
+     "bbox_extent": [
+      64,
+      75,
+      10
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 17965
+    }
+   },
+   "mask_sha256": "f4cd89d4534d2b789bf040dc98d4f7831434f36015eb616e8c7cc6e0e007d16b",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_28.nii.gz",
+   "source_image_sha256": "5297b11274745bae890a1f442871566681ca92d144504ee7c691720f458ea2bb",
+   "source_mask_sha256": "f4cd89d4534d2b789bf040dc98d4f7831434f36015eb616e8c7cc6e0e007d16b",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 1.6056859270034863e-10,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 1.0057494755993431e-05,
+      "image_sform_code": 1,
+      "image_shape": [
+       384,
+       384,
+       11
+      ],
+      "image_spacing_mm": [
+       0.6041669845581055,
+       0.6041667126715627,
+       3.999997986166581
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 1.6056859270034863e-10,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 1.0057494755993431e-05,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       384,
+       384,
+       11
+      ],
+      "mask_spacing_mm": [
+       0.6041669845581055,
+       0.6041667126715627,
+       3.999997986166581
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 15,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      384,
+      384,
+      11
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      384,
+      384,
+      11,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_00",
+   "image_sha256": "576fbfa22b4df016607eb2f0189410fc4a701258d7ffcd39b6eb2150ecaee9fe",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      75,
+      53,
+      11
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 5813
+    },
+    "2": {
+     "bbox_extent": [
+      76,
+      50,
+      14
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 27033
+    }
+   },
+   "mask_sha256": "7042ca5a80c783586060c1daa91469ec7123be9ba32dbbae3c3425e5a2e4f67d",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_00.nii.gz",
+   "source_image_sha256": "3959533b046f533b72a78e31be1dcfc462cfe32aae8ae78ef174d4d41f5ab3c4",
+   "source_mask_sha256": "7042ca5a80c783586060c1daa91469ec7123be9ba32dbbae3c3425e5a2e4f67d",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 1.9020218770815014e-08,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 6.880298150722314e-06,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       15
+      ],
+      "image_spacing_mm": [
+       0.6000000238418579,
+       0.600000337151977,
+       4.000002270650031
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 1.2654958621248035e-08,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 6.3277219986043935e-06,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       15
+      ],
+      "mask_spacing_mm": [
+       0.6000000238418579,
+       0.600000398519575,
+       4.000002007952001
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 1.6934433800773393e-05
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 16,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      15
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      15,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_42",
+   "image_sha256": "ba7bfb33ed159c1bc972e03e5bb080e6d6d17794c1ed7db59dab911927f0ea99",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      83,
+      67,
+      10
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 10883
+    },
+    "2": {
+     "bbox_extent": [
+      82,
+      77,
+      19
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 52634
+    }
+   },
+   "mask_sha256": "372317d37dd1694dc2c85969d4a47da45353fb761e724d47af64f31d515256cc",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_42.nii.gz",
+   "source_image_sha256": "65af61574af74dc1ee3da9d0655beb2b71851ad97201127d6f8055fdf9f1cb41",
+   "source_mask_sha256": "372317d37dd1694dc2c85969d4a47da45353fb761e724d47af64f31d515256cc",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 9.606451273240535e-09,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 2.9829759617454826e-06,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       22
+      ],
+      "image_spacing_mm": [
+       0.625,
+       0.6250000533577241,
+       3.60000015977889
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 9.081108304776042e-09,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 3.2975572830444706e-06,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       22
+      ],
+      "mask_spacing_mm": [
+       0.625,
+       0.6249999932988353,
+       3.5999999195433348
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 1.708629807828987e-05
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 17,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      22
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      22,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_21",
+   "image_sha256": "8e1ee95895cea295050b28263dff83ead1471df4fb1d7abd308cfd1816d7eee5",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      80,
+      58,
+      11
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 14387
+    },
+    "2": {
+     "bbox_extent": [
+      80,
+      56,
+      14
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 24185
+    }
+   },
+   "mask_sha256": "d7313d165544fc65a28f9e266ebb61cac958085648ac8253fcb7303a41f9dd4d",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_21.nii.gz",
+   "source_image_sha256": "ca6d4f654a3030f377acd19b32268f4691d230b39ea2b3c168ffbfacef1e395e",
+   "source_mask_sha256": "d7313d165544fc65a28f9e266ebb61cac958085648ac8253fcb7303a41f9dd4d",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       20
+      ],
+      "image_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       20
+      ],
+      "mask_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 18,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      20
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      20,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_17",
+   "image_sha256": "d9dfd71a17a7f6dfe7a352774627826f8736883c41791a7a771822df9cc0f78e",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      72,
+      54,
+      9
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 13179
+    },
+    "2": {
+     "bbox_extent": [
+      57,
+      53,
+      13
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 11245
+    }
+   },
+   "mask_sha256": "bf81ae64af678abbb92ea04068806b6978bba3b73e23367de5bc0d25e7efd8c7",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_17.nii.gz",
+   "source_image_sha256": "9c0e81fabf6b0f078737c9149ab0222fc942fe4c7e9ce9ea14dd09db12da4ff3",
+   "source_mask_sha256": "bf81ae64af678abbb92ea04068806b6978bba3b73e23367de5bc0d25e7efd8c7",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       20
+      ],
+      "image_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       20
+      ],
+      "mask_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 19,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      20
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      20,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_40",
+   "image_sha256": "4d9fb751df7e96d4b802a057ae6fcf02340cc4da3e609c061fdbe19b3141482c",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      72,
+      61,
+      10
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 8229
+    },
+    "2": {
+     "bbox_extent": [
+      69,
+      61,
+      10
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 15818
+    }
+   },
+   "mask_sha256": "fbee3d1fe5d35e2f60e85c7b0e23c7798b59bbea2778163bc3ce5eff46e2feb4",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_40.nii.gz",
+   "source_image_sha256": "c155530e20b23a94b190731cd6ae4a4360cb1e67203e3d74c07e6340f6005767",
+   "source_mask_sha256": "fbee3d1fe5d35e2f60e85c7b0e23c7798b59bbea2778163bc3ce5eff46e2feb4",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       20
+      ],
+      "image_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       20
+      ],
+      "mask_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 20,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      20
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      20,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_31",
+   "image_sha256": "93b2ed09121dbbd881f4fbf631a3ba09ce29ef929c961d50635690fdac91472d",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      86,
+      55,
+      12
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 10401
+    },
+    "2": {
+     "bbox_extent": [
+      81,
+      82,
+      16
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 37781
+    }
+   },
+   "mask_sha256": "ab4456982adfbaf6c1a06882e875bc05eee1959eeffc0722e9b35e0454b66994",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_31.nii.gz",
+   "source_image_sha256": "c117b6fa4c206fe59a239b879f0abbd1c292725f57ca20c431080d939e12314a",
+   "source_mask_sha256": "ab4456982adfbaf6c1a06882e875bc05eee1959eeffc0722e9b35e0454b66994",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 1.9038352879775717e-10,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 4.094904187798627e-06,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       20
+      ],
+      "image_spacing_mm": [
+       0.6249998336778629,
+       0.625,
+       3.5999987653420815
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 6.731655072340769e-10,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 4.063117636070828e-06,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       20
+      ],
+      "mask_spacing_mm": [
+       0.6249997740448848,
+       0.625,
+       3.5999987653420815
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 1.52587890625e-05
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 21,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      20
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      20,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_07",
+   "image_sha256": "899dd80c2f139537afc30fb9c8ad59b01125515003b54847168233694b445e3b",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      60,
+      48,
+      9
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 5746
+    },
+    "2": {
+     "bbox_extent": [
+      54,
+      44,
+      9
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 5653
+    }
+   },
+   "mask_sha256": "abe33e8af531582667fc25cbb8faf430fbf46ad2097d595914c8615de9dc7b31",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_07.nii.gz",
+   "source_image_sha256": "110fca948542369b64bb9ebc50e964a6bb5bdd37d1316a6b1a95de153fd2dc5c",
+   "source_mask_sha256": "abe33e8af531582667fc25cbb8faf430fbf46ad2097d595914c8615de9dc7b31",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       20
+      ],
+      "image_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       20
+      ],
+      "mask_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 22,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      20
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      20,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_35",
+   "image_sha256": "2127a8af579dca4abe8e2f63132fa20e9124de05d6bc3aca3e01c534b35c73bd",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      93,
+      63,
+      9
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 6849
+    },
+    "2": {
+     "bbox_extent": [
+      94,
+      75,
+      18
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 60768
+    }
+   },
+   "mask_sha256": "5698c205d3168d6e9b13323fb5f3061c7caede69e32bc778d6bd2355dd5ea01d",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_35.nii.gz",
+   "source_image_sha256": "ec978ff1e760efcb3f69f0e691334b94e29852a58517d32efad7a28bcb5038d5",
+   "source_mask_sha256": "5698c205d3168d6e9b13323fb5f3061c7caede69e32bc778d6bd2355dd5ea01d",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       20
+      ],
+      "image_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       20
+      ],
+      "mask_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 23,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      20
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      20,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_44",
+   "image_sha256": "90653ed6bbf60b301dade9e1e8da7fb0e87645009b230a1c1d5530791a13a27f",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      80,
+      71,
+      8
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 14079
+    },
+    "2": {
+     "bbox_extent": [
+      78,
+      70,
+      11
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 16753
+    }
+   },
+   "mask_sha256": "7624e8c4ae264b084d7457c70bc8da609ccc37a1b0102f6cee52f1cf3e8dbb09",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_44.nii.gz",
+   "source_image_sha256": "e3f143d704a8ffff57ff9524021308c56a115ab1e6671eb3f37694cc13fc63c4",
+   "source_mask_sha256": "7624e8c4ae264b084d7457c70bc8da609ccc37a1b0102f6cee52f1cf3e8dbb09",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 1.1102230246251565e-16,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 2.57572501544899e-06,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       20
+      ],
+      "image_spacing_mm": [
+       0.6249997560035537,
+       0.6249997560035537,
+       3.5999999046325684
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 1.1102230246251565e-16,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 2.57572501544899e-06,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       20
+      ],
+      "mask_spacing_mm": [
+       0.6249997560035537,
+       0.6249997560035537,
+       3.5999999046325684
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 24,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      20
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      20,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_39",
+   "image_sha256": "f049d6db13b21da584b733bf2d63fd5d77b187402db5976e78566d265c1207cd",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      82,
+      56,
+      8
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 5229
+    },
+    "2": {
+     "bbox_extent": [
+      79,
+      70,
+      15
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 34938
+    }
+   },
+   "mask_sha256": "5d062702fea2755a695d6036dc16762d4fb76af1998109d953aaed60551cca51",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_39.nii.gz",
+   "source_image_sha256": "70b7c96dba2c6f8ac180c636627551f162f6a09726fac67e29df4c91fa5a2ce7",
+   "source_mask_sha256": "5d062702fea2755a695d6036dc16762d4fb76af1998109d953aaed60551cca51",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 6.109678619139054e-11,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 6.475511376757211e-06,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       15
+      ],
+      "image_spacing_mm": [
+       0.6000000238418579,
+       0.5999997456087116,
+       3.999997986166581
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 6.109678619139054e-11,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 6.475511376757211e-06,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       15
+      ],
+      "mask_spacing_mm": [
+       0.6000000238418579,
+       0.5999997456087116,
+       3.999997986166581
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 25,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      15
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      15,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_01",
+   "image_sha256": "c111fad619c3e6cac04440a576e54e1fa8cfeaa7133c64d6b085e93cb130948e",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      94,
+      55,
+      10
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 12273
+    },
+    "2": {
+     "bbox_extent": [
+      94,
+      66,
+      16
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 38380
+    }
+   },
+   "mask_sha256": "3b147f038cce2b4b6bfef444d06a0c6562ada30c43d028a9be2ab6824ac0b6b0",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_01.nii.gz",
+   "source_image_sha256": "b36749886ac4e748c24be9741ffa5eeb5837785c6ec5bccac2db6c061dcc2632",
+   "source_mask_sha256": "3b147f038cce2b4b6bfef444d06a0c6562ada30c43d028a9be2ab6824ac0b6b0",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       20
+      ],
+      "image_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       20
+      ],
+      "mask_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 26,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      20
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      20,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_13",
+   "image_sha256": "9bb159274013da2939b5541bccf44c452626361b126bffd506ef9afa36f43109",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      74,
+      53,
+      11
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 8849
+    },
+    "2": {
+     "bbox_extent": [
+      73,
+      53,
+      12
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 15043
+    }
+   },
+   "mask_sha256": "9dd62778707e1f80f694656f5bb03102bc8c6a62ec31f0aebaef3adaad1f567b",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_13.nii.gz",
+   "source_image_sha256": "73edbe06dd29512e1da92424ad1e434d47589f88775ba5ed2f25fb23d5d0530b",
+   "source_mask_sha256": "9dd62778707e1f80f694656f5bb03102bc8c6a62ec31f0aebaef3adaad1f567b",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       20
+      ],
+      "image_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       20
+      ],
+      "mask_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 27,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      20
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      20,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_46",
+   "image_sha256": "53c7f23a4b6bf4ed9eaf087791909379800bdb5ca753da3386696e7089abb972",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      75,
+      53,
+      8
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 10644
+    },
+    "2": {
+     "bbox_extent": [
+      70,
+      50,
+      11
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 14290
+    }
+   },
+   "mask_sha256": "c5e55fd1d53eb4a57b8140299d35bcd977d34309dab1253cd3031e6e60c626d3",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_46.nii.gz",
+   "source_image_sha256": "3b39ea465c1981d06a41858996f3633eec0342e079d687850bd2385e330f236e",
+   "source_mask_sha256": "c5e55fd1d53eb4a57b8140299d35bcd977d34309dab1253cd3031e6e60c626d3",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       20
+      ],
+      "image_spacing_mm": [
+       0.625,
+       0.625,
+       3.6000099182128906
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       20
+      ],
+      "mask_spacing_mm": [
+       0.625,
+       0.625,
+       3.6000099182128906
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 28,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      20
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      20,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_25",
+   "image_sha256": "0a5b3febc6a09624b7d7462dcea9bca3ac63e7c11720505d547ade7be46f8505",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      82,
+      51,
+      14
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 5635
+    },
+    "2": {
+     "bbox_extent": [
+      81,
+      68,
+      19
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 42130
+    }
+   },
+   "mask_sha256": "bdeab2643b7c79e6ebe2d16dc8c752d0ec12d52431a4e42bd2bc3466cb5229ce",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_25.nii.gz",
+   "source_image_sha256": "d9a534aff6b839fd78583f131d16138200e0a353a9911ae8737a129ce9433e70",
+   "source_mask_sha256": "bdeab2643b7c79e6ebe2d16dc8c752d0ec12d52431a4e42bd2bc3466cb5229ce",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       19
+      ],
+      "image_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       19
+      ],
+      "mask_spacing_mm": [
+       0.625,
+       0.625,
+       3.5999999046325684
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 29,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      19
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      19,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_29",
+   "image_sha256": "de76546722b3095d971f7c62705e962c353c642fc7e36c0e7ec43b5379cbffeb",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      109,
+      80,
+      8
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 17513
+    },
+    "2": {
+     "bbox_extent": [
+      102,
+      74,
+      14
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 51072
+    }
+   },
+   "mask_sha256": "417ea927885981403b82bb1102396b8ba1d9516a309be8d0a03994cd737cd8a1",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_29.nii.gz",
+   "source_image_sha256": "82884c71dcc17cc2df1f12e916dd1a95d971f9075b892d69661044cd4ebf8145",
+   "source_mask_sha256": "417ea927885981403b82bb1102396b8ba1d9516a309be8d0a03994cd737cd8a1",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 1.3871167074294196e-10,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 6.490321751807399e-06,
+      "image_sform_code": 1,
+      "image_shape": [
+       320,
+       320,
+       15
+      ],
+      "image_spacing_mm": [
+       0.6000000238418579,
+       0.5999997456712933,
+       3.9999979865843343
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 1.3871167074294196e-10,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 6.490321751807399e-06,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       320,
+       320,
+       15
+      ],
+      "mask_spacing_mm": [
+       0.6000000238418579,
+       0.5999997456712933,
+       3.9999979865843343
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 30,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      320,
+      320,
+      15
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      320,
+      320,
+      15,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  },
+  {
+   "collection": "Task05_Prostate",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task05_Prostate_prostate_37",
+   "image_sha256": "e7b0fa9821e276b5eeccb274379e94b68e625139411be4705eccc8b99f9a66cc",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      70,
+      36,
+      11
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 2777
+    },
+    "2": {
+     "bbox_extent": [
+      70,
+      57,
+      15
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 27630
+    }
+   },
+   "mask_sha256": "92f138a74884fe590a9177cee88e4aa584f335ad85fb13fb93dce38d1f2090c4",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": null,
+   "source_basename": "prostate_37.nii.gz",
+   "source_image_sha256": "670e7312679473410af69104d145eb337e0342800cdd7af1aaef9119afed7462",
+   "source_mask_sha256": "92f138a74884fe590a9177cee88e4aa584f335ad85fb13fb93dce38d1f2090c4",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 1.837969378515317e-10,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 1.926465240395139e-06,
+      "image_sform_code": 1,
+      "image_shape": [
+       256,
+       256,
+       15
+      ],
+      "image_spacing_mm": [
+       0.75,
+       0.7500001254625659,
+       4.0000004302510295
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 1.8379690108266144e-10,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 1.9380186534004837e-06,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       256,
+       256,
+       15
+      ],
+      "mask_spacing_mm": [
+       0.75,
+       0.7500001254625659,
+       4.00000090801634
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 6.6887460227709875e-06
+     },
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "never used by this project",
+    "extent": "full volume, no crop",
+    "inspected_image": "extracted T2 image",
+    "inventory_hashes_equal": true,
+    "inventory_index": 31,
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "PZ",
+     "2": "TZ"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "t2_extraction": {
+     "channel_index": 0,
+     "channels_declared": 2,
+     "decoded_dtype": "float32",
+     "output_header_byte_order": "<",
+     "output_shape": [
+      256,
+      256,
+      15
+     ],
+     "source_class": "Nifti1Image",
+     "source_header_byte_order": "<",
+     "source_intent_code": 0,
+     "source_qform_code": 1,
+     "source_scl_inter": 0.0,
+     "source_scl_slope": 1.0,
+     "source_sform_code": 1,
+     "source_shape": [
+      256,
+      256,
+      15,
+      2
+     ],
+     "source_stored_dtype": "float32"
+    },
+    "t2_verification": {
+     "checks": {
+      "affine_equal": true,
+      "decoded_dtype_equal": true,
+      "decoded_values_equal": true,
+      "frozen_verify_crop": true,
+      "intent_none": true,
+      "output_nifti1_3d": true,
+      "shape_equal": true,
+      "simpleitk_scalar_3d": true,
+      "simpleitk_values_equal_where_finite": true,
+      "stored_spatial_fields_unchanged": true,
+      "unit_scaling_stored": true
+     },
+     "decoded_array_equal": true,
+     "decoded_dtype_equal": true,
+     "geometry_tolerance_mm": 0.0001,
+     "maximum_world_error_mm": 0.0,
+     "nonfinite_voxels": 0,
+     "simpleitk_dtype": "float32",
+     "tolerance_mm": 0.0001
+    },
+    "unchanged_after_reading": true
+   }
+  }
+ ]
+}

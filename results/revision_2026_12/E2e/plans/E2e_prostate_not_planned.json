@@ -1,0 +1,361 @@
+{
+  "counts": {
+    "E2e_prostate_label1_mirp": {
+      "collection": "Task05_Prostate",
+      "context_mm": null,
+      "engine": "mirp",
+      "intention_to_evaluate_pairs": 96,
+      "kind": "full_released_volume",
+      "not_attempted_pairs": 0,
+      "not_constructible_pairs": 0,
+      "not_planned_pairs": 0,
+      "planned_pairs": 96,
+      "roi_label": 1
+    },
+    "E2e_prostate_label1_pyradiomics": {
+      "collection": "Task05_Prostate",
+      "context_mm": null,
+      "engine": "pyradiomics",
+      "intention_to_evaluate_pairs": 96,
+      "kind": "full_released_volume",
+      "not_attempted_pairs": 0,
+      "not_constructible_pairs": 0,
+      "not_planned_pairs": 0,
+      "planned_pairs": 96,
+      "roi_label": 1
+    },
+    "E2e_prostate_label2_mirp": {
+      "collection": "Task05_Prostate",
+      "context_mm": null,
+      "engine": "mirp",
+      "intention_to_evaluate_pairs": 96,
+      "kind": "full_released_volume",
+      "not_attempted_pairs": 6,
+      "not_constructible_pairs": 0,
+      "not_planned_pairs": 6,
+      "planned_pairs": 90,
+      "roi_label": 2
+    },
+    "E2e_prostate_label2_pyradiomics": {
+      "collection": "Task05_Prostate",
+      "context_mm": null,
+      "engine": "pyradiomics",
+      "intention_to_evaluate_pairs": 96,
+      "kind": "full_released_volume",
+      "not_attempted_pairs": 6,
+      "not_constructible_pairs": 0,
+      "not_planned_pairs": 6,
+      "planned_pairs": 90,
+      "roi_label": 2
+    }
+  },
+  "experiment": "E2",
+  "final_state_rule": "Section 1.5 item 1: each listed slot keeps the final state given with it and stays in its intention-to-evaluate denominator: not_attempted for a pre-specified rule of the protocol (the Appendix B.4 memory rule, the frozen source eligibility of Sections 7.5 and 7.6 for E2d and Task05_Prostate, the Section 7.6 label eligibility) and not_constructible when its input could not be prepared and verified. Source ineligibility, preparation failure and native failure remain distinct. The rules cited in this record are listed below with the text of this plan set.",
+  "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+  "plan_set": "E2e_prostate",
+  "protocol_id": "radaccord-revision-2026-12",
+  "protocol_section": "7.6",
+  "rules": {
+    "label_eligibility": {
+      "final_state": "not_attempted",
+      "rule": "Section 7.6: a label is eligible with at least 8 voxels and a bounding-box extent of at least 2 on each axis."
+    }
+  },
+  "schema": "radaccord-revision-e2-not-planned-1",
+  "slots": [
+    {
+      "collection": "Task05_Prostate",
+      "context_mm": null,
+      "detailed_reason_codes": [
+        "mask:foreground_fewer_than_8_voxels"
+      ],
+      "engine": "pyradiomics",
+      "extent": "full_released_volume",
+      "final_state": "not_attempted",
+      "flags": [],
+      "input_id": "Task05_Prostate_prostate_18",
+      "plan_id": "E2e_prostate_label2_pyradiomics",
+      "plan_set": "E2e_prostate",
+      "reason": "not_attempted: label ineligible (mask:foreground_fewer_than_8_voxels)",
+      "reason_code": "mask:foreground_fewer_than_8_voxels",
+      "roi_label": 2,
+      "rule": "label_eligibility",
+      "selection_rank": null,
+      "source_basename": "prostate_18.nii.gz",
+      "source_eligible": true,
+      "source_id": "Task05_Prostate_prostate_18",
+      "workflow": "identity_mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "context_mm": null,
+      "detailed_reason_codes": [
+        "mask:foreground_fewer_than_8_voxels"
+      ],
+      "engine": "pyradiomics",
+      "extent": "full_released_volume",
+      "final_state": "not_attempted",
+      "flags": [],
+      "input_id": "Task05_Prostate_prostate_18",
+      "plan_id": "E2e_prostate_label2_pyradiomics",
+      "plan_set": "E2e_prostate",
+      "reason": "not_attempted: label ineligible (mask:foreground_fewer_than_8_voxels)",
+      "reason_code": "mask:foreground_fewer_than_8_voxels",
+      "roi_label": 2,
+      "rule": "label_eligibility",
+      "selection_rank": null,
+      "source_basename": "prostate_18.nii.gz",
+      "source_eligible": true,
+      "source_id": "Task05_Prostate_prostate_18",
+      "workflow": "linear_1p5_mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "context_mm": null,
+      "detailed_reason_codes": [
+        "mask:foreground_fewer_than_8_voxels"
+      ],
+      "engine": "pyradiomics",
+      "extent": "full_released_volume",
+      "final_state": "not_attempted",
+      "flags": [],
+      "input_id": "Task05_Prostate_prostate_18",
+      "plan_id": "E2e_prostate_label2_pyradiomics",
+      "plan_set": "E2e_prostate",
+      "reason": "not_attempted: label ineligible (mask:foreground_fewer_than_8_voxels)",
+      "reason_code": "mask:foreground_fewer_than_8_voxels",
+      "roi_label": 2,
+      "rule": "label_eligibility",
+      "selection_rank": null,
+      "source_basename": "prostate_18.nii.gz",
+      "source_eligible": true,
+      "source_id": "Task05_Prostate_prostate_18",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "context_mm": null,
+      "detailed_reason_codes": [
+        "mask:foreground_fewer_than_8_voxels"
+      ],
+      "engine": "pyradiomics",
+      "extent": "full_released_volume",
+      "final_state": "not_attempted",
+      "flags": [],
+      "input_id": "Task05_Prostate_prostate_32",
+      "plan_id": "E2e_prostate_label2_pyradiomics",
+      "plan_set": "E2e_prostate",
+      "reason": "not_attempted: label ineligible (mask:foreground_fewer_than_8_voxels)",
+      "reason_code": "mask:foreground_fewer_than_8_voxels",
+      "roi_label": 2,
+      "rule": "label_eligibility",
+      "selection_rank": null,
+      "source_basename": "prostate_32.nii.gz",
+      "source_eligible": true,
+      "source_id": "Task05_Prostate_prostate_32",
+      "workflow": "identity_mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "context_mm": null,
+      "detailed_reason_codes": [
+        "mask:foreground_fewer_than_8_voxels"
+      ],
+      "engine": "pyradiomics",
+      "extent": "full_released_volume",
+      "final_state": "not_attempted",
+      "flags": [],
+      "input_id": "Task05_Prostate_prostate_32",
+      "plan_id": "E2e_prostate_label2_pyradiomics",
+      "plan_set": "E2e_prostate",
+      "reason": "not_attempted: label ineligible (mask:foreground_fewer_than_8_voxels)",
+      "reason_code": "mask:foreground_fewer_than_8_voxels",
+      "roi_label": 2,
+      "rule": "label_eligibility",
+      "selection_rank": null,
+      "source_basename": "prostate_32.nii.gz",
+      "source_eligible": true,
+      "source_id": "Task05_Prostate_prostate_32",
+      "workflow": "linear_1p5_mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "context_mm": null,
+      "detailed_reason_codes": [
+        "mask:foreground_fewer_than_8_voxels"
+      ],
+      "engine": "pyradiomics",
+      "extent": "full_released_volume",
+      "final_state": "not_attempted",
+      "flags": [],
+      "input_id": "Task05_Prostate_prostate_32",
+      "plan_id": "E2e_prostate_label2_pyradiomics",
+      "plan_set": "E2e_prostate",
+      "reason": "not_attempted: label ineligible (mask:foreground_fewer_than_8_voxels)",
+      "reason_code": "mask:foreground_fewer_than_8_voxels",
+      "roi_label": 2,
+      "rule": "label_eligibility",
+      "selection_rank": null,
+      "source_basename": "prostate_32.nii.gz",
+      "source_eligible": true,
+      "source_id": "Task05_Prostate_prostate_32",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "context_mm": null,
+      "detailed_reason_codes": [
+        "mask:foreground_fewer_than_8_voxels"
+      ],
+      "engine": "mirp",
+      "extent": "full_released_volume",
+      "final_state": "not_attempted",
+      "flags": [],
+      "input_id": "Task05_Prostate_prostate_18",
+      "plan_id": "E2e_prostate_label2_mirp",
+      "plan_set": "E2e_prostate",
+      "reason": "not_attempted: label ineligible (mask:foreground_fewer_than_8_voxels)",
+      "reason_code": "mask:foreground_fewer_than_8_voxels",
+      "roi_label": 2,
+      "rule": "label_eligibility",
+      "selection_rank": null,
+      "source_basename": "prostate_18.nii.gz",
+      "source_eligible": true,
+      "source_id": "Task05_Prostate_prostate_18",
+      "workflow": "identity_mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "context_mm": null,
+      "detailed_reason_codes": [
+        "mask:foreground_fewer_than_8_voxels"
+      ],
+      "engine": "mirp",
+      "extent": "full_released_volume",
+      "final_state": "not_attempted",
+      "flags": [],
+      "input_id": "Task05_Prostate_prostate_18",
+      "plan_id": "E2e_prostate_label2_mirp",
+      "plan_set": "E2e_prostate",
+      "reason": "not_attempted: label ineligible (mask:foreground_fewer_than_8_voxels)",
+      "reason_code": "mask:foreground_fewer_than_8_voxels",
+      "roi_label": 2,
+      "rule": "label_eligibility",
+      "selection_rank": null,
+      "source_basename": "prostate_18.nii.gz",
+      "source_eligible": true,
+      "source_id": "Task05_Prostate_prostate_18",
+      "workflow": "linear_1p5_mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "context_mm": null,
+      "detailed_reason_codes": [
+        "mask:foreground_fewer_than_8_voxels"
+      ],
+      "engine": "mirp",
+      "extent": "full_released_volume",
+      "final_state": "not_attempted",
+      "flags": [],
+      "input_id": "Task05_Prostate_prostate_18",
+      "plan_id": "E2e_prostate_label2_mirp",
+      "plan_set": "E2e_prostate",
+      "reason": "not_attempted: label ineligible (mask:foreground_fewer_than_8_voxels)",
+      "reason_code": "mask:foreground_fewer_than_8_voxels",
+      "roi_label": 2,
+      "rule": "label_eligibility",
+      "selection_rank": null,
+      "source_basename": "prostate_18.nii.gz",
+      "source_eligible": true,
+      "source_id": "Task05_Prostate_prostate_18",
+      "workflow": "cubic_2_mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "context_mm": null,
+      "detailed_reason_codes": [
+        "mask:foreground_fewer_than_8_voxels"
+      ],
+      "engine": "mirp",
+      "extent": "full_released_volume",
+      "final_state": "not_attempted",
+      "flags": [],
+      "input_id": "Task05_Prostate_prostate_32",
+      "plan_id": "E2e_prostate_label2_mirp",
+      "plan_set": "E2e_prostate",
+      "reason": "not_attempted: label ineligible (mask:foreground_fewer_than_8_voxels)",
+      "reason_code": "mask:foreground_fewer_than_8_voxels",
+      "roi_label": 2,
+      "rule": "label_eligibility",
+      "selection_rank": null,
+      "source_basename": "prostate_32.nii.gz",
+      "source_eligible": true,
+      "source_id": "Task05_Prostate_prostate_32",
+      "workflow": "identity_mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "context_mm": null,
+      "detailed_reason_codes": [
+        "mask:foreground_fewer_than_8_voxels"
+      ],
+      "engine": "mirp",
+      "extent": "full_released_volume",
+      "final_state": "not_attempted",
+      "flags": [],
+      "input_id": "Task05_Prostate_prostate_32",
+      "plan_id": "E2e_prostate_label2_mirp",
+      "plan_set": "E2e_prostate",
+      "reason": "not_attempted: label ineligible (mask:foreground_fewer_than_8_voxels)",
+      "reason_code": "mask:foreground_fewer_than_8_voxels",
+      "roi_label": 2,
+      "rule": "label_eligibility",
+      "selection_rank": null,
+      "source_basename": "prostate_32.nii.gz",
+      "source_eligible": true,
+      "source_id": "Task05_Prostate_prostate_32",
+      "workflow": "linear_1p5_mr"
+    },
+    {
+      "collection": "Task05_Prostate",
+      "context_mm": null,
+      "detailed_reason_codes": [
+        "mask:foreground_fewer_than_8_voxels"
+      ],
+      "engine": "mirp",
+      "extent": "full_released_volume",
+      "final_state": "not_attempted",
+      "flags": [],
+      "input_id": "Task05_Prostate_prostate_32",
+      "plan_id": "E2e_prostate_label2_mirp",
+      "plan_set": "E2e_prostate",
+      "reason": "not_attempted: label ineligible (mask:foreground_fewer_than_8_voxels)",
+      "reason_code": "mask:foreground_fewer_than_8_voxels",
+      "roi_label": 2,
+      "rule": "label_eligibility",
+      "selection_rank": null,
+      "source_basename": "prostate_32.nii.gz",
+      "source_eligible": true,
+      "source_id": "Task05_Prostate_prostate_32",
+      "workflow": "cubic_2_mr"
+    }
+  ],
+  "sources": {
+    "Task05_Prostate": {
+      "input_ready": 32,
+      "listed": 32,
+      "preparation_failed": 0,
+      "source_eligibility_not_assessed": 0,
+      "source_eligible": 32,
+      "source_ineligible": 0
+    }
+  },
+  "status_label": null,
+  "totals": {
+    "intention_to_evaluate_pairs": 384,
+    "not_attempted_pairs": 12,
+    "not_constructible_pairs": 0,
+    "not_planned_pairs": 12,
+    "planned_pairs": 372
+  }
+}

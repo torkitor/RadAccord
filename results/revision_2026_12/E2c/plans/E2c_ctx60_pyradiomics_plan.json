@@ -1,0 +1,444 @@
+{
+  "inputs": [
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_037_ctx60",
+      "image_sha256": "7b42b57e1b7321f5e8963604ddfa13ef4bb7149c3616922867746f05086bec34",
+      "kind": "image",
+      "mask_sha256": "ea4bf57e346b7ff2db50632fd16ded9581c15b5cac48751fa8a65db91f9adbe3",
+      "modality": "ct",
+      "selection_rank": 1
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_029_ctx60",
+      "image_sha256": "da906f32b082b7ec6f45d0eedf50764b5a7028cd518a2cd1ff069e9efbfabd8f",
+      "kind": "image",
+      "mask_sha256": "652e0c749170ea080f528998a0f28281971018c580054c6c4042c69e09cd4d73",
+      "modality": "ct",
+      "selection_rank": 2
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_074_ctx60",
+      "image_sha256": "e90eb7701fd4d9d9aaa06d6a7440906939ef91af3f5d5dda1b770ae5f124fb10",
+      "kind": "image",
+      "mask_sha256": "539104234590cc55f2593050db48fb7f4ecae92e0e9d908a830e97c22beb7496",
+      "modality": "ct",
+      "selection_rank": 3
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_095_ctx60",
+      "image_sha256": "e4831184536c12b6b4a2fa683cb4fb21795495be3b098ae680a0297d62feac83",
+      "kind": "image",
+      "mask_sha256": "a5f5679f02523de4ae3a1bbcc4ceda2c04e2b2f73b75b21056fec94799334e62",
+      "modality": "ct",
+      "selection_rank": 4
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_038_ctx60",
+      "image_sha256": "13bb354505faba547c25778f9a39f82910995555029ac69edc6a960d8bb73526",
+      "kind": "image",
+      "mask_sha256": "35442ce67a9c836fc41041ca24d459da40abd122060157ac0c6facc2b5cb27a0",
+      "modality": "ct",
+      "selection_rank": 5
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_078_ctx60",
+      "image_sha256": "2bc982419a3db1e7717aadd0fdf6596e113aa4a40844265d750cf2ea538cbb30",
+      "kind": "image",
+      "mask_sha256": "a0f28815181b1f4f6743188a19b179cf9b87c70e3d40796af2b8c8fff6398663",
+      "modality": "ct",
+      "selection_rank": 6
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_028_ctx60",
+      "image_sha256": "983fb5323c23b6cef28cd0ab70106adace74304a47ba7ebd5aeafcbb71b19128",
+      "kind": "image",
+      "mask_sha256": "720a808fe2b03a1327615fa0d9db1025383ff3f560b94eecba9ca476929b1963",
+      "modality": "ct",
+      "selection_rank": 7
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_020_ctx60",
+      "image_sha256": "427ef5e90b1959b8be84338d8f2a0a2b42e0aaa65b7a1cddc915741c06bda55f",
+      "kind": "image",
+      "mask_sha256": "c06ee9c2cd1499eb5e2854ce627c32f397b4b1141fcbe270f567c5e7a5d7136d",
+      "modality": "ct",
+      "selection_rank": 8
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_025_ctx60",
+      "image_sha256": "078ee6fa54196f0a4c0719d00e5268cf492f74210e5baff0e61d19b1954c38ac",
+      "kind": "image",
+      "mask_sha256": "a1657fabb02272a225bc31f79daad4c5cf1a7ef7de143eb019aecdd6d6677e0f",
+      "modality": "ct",
+      "selection_rank": 9
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_073_ctx60",
+      "image_sha256": "8549f8e952ee3a289ffabfd8444e0c35aa01fd5ac1c198649c93ab0b9e43ac59",
+      "kind": "image",
+      "mask_sha256": "06ee1ce9da3ede3095a33a28d709ce9adaa6f3165ea6663e7f2e3f69eb076b4a",
+      "modality": "ct",
+      "selection_rank": 10
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_069_ctx60",
+      "image_sha256": "d4826b73fc6ccba5cc30aeec5bf7166a4ef9efe83d44e49a82f78b888e1dacbb",
+      "kind": "image",
+      "mask_sha256": "07fbad590267e88450b24cb3d1b17cbfed34713ccd63a9e7ebf598dd31cae9ff",
+      "modality": "ct",
+      "selection_rank": 11
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_070_ctx60",
+      "image_sha256": "960048de73a16f8fc3683aea50bf2ed336429c4c9f064baccc3408619147ae8d",
+      "kind": "image",
+      "mask_sha256": "fcaef3aa7aa9fca73bab21c142b2cbd658708e89fa72a3e7f4800f3058a89011",
+      "modality": "ct",
+      "selection_rank": 12
+    }
+  ],
+  "intention_to_evaluate_pairs": 24,
+  "mode": "coverage",
+  "native_planned_pairs": 24,
+  "native_threads": 1,
+  "not_native_planned_pairs": 0,
+  "provenance": {
+    "bound_files_sha256": {
+      "protocol/new_cohort_selection.md": "b039bf2361e520ab1e45b4b3226be8bbdcefcc142352ce9f80fa16a2e00ac25c",
+      "protocol/prospective_operational/coverage_freeze.json": "a6aa681e92833019bb13124d62e6094013ffd115384cc754c613a2e9afba2b37",
+      "protocol/prospective_operational/coverage_plan.json": "5cb2e34b41c2217f8dea91ddabd411f05478702b75222d530319826f0003a983",
+      "protocol/revision_2026-12/REVISION_PROTOCOL.md": "36a487de43183fd0a0bd66da45f43834a08c466ce6bb44829b128e0556662b9a",
+      "protocol/revision_2026-12/revision_freeze.json": "e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be",
+      "protocol/revision_2026-12/revision_protocol.json": "3ba9f915448a584dcd068ca7a58fece01a01176fbc682062ff101f4fe111f68b",
+      "protocol/sources/heldout_clinical/crop_receipt.json": "9756050d585e1e0b0502c95526955ddddf66d98c180a8777c70acc97d8001387",
+      "protocol/sources/heldout_clinical/selected_source_eligibility.json": "78c5aa0e30137144963eb40ff1039985ec527eef32840e826c40bfe249d36040",
+      "protocol/sources/heldout_clinical/selection_order.json": "4d205d8edb72289f4eb50c708e15203b942b057b8a11ebc01b9a6dbb2cadd593",
+      "scripts/prepare_clinical_crops.py": "58316ab3cb29addb366b44fd109ab91484f77a9837489e65a4ca85c043119f99",
+      "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06",
+      "scripts/revision_2026_12/revision_harness.py": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27"
+    },
+    "environment_pins": {
+      "file": "protocol/prospective_operational/coverage_freeze.json",
+      "sha256": "a6aa681e92833019bb13124d62e6094013ffd115384cc754c613a2e9afba2b37"
+    },
+    "harness_input_manifest_sha256": "9b1b97cc66eb0d7b2a2cda93ac607cd09036c367d7642de69a437814f6758e0f",
+    "not_planned_record": {
+      "file": "results/revision_2026_12/E2c/plans/E2c_not_planned.json",
+      "sha256": "bb0000c080bf34b83bea7380c52621ab7d43d058aabcc9ce05c4848f3d78f1f9"
+    },
+    "prepared_code_sha256": {
+      "scripts/prepare_clinical_crops.py": "58316ab3cb29addb366b44fd109ab91484f77a9837489e65a4ca85c043119f99",
+      "scripts/revision_2026_12/e2_prepare_crops.py": "37b961f43deeb955ef75a4730f91b8f6c6494f84f397b20268d5e7f2f85b0b1f",
+      "scripts/revision_2026_12/preflight.py": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88"
+    },
+    "prepared_manifest_sha256": "24d81f7a10aa36fe79b555dda2090f2df5fed338324fcfefcaec9dcf846bba15",
+    "prepared_receipt": {
+      "file": "results/revision_2026_12/E2c/prepared_receipt.json",
+      "sha256": "92a9067a83f0bf7b6702c34de27a5ae38dad0c0d8d53eac27a9bee859bc3b471"
+    },
+    "prepared_records_sha256": {},
+    "workflows": {
+      "config_sha256": {
+        "cubic_2_ct": "dd75d9e06408cb1ac58d8e83856d389045e9c4284e4a5fa347ea40a583999e72",
+        "linear_1p5_ct": "8d65cd1752d08f24a41602049281036bb47dc1998c0b329aef7c2949692d88be"
+      },
+      "copied": "the frozen configuration of this engine, unchanged",
+      "file": "protocol/prospective_operational/coverage_plan.json",
+      "sha256": "5cb2e34b41c2217f8dea91ddabd411f05478702b75222d530319826f0003a983"
+    }
+  },
+  "repeats": 1,
+  "revision": {
+    "collection": "Task06_Lung",
+    "context_mm": 60,
+    "engine": "pyradiomics",
+    "experiment": "E2",
+    "extent": "context_crop",
+    "flags": [],
+    "kind": "context_crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_implementation": null,
+    "not_planned": [],
+    "plan_id": "E2c_ctx60_pyradiomics",
+    "plan_set": "E2c",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.4",
+    "roi_label": 1,
+    "run_settings": {
+      "engine": "pyradiomics",
+      "environment": "ENV_PYR",
+      "execution": "serial: one worker at a time, never alongside any other worker (Section 1.5 item 5)",
+      "harness": "scripts/revision_2026_12/revision_harness.py",
+      "harness_options": [
+        "--vector-dir",
+        "<vector_dir>"
+      ],
+      "max_concurrent_workers": 1,
+      "memory_cap_mib": null,
+      "mode": "coverage",
+      "native_threads": 1,
+      "repeats": 1,
+      "retain_native_vectors": true,
+      "roi_label": 1,
+      "timeout_seconds_per_pair": 1800,
+      "timeout_source": "the plan (timeout_seconds_per_pair); --timeout-seconds is not given",
+      "warmup_pairs_per_worker": 0
+    },
+    "status_label": null,
+    "units": [
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 60,
+        "extent": "context_crop",
+        "header_dimensions": [
+          174,
+          174,
+          43
+        ],
+        "input_id": "Task06_Lung_lung_037_ctx60",
+        "selection_rank": 1,
+        "source_basename": "lung_037.nii.gz",
+        "source_id": "Task06_Lung_lung_037",
+        "source_image_sha256": "8108470d127a2e5792cb55a4d8c9b22ae110e6d35b98d2bf3d31df4f5d113144",
+        "source_mask_sha256": "3c8b693ca29041667340edfef0d9ed3e9810ac61524784cb38cbe049202c954d"
+      },
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 60,
+        "extent": "context_crop",
+        "header_dimensions": [
+          170,
+          168,
+          100
+        ],
+        "input_id": "Task06_Lung_lung_029_ctx60",
+        "selection_rank": 2,
+        "source_basename": "lung_029.nii.gz",
+        "source_id": "Task06_Lung_lung_029",
+        "source_image_sha256": "6f5f3350cb37087a9a8f9c0bea516a1ced9f05dd93b9988d7727b34ba636da64",
+        "source_mask_sha256": "1ef21e3c9e281e275c6a15c0c2db8b28f68d7b27771937fd85db65707d26e5a2"
+      },
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 60,
+        "extent": "context_crop",
+        "header_dimensions": [
+          272,
+          332,
+          170
+        ],
+        "input_id": "Task06_Lung_lung_074_ctx60",
+        "selection_rank": 3,
+        "source_basename": "lung_074.nii.gz",
+        "source_id": "Task06_Lung_lung_074",
+        "source_image_sha256": "15ef7af033be9bb53cb409cfdbee6cc519af9ff79472ad3afbd14b32b783b271",
+        "source_mask_sha256": "655da2704a1096a1737aae8bf5b2ad3fc3ba4effbe2c4b0b298bc56770dcb08e"
+      },
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 60,
+        "extent": "context_crop",
+        "header_dimensions": [
+          190,
+          218,
+          111
+        ],
+        "input_id": "Task06_Lung_lung_095_ctx60",
+        "selection_rank": 4,
+        "source_basename": "lung_095.nii.gz",
+        "source_id": "Task06_Lung_lung_095",
+        "source_image_sha256": "d84c4f10bd8562c0d099feb121f5b09aab074b88b2273d154b294f6ddb6a36ab",
+        "source_mask_sha256": "a742a7d56e305c993d337f92666e58d9c0563e4ea45690348e20f8f0fa381799"
+      },
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 60,
+        "extent": "context_crop",
+        "header_dimensions": [
+          190,
+          225,
+          57
+        ],
+        "input_id": "Task06_Lung_lung_038_ctx60",
+        "selection_rank": 5,
+        "source_basename": "lung_038.nii.gz",
+        "source_id": "Task06_Lung_lung_038",
+        "source_image_sha256": "56540993f0df632e66f7ada2d96a6d9f87309a8a0b953b71e7e2a78d7a3a2828",
+        "source_mask_sha256": "c8b5fc964ac51acd2283de23162680a7697ad97d2cce747ab0e97786e3456a56"
+      },
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 60,
+        "extent": "context_crop",
+        "header_dimensions": [
+          269,
+          259,
+          59
+        ],
+        "input_id": "Task06_Lung_lung_078_ctx60",
+        "selection_rank": 6,
+        "source_basename": "lung_078.nii.gz",
+        "source_id": "Task06_Lung_lung_078",
+        "source_image_sha256": "47ae0d2b04bf4b11ddf320a1a2001383f88dd52572f280c5fa6b066db9e2a271",
+        "source_mask_sha256": "286a95b7b488fbb938ae79e813967c888bb1416f3f38edcd8a4f4ab97278fdc4"
+      },
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 60,
+        "extent": "context_crop",
+        "header_dimensions": [
+          211,
+          233,
+          176
+        ],
+        "input_id": "Task06_Lung_lung_028_ctx60",
+        "selection_rank": 7,
+        "source_basename": "lung_028.nii.gz",
+        "source_id": "Task06_Lung_lung_028",
+        "source_image_sha256": "1852f1f0a6d31cace0f370ec71ed2b1f1eecd03dddffdcaf904c91204876ed4c",
+        "source_mask_sha256": "5ca289a70d41ec40010d90e4ea7203f5fd03fb5fadd7c917c08bf5895784e9f4"
+      },
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 60,
+        "extent": "context_crop",
+        "header_dimensions": [
+          210,
+          219,
+          133
+        ],
+        "input_id": "Task06_Lung_lung_020_ctx60",
+        "selection_rank": 8,
+        "source_basename": "lung_020.nii.gz",
+        "source_id": "Task06_Lung_lung_020",
+        "source_image_sha256": "763fb3472d31c09b04e2a772da71effbba68f24fcd162e3aa82d289e52f26aab",
+        "source_mask_sha256": "dd3d6cab678e4982033af8723554f6ee7be2ac6532417a22ae3bb6d1b691caa7"
+      },
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 60,
+        "extent": "context_crop",
+        "header_dimensions": [
+          182,
+          180,
+          141
+        ],
+        "input_id": "Task06_Lung_lung_025_ctx60",
+        "selection_rank": 9,
+        "source_basename": "lung_025.nii.gz",
+        "source_id": "Task06_Lung_lung_025",
+        "source_image_sha256": "32a0923cdf587f650a41b8d9867d2ae2e0a83f80494c4a1b463abcbe4e90ec18",
+        "source_mask_sha256": "f96a3063eff9ef5b9a5ef96f43ef4057e7e462856ad75d8d9c78759ca7fea61b"
+      },
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 60,
+        "extent": "context_crop",
+        "header_dimensions": [
+          203,
+          220,
+          238
+        ],
+        "input_id": "Task06_Lung_lung_073_ctx60",
+        "selection_rank": 10,
+        "source_basename": "lung_073.nii.gz",
+        "source_id": "Task06_Lung_lung_073",
+        "source_image_sha256": "064cecb20318094f559fd765b337193a3c92f9932b21735a91621a17860841c0",
+        "source_mask_sha256": "697f013ed440ebcb874de9c4ee4d975b30c23481e8d2c28e3acec07dfc64453b"
+      },
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 60,
+        "extent": "context_crop",
+        "header_dimensions": [
+          171,
+          174,
+          113
+        ],
+        "input_id": "Task06_Lung_lung_069_ctx60",
+        "selection_rank": 11,
+        "source_basename": "lung_069.nii.gz",
+        "source_id": "Task06_Lung_lung_069",
+        "source_image_sha256": "317de69a4352bbba573ed3ac47e582b31f260ea3ceeb8fc2e816a940a217dd72",
+        "source_mask_sha256": "48607c9fbe5b6c27c84e887562d3f5e4019634fbf51f20072295b0bdb8ebbccd"
+      },
+      {
+        "collection": "Task06_Lung",
+        "context_mm": 60,
+        "extent": "context_crop",
+        "header_dimensions": [
+          183,
+          185,
+          112
+        ],
+        "input_id": "Task06_Lung_lung_070_ctx60",
+        "selection_rank": 12,
+        "source_basename": "lung_070.nii.gz",
+        "source_id": "Task06_Lung_lung_070",
+        "source_image_sha256": "17a6f87f6a9837c9b55ba6a7d03228bbd89441cf47e3a51931f71ebbfb48e347",
+        "source_mask_sha256": "270f204f092444926a0ec44cdae9cac40d290beb3ea9397a5eb03ff8d0122432"
+      }
+    ]
+  },
+  "schema_version": "operational-benchmark-1",
+  "timeout_seconds_per_pair": 1800,
+  "warmup_pairs_per_worker": 0,
+  "workflows": [
+    {
+      "configs": {
+        "pyradiomics": {
+          "imageType": {
+            "Original": {}
+          },
+          "setting": {
+            "binWidth": 25.0,
+            "interpolator": "sitkLinear",
+            "resampledPixelSpacing": [
+              1.5,
+              1.5,
+              1.5
+            ]
+          }
+        }
+      },
+      "id": "linear_1p5_ct",
+      "modalities": [
+        "ct"
+      ]
+    },
+    {
+      "configs": {
+        "pyradiomics": {
+          "imageType": {
+            "Original": {}
+          },
+          "setting": {
+            "binWidth": 25.0,
+            "interpolator": "sitkBSpline",
+            "resampledPixelSpacing": [
+              2.0,
+              2.0,
+              2.0
+            ]
+          }
+        }
+      },
+      "id": "cubic_2_ct",
+      "modalities": [
+        "ct"
+      ]
+    }
+  ]
+}

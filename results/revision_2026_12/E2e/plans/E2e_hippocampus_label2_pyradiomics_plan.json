@@ -1,0 +1,1287 @@
+{
+  "inputs": [
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_320",
+      "image_sha256": "2dc26e26ae7032f3247f1a5633a8252dd1e2c5dd5dbd09b3bd3164c7110950d2",
+      "kind": "image",
+      "mask_sha256": "bb90d6a3344ef513a50ef7946788e4cc72ea623739dd528a1295d705725195db",
+      "modality": "mr",
+      "selection_rank": 1
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_026",
+      "image_sha256": "decefd23f06e2dd420adfc86ed82917a04b87d04a69c49ed3b010b0cf1777900",
+      "kind": "image",
+      "mask_sha256": "9cac32faccd6ce9fb479d3fc5d5e4174a343cefd38a5a49aaec55744d1366b49",
+      "modality": "mr",
+      "selection_rank": 2
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_257",
+      "image_sha256": "ff257ef42b74eb3e0872356e44663079aaf1955cf847c4f96a5abe7ccfc4d83a",
+      "kind": "image",
+      "mask_sha256": "f7ec1b41cab50820d0565e12a4f56c2df0288ff4c1e6600642a30c0310751fbd",
+      "modality": "mr",
+      "selection_rank": 3
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_087",
+      "image_sha256": "b302c32408f5af7a92cec2625e879c16069ecc55b0d55cbd202d6cbccbd0ba41",
+      "kind": "image",
+      "mask_sha256": "ba9a57a03305e6b54e19d2dcce30a12c517927d07566fb9b2669d51958917a37",
+      "modality": "mr",
+      "selection_rank": 4
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_045",
+      "image_sha256": "01a820648474f97634f51b8a84ec2d81eee696c38a9ca227a4646c65256f13e3",
+      "kind": "image",
+      "mask_sha256": "94efaf9b3bb8849245fb0645b2347496f0b444b8ddae816db3d05a04d0704e34",
+      "modality": "mr",
+      "selection_rank": 5
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_166",
+      "image_sha256": "0a06c8c2517e6769f456440356edfd4285cb3e40c6bb86649266640e5fa562e7",
+      "kind": "image",
+      "mask_sha256": "c3af459329a2851b3e444e796260ec9bbedacb022ab67c19b2618eeb24f5d164",
+      "modality": "mr",
+      "selection_rank": 6
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_189",
+      "image_sha256": "d2c5797d19f77fc35b868efa1a88e5352176742741c9f7ec93cfd74ae22b43f5",
+      "kind": "image",
+      "mask_sha256": "0c9a5e6889806dbc3e212e1064f604665e24400ff73e2a1dd0c118bd21339929",
+      "modality": "mr",
+      "selection_rank": 7
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_143",
+      "image_sha256": "b8960bc8939f37323dfa2aad8be2d93382fbec8ddf16ab46a62dcdae2bd4b23f",
+      "kind": "image",
+      "mask_sha256": "0fd286fdae4b79bf8bfa80e370f37475f6d908ceed98ea6614137413f440f875",
+      "modality": "mr",
+      "selection_rank": 8
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_052",
+      "image_sha256": "312e7ca5227682207799bf8d827996851ae9b5c6c8defd4b72935b8e74fb98f1",
+      "kind": "image",
+      "mask_sha256": "77ec4c3c022328fedf999254d830440e8f058594c94d86cc549d16ff93ae4948",
+      "modality": "mr",
+      "selection_rank": 9
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_074",
+      "image_sha256": "da0492da6ea305d106f4bfcff66a3ee26ad03156c42708496d29528df9e7523e",
+      "kind": "image",
+      "mask_sha256": "091008cd28ac833c785decc9869386ee977f0d259f1d84eec7147ee283dfe079",
+      "modality": "mr",
+      "selection_rank": 10
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_368",
+      "image_sha256": "9efbab7df0ef28d8a8736003698d806be2605a52cbeca0fcc87842bf9ab08866",
+      "kind": "image",
+      "mask_sha256": "e35bb65d211bd41399a79aa2a911dec78dfcb8277f1cdf0baca06cd54a3fb2f0",
+      "modality": "mr",
+      "selection_rank": 11
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_373",
+      "image_sha256": "653744b6c9b6e77cbe242569fc49d856a24df7edc4ae517af030586e9d26411b",
+      "kind": "image",
+      "mask_sha256": "40ca56b4a881e34d4c02dd62dd09c7a015f407d486489e3000b1b83fc9d9a557",
+      "modality": "mr",
+      "selection_rank": 12
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_123",
+      "image_sha256": "2ed648043b780cec73d8cb9c5146f3b7fdcd17c1f314f5ac96ce5fdf469e493b",
+      "kind": "image",
+      "mask_sha256": "bb3da30509efa4d7165edf527fb151449ace19deb09718f055653ac998daf97d",
+      "modality": "mr",
+      "selection_rank": 13
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_019",
+      "image_sha256": "c78f2fb12964e9aee54c2c52c34375090be6309c61a5e2843514e9eb672401d6",
+      "kind": "image",
+      "mask_sha256": "cf4ae2be9020c848a3d811cc7855e854c6583c000083c95eb23e0f86b2e99e63",
+      "modality": "mr",
+      "selection_rank": 14
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_317",
+      "image_sha256": "a6234e710e01df37e0cae12aade2ddd9a47401ce7fa8711f28a0e30062580c5e",
+      "kind": "image",
+      "mask_sha256": "6cd2e60aefd9d1a1c98055b9d481c42376c54d64a5939c2bab56e56bf20f8cbc",
+      "modality": "mr",
+      "selection_rank": 15
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_195",
+      "image_sha256": "aca973fc97170a5c24b0c5e1d9d2f474901b0b08c900b2ff5e8bb74d72028935",
+      "kind": "image",
+      "mask_sha256": "de95aeb99eee70036154eadc050591a7af3fb61e009cbe06c9eb85a27b38d5cb",
+      "modality": "mr",
+      "selection_rank": 16
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_180",
+      "image_sha256": "a01d67bdaee58d4c8174228d9db92cea056d5943681b522f311e5f16717267b7",
+      "kind": "image",
+      "mask_sha256": "29a5438cfaa63b6869ae57a87235bd63b1b91019be072b2d0dda8d2782600a32",
+      "modality": "mr",
+      "selection_rank": 17
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_305",
+      "image_sha256": "5c11dffcc73e37cefcb0ce5feb763c830cb514830f3660eaab2a587afba50b8e",
+      "kind": "image",
+      "mask_sha256": "761ad364305dface0d64c3df1eda2993fa17469708f071688c5694476f747ce3",
+      "modality": "mr",
+      "selection_rank": 18
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_269",
+      "image_sha256": "67427b1e3ed09edee536fc2a7409197b7ce11b0a8109cc9a9215ba0c7fe46a64",
+      "kind": "image",
+      "mask_sha256": "7a17ff7400fe94221a877f5156efe105723f225ae86917aa2c03664a3f7af420",
+      "modality": "mr",
+      "selection_rank": 19
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_298",
+      "image_sha256": "b9f6a740a40b8fa5bc008c3b45b7c70b2b0058c64a055657b20900eb0546a3a3",
+      "kind": "image",
+      "mask_sha256": "fc989f02b605026cb654033b5da41df5712b794b0b41a733456e80fd35c2b47a",
+      "modality": "mr",
+      "selection_rank": 20
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_067",
+      "image_sha256": "00df309f9e45c244405734011c830a1311b110e945406999c6922d49ccd1e5c2",
+      "kind": "image",
+      "mask_sha256": "ca96176879775f4d83605b73469abe83c48090f5ac67673d72aecc23ffe9c6e5",
+      "modality": "mr",
+      "selection_rank": 21
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_181",
+      "image_sha256": "8808c1fa98455029200fe4b927a80e23ae39b7f9e3e8e8c03fcfe767e4da9a93",
+      "kind": "image",
+      "mask_sha256": "a88afaced6da6d67762f390ec23edc94d6a3ffc6dc32f2c25d6e76b42da83a29",
+      "modality": "mr",
+      "selection_rank": 22
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_340",
+      "image_sha256": "9dcf47a3ab3f10a1ef0247329026f2839568cb12cd5b8b976f597d6b4f90c222",
+      "kind": "image",
+      "mask_sha256": "6053330729d12c026591f4b0a430dd0e752f2017a320256d1c884cdacf6c0316",
+      "modality": "mr",
+      "selection_rank": 23
+    },
+    {
+      "collection": "Task04_Hippocampus",
+      "id": "Task04_Hippocampus_hippocampus_177",
+      "image_sha256": "54add0bd8541b3cac85110fc7557819804ecba88e6eb48650dc8ad2acdf0284a",
+      "kind": "image",
+      "mask_sha256": "6420db93d9ddc70708694c1c2e0473ce4bf5b258b76d4afab2fe65683b172766",
+      "modality": "mr",
+      "selection_rank": 24
+    }
+  ],
+  "intention_to_evaluate_pairs": 72,
+  "mode": "coverage",
+  "native_planned_pairs": 72,
+  "native_threads": 1,
+  "not_native_planned_pairs": 0,
+  "provenance": {
+    "bound_files_sha256": {
+      "protocol/prospective_operational/coverage_freeze.json": "a6aa681e92833019bb13124d62e6094013ffd115384cc754c613a2e9afba2b37",
+      "protocol/prospective_operational/coverage_plan.json": "5cb2e34b41c2217f8dea91ddabd411f05478702b75222d530319826f0003a983",
+      "protocol/revision_2026-12/REVISION_PROTOCOL.md": "36a487de43183fd0a0bd66da45f43834a08c466ce6bb44829b128e0556662b9a",
+      "protocol/revision_2026-12/revision_freeze.json": "e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be",
+      "protocol/revision_2026-12/revision_protocol.json": "3ba9f915448a584dcd068ca7a58fece01a01176fbc682062ff101f4fe111f68b",
+      "protocol/sources/Task04_Hippocampus_dataset.json": "5ad98d4c7146d434badcdf4051d9ca98291056fc66083bee7904fdbceb0c356e",
+      "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06",
+      "scripts/revision_2026_12/revision_harness.py": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27"
+    },
+    "environment_pins": {
+      "file": "protocol/prospective_operational/coverage_freeze.json",
+      "sha256": "a6aa681e92833019bb13124d62e6094013ffd115384cc754c613a2e9afba2b37"
+    },
+    "harness_input_manifest_sha256": "b4329e2a6bde0de0b4ddbd3bfe95327e7b69bdebc904ad6cd3281939c07762ba",
+    "not_planned_record": {
+      "file": "results/revision_2026_12/E2e/plans/E2e_hippocampus_not_planned.json",
+      "sha256": "ce40041ff420c79807be7f79c915154e6244bc4b43469996fd5320e5590df39a"
+    },
+    "prepared_code_sha256": {
+      "scripts/revision_2026_12/e2e_prepare.py": "7c1eed55b3af43e0ffc0cc58db0ddd4091b78e5c92a0d0adb748ad3be4976700",
+      "scripts/revision_2026_12/preflight.py": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88",
+      "scripts/select_msd_validation.py": "e619e7b32c58f6a1ead5dbdaaccbbab1666c613c83ccbe488e18ba9a9d21a304"
+    },
+    "prepared_manifest_sha256": "080f9739008690a1e54858864956a68fc977cdadadfae0651cab60f0ab02e26d",
+    "prepared_receipt": {
+      "file": "results/revision_2026_12/E2e/hippocampus_prepared_receipt.json",
+      "sha256": "d69e92729eacedbf13f5f900753f2c6d14cc3d55f26d5ddd3bb4267777535f1d"
+    },
+    "prepared_records_sha256": {},
+    "workflows": {
+      "config_sha256": {
+        "cubic_2_mr": "178b3211a11b360bfd9ca7472da7f63d2bfdfaeaf830346235d76cfaf3a52e06",
+        "identity_mr": "0cdd4e187fda8840c3dd60df917dce1040f27fabe2b4ff7ca74a6a6a88488faa",
+        "linear_1p5_mr": "ce6fb861845095482367cc202dfc6cd1fd846d73408ba39543c465306e1ca461"
+      },
+      "copied": "the frozen configuration of this engine, unchanged",
+      "file": "protocol/prospective_operational/coverage_plan.json",
+      "sha256": "5cb2e34b41c2217f8dea91ddabd411f05478702b75222d530319826f0003a983"
+    }
+  },
+  "repeats": 1,
+  "revision": {
+    "collection": "Task04_Hippocampus",
+    "context_mm": null,
+    "engine": "pyradiomics",
+    "experiment": "E2",
+    "extent": "full_released_volume",
+    "flags": [],
+    "kind": "full_released_volume",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_implementation": "PyRadiomics receives the label natively in both arms; for MIRP the harness builds the binary mask from mask == label, so MIRP label handling is not exercised (Section 7.6).",
+    "not_planned": [],
+    "plan_id": "E2e_hippocampus_label2_pyradiomics",
+    "plan_set": "E2e_hippocampus",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "roi_label": 2,
+    "run_settings": {
+      "engine": "pyradiomics",
+      "environment": "ENV_PYR",
+      "execution": "up to 6 workers concurrently across controllers (Section 1.5 item 5); each controller runs its slots one at a time",
+      "harness": "scripts/revision_2026_12/revision_harness.py",
+      "harness_options": [
+        "--memory-cap-mib",
+        "12288",
+        "--label",
+        "2"
+      ],
+      "max_concurrent_workers": 6,
+      "memory_cap_mib": 12288,
+      "mode": "coverage",
+      "native_threads": 1,
+      "repeats": 1,
+      "retain_native_vectors": false,
+      "roi_label": 2,
+      "timeout_seconds_per_pair": 300,
+      "timeout_source": "the plan (timeout_seconds_per_pair); --timeout-seconds is not given",
+      "warmup_pairs_per_worker": 0
+    },
+    "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+    "units": [
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          33,
+          47,
+          34
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_320",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              18,
+              13,
+              11
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1054
+          },
+          "2": {
+            "bbox_extent": [
+              16,
+              23,
+              21
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1397
+          }
+        },
+        "selection_rank": 1,
+        "source_basename": "hippocampus_320.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_320",
+        "source_image_sha256": "2dc26e26ae7032f3247f1a5633a8252dd1e2c5dd5dbd09b3bd3164c7110950d2",
+        "source_mask_sha256": "bb90d6a3344ef513a50ef7946788e4cc72ea623739dd528a1295d705725195db"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          36,
+          50,
+          36
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_026",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              24,
+              17,
+              16
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1863
+          },
+          "2": {
+            "bbox_extent": [
+              22,
+              22,
+              19
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1765
+          }
+        },
+        "selection_rank": 2,
+        "source_basename": "hippocampus_026.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_026",
+        "source_image_sha256": "decefd23f06e2dd420adfc86ed82917a04b87d04a69c49ed3b010b0cf1777900",
+        "source_mask_sha256": "9cac32faccd6ce9fb479d3fc5d5e4174a343cefd38a5a49aaec55744d1366b49"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          34,
+          51,
+          33
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_257",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              20,
+              15,
+              13
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1188
+          },
+          "2": {
+            "bbox_extent": [
+              23,
+              25,
+              17
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1675
+          }
+        },
+        "selection_rank": 3,
+        "source_basename": "hippocampus_257.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_257",
+        "source_image_sha256": "ff257ef42b74eb3e0872356e44663079aaf1955cf847c4f96a5abe7ccfc4d83a",
+        "source_mask_sha256": "f7ec1b41cab50820d0565e12a4f56c2df0288ff4c1e6600642a30c0310751fbd"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          35,
+          55,
+          32
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_087",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              19,
+              18,
+              14
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1933
+          },
+          "2": {
+            "bbox_extent": [
+              17,
+              26,
+              19
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1774
+          }
+        },
+        "selection_rank": 4,
+        "source_basename": "hippocampus_087.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_087",
+        "source_image_sha256": "b302c32408f5af7a92cec2625e879c16069ecc55b0d55cbd202d6cbccbd0ba41",
+        "source_mask_sha256": "ba9a57a03305e6b54e19d2dcce30a12c517927d07566fb9b2669d51958917a37"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          36,
+          48,
+          37
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_045",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              20,
+              15,
+              13
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1246
+          },
+          "2": {
+            "bbox_extent": [
+              25,
+              23,
+              23
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1622
+          }
+        },
+        "selection_rank": 5,
+        "source_basename": "hippocampus_045.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_045",
+        "source_image_sha256": "01a820648474f97634f51b8a84ec2d81eee696c38a9ca227a4646c65256f13e3",
+        "source_mask_sha256": "94efaf9b3bb8849245fb0645b2347496f0b444b8ddae816db3d05a04d0704e34"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          36,
+          49,
+          31
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_166",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              19,
+              13,
+              13
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1402
+          },
+          "2": {
+            "bbox_extent": [
+              20,
+              24,
+              18
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1625
+          }
+        },
+        "selection_rank": 6,
+        "source_basename": "hippocampus_166.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_166",
+        "source_image_sha256": "0a06c8c2517e6769f456440356edfd4285cb3e40c6bb86649266640e5fa562e7",
+        "source_mask_sha256": "c3af459329a2851b3e444e796260ec9bbedacb022ab67c19b2618eeb24f5d164"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          35,
+          53,
+          30
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_189",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              21,
+              17,
+              13
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1781
+          },
+          "2": {
+            "bbox_extent": [
+              21,
+              24,
+              17
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1674
+          }
+        },
+        "selection_rank": 7,
+        "source_basename": "hippocampus_189.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_189",
+        "source_image_sha256": "d2c5797d19f77fc35b868efa1a88e5352176742741c9f7ec93cfd74ae22b43f5",
+        "source_mask_sha256": "0c9a5e6889806dbc3e212e1064f604665e24400ff73e2a1dd0c118bd21339929"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          32,
+          45,
+          41
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_143",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              20,
+              13,
+              14
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1193
+          },
+          "2": {
+            "bbox_extent": [
+              15,
+              19,
+              24
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1204
+          }
+        },
+        "selection_rank": 8,
+        "source_basename": "hippocampus_143.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_143",
+        "source_image_sha256": "b8960bc8939f37323dfa2aad8be2d93382fbec8ddf16ab46a62dcdae2bd4b23f",
+        "source_mask_sha256": "0fd286fdae4b79bf8bfa80e370f37475f6d908ceed98ea6614137413f440f875"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          34,
+          52,
+          40
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_052",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              22,
+              18,
+              16
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1847
+          },
+          "2": {
+            "bbox_extent": [
+              18,
+              23,
+              22
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1514
+          }
+        },
+        "selection_rank": 9,
+        "source_basename": "hippocampus_052.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_052",
+        "source_image_sha256": "312e7ca5227682207799bf8d827996851ae9b5c6c8defd4b72935b8e74fb98f1",
+        "source_mask_sha256": "77ec4c3c022328fedf999254d830440e8f058594c94d86cc549d16ff93ae4948"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          37,
+          47,
+          42
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_074",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              19,
+              15,
+              15
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1438
+          },
+          "2": {
+            "bbox_extent": [
+              20,
+              18,
+              23
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1562
+          }
+        },
+        "selection_rank": 10,
+        "source_basename": "hippocampus_074.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_074",
+        "source_image_sha256": "da0492da6ea305d106f4bfcff66a3ee26ad03156c42708496d29528df9e7523e",
+        "source_mask_sha256": "091008cd28ac833c785decc9869386ee977f0d259f1d84eec7147ee283dfe079"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          38,
+          55,
+          40
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_368",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              25,
+              20,
+              18
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 2593
+          },
+          "2": {
+            "bbox_extent": [
+              23,
+              26,
+              22
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1808
+          }
+        },
+        "selection_rank": 11,
+        "source_basename": "hippocampus_368.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_368",
+        "source_image_sha256": "9efbab7df0ef28d8a8736003698d806be2605a52cbeca0fcc87842bf9ab08866",
+        "source_mask_sha256": "e35bb65d211bd41399a79aa2a911dec78dfcb8277f1cdf0baca06cd54a3fb2f0"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          34,
+          49,
+          35
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_373",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              24,
+              15,
+              15
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1882
+          },
+          "2": {
+            "bbox_extent": [
+              20,
+              24,
+              21
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1807
+          }
+        },
+        "selection_rank": 12,
+        "source_basename": "hippocampus_373.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_373",
+        "source_image_sha256": "653744b6c9b6e77cbe242569fc49d856a24df7edc4ae517af030586e9d26411b",
+        "source_mask_sha256": "40ca56b4a881e34d4c02dd62dd09c7a015f407d486489e3000b1b83fc9d9a557"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          32,
+          53,
+          38
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_123",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              19,
+              18,
+              14
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1712
+          },
+          "2": {
+            "bbox_extent": [
+              16,
+              24,
+              20
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1517
+          }
+        },
+        "selection_rank": 13,
+        "source_basename": "hippocampus_123.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_123",
+        "source_image_sha256": "2ed648043b780cec73d8cb9c5146f3b7fdcd17c1f314f5ac96ce5fdf469e493b",
+        "source_mask_sha256": "bb3da30509efa4d7165edf527fb151449ace19deb09718f055653ac998daf97d"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          36,
+          47,
+          41
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_019",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              23,
+              15,
+              15
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1888
+          },
+          "2": {
+            "bbox_extent": [
+              19,
+              22,
+              22
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1468
+          }
+        },
+        "selection_rank": 14,
+        "source_basename": "hippocampus_019.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_019",
+        "source_image_sha256": "c78f2fb12964e9aee54c2c52c34375090be6309c61a5e2843514e9eb672401d6",
+        "source_mask_sha256": "cf4ae2be9020c848a3d811cc7855e854c6583c000083c95eb23e0f86b2e99e63"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          33,
+          51,
+          34
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_317",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              21,
+              21,
+              14
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1656
+          },
+          "2": {
+            "bbox_extent": [
+              22,
+              21,
+              17
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1629
+          }
+        },
+        "selection_rank": 15,
+        "source_basename": "hippocampus_317.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_317",
+        "source_image_sha256": "a6234e710e01df37e0cae12aade2ddd9a47401ce7fa8711f28a0e30062580c5e",
+        "source_mask_sha256": "6cd2e60aefd9d1a1c98055b9d481c42376c54d64a5939c2bab56e56bf20f8cbc"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          33,
+          53,
+          28
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_195",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              20,
+              19,
+              12
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1831
+          },
+          "2": {
+            "bbox_extent": [
+              21,
+              25,
+              15
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1830
+          }
+        },
+        "selection_rank": 16,
+        "source_basename": "hippocampus_195.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_195",
+        "source_image_sha256": "aca973fc97170a5c24b0c5e1d9d2f474901b0b08c900b2ff5e8bb74d72028935",
+        "source_mask_sha256": "de95aeb99eee70036154eadc050591a7af3fb61e009cbe06c9eb85a27b38d5cb"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          37,
+          45,
+          36
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_180",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              21,
+              15,
+              13
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1397
+          },
+          "2": {
+            "bbox_extent": [
+              19,
+              20,
+              19
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1281
+          }
+        },
+        "selection_rank": 17,
+        "source_basename": "hippocampus_180.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_180",
+        "source_image_sha256": "a01d67bdaee58d4c8174228d9db92cea056d5943681b522f311e5f16717267b7",
+        "source_mask_sha256": "29a5438cfaa63b6869ae57a87235bd63b1b91019be072b2d0dda8d2782600a32"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          34,
+          49,
+          30
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_305",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              22,
+              19,
+              12
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1649
+          },
+          "2": {
+            "bbox_extent": [
+              23,
+              22,
+              16
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1380
+          }
+        },
+        "selection_rank": 18,
+        "source_basename": "hippocampus_305.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_305",
+        "source_image_sha256": "5c11dffcc73e37cefcb0ce5feb763c830cb514830f3660eaab2a587afba50b8e",
+        "source_mask_sha256": "761ad364305dface0d64c3df1eda2993fa17469708f071688c5694476f747ce3"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          35,
+          49,
+          37
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_269",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              21,
+              17,
+              15
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1725
+          },
+          "2": {
+            "bbox_extent": [
+              22,
+              23,
+              19
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1714
+          }
+        },
+        "selection_rank": 19,
+        "source_basename": "hippocampus_269.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_269",
+        "source_image_sha256": "67427b1e3ed09edee536fc2a7409197b7ce11b0a8109cc9a9215ba0c7fe46a64",
+        "source_mask_sha256": "7a17ff7400fe94221a877f5156efe105723f225ae86917aa2c03664a3f7af420"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          37,
+          50,
+          33
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_298",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              24,
+              18,
+              14
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1798
+          },
+          "2": {
+            "bbox_extent": [
+              21,
+              23,
+              17
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1059
+          }
+        },
+        "selection_rank": 20,
+        "source_basename": "hippocampus_298.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_298",
+        "source_image_sha256": "b9f6a740a40b8fa5bc008c3b45b7c70b2b0058c64a055657b20900eb0546a3a3",
+        "source_mask_sha256": "fc989f02b605026cb654033b5da41df5712b794b0b41a733456e80fd35c2b47a"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          36,
+          42,
+          41
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_067",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              21,
+              14,
+              16
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1521
+          },
+          "2": {
+            "bbox_extent": [
+              17,
+              16,
+              21
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1290
+          }
+        },
+        "selection_rank": 21,
+        "source_basename": "hippocampus_067.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_067",
+        "source_image_sha256": "00df309f9e45c244405734011c830a1311b110e945406999c6922d49ccd1e5c2",
+        "source_mask_sha256": "ca96176879775f4d83605b73469abe83c48090f5ac67673d72aecc23ffe9c6e5"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          33,
+          49,
+          40
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_181",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              21,
+              16,
+              16
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1963
+          },
+          "2": {
+            "bbox_extent": [
+              19,
+              22,
+              22
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1729
+          }
+        },
+        "selection_rank": 22,
+        "source_basename": "hippocampus_181.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_181",
+        "source_image_sha256": "8808c1fa98455029200fe4b927a80e23ae39b7f9e3e8e8c03fcfe767e4da9a93",
+        "source_mask_sha256": "a88afaced6da6d67762f390ec23edc94d6a3ffc6dc32f2c25d6e76b42da83a29"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          35,
+          46,
+          38
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_340",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              23,
+              16,
+              15
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1592
+          },
+          "2": {
+            "bbox_extent": [
+              26,
+              22,
+              21
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1618
+          }
+        },
+        "selection_rank": 23,
+        "source_basename": "hippocampus_340.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_340",
+        "source_image_sha256": "9dcf47a3ab3f10a1ef0247329026f2839568cb12cd5b8b976f597d6b4f90c222",
+        "source_mask_sha256": "6053330729d12c026591f4b0a430dd0e752f2017a320256d1c884cdacf6c0316"
+      },
+      {
+        "collection": "Task04_Hippocampus",
+        "context_mm": null,
+        "extent": "full_released_volume",
+        "header_dimensions": [
+          33,
+          44,
+          40
+        ],
+        "input_id": "Task04_Hippocampus_hippocampus_177",
+        "labels": {
+          "1": {
+            "bbox_extent": [
+              18,
+              13,
+              13
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1054
+          },
+          "2": {
+            "bbox_extent": [
+              18,
+              22,
+              25
+            ],
+            "eligible": true,
+            "reason_code": null,
+            "voxels": 1539
+          }
+        },
+        "selection_rank": 24,
+        "source_basename": "hippocampus_177.nii.gz",
+        "source_id": "Task04_Hippocampus_hippocampus_177",
+        "source_image_sha256": "54add0bd8541b3cac85110fc7557819804ecba88e6eb48650dc8ad2acdf0284a",
+        "source_mask_sha256": "6420db93d9ddc70708694c1c2e0473ce4bf5b258b76d4afab2fe65683b172766"
+      }
+    ]
+  },
+  "schema_version": "operational-benchmark-1",
+  "timeout_seconds_per_pair": 300,
+  "warmup_pairs_per_worker": 0,
+  "workflows": [
+    {
+      "configs": {
+        "pyradiomics": {
+          "imageType": {
+            "Original": {}
+          },
+          "setting": {
+            "binCount": 32
+          }
+        }
+      },
+      "id": "identity_mr",
+      "modalities": [
+        "mr"
+      ]
+    },
+    {
+      "configs": {
+        "pyradiomics": {
+          "imageType": {
+            "Original": {}
+          },
+          "setting": {
+            "binCount": 32,
+            "interpolator": "sitkLinear",
+            "resampledPixelSpacing": [
+              1.5,
+              1.5,
+              1.5
+            ]
+          }
+        }
+      },
+      "id": "linear_1p5_mr",
+      "modalities": [
+        "mr"
+      ]
+    },
+    {
+      "configs": {
+        "pyradiomics": {
+          "imageType": {
+            "Original": {}
+          },
+          "setting": {
+            "binCount": 32,
+            "interpolator": "sitkBSpline",
+            "resampledPixelSpacing": [
+              2.0,
+              2.0,
+              2.0
+            ]
+          }
+        }
+      },
+      "id": "cubic_2_mr",
+      "modalities": [
+        "mr"
+      ]
+    }
+  ]
+}

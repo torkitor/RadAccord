@@ -1,0 +1,108 @@
+{
+ "accessed_utc": "2026-12-06T07:05:04.348576+00:00",
+ "archive_file": "Task05_Prostate.tar",
+ "arm": "E2e_prostate",
+ "attempt": 1,
+ "bytes": 239839232,
+ "collection": "Task05_Prostate",
+ "completed_utc": "2026-12-06T07:05:30.311379+00:00",
+ "deviation": null,
+ "earlier_attempts": [],
+ "error_type": null,
+ "exposure": "never used by this project",
+ "http_status": 200,
+ "kept_file": {
+  "bytes": 239839232,
+  "file": "Task05_Prostate.tar",
+  "md5": "35138f08b1efaef89d7424d2bcc928db",
+  "sha256": "8cbbd7147691109b880ff8774eb6ab26704b1be0935482e7996a36a4ed31ec79"
+ },
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "md5": "35138f08b1efaef89d7424d2bcc928db",
+ "md5_equal": true,
+ "md5_expected": "35138f08b1efaef89d7424d2bcc928db",
+ "mode": "study",
+ "power_state": {
+  "end": {
+   "ac_line": "online",
+   "available": true,
+   "battery_percent": 100,
+   "battery_saver": false,
+   "power_mode_overlay": {
+    "guid": "ded574b5-45a0-4f42-8737-46345c09c238",
+    "name": "Best performance"
+   },
+   "power_scheme": {
+    "guid": "27fa6203-3987-4dcc-918d-748559d549ec",
+    "name": "custom"
+   },
+   "utc": "2026-12-06T07:05:30.916438+00:00"
+  },
+  "start": {
+   "ac_line": "online",
+   "available": true,
+   "battery_percent": 100,
+   "battery_saver": false,
+   "power_mode_overlay": {
+    "guid": "ded574b5-45a0-4f42-8737-46345c09c238",
+    "name": "Best performance"
+   },
+   "power_scheme": {
+    "guid": "27fa6203-3987-4dcc-918d-748559d549ec",
+    "name": "custom"
+   },
+   "utc": "2026-12-06T07:05:03.786838+00:00"
+  }
+ },
+ "preflight": {
+  "code_commit": "b6d429f5a0e13d9028c8a25710f235f5d9ac9507",
+  "passed": true,
+  "preparation_readings_recorded_in": "D10",
+  "preparation_readings_sha256": "1fe7bf02a42ed9477447cb507af86403bed3aaa079e6bc169f1e199fd0e6bae6",
+  "record": "prostate_download_preflight_20261206T070503778806Z.json",
+  "record_sha256": "72547f4dad20971eb6f97a41b5abaa9bb8ba5f78a09f2c483100153c953f104c"
+ },
+ "protocol_checks": {
+  "eligibility_thresholds": true,
+  "labels": true,
+  "md5": true,
+  "monai_commit": true,
+  "monai_record": true,
+  "t2_rule": true,
+  "url": true
+ },
+ "protocol_id": "radaccord-revision-2026-12",
+ "protocol_section": "7.6",
+ "reason_code": null,
+ "request": {
+  "cookies_or_credentials": "none",
+  "headers_set": {
+   "User-Agent": "radaccord-revision-download/1"
+  },
+  "library": "urllib.request of Python 3.13.17",
+  "method": "GET",
+  "personal_data_sent": false,
+  "proxy": "system default",
+  "redirects": "refused",
+  "retries": 0
+ },
+ "response_headers": {
+  "Content-Length": "239839232",
+  "ETag": "\"db8d37ca8a0acb20f0e6f044dc000d99-29\"",
+  "Last-Modified": "Fri, 14 Aug 2020 09:11:06 GMT"
+ },
+ "rule": "The MD5 is binding. On a mismatch the step stops; there is no retry and no other mirror. Any second attempt is a recorded deviation.",
+ "run_attempt": {
+  "deviation": null,
+  "follows": null,
+  "kind": "first",
+  "number": 1
+ },
+ "schema": "radaccord-revision-e2e-download-1",
+ "scoping_head_request_bytes_informational": 239839232,
+ "sha256": "8cbbd7147691109b880ff8774eb6ab26704b1be0935482e7996a36a4ed31ec79",
+ "status": "verified",
+ "step": "prostate-download",
+ "url": "https://msd-for-monai.s3-us-west-2.amazonaws.com/Task05_Prostate.tar",
+ "url_source": "MSD AWS mirror listed in MONAI commit 20df60253d364be69601114adae3bd609e0cb6f6 (protocol Section 7.6)"
+}

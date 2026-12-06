@@ -1,0 +1,2724 @@
+{
+ "arm": "E2e_hippocampus",
+ "code_sha256": {
+  "scripts/revision_2026_12/e2e_prepare.py": "7c1eed55b3af43e0ffc0cc58db0ddd4091b78e5c92a0d0adb748ad3be4976700",
+  "scripts/revision_2026_12/preflight.py": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88",
+  "scripts/select_msd_validation.py": "e619e7b32c58f6a1ead5dbdaaccbbab1666c613c83ccbe488e18ba9a9d21a304"
+ },
+ "created_utc": "2026-12-06T07:05:02.262576+00:00",
+ "schema": "radaccord-revision-e2-prepared-1",
+ "sources": [
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_320",
+   "image_sha256": "2dc26e26ae7032f3247f1a5633a8252dd1e2c5dd5dbd09b3bd3164c7110950d2",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      18,
+      13,
+      11
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1054
+    },
+    "2": {
+     "bbox_extent": [
+      16,
+      23,
+      21
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1397
+    }
+   },
+   "mask_sha256": "bb90d6a3344ef513a50ef7946788e4cc72ea623739dd528a1295d705725195db",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 1,
+   "source_basename": "hippocampus_320.nii.gz",
+   "source_image_sha256": "2dc26e26ae7032f3247f1a5633a8252dd1e2c5dd5dbd09b3bd3164c7110950d2",
+   "source_mask_sha256": "bb90d6a3344ef513a50ef7946788e4cc72ea623739dd528a1295d705725195db",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "uint8",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       33,
+       47,
+       34
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       33,
+       47,
+       34
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 1,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "02cf4e77e5e4833905a2838ce051ec3769463474a2d4efd37cf8b954261e63e3",
+     "selection_key": "02cf4e77e5e4833905a2838ce051ec3769463474a2d4efd37cf8b954261e63e3"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_026",
+   "image_sha256": "decefd23f06e2dd420adfc86ed82917a04b87d04a69c49ed3b010b0cf1777900",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      24,
+      17,
+      16
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1863
+    },
+    "2": {
+     "bbox_extent": [
+      22,
+      22,
+      19
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1765
+    }
+   },
+   "mask_sha256": "9cac32faccd6ce9fb479d3fc5d5e4174a343cefd38a5a49aaec55744d1366b49",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 2,
+   "source_basename": "hippocampus_026.nii.gz",
+   "source_image_sha256": "decefd23f06e2dd420adfc86ed82917a04b87d04a69c49ed3b010b0cf1777900",
+   "source_mask_sha256": "9cac32faccd6ce9fb479d3fc5d5e4174a343cefd38a5a49aaec55744d1366b49",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       36,
+       50,
+       36
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       36,
+       50,
+       36
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 2,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "0348d8e8b208a1f5ab49b94369e254535eb9f9d5745d160a1c2d9949b9a2da5f",
+     "selection_key": "0348d8e8b208a1f5ab49b94369e254535eb9f9d5745d160a1c2d9949b9a2da5f"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_257",
+   "image_sha256": "ff257ef42b74eb3e0872356e44663079aaf1955cf847c4f96a5abe7ccfc4d83a",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      20,
+      15,
+      13
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1188
+    },
+    "2": {
+     "bbox_extent": [
+      23,
+      25,
+      17
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1675
+    }
+   },
+   "mask_sha256": "f7ec1b41cab50820d0565e12a4f56c2df0288ff4c1e6600642a30c0310751fbd",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 3,
+   "source_basename": "hippocampus_257.nii.gz",
+   "source_image_sha256": "ff257ef42b74eb3e0872356e44663079aaf1955cf847c4f96a5abe7ccfc4d83a",
+   "source_mask_sha256": "f7ec1b41cab50820d0565e12a4f56c2df0288ff4c1e6600642a30c0310751fbd",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       34,
+       51,
+       33
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       34,
+       51,
+       33
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 3,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "073291b1c13adca7b557603768c90ee2ca49b5d318921cb22af64ed63db67684",
+     "selection_key": "073291b1c13adca7b557603768c90ee2ca49b5d318921cb22af64ed63db67684"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_087",
+   "image_sha256": "b302c32408f5af7a92cec2625e879c16069ecc55b0d55cbd202d6cbccbd0ba41",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      19,
+      18,
+      14
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1933
+    },
+    "2": {
+     "bbox_extent": [
+      17,
+      26,
+      19
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1774
+    }
+   },
+   "mask_sha256": "ba9a57a03305e6b54e19d2dcce30a12c517927d07566fb9b2669d51958917a37",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 4,
+   "source_basename": "hippocampus_087.nii.gz",
+   "source_image_sha256": "b302c32408f5af7a92cec2625e879c16069ecc55b0d55cbd202d6cbccbd0ba41",
+   "source_mask_sha256": "ba9a57a03305e6b54e19d2dcce30a12c517927d07566fb9b2669d51958917a37",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "uint8",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       35,
+       55,
+       32
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       35,
+       55,
+       32
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 4,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "07777d967632763bdb487555395e5d3a69945470d2c5561217b5ae918f9d7414",
+     "selection_key": "07777d967632763bdb487555395e5d3a69945470d2c5561217b5ae918f9d7414"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_045",
+   "image_sha256": "01a820648474f97634f51b8a84ec2d81eee696c38a9ca227a4646c65256f13e3",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      20,
+      15,
+      13
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1246
+    },
+    "2": {
+     "bbox_extent": [
+      25,
+      23,
+      23
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1622
+    }
+   },
+   "mask_sha256": "94efaf9b3bb8849245fb0645b2347496f0b444b8ddae816db3d05a04d0704e34",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 5,
+   "source_basename": "hippocampus_045.nii.gz",
+   "source_image_sha256": "01a820648474f97634f51b8a84ec2d81eee696c38a9ca227a4646c65256f13e3",
+   "source_mask_sha256": "94efaf9b3bb8849245fb0645b2347496f0b444b8ddae816db3d05a04d0704e34",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       36,
+       48,
+       37
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       36,
+       48,
+       37
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 5,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "078e8b2f5bff73a8d840b4040266b55d728d90b07beb8388eb49ea65f92ccce9",
+     "selection_key": "078e8b2f5bff73a8d840b4040266b55d728d90b07beb8388eb49ea65f92ccce9"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_166",
+   "image_sha256": "0a06c8c2517e6769f456440356edfd4285cb3e40c6bb86649266640e5fa562e7",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      19,
+      13,
+      13
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1402
+    },
+    "2": {
+     "bbox_extent": [
+      20,
+      24,
+      18
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1625
+    }
+   },
+   "mask_sha256": "c3af459329a2851b3e444e796260ec9bbedacb022ab67c19b2618eeb24f5d164",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 6,
+   "source_basename": "hippocampus_166.nii.gz",
+   "source_image_sha256": "0a06c8c2517e6769f456440356edfd4285cb3e40c6bb86649266640e5fa562e7",
+   "source_mask_sha256": "c3af459329a2851b3e444e796260ec9bbedacb022ab67c19b2618eeb24f5d164",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "uint8",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       36,
+       49,
+       31
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       36,
+       49,
+       31
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 6,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "098d5ea9ecbe2e57897d135741aaa49174d55e846b8a3e88e3c4929a2db63800",
+     "selection_key": "098d5ea9ecbe2e57897d135741aaa49174d55e846b8a3e88e3c4929a2db63800"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_189",
+   "image_sha256": "d2c5797d19f77fc35b868efa1a88e5352176742741c9f7ec93cfd74ae22b43f5",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      21,
+      17,
+      13
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1781
+    },
+    "2": {
+     "bbox_extent": [
+      21,
+      24,
+      17
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1674
+    }
+   },
+   "mask_sha256": "0c9a5e6889806dbc3e212e1064f604665e24400ff73e2a1dd0c118bd21339929",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 7,
+   "source_basename": "hippocampus_189.nii.gz",
+   "source_image_sha256": "d2c5797d19f77fc35b868efa1a88e5352176742741c9f7ec93cfd74ae22b43f5",
+   "source_mask_sha256": "0c9a5e6889806dbc3e212e1064f604665e24400ff73e2a1dd0c118bd21339929",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       35,
+       53,
+       30
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       35,
+       53,
+       30
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 7,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "09f47a9e354c916847a073d22c5b9d672790d5dfb13c116b58a37526160921f4",
+     "selection_key": "09f47a9e354c916847a073d22c5b9d672790d5dfb13c116b58a37526160921f4"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_143",
+   "image_sha256": "b8960bc8939f37323dfa2aad8be2d93382fbec8ddf16ab46a62dcdae2bd4b23f",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      20,
+      13,
+      14
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1193
+    },
+    "2": {
+     "bbox_extent": [
+      15,
+      19,
+      24
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1204
+    }
+   },
+   "mask_sha256": "0fd286fdae4b79bf8bfa80e370f37475f6d908ceed98ea6614137413f440f875",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 8,
+   "source_basename": "hippocampus_143.nii.gz",
+   "source_image_sha256": "b8960bc8939f37323dfa2aad8be2d93382fbec8ddf16ab46a62dcdae2bd4b23f",
+   "source_mask_sha256": "0fd286fdae4b79bf8bfa80e370f37475f6d908ceed98ea6614137413f440f875",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "uint8",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       32,
+       45,
+       41
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       32,
+       45,
+       41
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 8,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "0a025d59e4cecb0e854fd80a7a7183dab20b2f2a3c857c6ef3d02a9d9898c0a8",
+     "selection_key": "0a025d59e4cecb0e854fd80a7a7183dab20b2f2a3c857c6ef3d02a9d9898c0a8"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_052",
+   "image_sha256": "312e7ca5227682207799bf8d827996851ae9b5c6c8defd4b72935b8e74fb98f1",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      22,
+      18,
+      16
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1847
+    },
+    "2": {
+     "bbox_extent": [
+      18,
+      23,
+      22
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1514
+    }
+   },
+   "mask_sha256": "77ec4c3c022328fedf999254d830440e8f058594c94d86cc549d16ff93ae4948",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 9,
+   "source_basename": "hippocampus_052.nii.gz",
+   "source_image_sha256": "312e7ca5227682207799bf8d827996851ae9b5c6c8defd4b72935b8e74fb98f1",
+   "source_mask_sha256": "77ec4c3c022328fedf999254d830440e8f058594c94d86cc549d16ff93ae4948",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       34,
+       52,
+       40
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       34,
+       52,
+       40
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 9,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "0c34a65c698c19f50a4ca93b03efec7b654abd921dc37becb1d2e508f8ef5b59",
+     "selection_key": "0c34a65c698c19f50a4ca93b03efec7b654abd921dc37becb1d2e508f8ef5b59"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_074",
+   "image_sha256": "da0492da6ea305d106f4bfcff66a3ee26ad03156c42708496d29528df9e7523e",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      19,
+      15,
+      15
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1438
+    },
+    "2": {
+     "bbox_extent": [
+      20,
+      18,
+      23
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1562
+    }
+   },
+   "mask_sha256": "091008cd28ac833c785decc9869386ee977f0d259f1d84eec7147ee283dfe079",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 10,
+   "source_basename": "hippocampus_074.nii.gz",
+   "source_image_sha256": "da0492da6ea305d106f4bfcff66a3ee26ad03156c42708496d29528df9e7523e",
+   "source_mask_sha256": "091008cd28ac833c785decc9869386ee977f0d259f1d84eec7147ee283dfe079",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       37,
+       47,
+       42
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       37,
+       47,
+       42
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 10,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "0c493788aec4599a74e74ce5f0bd3c3b41792b0cf571b41224d43aaa78b6ef36",
+     "selection_key": "0c493788aec4599a74e74ce5f0bd3c3b41792b0cf571b41224d43aaa78b6ef36"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_368",
+   "image_sha256": "9efbab7df0ef28d8a8736003698d806be2605a52cbeca0fcc87842bf9ab08866",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      25,
+      20,
+      18
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 2593
+    },
+    "2": {
+     "bbox_extent": [
+      23,
+      26,
+      22
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1808
+    }
+   },
+   "mask_sha256": "e35bb65d211bd41399a79aa2a911dec78dfcb8277f1cdf0baca06cd54a3fb2f0",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 11,
+   "source_basename": "hippocampus_368.nii.gz",
+   "source_image_sha256": "9efbab7df0ef28d8a8736003698d806be2605a52cbeca0fcc87842bf9ab08866",
+   "source_mask_sha256": "e35bb65d211bd41399a79aa2a911dec78dfcb8277f1cdf0baca06cd54a3fb2f0",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       38,
+       55,
+       40
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       38,
+       55,
+       40
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 11,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "0de1986fe0ebfb84fc1fd51bbc5820fa919b332e1e57eb9fed5ebf7a9aca0102",
+     "selection_key": "0de1986fe0ebfb84fc1fd51bbc5820fa919b332e1e57eb9fed5ebf7a9aca0102"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_373",
+   "image_sha256": "653744b6c9b6e77cbe242569fc49d856a24df7edc4ae517af030586e9d26411b",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      24,
+      15,
+      15
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1882
+    },
+    "2": {
+     "bbox_extent": [
+      20,
+      24,
+      21
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1807
+    }
+   },
+   "mask_sha256": "40ca56b4a881e34d4c02dd62dd09c7a015f407d486489e3000b1b83fc9d9a557",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 12,
+   "source_basename": "hippocampus_373.nii.gz",
+   "source_image_sha256": "653744b6c9b6e77cbe242569fc49d856a24df7edc4ae517af030586e9d26411b",
+   "source_mask_sha256": "40ca56b4a881e34d4c02dd62dd09c7a015f407d486489e3000b1b83fc9d9a557",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       34,
+       49,
+       35
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       34,
+       49,
+       35
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 12,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "0e16d0f8959731d19268a2a3be3ccb7faa887f66de0a25597381f2197b857d87",
+     "selection_key": "0e16d0f8959731d19268a2a3be3ccb7faa887f66de0a25597381f2197b857d87"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_123",
+   "image_sha256": "2ed648043b780cec73d8cb9c5146f3b7fdcd17c1f314f5ac96ce5fdf469e493b",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      19,
+      18,
+      14
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1712
+    },
+    "2": {
+     "bbox_extent": [
+      16,
+      24,
+      20
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1517
+    }
+   },
+   "mask_sha256": "bb3da30509efa4d7165edf527fb151449ace19deb09718f055653ac998daf97d",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 13,
+   "source_basename": "hippocampus_123.nii.gz",
+   "source_image_sha256": "2ed648043b780cec73d8cb9c5146f3b7fdcd17c1f314f5ac96ce5fdf469e493b",
+   "source_mask_sha256": "bb3da30509efa4d7165edf527fb151449ace19deb09718f055653ac998daf97d",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "uint8",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       32,
+       53,
+       38
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       32,
+       53,
+       38
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 13,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "0eddccb0295d0765ef78a9e0ac87706693b17a378ff834e5d6046e3cdbe30c19",
+     "selection_key": "0eddccb0295d0765ef78a9e0ac87706693b17a378ff834e5d6046e3cdbe30c19"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_019",
+   "image_sha256": "c78f2fb12964e9aee54c2c52c34375090be6309c61a5e2843514e9eb672401d6",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      23,
+      15,
+      15
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1888
+    },
+    "2": {
+     "bbox_extent": [
+      19,
+      22,
+      22
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1468
+    }
+   },
+   "mask_sha256": "cf4ae2be9020c848a3d811cc7855e854c6583c000083c95eb23e0f86b2e99e63",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 14,
+   "source_basename": "hippocampus_019.nii.gz",
+   "source_image_sha256": "c78f2fb12964e9aee54c2c52c34375090be6309c61a5e2843514e9eb672401d6",
+   "source_mask_sha256": "cf4ae2be9020c848a3d811cc7855e854c6583c000083c95eb23e0f86b2e99e63",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       36,
+       47,
+       41
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       36,
+       47,
+       41
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 14,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "1044660f26701d32892c274a8878c45915804b8c81241d269c7192ead4cb676a",
+     "selection_key": "1044660f26701d32892c274a8878c45915804b8c81241d269c7192ead4cb676a"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_317",
+   "image_sha256": "a6234e710e01df37e0cae12aade2ddd9a47401ce7fa8711f28a0e30062580c5e",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      21,
+      21,
+      14
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1656
+    },
+    "2": {
+     "bbox_extent": [
+      22,
+      21,
+      17
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1629
+    }
+   },
+   "mask_sha256": "6cd2e60aefd9d1a1c98055b9d481c42376c54d64a5939c2bab56e56bf20f8cbc",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 15,
+   "source_basename": "hippocampus_317.nii.gz",
+   "source_image_sha256": "a6234e710e01df37e0cae12aade2ddd9a47401ce7fa8711f28a0e30062580c5e",
+   "source_mask_sha256": "6cd2e60aefd9d1a1c98055b9d481c42376c54d64a5939c2bab56e56bf20f8cbc",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       33,
+       51,
+       34
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       33,
+       51,
+       34
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 15,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "119d4ec163fcd2e2d2380e550fb30cb1e2744917ca95b5de16c496c998de6037",
+     "selection_key": "119d4ec163fcd2e2d2380e550fb30cb1e2744917ca95b5de16c496c998de6037"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_195",
+   "image_sha256": "aca973fc97170a5c24b0c5e1d9d2f474901b0b08c900b2ff5e8bb74d72028935",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      20,
+      19,
+      12
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1831
+    },
+    "2": {
+     "bbox_extent": [
+      21,
+      25,
+      15
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1830
+    }
+   },
+   "mask_sha256": "de95aeb99eee70036154eadc050591a7af3fb61e009cbe06c9eb85a27b38d5cb",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 16,
+   "source_basename": "hippocampus_195.nii.gz",
+   "source_image_sha256": "aca973fc97170a5c24b0c5e1d9d2f474901b0b08c900b2ff5e8bb74d72028935",
+   "source_mask_sha256": "de95aeb99eee70036154eadc050591a7af3fb61e009cbe06c9eb85a27b38d5cb",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       33,
+       53,
+       28
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       33,
+       53,
+       28
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 16,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "13b9c7ed80f1585507d83bc8a4cb46a2a29886636da656be3a1888d09bb386f7",
+     "selection_key": "13b9c7ed80f1585507d83bc8a4cb46a2a29886636da656be3a1888d09bb386f7"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_180",
+   "image_sha256": "a01d67bdaee58d4c8174228d9db92cea056d5943681b522f311e5f16717267b7",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      21,
+      15,
+      13
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1397
+    },
+    "2": {
+     "bbox_extent": [
+      19,
+      20,
+      19
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1281
+    }
+   },
+   "mask_sha256": "29a5438cfaa63b6869ae57a87235bd63b1b91019be072b2d0dda8d2782600a32",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 17,
+   "source_basename": "hippocampus_180.nii.gz",
+   "source_image_sha256": "a01d67bdaee58d4c8174228d9db92cea056d5943681b522f311e5f16717267b7",
+   "source_mask_sha256": "29a5438cfaa63b6869ae57a87235bd63b1b91019be072b2d0dda8d2782600a32",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       37,
+       45,
+       36
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       37,
+       45,
+       36
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 17,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "13fce46ce5018d6fd80bc2872de8fb4150880d1fda8eacec16250c17f0a09fe5",
+     "selection_key": "13fce46ce5018d6fd80bc2872de8fb4150880d1fda8eacec16250c17f0a09fe5"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_305",
+   "image_sha256": "5c11dffcc73e37cefcb0ce5feb763c830cb514830f3660eaab2a587afba50b8e",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      22,
+      19,
+      12
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1649
+    },
+    "2": {
+     "bbox_extent": [
+      23,
+      22,
+      16
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1380
+    }
+   },
+   "mask_sha256": "761ad364305dface0d64c3df1eda2993fa17469708f071688c5694476f747ce3",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 18,
+   "source_basename": "hippocampus_305.nii.gz",
+   "source_image_sha256": "5c11dffcc73e37cefcb0ce5feb763c830cb514830f3660eaab2a587afba50b8e",
+   "source_mask_sha256": "761ad364305dface0d64c3df1eda2993fa17469708f071688c5694476f747ce3",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       34,
+       49,
+       30
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       34,
+       49,
+       30
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 18,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "1487c6d41a18aa0f074fff281b87c6d48b8a5e290682337cc6d8b9167650b57f",
+     "selection_key": "1487c6d41a18aa0f074fff281b87c6d48b8a5e290682337cc6d8b9167650b57f"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_269",
+   "image_sha256": "67427b1e3ed09edee536fc2a7409197b7ce11b0a8109cc9a9215ba0c7fe46a64",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      21,
+      17,
+      15
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1725
+    },
+    "2": {
+     "bbox_extent": [
+      22,
+      23,
+      19
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1714
+    }
+   },
+   "mask_sha256": "7a17ff7400fe94221a877f5156efe105723f225ae86917aa2c03664a3f7af420",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 19,
+   "source_basename": "hippocampus_269.nii.gz",
+   "source_image_sha256": "67427b1e3ed09edee536fc2a7409197b7ce11b0a8109cc9a9215ba0c7fe46a64",
+   "source_mask_sha256": "7a17ff7400fe94221a877f5156efe105723f225ae86917aa2c03664a3f7af420",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       35,
+       49,
+       37
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       35,
+       49,
+       37
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 19,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "15f9f303b9e6ae488aa470ed005beb51510a174ea63c5a672a5d39d345ff5748",
+     "selection_key": "15f9f303b9e6ae488aa470ed005beb51510a174ea63c5a672a5d39d345ff5748"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_298",
+   "image_sha256": "b9f6a740a40b8fa5bc008c3b45b7c70b2b0058c64a055657b20900eb0546a3a3",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      24,
+      18,
+      14
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1798
+    },
+    "2": {
+     "bbox_extent": [
+      21,
+      23,
+      17
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1059
+    }
+   },
+   "mask_sha256": "fc989f02b605026cb654033b5da41df5712b794b0b41a733456e80fd35c2b47a",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 20,
+   "source_basename": "hippocampus_298.nii.gz",
+   "source_image_sha256": "b9f6a740a40b8fa5bc008c3b45b7c70b2b0058c64a055657b20900eb0546a3a3",
+   "source_mask_sha256": "fc989f02b605026cb654033b5da41df5712b794b0b41a733456e80fd35c2b47a",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       37,
+       50,
+       33
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       37,
+       50,
+       33
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 20,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "172e4631776aaca68f868cb957fbc89b40f2e461f15d8e017f84751aa2da34e2",
+     "selection_key": "172e4631776aaca68f868cb957fbc89b40f2e461f15d8e017f84751aa2da34e2"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_067",
+   "image_sha256": "00df309f9e45c244405734011c830a1311b110e945406999c6922d49ccd1e5c2",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      21,
+      14,
+      16
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1521
+    },
+    "2": {
+     "bbox_extent": [
+      17,
+      16,
+      21
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1290
+    }
+   },
+   "mask_sha256": "ca96176879775f4d83605b73469abe83c48090f5ac67673d72aecc23ffe9c6e5",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 21,
+   "source_basename": "hippocampus_067.nii.gz",
+   "source_image_sha256": "00df309f9e45c244405734011c830a1311b110e945406999c6922d49ccd1e5c2",
+   "source_mask_sha256": "ca96176879775f4d83605b73469abe83c48090f5ac67673d72aecc23ffe9c6e5",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       36,
+       42,
+       41
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       36,
+       42,
+       41
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 21,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "192393b0584f2fa8fccd77c7a8226ffbd906e92eb05ff8a5c4c5168254295b10",
+     "selection_key": "192393b0584f2fa8fccd77c7a8226ffbd906e92eb05ff8a5c4c5168254295b10"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_181",
+   "image_sha256": "8808c1fa98455029200fe4b927a80e23ae39b7f9e3e8e8c03fcfe767e4da9a93",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      21,
+      16,
+      16
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1963
+    },
+    "2": {
+     "bbox_extent": [
+      19,
+      22,
+      22
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1729
+    }
+   },
+   "mask_sha256": "a88afaced6da6d67762f390ec23edc94d6a3ffc6dc32f2c25d6e76b42da83a29",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 22,
+   "source_basename": "hippocampus_181.nii.gz",
+   "source_image_sha256": "8808c1fa98455029200fe4b927a80e23ae39b7f9e3e8e8c03fcfe767e4da9a93",
+   "source_mask_sha256": "a88afaced6da6d67762f390ec23edc94d6a3ffc6dc32f2c25d6e76b42da83a29",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       33,
+       49,
+       40
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       33,
+       49,
+       40
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 22,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "1924267436d9968947398464fcfe88ad73120dcabe2a5699765c830ab507b4e3",
+     "selection_key": "1924267436d9968947398464fcfe88ad73120dcabe2a5699765c830ab507b4e3"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_340",
+   "image_sha256": "9dcf47a3ab3f10a1ef0247329026f2839568cb12cd5b8b976f597d6b4f90c222",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      23,
+      16,
+      15
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1592
+    },
+    "2": {
+     "bbox_extent": [
+      26,
+      22,
+      21
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1618
+    }
+   },
+   "mask_sha256": "6053330729d12c026591f4b0a430dd0e752f2017a320256d1c884cdacf6c0316",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 23,
+   "source_basename": "hippocampus_340.nii.gz",
+   "source_image_sha256": "9dcf47a3ab3f10a1ef0247329026f2839568cb12cd5b8b976f597d6b4f90c222",
+   "source_mask_sha256": "6053330729d12c026591f4b0a430dd0e752f2017a320256d1c884cdacf6c0316",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "float32",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       35,
+       46,
+       38
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       35,
+       46,
+       38
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 23,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "19c9a74445263245c9b3f551acc095957122e97fba7dc3285e10499a40a9bf8b",
+     "selection_key": "19c9a74445263245c9b3f551acc095957122e97fba7dc3285e10499a40a9bf8b"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "context_mm": null,
+   "eligible": true,
+   "id": "Task04_Hippocampus_hippocampus_177",
+   "image_sha256": "54add0bd8541b3cac85110fc7557819804ecba88e6eb48650dc8ad2acdf0284a",
+   "labels": {
+    "1": {
+     "bbox_extent": [
+      18,
+      13,
+      13
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1054
+    },
+    "2": {
+     "bbox_extent": [
+      18,
+      22,
+      25
+     ],
+     "eligible": true,
+     "reason_code": null,
+     "voxels": 1539
+    }
+   },
+   "mask_sha256": "6420db93d9ddc70708694c1c2e0473ce4bf5b258b76d4afab2fe65683b172766",
+   "modality": "mr",
+   "reason_code": null,
+   "selection_rank": 24,
+   "source_basename": "hippocampus_177.nii.gz",
+   "source_image_sha256": "54add0bd8541b3cac85110fc7557819804ecba88e6eb48650dc8ad2acdf0284a",
+   "source_mask_sha256": "6420db93d9ddc70708694c1c2e0473ce4bf5b258b76d4afab2fe65683b172766",
+   "verification": {
+    "attempt_labels": [
+     1,
+     2
+    ],
+    "eligibility": {
+     "frozen_details": {
+      "image_dtype": "uint8",
+      "image_orthogonality_error": 0.0,
+      "image_qform_code": 1,
+      "image_qform_sform_corner_error_mm": 0.0,
+      "image_sform_code": 1,
+      "image_shape": [
+       33,
+       44,
+       40
+      ],
+      "image_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "image_units": "mm",
+      "mask_dtype": "uint8",
+      "mask_orthogonality_error": 0.0,
+      "mask_qform_code": 1,
+      "mask_qform_sform_corner_error_mm": 0.0,
+      "mask_sform_code": 1,
+      "mask_shape": [
+       33,
+       44,
+       40
+      ],
+      "mask_spacing_mm": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "mask_units": "mm",
+      "paired_corner_error_mm": 0.0
+     },
+     "frozen_source_domain_codes": [],
+     "label_reasons": {
+      "1": [],
+      "2": []
+     },
+     "source_reasons": []
+    },
+    "exposure": "development-exposed",
+    "extent": "full released subvolume, no crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_names": {
+     "1": "Anterior",
+     "2": "Posterior"
+    },
+    "mode": "study",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.6",
+    "run_attempt": {
+     "deviation": null,
+     "follows": null,
+     "kind": "first",
+     "number": 1
+    },
+    "selection": {
+     "rank": 24,
+     "recomputed_key_equal": true,
+     "recomputed_selection_key": "19e84e45656c9d2bd7c0c54ce7cb060519d789044f9eae69cdc39d8c2cb263ac",
+     "selection_key": "19e84e45656c9d2bd7c0c54ce7cb060519d789044f9eae69cdc39d8c2cb263ac"
+    },
+    "source_hashes": {
+     "expected_from": "Appendix C.5",
+     "image_equal": true,
+     "label_equal": true,
+     "unchanged_after_reading": true
+    }
+   }
+  }
+ ]
+}

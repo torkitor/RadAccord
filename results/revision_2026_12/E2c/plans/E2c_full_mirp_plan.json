@@ -1,0 +1,289 @@
+{
+  "inputs": [
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_037_full",
+      "image_sha256": "8108470d127a2e5792cb55a4d8c9b22ae110e6d35b98d2bf3d31df4f5d113144",
+      "kind": "image",
+      "mask_sha256": "3c8b693ca29041667340edfef0d9ed3e9810ac61524784cb38cbe049202c954d",
+      "modality": "ct",
+      "selection_rank": 1
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_038_full",
+      "image_sha256": "56540993f0df632e66f7ada2d96a6d9f87309a8a0b953b71e7e2a78d7a3a2828",
+      "kind": "image",
+      "mask_sha256": "c8b5fc964ac51acd2283de23162680a7697ad97d2cce747ab0e97786e3456a56",
+      "modality": "ct",
+      "selection_rank": 5
+    },
+    {
+      "collection": "Task06_Lung",
+      "id": "Task06_Lung_lung_078_full",
+      "image_sha256": "47ae0d2b04bf4b11ddf320a1a2001383f88dd52572f280c5fa6b066db9e2a271",
+      "kind": "image",
+      "mask_sha256": "286a95b7b488fbb938ae79e813967c888bb1416f3f38edcd8a4f4ab97278fdc4",
+      "modality": "ct",
+      "selection_rank": 6
+    }
+  ],
+  "intention_to_evaluate_pairs": 24,
+  "mode": "coverage",
+  "native_planned_pairs": 6,
+  "native_threads": 1,
+  "not_native_planned_pairs": 18,
+  "provenance": {
+    "bound_files_sha256": {
+      "protocol/prospective_operational/coverage_freeze.json": "a6aa681e92833019bb13124d62e6094013ffd115384cc754c613a2e9afba2b37",
+      "protocol/prospective_operational/coverage_plan.json": "5cb2e34b41c2217f8dea91ddabd411f05478702b75222d530319826f0003a983",
+      "protocol/revision_2026-12/REVISION_PROTOCOL.md": "36a487de43183fd0a0bd66da45f43834a08c466ce6bb44829b128e0556662b9a",
+      "protocol/revision_2026-12/revision_freeze.json": "e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be",
+      "protocol/revision_2026-12/revision_protocol.json": "3ba9f915448a584dcd068ca7a58fece01a01176fbc682062ff101f4fe111f68b",
+      "protocol/sources/heldout_clinical/crop_receipt.json": "9756050d585e1e0b0502c95526955ddddf66d98c180a8777c70acc97d8001387",
+      "protocol/sources/heldout_clinical/selected_source_eligibility.json": "78c5aa0e30137144963eb40ff1039985ec527eef32840e826c40bfe249d36040",
+      "protocol/sources/heldout_clinical/selection_order.json": "4d205d8edb72289f4eb50c708e15203b942b057b8a11ebc01b9a6dbb2cadd593",
+      "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06",
+      "scripts/revision_2026_12/revision_harness.py": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27"
+    },
+    "environment_pins": {
+      "file": "protocol/prospective_operational/coverage_freeze.json",
+      "sha256": "a6aa681e92833019bb13124d62e6094013ffd115384cc754c613a2e9afba2b37"
+    },
+    "harness_input_manifest_sha256": "624c6e60a677bc42868f585a9a79d324af5734d7540cb480f6fa0a2145e4b6e6",
+    "not_planned_record": {
+      "file": "results/revision_2026_12/E2c/plans/E2c_full_not_planned.json",
+      "sha256": "440efebedcd1e47cc642ddfafe15da266377c747c684c481bde7e85652d3d2b1"
+    },
+    "prepared_code_sha256": null,
+    "prepared_manifest_sha256": null,
+    "prepared_receipt": null,
+    "prepared_records_sha256": null,
+    "workflows": {
+      "config_sha256": {
+        "cubic_2_ct": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+        "linear_1p5_ct": "99bf0671940cde1ede7df547291f6a32563a9cb3e745bdaa6abdfae7610a842f"
+      },
+      "copied": "the frozen configuration of this engine, unchanged",
+      "file": "protocol/prospective_operational/coverage_plan.json",
+      "sha256": "5cb2e34b41c2217f8dea91ddabd411f05478702b75222d530319826f0003a983"
+    }
+  },
+  "repeats": 1,
+  "revision": {
+    "collection": "Task06_Lung",
+    "context_mm": null,
+    "engine": "mirp",
+    "experiment": "E2",
+    "extent": "full_volume",
+    "flags": [],
+    "kind": "full_volume",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_implementation": null,
+    "not_planned": [
+      {
+        "final_state": "not_attempted",
+        "input_id": "Task06_Lung_lung_029_full",
+        "reason": "not_attempted: predicted to exceed host memory"
+      },
+      {
+        "final_state": "not_attempted",
+        "input_id": "Task06_Lung_lung_074_full",
+        "reason": "not_attempted: predicted to exceed host memory"
+      },
+      {
+        "final_state": "not_attempted",
+        "input_id": "Task06_Lung_lung_095_full",
+        "reason": "not_attempted: predicted to exceed host memory"
+      },
+      {
+        "final_state": "not_attempted",
+        "input_id": "Task06_Lung_lung_028_full",
+        "reason": "not_attempted: predicted to exceed host memory"
+      },
+      {
+        "final_state": "not_attempted",
+        "input_id": "Task06_Lung_lung_020_full",
+        "reason": "not_attempted: predicted to exceed host memory"
+      },
+      {
+        "final_state": "not_attempted",
+        "input_id": "Task06_Lung_lung_025_full",
+        "reason": "not_attempted: predicted to exceed host memory"
+      },
+      {
+        "final_state": "not_attempted",
+        "input_id": "Task06_Lung_lung_073_full",
+        "reason": "not_attempted: predicted to exceed host memory"
+      },
+      {
+        "final_state": "not_attempted",
+        "input_id": "Task06_Lung_lung_069_full",
+        "reason": "not_attempted: predicted to exceed host memory"
+      },
+      {
+        "final_state": "not_attempted",
+        "input_id": "Task06_Lung_lung_070_full",
+        "reason": "not_attempted: predicted to exceed host memory"
+      }
+    ],
+    "plan_id": "E2c_full_mirp",
+    "plan_set": "E2c_full",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.4",
+    "roi_label": 1,
+    "run_settings": {
+      "engine": "mirp",
+      "environment": "ENV_MIRP_B",
+      "execution": "serial: one worker at a time, never alongside any other worker (Section 1.5 item 5)",
+      "harness": "scripts/revision_2026_12/revision_harness.py",
+      "harness_options": [
+        "--vector-dir",
+        "<vector_dir>",
+        "--memory-cap-mib",
+        "12288"
+      ],
+      "max_concurrent_workers": 1,
+      "memory_cap_mib": 12288,
+      "mode": "coverage",
+      "native_threads": 1,
+      "repeats": 1,
+      "retain_native_vectors": true,
+      "roi_label": 1,
+      "timeout_seconds_per_pair": 1800,
+      "timeout_source": "the plan (timeout_seconds_per_pair); --timeout-seconds is not given",
+      "warmup_pairs_per_worker": 0
+    },
+    "status_label": null,
+    "units": [
+      {
+        "attempted": {
+          "mirp_identity": true,
+          "mirp_resampled": true,
+          "pyradiomics_identity": true,
+          "pyradiomics_resampled": true
+        },
+        "collection": "Task06_Lung",
+        "context_mm": null,
+        "extent": "full_volume",
+        "header_dimensions": [
+          512,
+          512,
+          126
+        ],
+        "input_id": "Task06_Lung_lung_037_full",
+        "predicted_peak_mib": {
+          "mirp_identity": 5743.975071744,
+          "mirp_resampled": 7023.19951872,
+          "pyradiomics_identity": 1571.805462528,
+          "pyradiomics_resampled": 3225.855983616
+        },
+        "selection_rank": 1,
+        "source_basename": "lung_037.nii.gz",
+        "source_id": "Task06_Lung_lung_037",
+        "source_image_sha256": "8108470d127a2e5792cb55a4d8c9b22ae110e6d35b98d2bf3d31df4f5d113144",
+        "source_mask_sha256": "3c8b693ca29041667340edfef0d9ed3e9810ac61524784cb38cbe049202c954d",
+        "source_mvox": 33.030144
+      },
+      {
+        "attempted": {
+          "mirp_identity": true,
+          "mirp_resampled": true,
+          "pyradiomics_identity": true,
+          "pyradiomics_resampled": true
+        },
+        "collection": "Task06_Lung",
+        "context_mm": null,
+        "extent": "full_volume",
+        "header_dimensions": [
+          512,
+          512,
+          125
+        ],
+        "input_id": "Task06_Lung_lung_038_full",
+        "predicted_peak_mib": {
+          "mirp_identity": 5698.387968,
+          "mirp_resampled": 6967.45984,
+          "pyradiomics_identity": 1559.330816,
+          "pyradiomics_resampled": 3200.253952
+        },
+        "selection_rank": 5,
+        "source_basename": "lung_038.nii.gz",
+        "source_id": "Task06_Lung_lung_038",
+        "source_image_sha256": "56540993f0df632e66f7ada2d96a6d9f87309a8a0b953b71e7e2a78d7a3a2828",
+        "source_mask_sha256": "c8b5fc964ac51acd2283de23162680a7697ad97d2cce747ab0e97786e3456a56",
+        "source_mvox": 32.768
+      },
+      {
+        "attempted": {
+          "mirp_identity": true,
+          "mirp_resampled": true,
+          "pyradiomics_identity": true,
+          "pyradiomics_resampled": true
+        },
+        "collection": "Task06_Lung",
+        "context_mm": null,
+        "extent": "full_volume",
+        "header_dimensions": [
+          512,
+          512,
+          115
+        ],
+        "input_id": "Task06_Lung_lung_078_full",
+        "predicted_peak_mib": {
+          "mirp_identity": 5242.51693056,
+          "mirp_resampled": 6410.0630528,
+          "pyradiomics_identity": 1434.58435072,
+          "pyradiomics_resampled": 2944.23363584
+        },
+        "selection_rank": 6,
+        "source_basename": "lung_078.nii.gz",
+        "source_id": "Task06_Lung_lung_078",
+        "source_image_sha256": "47ae0d2b04bf4b11ddf320a1a2001383f88dd52572f280c5fa6b066db9e2a271",
+        "source_mask_sha256": "286a95b7b488fbb938ae79e813967c888bb1416f3f38edcd8a4f4ab97278fdc4",
+        "source_mvox": 30.14656
+      }
+    ]
+  },
+  "schema_version": "operational-benchmark-1",
+  "timeout_seconds_per_pair": 1800,
+  "warmup_pairs_per_worker": 0,
+  "workflows": [
+    {
+      "configs": {
+        "mirp": {
+          "anti_aliasing": true,
+          "base_discretisation_method": "fixed_bin_number",
+          "base_discretisation_n_bins": 32,
+          "base_feature_families": [
+            "all"
+          ],
+          "new_spacing": 1.5,
+          "spline_order": 1
+        }
+      },
+      "id": "linear_1p5_ct",
+      "modalities": [
+        "ct"
+      ]
+    },
+    {
+      "configs": {
+        "mirp": {
+          "anti_aliasing": true,
+          "base_discretisation_method": "fixed_bin_number",
+          "base_discretisation_n_bins": 32,
+          "base_feature_families": [
+            "all"
+          ],
+          "new_spacing": 2.0,
+          "spline_order": 3
+        }
+      },
+      "id": "cubic_2_ct",
+      "modalities": [
+        "ct"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "inputs": [
+    {
+      "collection": "Task02_Heart",
+      "id": "Task02_Heart_la_005",
+      "image_sha256": "838c58616147f97da832b8545f7a62d9fd102ab8d1f45c92843e3b68d6dde281",
+      "kind": "image",
+      "mask_sha256": "03e0174b37383ea3d2d74c84fd2473d32370f11da33cc1009227d458a7af076f",
+      "modality": "mr",
+      "selection_rank": 13
+    },
+    {
+      "collection": "Task02_Heart",
+      "id": "Task02_Heart_la_010",
+      "image_sha256": "685ae298b313fdb178b63e6c81e2257c16a18003545a142dcf97e8989e555d1f",
+      "kind": "image",
+      "mask_sha256": "b8a7d916b154a79dadd8f3fd53456042a1370b93fff1689cce5268201d59893b",
+      "modality": "mr",
+      "selection_rank": 14
+    },
+    {
+      "collection": "Task02_Heart",
+      "id": "Task02_Heart_la_022",
+      "image_sha256": "f9ec8decd88beff1c9a6cdb6c652bf57819f6191959238ddcc5720bfdcd7ef34",
+      "kind": "image",
+      "mask_sha256": "e0ae94e0d622391c2728d936df33ceb0bf9c19493318f8e4f65e769a57aff77e",
+      "modality": "mr",
+      "selection_rank": 15
+    },
+    {
+      "collection": "Task02_Heart",
+      "id": "Task02_Heart_la_019",
+      "image_sha256": "45e4dfc0fa640c5153680075ed4289d97c40ee2d5e18779a9b06e8cc83e043ec",
+      "kind": "image",
+      "mask_sha256": "365d0877bc238cc928d52c3dc717fba14697c127f1ffefd8aaf8065a6f234c5b",
+      "modality": "mr",
+      "selection_rank": 16
+    },
+    {
+      "collection": "Task02_Heart",
+      "id": "Task02_Heart_la_004",
+      "image_sha256": "ed45425b1bb9de1f0d42aca4094b25cba30e203b97167fab22f4dfdfe52385b8",
+      "kind": "image",
+      "mask_sha256": "798b3cde9d5503ca1f778aec9fab75c1f6d3a5ab0ff8fe76fa234181d5d2a561",
+      "modality": "mr",
+      "selection_rank": 17
+    },
+    {
+      "collection": "Task02_Heart",
+      "id": "Task02_Heart_la_024",
+      "image_sha256": "c29c03f43f9afe6f83490eacc6f829c970f695b34ee8b8d20d1a5d7edf0307f6",
+      "kind": "image",
+      "mask_sha256": "3bf7fbe1a10caae4ec442ad06b196da69a76bc18188908d7a2fc23bdc6b22ffe",
+      "modality": "mr",
+      "selection_rank": 18
+    },
+    {
+      "collection": "Task02_Heart",
+      "id": "Task02_Heart_la_018",
+      "image_sha256": "0ee0e9bd25552d37c39cc00eb68d2f7b84e1d5ff34b6e7a5c86cd24faca0977a",
+      "kind": "image",
+      "mask_sha256": "ca725eccd139cc696d114c4cc6f7cb8617963bb9aa723ecd3a9d8109a7173515",
+      "modality": "mr",
+      "selection_rank": 19
+    },
+    {
+      "collection": "Task02_Heart",
+      "id": "Task02_Heart_la_016",
+      "image_sha256": "759eb9d2faf8768d5660f2665847487fcce37b1fa2f9900ed49d2ac3429ad14d",
+      "kind": "image",
+      "mask_sha256": "d2c1d085c84a74a0c21cf0e027c7d94e22fc1364f3c708ad1f48908b7878e8e3",
+      "modality": "mr",
+      "selection_rank": 20
+    }
+  ],
+  "intention_to_evaluate_pairs": 24,
+  "mode": "coverage",
+  "native_planned_pairs": 24,
+  "native_threads": 1,
+  "not_native_planned_pairs": 0,
+  "provenance": {
+    "bound_files_sha256": {
+      "protocol/new_cohort_selection.md": "b039bf2361e520ab1e45b4b3226be8bbdcefcc142352ce9f80fa16a2e00ac25c",
+      "protocol/prospective_operational/coverage_freeze.json": "a6aa681e92833019bb13124d62e6094013ffd115384cc754c613a2e9afba2b37",
+      "protocol/prospective_operational/coverage_plan.json": "5cb2e34b41c2217f8dea91ddabd411f05478702b75222d530319826f0003a983",
+      "protocol/revision_2026-12/REVISION_PROTOCOL.md": "36a487de43183fd0a0bd66da45f43834a08c466ce6bb44829b128e0556662b9a",
+      "protocol/revision_2026-12/revision_freeze.json": "e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be",
+      "protocol/revision_2026-12/revision_protocol.json": "3ba9f915448a584dcd068ca7a58fece01a01176fbc682062ff101f4fe111f68b",
+      "protocol/sources/heldout_clinical/crop_receipt.json": "9756050d585e1e0b0502c95526955ddddf66d98c180a8777c70acc97d8001387",
+      "protocol/sources/heldout_clinical/selected_source_eligibility.json": "78c5aa0e30137144963eb40ff1039985ec527eef32840e826c40bfe249d36040",
+      "protocol/sources/heldout_clinical/selection_order.json": "4d205d8edb72289f4eb50c708e15203b942b057b8a11ebc01b9a6dbb2cadd593",
+      "scripts/prepare_clinical_crops.py": "58316ab3cb29addb366b44fd109ab91484f77a9837489e65a4ca85c043119f99",
+      "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06",
+      "scripts/revision_2026_12/revision_harness.py": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27",
+      "scripts/select_msd_validation.py": "e619e7b32c58f6a1ead5dbdaaccbbab1666c613c83ccbe488e18ba9a9d21a304"
+    },
+    "environment_pins": {
+      "file": "protocol/prospective_operational/coverage_freeze.json",
+      "sha256": "a6aa681e92833019bb13124d62e6094013ffd115384cc754c613a2e9afba2b37"
+    },
+    "harness_input_manifest_sha256": "d586b924746b8de4468e878bb25629c0f023a0e810aa44f2f4d61e54546e4d80",
+    "not_planned_record": {
+      "file": "results/revision_2026_12/E2d/plans/E2d_not_planned.json",
+      "sha256": "735f9178a27f7ca46d0a17ca28232ca03e3a1d2a50c41725da201b4c86b1db49"
+    },
+    "prepared_code_sha256": {
+      "scripts/prepare_clinical_crops.py": "58316ab3cb29addb366b44fd109ab91484f77a9837489e65a4ca85c043119f99",
+      "scripts/revision_2026_12/e2_prepare_crops.py": "37b961f43deeb955ef75a4730f91b8f6c6494f84f397b20268d5e7f2f85b0b1f",
+      "scripts/revision_2026_12/preflight.py": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88",
+      "scripts/select_msd_validation.py": "e619e7b32c58f6a1ead5dbdaaccbbab1666c613c83ccbe488e18ba9a9d21a304"
+    },
+    "prepared_manifest_sha256": "149fea8de6cd7b2cebf15d3299582db7c92e8bd6a68c063929e6a1c405366eb8",
+    "prepared_receipt": {
+      "file": "results/revision_2026_12/E2d/prepared_receipt.json",
+      "sha256": "44fab0cd31a42b5a241c942e1fd21ce09352a7abe512c5329c2a1a79ed4ff7e1"
+    },
+    "prepared_records_sha256": {},
+    "workflows": {
+      "config_sha256": {
+        "cubic_2_mr": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef",
+        "identity_mr": "8965534a66c35246091191ffa9ba716d48484c58bc2c59b6a3a8569c5f7e4a9d",
+        "linear_1p5_mr": "99bf0671940cde1ede7df547291f6a32563a9cb3e745bdaa6abdfae7610a842f"
+      },
+      "copied": "the frozen configuration of this engine, unchanged",
+      "file": "protocol/prospective_operational/coverage_plan.json",
+      "sha256": "5cb2e34b41c2217f8dea91ddabd411f05478702b75222d530319826f0003a983"
+    }
+  },
+  "repeats": 1,
+  "revision": {
+    "collection": "Task02_Heart",
+    "context_mm": 10,
+    "engine": "mirp",
+    "experiment": "E2",
+    "extent": "crop",
+    "flags": [
+      {
+        "flag": "Section 3 item 2: timing-only full-volume scoping probes on la_005 (PyRadiomics cubic, MIRP identity, MIRP cubic); no decision state or feature value was printed and no E2d endpoint was seen.",
+        "input_id": "Task02_Heart_la_005",
+        "workflows": null
+      }
+    ],
+    "kind": "crop",
+    "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+    "label_implementation": null,
+    "not_planned": [],
+    "plan_id": "E2d_heart_mirp",
+    "plan_set": "E2d",
+    "protocol_id": "radaccord-revision-2026-12",
+    "protocol_section": "7.5",
+    "roi_label": 1,
+    "run_settings": {
+      "engine": "mirp",
+      "environment": "ENV_MIRP_B",
+      "execution": "up to 6 workers concurrently across controllers (Section 1.5 item 5); each controller runs its slots one at a time",
+      "harness": "scripts/revision_2026_12/revision_harness.py",
+      "harness_options": [],
+      "max_concurrent_workers": 6,
+      "memory_cap_mib": null,
+      "mode": "coverage",
+      "native_threads": 1,
+      "repeats": 1,
+      "retain_native_vectors": false,
+      "roi_label": 1,
+      "timeout_seconds_per_pair": 300,
+      "timeout_source": "the plan (timeout_seconds_per_pair); --timeout-seconds is not given",
+      "warmup_pairs_per_worker": 0
+    },
+    "status_label": null,
+    "units": [
+      {
+        "collection": "Task02_Heart",
+        "context_mm": 10,
+        "extent": "crop",
+        "header_dimensions": [
+          58,
+          80,
+          88
+        ],
+        "input_id": "Task02_Heart_la_005",
+        "released_image_shared_with": [
+          "Task02_Heart_la_026"
+        ],
+        "selection_rank": 13,
+        "source_basename": "la_005.nii.gz",
+        "source_id": "Task02_Heart_la_005",
+        "source_image_sha256": "b7788f025ddce3b1d44c50f18f6fa7cc8299c507d46e251b7245e17b361864d0",
+        "source_mask_sha256": "921403146db6b1db427d2fa582ae253903ca20f259172893066c638686127690"
+      },
+      {
+        "collection": "Task02_Heart",
+        "context_mm": 10,
+        "extent": "crop",
+        "header_dimensions": [
+          56,
+          71,
+          75
+        ],
+        "input_id": "Task02_Heart_la_010",
+        "selection_rank": 14,
+        "source_basename": "la_010.nii.gz",
+        "source_id": "Task02_Heart_la_010",
+        "source_image_sha256": "9f7271b12dd9475470726efd96506d0b21cdba48eee31bab50123e30bc164775",
+        "source_mask_sha256": "e4236d539e5e898902be4b9d44a1a22c0cfd5ae4133b980a232f8b621b39afdf"
+      },
+      {
+        "collection": "Task02_Heart",
+        "context_mm": 10,
+        "extent": "crop",
+        "header_dimensions": [
+          51,
+          69,
+          72
+        ],
+        "input_id": "Task02_Heart_la_022",
+        "selection_rank": 15,
+        "source_basename": "la_022.nii.gz",
+        "source_id": "Task02_Heart_la_022",
+        "source_image_sha256": "28ea9f402890502fe59dd284e3345fae70ba8a893ddae018dfdf75ff47c863d7",
+        "source_mask_sha256": "afd4dcee2852e3d4ee15bc205b74d4f1e7373bbf6aa330c25d0fd07a09399353"
+      },
+      {
+        "collection": "Task02_Heart",
+        "context_mm": 10,
+        "extent": "crop",
+        "header_dimensions": [
+          63,
+          71,
+          90
+        ],
+        "input_id": "Task02_Heart_la_019",
+        "selection_rank": 16,
+        "source_basename": "la_019.nii.gz",
+        "source_id": "Task02_Heart_la_019",
+        "source_image_sha256": "c095979fb70cf26432467266de5a973b0bbe010e5dc3818d9505ba9e276aa15f",
+        "source_mask_sha256": "0f747cf759f2b1c1616f6c39fa7c8f4e8566444c9f98fb81051361e73dcf4b4f"
+      },
+      {
+        "collection": "Task02_Heart",
+        "context_mm": 10,
+        "extent": "crop",
+        "header_dimensions": [
+          64,
+          95,
+          86
+        ],
+        "input_id": "Task02_Heart_la_004",
+        "selection_rank": 17,
+        "source_basename": "la_004.nii.gz",
+        "source_id": "Task02_Heart_la_004",
+        "source_image_sha256": "a451b2a9c72fafe5385590dd6feadca4f5233ef158c655628c8de86e755ee7d5",
+        "source_mask_sha256": "33e56846c020701b555b421f22c53390ddf3d841cc3309bcdb9d3e23e4974bc2"
+      },
+      {
+        "collection": "Task02_Heart",
+        "context_mm": 10,
+        "extent": "crop",
+        "header_dimensions": [
+          49,
+          73,
+          86
+        ],
+        "input_id": "Task02_Heart_la_024",
+        "selection_rank": 18,
+        "source_basename": "la_024.nii.gz",
+        "source_id": "Task02_Heart_la_024",
+        "source_image_sha256": "8e6254499e52730b57b4a04345e8708f7c46c7284987c25c72288ec278ec0f72",
+        "source_mask_sha256": "4c2119276e182142d30b3aba7768d47f25f77ab6b2a6ba8e63b9328330c87533"
+      },
+      {
+        "collection": "Task02_Heart",
+        "context_mm": 10,
+        "extent": "crop",
+        "header_dimensions": [
+          55,
+          70,
+          84
+        ],
+        "input_id": "Task02_Heart_la_018",
+        "selection_rank": 19,
+        "source_basename": "la_018.nii.gz",
+        "source_id": "Task02_Heart_la_018",
+        "source_image_sha256": "435ef9afe456b9adb25897f5cd6629151c367b72de6ecb49bb3a1211e169b075",
+        "source_mask_sha256": "75528abae4d007ca5a5faf49a5b1d6da3ee44cf2dc47c7053f08b99722af3ec6"
+      },
+      {
+        "collection": "Task02_Heart",
+        "context_mm": 10,
+        "extent": "crop",
+        "header_dimensions": [
+          55,
+          71,
+          76
+        ],
+        "input_id": "Task02_Heart_la_016",
+        "selection_rank": 20,
+        "source_basename": "la_016.nii.gz",
+        "source_id": "Task02_Heart_la_016",
+        "source_image_sha256": "e1a76714f01fc683ab4294a573aa2fb40639a7fe94baa15c7099ff7de604952b",
+        "source_mask_sha256": "a3dfef5f332809bdf7a3b0a79cf2d694b8ed75ebc0f58f6c4dd4d5e7d5daeb6c"
+      }
+    ]
+  },
+  "schema_version": "operational-benchmark-1",
+  "timeout_seconds_per_pair": 300,
+  "warmup_pairs_per_worker": 0,
+  "workflows": [
+    {
+      "configs": {
+        "mirp": {
+          "base_discretisation_method": "fixed_bin_number",
+          "base_discretisation_n_bins": 32,
+          "base_feature_families": [
+            "all"
+          ]
+        }
+      },
+      "id": "identity_mr",
+      "modalities": [
+        "mr"
+      ]
+    },
+    {
+      "configs": {
+        "mirp": {
+          "anti_aliasing": true,
+          "base_discretisation_method": "fixed_bin_number",
+          "base_discretisation_n_bins": 32,
+          "base_feature_families": [
+            "all"
+          ],
+          "new_spacing": 1.5,
+          "spline_order": 1
+        }
+      },
+      "id": "linear_1p5_mr",
+      "modalities": [
+        "mr"
+      ]
+    },
+    {
+      "configs": {
+        "mirp": {
+          "anti_aliasing": true,
+          "base_discretisation_method": "fixed_bin_number",
+          "base_discretisation_n_bins": 32,
+          "base_feature_families": [
+            "all"
+          ],
+          "new_spacing": 2.0,
+          "spline_order": 3
+        }
+      },
+      "id": "cubic_2_mr",
+      "modalities": [
+        "mr"
+      ]
+    }
+  ]
+}

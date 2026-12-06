@@ -1,0 +1,87 @@
+{
+  "counts": {
+    "E2d_heart_mirp": {
+      "collection": "Task02_Heart",
+      "context_mm": 10,
+      "engine": "mirp",
+      "intention_to_evaluate_pairs": 24,
+      "kind": "crop",
+      "not_attempted_pairs": 0,
+      "not_constructible_pairs": 0,
+      "not_planned_pairs": 0,
+      "planned_pairs": 24,
+      "roi_label": 1
+    },
+    "E2d_heart_pyradiomics": {
+      "collection": "Task02_Heart",
+      "context_mm": 10,
+      "engine": "pyradiomics",
+      "intention_to_evaluate_pairs": 24,
+      "kind": "crop",
+      "not_attempted_pairs": 0,
+      "not_constructible_pairs": 0,
+      "not_planned_pairs": 0,
+      "planned_pairs": 24,
+      "roi_label": 1
+    },
+    "E2d_lung_mirp": {
+      "collection": "Task06_Lung",
+      "context_mm": 10,
+      "engine": "mirp",
+      "intention_to_evaluate_pairs": 153,
+      "kind": "crop",
+      "not_attempted_pairs": 0,
+      "not_constructible_pairs": 0,
+      "not_planned_pairs": 0,
+      "planned_pairs": 153,
+      "roi_label": 1
+    },
+    "E2d_lung_pyradiomics": {
+      "collection": "Task06_Lung",
+      "context_mm": 10,
+      "engine": "pyradiomics",
+      "intention_to_evaluate_pairs": 153,
+      "kind": "crop",
+      "not_attempted_pairs": 0,
+      "not_constructible_pairs": 0,
+      "not_planned_pairs": 0,
+      "planned_pairs": 153,
+      "roi_label": 1
+    }
+  },
+  "experiment": "E2",
+  "final_state_rule": "Section 1.5 item 1: each listed slot keeps the final state given with it and stays in its intention-to-evaluate denominator: not_attempted for a pre-specified rule of the protocol (the Appendix B.4 memory rule, the frozen source eligibility of Sections 7.5 and 7.6 for E2d and Task05_Prostate, the Section 7.6 label eligibility) and not_constructible when its input could not be prepared and verified. Source ineligibility, preparation failure and native failure remain distinct. The rules cited in this record are listed below with the text of this plan set.",
+  "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+  "plan_set": "E2d",
+  "protocol_id": "radaccord-revision-2026-12",
+  "protocol_section": "7.5",
+  "rules": {},
+  "schema": "radaccord-revision-e2-not-planned-1",
+  "slots": [],
+  "sources": {
+    "Task02_Heart": {
+      "input_ready": 8,
+      "listed": 8,
+      "preparation_failed": 0,
+      "source_eligibility_not_assessed": 0,
+      "source_eligible": 8,
+      "source_ineligible": 0
+    },
+    "Task06_Lung": {
+      "input_ready": 51,
+      "listed": 51,
+      "preparation_failed": 0,
+      "source_eligibility_not_assessed": 0,
+      "source_eligible": 51,
+      "source_ineligible": 0
+    }
+  },
+  "status_label": null,
+  "totals": {
+    "intention_to_evaluate_pairs": 354,
+    "not_attempted_pairs": 0,
+    "not_constructible_pairs": 0,
+    "not_planned_pairs": 0,
+    "planned_pairs": 354
+  }
+}

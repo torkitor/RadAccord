@@ -1,0 +1,579 @@
+{
+  "bound_files_sha256": {
+    "protocol/prospective_operational/coverage_freeze.json": "a6aa681e92833019bb13124d62e6094013ffd115384cc754c613a2e9afba2b37",
+    "protocol/prospective_operational/coverage_plan.json": "5cb2e34b41c2217f8dea91ddabd411f05478702b75222d530319826f0003a983",
+    "protocol/revision_2026-12/REVISION_PROTOCOL.md": "36a487de43183fd0a0bd66da45f43834a08c466ce6bb44829b128e0556662b9a",
+    "protocol/revision_2026-12/revision_freeze.json": "e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be",
+    "protocol/revision_2026-12/revision_protocol.json": "3ba9f915448a584dcd068ca7a58fece01a01176fbc682062ff101f4fe111f68b",
+    "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06",
+    "scripts/revision_2026_12/revision_harness.py": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27"
+  },
+  "created_utc": "2026-12-06T07:09:59.872448+00:00",
+  "denominators": {
+    "by_plan": {
+      "E2e_prostate_label1_mirp": {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "engine": "mirp",
+        "intention_to_evaluate_pairs": 96,
+        "kind": "full_released_volume",
+        "not_attempted_pairs": 0,
+        "not_constructible_pairs": 0,
+        "not_planned_pairs": 0,
+        "planned_pairs": 96,
+        "roi_label": 1
+      },
+      "E2e_prostate_label1_pyradiomics": {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "engine": "pyradiomics",
+        "intention_to_evaluate_pairs": 96,
+        "kind": "full_released_volume",
+        "not_attempted_pairs": 0,
+        "not_constructible_pairs": 0,
+        "not_planned_pairs": 0,
+        "planned_pairs": 96,
+        "roi_label": 1
+      },
+      "E2e_prostate_label2_mirp": {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "engine": "mirp",
+        "intention_to_evaluate_pairs": 96,
+        "kind": "full_released_volume",
+        "not_attempted_pairs": 6,
+        "not_constructible_pairs": 0,
+        "not_planned_pairs": 6,
+        "planned_pairs": 90,
+        "roi_label": 2
+      },
+      "E2e_prostate_label2_pyradiomics": {
+        "collection": "Task05_Prostate",
+        "context_mm": null,
+        "engine": "pyradiomics",
+        "intention_to_evaluate_pairs": 96,
+        "kind": "full_released_volume",
+        "not_attempted_pairs": 6,
+        "not_constructible_pairs": 0,
+        "not_planned_pairs": 6,
+        "planned_pairs": 90,
+        "roi_label": 2
+      }
+    },
+    "intention_to_evaluate_pairs": 384,
+    "not_attempted_pairs": 12,
+    "not_constructible_pairs": 0,
+    "not_planned_pairs": 12,
+    "planned_pairs": 372
+  },
+  "experiment": "E2",
+  "generator": {
+    "file": "scripts/revision_2026_12/e2_plans.py",
+    "sha256": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+  },
+  "harness": {
+    "file": "scripts/revision_2026_12/revision_harness.py",
+    "plan_and_freeze_functions": "identical to scripts/run_operational_benchmark.py (SHA-256 6f59270cbb718fdcc54b9704354daba9e6afa19d370df8efbc9c74252e75caa5)",
+    "sha256": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27"
+  },
+  "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+  "memory_rule": {
+    "cap_mib": 12288,
+    "largest_predicted_peak_mib": 522.559488,
+    "largest_source_mvox": 2.4576,
+    "rule": "runtime watchdog of Section 1.4 item 6 and Section 7.2 (12,288 MiB) on every E2e slot: the E2e volumes are uncropped (\"full volume, no crop\"; stricter reading of \"E2 full-volume slots\"); the Appendix B.4 slopes applied to their header megavoxels give predicted peaks far below the cap, so the attempt rule excludes no slot"
+  },
+  "not_planned_record": {
+    "file": "results/revision_2026_12/E2e/plans/E2e_prostate_not_planned.json",
+    "sha256": "49e12d715ddb60a5386fe9a3447cbb0da6fd049b46d1a731eceb24d53d9e239c"
+  },
+  "plan_set": "E2e_prostate",
+  "plans": [
+    {
+      "collection": "Task05_Prostate",
+      "context_mm": null,
+      "created": true,
+      "engine": "pyradiomics",
+      "freeze": "results/revision_2026_12/E2e/plans/E2e_prostate_label1_pyradiomics_freeze.json",
+      "freeze_sha256": "b709a5b8836e8ab1fd9d8312770e768f4aa62f8baa8a45ab0e9e8bdac06c436c",
+      "harness_input_manifest": "REVPRIV/E2e_prostate/plans/E2e_prostate_label1_pyradiomics_inputs.json",
+      "harness_input_manifest_sha256": "4c6f7590e5cca4a7531b9ecb514637d504b4e18fd68f787816db111097e98342",
+      "inputs": 32,
+      "intention_to_evaluate_pairs": 96,
+      "kind": "full_released_volume",
+      "not_attempted_pairs": 0,
+      "not_constructible_pairs": 0,
+      "not_planned_pairs": 0,
+      "order": 1,
+      "outputs": {
+        "native_vectors": null,
+        "private_logs": "REVPRIV/E2e_prostate/logs_private/E2e_prostate_label1_pyradiomics",
+        "public": "results/revision_2026_12/E2e/E2e_prostate_label1_pyradiomics"
+      },
+      "plan": "results/revision_2026_12/E2e/plans/E2e_prostate_label1_pyradiomics_plan.json",
+      "plan_id": "E2e_prostate_label1_pyradiomics",
+      "plan_sha256": "253455956c3fc98e816585805ee00072660f101699803c1ec49b14d797ae73ba",
+      "planned_pairs": 96,
+      "planned_slots": 96,
+      "roi_label": 1,
+      "run_settings": {
+        "engine": "pyradiomics",
+        "environment": "ENV_PYR",
+        "execution": "up to 6 workers concurrently across controllers (Section 1.5 item 5); each controller runs its slots one at a time",
+        "harness": "scripts/revision_2026_12/revision_harness.py",
+        "harness_options": [
+          "--memory-cap-mib",
+          "12288",
+          "--label",
+          "1"
+        ],
+        "max_concurrent_workers": 6,
+        "memory_cap_mib": 12288,
+        "mode": "coverage",
+        "native_threads": 1,
+        "repeats": 1,
+        "retain_native_vectors": false,
+        "roi_label": 1,
+        "timeout_seconds_per_pair": 300,
+        "timeout_source": "the plan (timeout_seconds_per_pair); --timeout-seconds is not given",
+        "warmup_pairs_per_worker": 0
+      },
+      "workflows": [
+        "identity_mr",
+        "linear_1p5_mr",
+        "cubic_2_mr"
+      ]
+    },
+    {
+      "collection": "Task05_Prostate",
+      "context_mm": null,
+      "created": true,
+      "engine": "mirp",
+      "freeze": "results/revision_2026_12/E2e/plans/E2e_prostate_label1_mirp_freeze.json",
+      "freeze_sha256": "c64778ab4c14d0d8740c8b0c8f01ce13d65a639876f888d2ead757c22c038c47",
+      "harness_input_manifest": "REVPRIV/E2e_prostate/plans/E2e_prostate_label1_mirp_inputs.json",
+      "harness_input_manifest_sha256": "4c6f7590e5cca4a7531b9ecb514637d504b4e18fd68f787816db111097e98342",
+      "inputs": 32,
+      "intention_to_evaluate_pairs": 96,
+      "kind": "full_released_volume",
+      "not_attempted_pairs": 0,
+      "not_constructible_pairs": 0,
+      "not_planned_pairs": 0,
+      "order": 2,
+      "outputs": {
+        "native_vectors": null,
+        "private_logs": "REVPRIV/E2e_prostate/logs_private/E2e_prostate_label1_mirp",
+        "public": "results/revision_2026_12/E2e/E2e_prostate_label1_mirp"
+      },
+      "plan": "results/revision_2026_12/E2e/plans/E2e_prostate_label1_mirp_plan.json",
+      "plan_id": "E2e_prostate_label1_mirp",
+      "plan_sha256": "b336fa37d734bee8f46c2af64743acba9c7e3421d0e7681efd51f35a95ffb536",
+      "planned_pairs": 96,
+      "planned_slots": 96,
+      "roi_label": 1,
+      "run_settings": {
+        "engine": "mirp",
+        "environment": "ENV_MIRP_B",
+        "execution": "up to 6 workers concurrently across controllers (Section 1.5 item 5); each controller runs its slots one at a time",
+        "harness": "scripts/revision_2026_12/revision_harness.py",
+        "harness_options": [
+          "--memory-cap-mib",
+          "12288",
+          "--label",
+          "1"
+        ],
+        "max_concurrent_workers": 6,
+        "memory_cap_mib": 12288,
+        "mode": "coverage",
+        "native_threads": 1,
+        "repeats": 1,
+        "retain_native_vectors": false,
+        "roi_label": 1,
+        "timeout_seconds_per_pair": 300,
+        "timeout_source": "the plan (timeout_seconds_per_pair); --timeout-seconds is not given",
+        "warmup_pairs_per_worker": 0
+      },
+      "workflows": [
+        "identity_mr",
+        "linear_1p5_mr",
+        "cubic_2_mr"
+      ]
+    },
+    {
+      "collection": "Task05_Prostate",
+      "context_mm": null,
+      "created": true,
+      "engine": "pyradiomics",
+      "freeze": "results/revision_2026_12/E2e/plans/E2e_prostate_label2_pyradiomics_freeze.json",
+      "freeze_sha256": "3b31e915e9419caf86b75311ed271fdae3853caebcdd36ab1cef18b2f4fa7f44",
+      "harness_input_manifest": "REVPRIV/E2e_prostate/plans/E2e_prostate_label2_pyradiomics_inputs.json",
+      "harness_input_manifest_sha256": "5b1f4a0ffb3d49b7564dd353fc864a3a9043686b182075d89728259eb8825958",
+      "inputs": 30,
+      "intention_to_evaluate_pairs": 96,
+      "kind": "full_released_volume",
+      "not_attempted_pairs": 6,
+      "not_constructible_pairs": 0,
+      "not_planned_pairs": 6,
+      "order": 3,
+      "outputs": {
+        "native_vectors": null,
+        "private_logs": "REVPRIV/E2e_prostate/logs_private/E2e_prostate_label2_pyradiomics",
+        "public": "results/revision_2026_12/E2e/E2e_prostate_label2_pyradiomics"
+      },
+      "plan": "results/revision_2026_12/E2e/plans/E2e_prostate_label2_pyradiomics_plan.json",
+      "plan_id": "E2e_prostate_label2_pyradiomics",
+      "plan_sha256": "06517fc0a4fe499f9d6f553973a43507a197556840518e0f4753c20d7f029d82",
+      "planned_pairs": 90,
+      "planned_slots": 90,
+      "roi_label": 2,
+      "run_settings": {
+        "engine": "pyradiomics",
+        "environment": "ENV_PYR",
+        "execution": "up to 6 workers concurrently across controllers (Section 1.5 item 5); each controller runs its slots one at a time",
+        "harness": "scripts/revision_2026_12/revision_harness.py",
+        "harness_options": [
+          "--memory-cap-mib",
+          "12288",
+          "--label",
+          "2"
+        ],
+        "max_concurrent_workers": 6,
+        "memory_cap_mib": 12288,
+        "mode": "coverage",
+        "native_threads": 1,
+        "repeats": 1,
+        "retain_native_vectors": false,
+        "roi_label": 2,
+        "timeout_seconds_per_pair": 300,
+        "timeout_source": "the plan (timeout_seconds_per_pair); --timeout-seconds is not given",
+        "warmup_pairs_per_worker": 0
+      },
+      "workflows": [
+        "identity_mr",
+        "linear_1p5_mr",
+        "cubic_2_mr"
+      ]
+    },
+    {
+      "collection": "Task05_Prostate",
+      "context_mm": null,
+      "created": true,
+      "engine": "mirp",
+      "freeze": "results/revision_2026_12/E2e/plans/E2e_prostate_label2_mirp_freeze.json",
+      "freeze_sha256": "5042f14c26c554b8baac656a5187a3e0c98fef8964c9ec1a86c06528f23fcef8",
+      "harness_input_manifest": "REVPRIV/E2e_prostate/plans/E2e_prostate_label2_mirp_inputs.json",
+      "harness_input_manifest_sha256": "5b1f4a0ffb3d49b7564dd353fc864a3a9043686b182075d89728259eb8825958",
+      "inputs": 30,
+      "intention_to_evaluate_pairs": 96,
+      "kind": "full_released_volume",
+      "not_attempted_pairs": 6,
+      "not_constructible_pairs": 0,
+      "not_planned_pairs": 6,
+      "order": 4,
+      "outputs": {
+        "native_vectors": null,
+        "private_logs": "REVPRIV/E2e_prostate/logs_private/E2e_prostate_label2_mirp",
+        "public": "results/revision_2026_12/E2e/E2e_prostate_label2_mirp"
+      },
+      "plan": "results/revision_2026_12/E2e/plans/E2e_prostate_label2_mirp_plan.json",
+      "plan_id": "E2e_prostate_label2_mirp",
+      "plan_sha256": "5546c4e8bb5b80afa4adc10adc217b5c1f363fbbd3fa8bd76d88739a7a70185a",
+      "planned_pairs": 90,
+      "planned_slots": 90,
+      "roi_label": 2,
+      "run_settings": {
+        "engine": "mirp",
+        "environment": "ENV_MIRP_B",
+        "execution": "up to 6 workers concurrently across controllers (Section 1.5 item 5); each controller runs its slots one at a time",
+        "harness": "scripts/revision_2026_12/revision_harness.py",
+        "harness_options": [
+          "--memory-cap-mib",
+          "12288",
+          "--label",
+          "2"
+        ],
+        "max_concurrent_workers": 6,
+        "memory_cap_mib": 12288,
+        "mode": "coverage",
+        "native_threads": 1,
+        "repeats": 1,
+        "retain_native_vectors": false,
+        "roi_label": 2,
+        "timeout_seconds_per_pair": 300,
+        "timeout_source": "the plan (timeout_seconds_per_pair); --timeout-seconds is not given",
+        "warmup_pairs_per_worker": 0
+      },
+      "workflows": [
+        "identity_mr",
+        "linear_1p5_mr",
+        "cubic_2_mr"
+      ]
+    }
+  ],
+  "prepared": {
+    "code_sha256": {
+      "scripts/prepare_clinical_crops.py": "58316ab3cb29addb366b44fd109ab91484f77a9837489e65a4ca85c043119f99",
+      "scripts/revision_2026_12/e2e_prepare.py": "7c1eed55b3af43e0ffc0cc58db0ddd4091b78e5c92a0d0adb748ad3be4976700",
+      "scripts/revision_2026_12/preflight.py": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88",
+      "scripts/select_msd_validation.py": "e619e7b32c58f6a1ead5dbdaaccbbab1666c613c83ccbe488e18ba9a9d21a304"
+    },
+    "private_manifest_sha256": "cf4dd96052eb63f2634ddedfa23235555da6c9f1aa7978ea3571bc044f6ea3b7",
+    "receipt": "results/revision_2026_12/E2e/prostate_prepared_receipt.json",
+    "receipt_sha256": "bb3099c8e1057425d0ac32bd487f5b6370097ac6feef6c041eecd176f86331b8",
+    "records_sha256": {
+      "results/revision_2026_12/E2e/prostate_download_record.json": "102c534e80aa1da7dad719157328ce9c7c5a114cbd9a16ad199f333aef258208",
+      "results/revision_2026_12/E2e/prostate_extraction_record.json": "5a9e3ba74b5094e6965f913108980643b8216a0588c2f05ff146e2747dec6544",
+      "results/revision_2026_12/E2e/prostate_inventory.json": "11c5ab472a4998da94e6866b9cf2221e68f039da57306c17566a23616a31626e",
+      "results/revision_2026_12/E2e/prostate_preparation_record.json": "8b4c628923bcb19c8f06c026c6e4ceb01d2e1b8995fe6455c5ad275be87397f0"
+    },
+    "training_pairs_listed": 32
+  },
+  "protocol_id": "radaccord-revision-2026-12",
+  "protocol_section": "7.6",
+  "recording_rule": "The SHA-256 of this index, and through it of every plan, freeze and harness input manifest listed here, is recorded before the first worker of the set starts (Section 1.5 item 1). Plans are run in the listed order where execution is serial.",
+  "reused_reference": null,
+  "revision_freeze_sha256": "e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be",
+  "schema": "radaccord-revision-e2-plan-index-1",
+  "shared_released_images": [],
+  "status_label": null,
+  "study_gate": {
+    "code_differs_from_earlier_records": false,
+    "deviations": [],
+    "e2_code_rule": {
+      "analysis_scripts_committed": [
+        "scripts/revision_2026_12/analysis/e2_analysis.py"
+      ],
+      "e2_files_not_committed": [],
+      "launcher_code_files": [
+        "scripts/revision_2026_12/e2_prepare_crops.py",
+        "scripts/revision_2026_12/selftest_e2_prepare_crops.py",
+        "scripts/revision_2026_12/e2e_prepare.py",
+        "scripts/revision_2026_12/selftest_e2e_prepare.py",
+        "scripts/revision_2026_12/e2_plans.py",
+        "scripts/revision_2026_12/selftest_e2_plans.py",
+        "scripts/revision_2026_12/predict_states.py",
+        "scripts/revision_2026_12/selftest_e2p.py",
+        "scripts/revision_2026_12/run_e2.py",
+        "scripts/revision_2026_12/selftest_e2_launcher.py",
+        "scripts/revision_2026_12/analysis/e2_analysis.py",
+        "scripts/revision_2026_12/selftest_e2_analysis.py",
+        "scripts/revision_2026_12/preflight.py",
+        "scripts/revision_2026_12/revision_harness.py"
+      ],
+      "launcher_code_files_not_required": [],
+      "passed": true,
+      "reading": "E2-PR01",
+      "required_files": [
+        "scripts/revision_2026_12/e2_prepare_crops.py",
+        "scripts/revision_2026_12/selftest_e2_prepare_crops.py",
+        "scripts/revision_2026_12/e2e_prepare.py",
+        "scripts/revision_2026_12/selftest_e2e_prepare.py",
+        "scripts/revision_2026_12/e2_plans.py",
+        "scripts/revision_2026_12/selftest_e2_plans.py",
+        "scripts/revision_2026_12/predict_states.py",
+        "scripts/revision_2026_12/selftest_e2p.py",
+        "scripts/revision_2026_12/run_e2.py",
+        "scripts/revision_2026_12/selftest_e2_launcher.py",
+        "scripts/revision_2026_12/analysis/e2_analysis.py",
+        "scripts/revision_2026_12/selftest_e2_analysis.py",
+        "scripts/revision_2026_12/preflight.py",
+        "scripts/revision_2026_12/revision_harness.py"
+      ],
+      "required_files_not_committed": []
+    },
+    "e2_files_sha256": {
+      "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+      "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06",
+      "scripts/revision_2026_12/e2_prepare_crops.py": "37b961f43deeb955ef75a4730f91b8f6c6494f84f397b20268d5e7f2f85b0b1f",
+      "scripts/revision_2026_12/e2e_prepare.py": "7c1eed55b3af43e0ffc0cc58db0ddd4091b78e5c92a0d0adb748ad3be4976700",
+      "scripts/revision_2026_12/predict_states.py": "9a4fbbf325c49ee7bbac56dbbe41d87ae357251abbf6da3535bab8171b983e65",
+      "scripts/revision_2026_12/preflight.py": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88",
+      "scripts/revision_2026_12/revision_harness.py": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27",
+      "scripts/revision_2026_12/run_e2.py": "77522dcd9f06bcbc9045a97dab1182f9e346472598c21a2e5d0743a7275cd676",
+      "scripts/revision_2026_12/selftest_e2_analysis.py": "589f974e1396de883e3df80569fdd469db5c7110676abc6c4f6ca18fcd9909b9",
+      "scripts/revision_2026_12/selftest_e2_launcher.py": "5e2dc33faf9d64b688cb4f44dba0754b1064e91af2038a913d05a2d5d1ed215e",
+      "scripts/revision_2026_12/selftest_e2_plans.py": "d771a395aa84878f80550d44bd6455375c5f5036a2399cc0f56a3f6deb80cb09",
+      "scripts/revision_2026_12/selftest_e2_prepare_crops.py": "17207fb41e6cf64877a4913b2f8401e9477ff690011dc2ee3478f86965eb4ff7",
+      "scripts/revision_2026_12/selftest_e2e_prepare.py": "43c65b0bd7c04ef7a85b8988536a56b0ef41f13fa1bb7128026321557588a7f5",
+      "scripts/revision_2026_12/selftest_e2p.py": "9b8dd3e7fc40ac6cd6c93c87dad420d08ac572abc1e31379bcef0fc08aa680b5"
+    },
+    "e2_freeze": {
+      "covered_by": {},
+      "differing": {},
+      "passed": true,
+      "records": [
+        {
+          "e2_files_differing": [],
+          "file": "results/revision_2026_12/E2c/prepare_preflight.json",
+          "kind": "preparation_preflight",
+          "sha256": "41461fbc6df60fa312f12b43166f20264b0232d86c8212494c05153e44ee8390",
+          "utc": "2026-12-06T07:05:53.088456+00:00"
+        },
+        {
+          "e2_files_differing": [],
+          "file": "results/revision_2026_12/E2d/prepare_preflight.json",
+          "kind": "preparation_preflight",
+          "sha256": "d9526b73813ce0075e994e7d39a2b2a496479faa5ecb23f502e5400f961035de",
+          "utc": "2026-12-06T06:58:00.473484+00:00"
+        },
+        {
+          "e2_files_differing": [],
+          "file": "results/revision_2026_12/E2e/hippocampus_preflight_20261206T070501087765Z.json",
+          "kind": "preparation_preflight",
+          "sha256": "fc6866224f874ea443ca9bbf8fbb9adcb699a247bed3136bfa169918746a136b",
+          "utc": "2026-12-06T07:05:01.149182+00:00"
+        },
+        {
+          "e2_files_differing": [],
+          "file": "results/revision_2026_12/E2e/prostate_download_preflight_20261206T070503778806Z.json",
+          "kind": "preparation_preflight",
+          "sha256": "72547f4dad20971eb6f97a41b5abaa9bb8ba5f78a09f2c483100153c953f104c",
+          "utc": "2026-12-06T07:05:03.839094+00:00"
+        },
+        {
+          "e2_files_differing": [],
+          "file": "results/revision_2026_12/E2e/prostate_extract_preflight_20261206T070531515662Z.json",
+          "kind": "preparation_preflight",
+          "sha256": "53219a3303610314aac37b151486f8d03b33cfdff8dfb04ee58e7219db4eb33b",
+          "utc": "2026-12-06T07:05:31.578379+00:00"
+        },
+        {
+          "e2_files_differing": [],
+          "file": "results/revision_2026_12/E2e/prostate_prepare_preflight_20261206T070534065285Z.json",
+          "kind": "preparation_preflight",
+          "sha256": "952d531cfa0ba3c4ed94f2cb3e4055db0105c9cbe4fd24198f97a74affae2ca5",
+          "utc": "2026-12-06T07:05:34.130720+00:00"
+        },
+        {
+          "e2_files_differing": [],
+          "file": "results/revision_2026_12/E2a/plans/E2a_plan_index.json",
+          "kind": "plan_index",
+          "sha256": "b8d3f2c3666a92b31bca951c0bf985531bda44f86aab5d5c358726b26af2ccef",
+          "utc": "2026-12-06T07:09:33.431365+00:00"
+        },
+        {
+          "e2_files_differing": [],
+          "file": "results/revision_2026_12/E2b/plans/E2b_plan_index.json",
+          "kind": "plan_index",
+          "sha256": "a4b9606534ef8c48458eb7e8308786d0e0781aa45be48079472a811989bc2f64",
+          "utc": "2026-12-06T07:09:38.077246+00:00"
+        },
+        {
+          "e2_files_differing": [],
+          "file": "results/revision_2026_12/E2c/plans/E2c_plan_index.json",
+          "kind": "plan_index",
+          "sha256": "bebbad88b3ddedf07059aa8c2e8927808b17a96c7813e540b433ca490fc69d46",
+          "utc": "2026-12-06T07:09:42.017431+00:00"
+        },
+        {
+          "e2_files_differing": [],
+          "file": "results/revision_2026_12/E2c/plans/E2c_full_plan_index.json",
+          "kind": "plan_index",
+          "sha256": "30bb5f41a8cd2dd40d3a4d74c48d62d94544ecbc002d837cd803cb5a5ff68b4b",
+          "utc": "2026-12-06T07:09:46.925048+00:00"
+        },
+        {
+          "e2_files_differing": [],
+          "file": "results/revision_2026_12/E2d/plans/E2d_plan_index.json",
+          "kind": "plan_index",
+          "sha256": "129ad11e3d6a1a28b9ce029e4ec72f207d1d678ad351f7a9cf040cc7dfcc97d4",
+          "utc": "2026-12-06T07:09:51.666651+00:00"
+        },
+        {
+          "e2_files_differing": [],
+          "file": "results/revision_2026_12/E2e/plans/E2e_hippocampus_plan_index.json",
+          "kind": "plan_index",
+          "sha256": "aa0818905ce4b2ecf7dc2bc81b994d2f973850ef248ea75a0a2173ff7b355fb3",
+          "utc": "2026-12-06T07:09:55.708306+00:00"
+        }
+      ]
+    },
+    "host_processes": {
+      "count": 0,
+      "processes": []
+    },
+    "mode": "write",
+    "passed": true,
+    "predictions_absent": true,
+    "preparation_preflight_records": [
+      {
+        "e2_files_differing": [],
+        "file": "results/revision_2026_12/E2c/prepare_preflight.json",
+        "sha256": "41461fbc6df60fa312f12b43166f20264b0232d86c8212494c05153e44ee8390",
+        "utc": "2026-12-06T07:05:53.088456+00:00"
+      },
+      {
+        "e2_files_differing": [],
+        "file": "results/revision_2026_12/E2d/prepare_preflight.json",
+        "sha256": "d9526b73813ce0075e994e7d39a2b2a496479faa5ecb23f502e5400f961035de",
+        "utc": "2026-12-06T06:58:00.473484+00:00"
+      },
+      {
+        "e2_files_differing": [],
+        "file": "results/revision_2026_12/E2e/hippocampus_preflight_20261206T070501087765Z.json",
+        "sha256": "fc6866224f874ea443ca9bbf8fbb9adcb699a247bed3136bfa169918746a136b",
+        "utc": "2026-12-06T07:05:01.149182+00:00"
+      },
+      {
+        "e2_files_differing": [],
+        "file": "results/revision_2026_12/E2e/prostate_download_preflight_20261206T070503778806Z.json",
+        "sha256": "72547f4dad20971eb6f97a41b5abaa9bb8ba5f78a09f2c483100153c953f104c",
+        "utc": "2026-12-06T07:05:03.839094+00:00"
+      },
+      {
+        "e2_files_differing": [],
+        "file": "results/revision_2026_12/E2e/prostate_extract_preflight_20261206T070531515662Z.json",
+        "sha256": "53219a3303610314aac37b151486f8d03b33cfdff8dfb04ee58e7219db4eb33b",
+        "utc": "2026-12-06T07:05:31.578379+00:00"
+      },
+      {
+        "e2_files_differing": [],
+        "file": "results/revision_2026_12/E2e/prostate_prepare_preflight_20261206T070534065285Z.json",
+        "sha256": "952d531cfa0ba3c4ed94f2cb3e4055db0105c9cbe4fd24198f97a74affae2ca5",
+        "utc": "2026-12-06T07:05:34.130720+00:00"
+      }
+    ],
+    "preparation_readings": {
+      "clarifications": {
+        "committed": true,
+        "file": "protocol/revision_2026-12/CLARIFICATIONS.md",
+        "file_sha256": "5191210c59fbd3311f2d2681df9582816aae993cff3efa425ccb31a149f1cf5c",
+        "records_sha256": true,
+        "section": "E2 \u2014 Coverage extension (Section 7)",
+        "section_found": true
+      },
+      "committed": true,
+      "entries": [
+        "E2-PR01",
+        "E2-PR02",
+        "E2-PR03",
+        "E2-PR04",
+        "E2-PR05",
+        "E2-PR06",
+        "E2-PR07"
+      ],
+      "file": "protocol/revision_2026-12/DEVIATIONS.md",
+      "file_sha256": "39be8aff5837294e7fd56b1c49d042d6e252b7d44080e05d14783412432f6905",
+      "passed": true,
+      "recorded_in": "D10",
+      "sha256": "1fe7bf02a42ed9477447cb507af86403bed3aaa079e6bc169f1e199fd0e6bae6"
+    },
+    "reading": "E2_PREPARATION_READINGS E2-PR01 and E2-PR07 (Sections 1.4, 0.4, 4, 14; 1.5 items 2 and 7)",
+    "revision_preflight": {
+      "checked_utc": "2026-12-06T07:09:58.464590+00:00",
+      "checks": {
+        "evaluated_checker_files_frozen": true,
+        "experiment_code_committed": true,
+        "freeze_tag_commit_is_ancestor_of_head": true,
+        "inventories_equal_to_freeze": true,
+        "protocol_files_frozen": true,
+        "revision_freeze_sha256_frozen": true,
+        "rfc3161_tokens_present": true,
+        "roots_clone_is_this_repository": true,
+        "roots_manifest_sha256_frozen": true
+      },
+      "code_commit": "b6d429f5a0e13d9028c8a25710f235f5d9ac9507",
+      "passed": true
+    }
+  }
+}
