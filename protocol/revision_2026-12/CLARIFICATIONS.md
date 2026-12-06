@@ -217,3 +217,27 @@ The four lists are bound with SHA-256 `1fe7bf02a42ed9477447cb507af86403bed3aaa07
 - **E2b** (Section 7.3): equality is not expected, because the crop and full-volume grids are misaligned for 24/24 sources (median 0.51–0.84 mm). The PyRadiomics cubic support-face ambiguity (M4) is absent at full volume. All 48 slots are attempted (largest predicted peak 2,831 MiB).
 - **E2c** (Section 7.4): M4 is absent at 30 mm, 60 mm and full volume. 28 of the 48 full-volume slots are attempted (PyRadiomics 22, MIRP 6).
 - **E2e Hippocampus** (Section 7.6): with 1-mm spacing, PyRadiomics 2-mm grids (b = 2/1) put a tie on every plane, so near-universal U is expected for PyRadiomics cubic. The 1.5-mm grids (b = 3/2) have no tie plane.
+
+---
+
+## E2-P — Header-only source data types (Section 7.1)
+
+Recorded at 2026-12-06T07:13:55Z, after the E2 preparation records and plans were committed (6ed0ac2) and before E2-P starts. The census of `predict_states.py --dry-run` reads only the NIfTI headers of the image and mask of every planned E2-P item (no voxel data is decoded, no extraction is run and no state is computed; the dry run also verifies every plan set, which hashes the input files); the table is that census. It completes item 3 of the E2-P predictions in the section 'E2 — Coverage extension (Section 7)' ("A header-only census is recorded in a later section before E2-P runs"). It adds no reading and changes no rule or prediction. The dry run of 2026-12-06T07:13:14Z passed every launch gate of item 8 (cut-off, host processes, protocol files, D6, self-test, E2 code freeze and absent sets) with calibrated memory constants; an earlier dry run, at 07:10:56Z, was refused by the host-process gate for the reason recorded in D17.
+
+- Work items: 1230 planned slots. A further 36 slots of the not-planned records (E2a 4, E2c full volume 20, E2e Prostate 12; final state `not_attempted`, set by the plan generator) are carried into `predictions.json` with those final states and are not E2-P items. Readings SHA-256 (E2-P): `10a19f64e5406e3b10b13446a8cf2a1fee6d0afdebb0ba1f933978411d8eebad`.
+- Columns: planned slots (PyRadiomics / MIRP); image and mask data types as the headers declare them (slots); image headers with a scale factor; slots expected to end `analyse_raised` under item 3 (integer-typed image: PyRadiomics identity and linear grids, MIRP identity grid); identity slots attempted / not attempted under the header-only memory rule of item 5 (12,288 MiB); the largest header-only memory estimate; slots that run alone / in the pool of up to 6 workers (item 7). E2b and E2c have no identity slots.
+
+| Plan set | Planned slots | Image data type (slots) | Mask data type (slots) | Scaled image headers | Expected `analyse_raised` | Identity attempted / not attempted | Largest estimate (MiB) | Alone / pool |
+|---|---|---|---|---|---|---|---|---|
+| E2a | 44 (24 / 20) | float32 44 | uint8 44 | 0 | 0 | 43 / 1 | 15,235.6 | 20 / 24 |
+| E2b | 48 (24 / 24) | float32 48 | uint8 48 | 0 | 0 | 0 / 0 | 3,080.3 | 0 / 48 |
+| E2c (context series) | 96 (48 / 48) | float32 96 | uint8 96 | 0 | 0 | 0 / 0 | 3,752.8 | 0 / 96 |
+| E2c (full volume) | 28 (22 / 6) | float32 28 | uint8 28 | 0 | 0 | 0 / 0 | 10,413.8 | 28 / 0 |
+| E2d | 354 (177 / 177) | float32 354 | uint8 354 | 0 | 0 | 118 / 0 | 746.2 | 0 / 354 |
+| E2e Hippocampus | 288 (144 / 144) | float32 216, uint8 72 | uint8 288 | 0 | 36 | 96 / 0 | 411.6 | 0 / 288 |
+| E2e Prostate | 372 (186 / 186) | float32 372 | uint8 372 | 0 | 0 | 124 / 0 | 946.5 | 0 / 372 |
+
+Consequences under the rules already recorded:
+- 72 slots, all in E2e Hippocampus, have an integer-typed image (uint8); 36 of them are expected to end `analyse_raised` without a prediction, and their PyRadiomics resampled slots carry the flag `weighted_integer_output` (item 3 and the E2-P predictions).
+- No image header carries a scale factor; scaled integer storage counts as float data (the census rule of `predict_states.image_type`).
+- 1 identity slot (E2a; header-only estimate 15,235.6 MiB) has a header-only memory estimate above 12,288 MiB and is expected not to be attempted (final state `not_attempted`, reason code `predicted_to_exceed_host_memory`; item 5); it counts as covered without prediction. The E2-P prediction 'The memory estimate excludes at least lung_073 × PyRadiomics × identity' is scored on the final states in `predictions.json`, not on this census.
