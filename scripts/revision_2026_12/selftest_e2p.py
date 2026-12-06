@@ -1744,6 +1744,14 @@ def a_interfaces(folder):
                digest in e2_plans.known_readings_digests(REPOSITORY),
                'A contract: e2_plans.known_readings_digests reads E2P_READINGS from the syntax tree of predict_states.py')
     deviations = (REPOSITORY/ps.DEVIATIONS).read_text(encoding='utf-8')
+    recorded = ps.amendment_recorded_locally(deviations)
+    if recorded is not None:
+        # Once DEVIATIONS.md records the readings, both components must find that entry in the real file; the
+        # appended-entry contract below is then tested on the file without it.
+        soft_check(e2_plans.amendment_recorded(deviations, readings, digest) == recorded,
+                   f'A contract: e2_plans.amendment_recorded finds the recorded entry {recorded} of DEVIATIONS.md, as '
+                   'predict_states does')
+        deviations = deviations.replace(e2_plans.deviation_block(deviations, recorded), '', 1)
     entry = ps.amendment_entry(deviations, utc='2026-12-06T00:00:00Z')
     appended = deviations.rstrip('\n')+'\n\n'+entry
     expected = ps.amendment_recorded_locally(appended)
