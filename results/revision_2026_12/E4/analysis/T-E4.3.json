@@ -1,0 +1,2737 @@
+{
+ "cells": [
+  {
+   "engine": "pyradiomics",
+   "excluded": {
+    "missing_median_added_time": 0,
+    "missing_n_g_or_n_r": 0,
+    "non_positive_median_added_time": 0
+   },
+   "excluded_sources": [],
+   "log_n_g_log_n_r_correlation": {
+    "pearson": 0.9320654493697256,
+    "sources": 24,
+    "within_collection": 0.9700247362833654
+   },
+   "models": {
+    "joint": {
+     "bootstrap": {
+      "degenerate_replicates": 0,
+      "generator": "numpy.random.default_rng(seed) (PCG64)",
+      "replicates": 2000,
+      "resampling": "source bootstrap (Section 9.2 item 3): all fitted sources drawn with replacement, unstratified; rank-deficient replicates counted as degenerate",
+      "secondary_within_collection": {
+       "degenerate_replicates": 0,
+       "resampling": "sources drawn with replacement within collection",
+       "role": "descriptive; not used for the classification",
+       "seed": 20261202,
+       "used_replicates": 2000
+      },
+      "seed": 20261202,
+      "used_replicates": 2000
+     },
+     "collection_effects": {
+      "collection[Task06_Lung]": 0.050476248682003115
+     },
+     "collection_fixed_effect": true,
+     "collections": [
+      "Task02_Heart",
+      "Task06_Lung"
+     ],
+     "df": 20,
+     "estimable": true,
+     "intercept": -14.121264990154312,
+     "predictors": [
+      "n_g",
+      "n_r"
+     ],
+     "residual_variance": 0.0024475101481136402,
+     "slopes": {
+      "n_g": {
+       "bootstrap_ci": [
+        0.6997004396813645,
+        0.9927774660603031
+       ],
+       "bootstrap_ci_within_collection": [
+        0.6802304082109888,
+        0.9951584133162884
+       ],
+       "classification": "departure_below_linear",
+       "classification_bootstrap_ci": "departure_below_linear",
+       "classification_t_ci": "consistent_with_linear_cost",
+       "classification_within_collection_ci": "departure_below_linear",
+       "classifications_agree": false,
+       "se": 0.04804428195214503,
+       "slope": 0.9131812966089703,
+       "t_ci": [
+        0.812962680606662,
+        1.0133999126112785
+       ]
+      },
+      "n_r": {
+       "bootstrap_ci": [
+        -0.012467588547714237,
+        0.21302149064709133
+       ],
+       "bootstrap_ci_within_collection": [
+        -0.013951749167354397,
+        0.22821674006195455
+       ],
+       "classification": "departure_below_linear",
+       "classification_bootstrap_ci": "departure_below_linear",
+       "classification_t_ci": "departure_below_linear",
+       "classification_within_collection_ci": "departure_below_linear",
+       "classifications_agree": true,
+       "se": 0.03930321858820508,
+       "slope": 0.04967384063479957,
+       "t_ci": [
+        -0.032311236700095405,
+        0.13165891796969453
+       ]
+      }
+     },
+     "sources": 24,
+     "t_quantile": 2.0859634472658364
+    },
+    "n_g": {
+     "bootstrap": {
+      "degenerate_replicates": 0,
+      "generator": "numpy.random.default_rng(seed) (PCG64)",
+      "replicates": 2000,
+      "resampling": "source bootstrap (Section 9.2 item 3): all fitted sources drawn with replacement, unstratified; rank-deficient replicates counted as degenerate",
+      "secondary_within_collection": {
+       "degenerate_replicates": 0,
+       "resampling": "sources drawn with replacement within collection",
+       "role": "descriptive; not used for the classification",
+       "seed": 20261202,
+       "used_replicates": 2000
+      },
+      "seed": 20261202,
+      "used_replicates": 2000
+     },
+     "collection_effects": {
+      "collection[Task06_Lung]": 0.0021809796872887264
+     },
+     "collection_fixed_effect": true,
+     "collections": [
+      "Task02_Heart",
+      "Task06_Lung"
+     ],
+     "df": 21,
+     "estimable": true,
+     "intercept": -14.393296415661593,
+     "predictors": [
+      "n_g"
+     ],
+     "residual_variance": 0.002517129796835783,
+     "slopes": {
+      "n_g": {
+       "bootstrap_ci": [
+        0.9365671843369139,
+        0.9867200771249084
+       ],
+       "bootstrap_ci_within_collection": [
+        0.9348046025693683,
+        0.9858880821148173
+       ],
+       "classification": "departure_below_linear",
+       "classification_bootstrap_ci": "departure_below_linear",
+       "classification_t_ci": "departure_below_linear",
+       "classification_within_collection_ci": "departure_below_linear",
+       "classifications_agree": true,
+       "se": 0.011839942894558976,
+       "slope": 0.972082496112123,
+       "t_ci": [
+        0.9474599869478133,
+        0.9967050052764328
+       ]
+      }
+     },
+     "sources": 24,
+     "t_quantile": 2.079613844727662
+    },
+    "n_r": {
+     "bootstrap": {
+      "degenerate_replicates": 0,
+      "generator": "numpy.random.default_rng(seed) (PCG64)",
+      "replicates": 2000,
+      "resampling": "source bootstrap (Section 9.2 item 3): all fitted sources drawn with replacement, unstratified; rank-deficient replicates counted as degenerate",
+      "secondary_within_collection": {
+       "degenerate_replicates": 0,
+       "resampling": "sources drawn with replacement within collection",
+       "role": "descriptive; not used for the classification",
+       "seed": 20261202,
+       "used_replicates": 2000
+      },
+      "seed": 20261202,
+      "used_replicates": 2000
+     },
+     "collection_effects": {
+      "collection[Task06_Lung]": 0.713514697410513
+     },
+     "collection_fixed_effect": true,
+     "collections": [
+      "Task02_Heart",
+      "Task06_Lung"
+     ],
+     "df": 21,
+     "estimable": true,
+     "intercept": -9.41617466849079,
+     "predictors": [
+      "n_r"
+     ],
+     "residual_variance": 0.04443616918232621,
+     "slopes": {
+      "n_r": {
+       "bootstrap_ci": [
+        0.6411208860408923,
+        0.9451083926716101
+       ],
+       "bootstrap_ci_within_collection": [
+        0.6441207072427456,
+        0.9460194745424395
+       ],
+       "classification": "departure_below_linear",
+       "classification_bootstrap_ci": "departure_below_linear",
+       "classification_t_ci": "departure_below_linear",
+       "classification_within_collection_ci": "departure_below_linear",
+       "classifications_agree": true,
+       "se": 0.0406959806304401,
+       "slope": 0.7743203871620383,
+       "t_ci": [
+        0.6896884624182064,
+        0.8589523119058703
+       ]
+      }
+     },
+     "sources": 24,
+     "t_quantile": 2.079613844727662
+    }
+   },
+   "n_g_varies_within_source": 0,
+   "sources_fitted": 24,
+   "sources_with_pairs": 24,
+   "units": [
+    {
+     "added_median": 0.3533402000011847,
+     "collection": "Task02_Heart",
+     "n_g": 925530.0,
+     "n_g_values": 1,
+     "n_r": 45003.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_003"
+    },
+    {
+     "added_median": 0.3872753499999817,
+     "collection": "Task02_Heart",
+     "n_g": 1030320.0,
+     "n_g_values": 1,
+     "n_r": 55444.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_007"
+    },
+    {
+     "added_median": 0.454232599999159,
+     "collection": "Task02_Heart",
+     "n_g": 1215488.0,
+     "n_g_values": 1,
+     "n_r": 47111.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_009"
+    },
+    {
+     "added_median": 0.3948563499980082,
+     "collection": "Task02_Heart",
+     "n_g": 981604.0,
+     "n_g_values": 1,
+     "n_r": 58455.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_011"
+    },
+    {
+     "added_median": 0.4088716999976896,
+     "collection": "Task02_Heart",
+     "n_g": 1041188.0,
+     "n_g_values": 1,
+     "n_r": 68148.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_014"
+    },
+    {
+     "added_median": 0.2759943499986548,
+     "collection": "Task02_Heart",
+     "n_g": 737152.0,
+     "n_g_values": 1,
+     "n_r": 37779.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_017"
+    },
+    {
+     "added_median": 0.25271109999994223,
+     "collection": "Task02_Heart",
+     "n_g": 674320.0,
+     "n_g_values": 1,
+     "n_r": 32040.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_020"
+    },
+    {
+     "added_median": 0.33747679999578395,
+     "collection": "Task02_Heart",
+     "n_g": 867468.0,
+     "n_g_values": 1,
+     "n_r": 39164.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_021"
+    },
+    {
+     "added_median": 0.29663554999751796,
+     "collection": "Task02_Heart",
+     "n_g": 775228.0,
+     "n_g_values": 1,
+     "n_r": 43204.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_023"
+    },
+    {
+     "added_median": 0.3292039999996632,
+     "collection": "Task02_Heart",
+     "n_g": 866030.0,
+     "n_g_values": 1,
+     "n_r": 53865.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_026"
+    },
+    {
+     "added_median": 0.2269712499983143,
+     "collection": "Task02_Heart",
+     "n_g": 593960.0,
+     "n_g_values": 1,
+     "n_r": 32607.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_029"
+    },
+    {
+     "added_median": 0.29990335000002233,
+     "collection": "Task02_Heart",
+     "n_g": 768562.0,
+     "n_g_values": 1,
+     "n_r": 44982.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_030"
+    },
+    {
+     "added_median": 0.11902514999928826,
+     "collection": "Task06_Lung",
+     "n_g": 307588.0,
+     "n_g_values": 1,
+     "n_r": 6086.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_020"
+    },
+    {
+     "added_median": 0.10901815000033821,
+     "collection": "Task06_Lung",
+     "n_g": 284576.0,
+     "n_g_values": 1,
+     "n_r": 6123.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_025"
+    },
+    {
+     "added_median": 1.134042399999089,
+     "collection": "Task06_Lung",
+     "n_g": 3007578.0,
+     "n_g_values": 1,
+     "n_r": 146740.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_028"
+    },
+    {
+     "added_median": 0.09462770000027376,
+     "collection": "Task06_Lung",
+     "n_g": 194376.0,
+     "n_g_values": 1,
+     "n_r": 3924.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_029"
+    },
+    {
+     "added_median": 0.024639749999550986,
+     "collection": "Task06_Lung",
+     "n_g": 61648.0,
+     "n_g_values": 1,
+     "n_r": 756.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_037"
+    },
+    {
+     "added_median": 0.08839869999974326,
+     "collection": "Task06_Lung",
+     "n_g": 227480.0,
+     "n_g_values": 1,
+     "n_r": 3421.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_038"
+    },
+    {
+     "added_median": 0.0539745000005496,
+     "collection": "Task06_Lung",
+     "n_g": 135648.0,
+     "n_g_values": 1,
+     "n_r": 1079.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_069"
+    },
+    {
+     "added_median": 0.07904500000040571,
+     "collection": "Task06_Lung",
+     "n_g": 196010.0,
+     "n_g_values": 1,
+     "n_r": 3080.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_070"
+    },
+    {
+     "added_median": 0.44309514999986277,
+     "collection": "Task06_Lung",
+     "n_g": 1225164.0,
+     "n_g_values": 1,
+     "n_r": 24325.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_073"
+    },
+    {
+     "added_median": 1.7094581000019389,
+     "collection": "Task06_Lung",
+     "n_g": 4599616.0,
+     "n_g_values": 1,
+     "n_r": 71076.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_074"
+    },
+    {
+     "added_median": 0.15367594999770517,
+     "collection": "Task06_Lung",
+     "n_g": 400641.0,
+     "n_g_values": 1,
+     "n_r": 6275.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_078"
+    },
+    {
+     "added_median": 0.13517639999918174,
+     "collection": "Task06_Lung",
+     "n_g": 354764.0,
+     "n_g_values": 1,
+     "n_r": 5701.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_095"
+    }
+   ],
+   "workflow_kind": "identity"
+  },
+  {
+   "engine": "pyradiomics",
+   "excluded": {
+    "missing_median_added_time": 0,
+    "missing_n_g_or_n_r": 0,
+    "non_positive_median_added_time": 0
+   },
+   "excluded_sources": [],
+   "log_n_g_log_n_r_correlation": {
+    "pearson": 0.9615492282505874,
+    "sources": 24,
+    "within_collection": 0.936772281708039
+   },
+   "models": {
+    "joint": {
+     "bootstrap": {
+      "degenerate_replicates": 0,
+      "generator": "numpy.random.default_rng(seed) (PCG64)",
+      "replicates": 2000,
+      "resampling": "source bootstrap (Section 9.2 item 3): all fitted sources drawn with replacement, unstratified; rank-deficient replicates counted as degenerate",
+      "secondary_within_collection": {
+       "degenerate_replicates": 0,
+       "resampling": "sources drawn with replacement within collection",
+       "role": "descriptive; not used for the classification",
+       "seed": 20261202,
+       "used_replicates": 2000
+      },
+      "seed": 20261202,
+      "used_replicates": 2000
+     },
+     "collection_effects": {
+      "collection[Task06_Lung]": -0.2880378201167406
+     },
+     "collection_fixed_effect": true,
+     "collections": [
+      "Task02_Heart",
+      "Task06_Lung"
+     ],
+     "df": 20,
+     "estimable": true,
+     "intercept": -14.036649456408266,
+     "predictors": [
+      "n_g",
+      "n_r"
+     ],
+     "residual_variance": 0.03649449351860719,
+     "slopes": {
+      "n_g": {
+       "bootstrap_ci": [
+        0.7617664108061505,
+        1.4022528364167202
+       ],
+       "bootstrap_ci_within_collection": [
+        0.7620552700168596,
+        1.3651661194403097
+       ],
+       "classification": "consistent_with_linear_cost",
+       "classification_bootstrap_ci": "consistent_with_linear_cost",
+       "classification_t_ci": "consistent_with_linear_cost",
+       "classification_within_collection_ci": "consistent_with_linear_cost",
+       "classifications_agree": true,
+       "se": 0.14583798440758663,
+       "slope": 0.9752056090489449,
+       "t_ci": [
+        0.6709929043517942,
+        1.2794183137460957
+       ]
+      },
+      "n_r": {
+       "bootstrap_ci": [
+        -0.12409105245207122,
+        0.35856358176358527
+       ],
+       "bootstrap_ci_within_collection": [
+        -0.09975341440088341,
+        0.346825122072342
+       ],
+       "classification": "departure_below_linear",
+       "classification_bootstrap_ci": "departure_below_linear",
+       "classification_t_ci": "departure_below_linear",
+       "classification_within_collection_ci": "departure_below_linear",
+       "classifications_agree": true,
+       "se": 0.10539107810070951,
+       "slope": 0.15196203615972306,
+       "t_ci": [
+        -0.06787990042629594,
+        0.37180397274574206
+       ]
+      }
+     },
+     "sources": 24,
+     "t_quantile": 2.0859634472658364
+    },
+    "n_g": {
+     "bootstrap": {
+      "degenerate_replicates": 0,
+      "generator": "numpy.random.default_rng(seed) (PCG64)",
+      "replicates": 2000,
+      "resampling": "source bootstrap (Section 9.2 item 3): all fitted sources drawn with replacement, unstratified; rank-deficient replicates counted as degenerate",
+      "secondary_within_collection": {
+       "degenerate_replicates": 0,
+       "resampling": "sources drawn with replacement within collection",
+       "role": "descriptive; not used for the classification",
+       "seed": 20261202,
+       "used_replicates": 2000
+      },
+      "seed": 20261202,
+      "used_replicates": 2000
+     },
+     "collection_effects": {
+      "collection[Task06_Lung]": -0.2328835501305095
+     },
+     "collection_fixed_effect": true,
+     "collections": [
+      "Task02_Heart",
+      "Task06_Lung"
+     ],
+     "df": 21,
+     "estimable": true,
+     "intercept": -14.95099673170502,
+     "predictors": [
+      "n_g"
+     ],
+     "residual_variance": 0.038369682110034324,
+     "slopes": {
+      "n_g": {
+       "bootstrap_ci": [
+        0.9285543550038321,
+        1.3659945345034148
+       ],
+       "bootstrap_ci_within_collection": [
+        0.9653673198284677,
+        1.371014966857538
+       ],
+       "classification": "departure_above_linear",
+       "classification_bootstrap_ci": "consistent_with_linear_cost",
+       "classification_t_ci": "departure_above_linear",
+       "classification_within_collection_ci": "consistent_with_linear_cost",
+       "classifications_agree": false,
+       "se": 0.05232920283815092,
+       "slope": 1.1721918724374842,
+       "t_ci": [
+        1.0633673377317034,
+        1.281016407143265
+       ]
+      }
+     },
+     "sources": 24,
+     "t_quantile": 2.079613844727662
+    },
+    "n_r": {
+     "bootstrap": {
+      "degenerate_replicates": 0,
+      "generator": "numpy.random.default_rng(seed) (PCG64)",
+      "replicates": 2000,
+      "resampling": "source bootstrap (Section 9.2 item 3): all fitted sources drawn with replacement, unstratified; rank-deficient replicates counted as degenerate",
+      "secondary_within_collection": {
+       "degenerate_replicates": 0,
+       "resampling": "sources drawn with replacement within collection",
+       "role": "descriptive; not used for the classification",
+       "seed": 20261202,
+       "used_replicates": 2000
+      },
+      "seed": 20261202,
+      "used_replicates": 2000
+     },
+     "collection_effects": {
+      "collection[Task06_Lung]": -0.7347185245645134
+     },
+     "collection_fixed_effect": true,
+     "collections": [
+      "Task02_Heart",
+      "Task06_Lung"
+     ],
+     "df": 21,
+     "estimable": true,
+     "intercept": -8.522258114288153,
+     "predictors": [
+      "n_r"
+     ],
+     "residual_variance": 0.11246347756051545,
+     "slopes": {
+      "n_r": {
+       "bootstrap_ci": [
+        0.48013047717600127,
+        0.9984974835044482
+       ],
+       "bootstrap_ci_within_collection": [
+        0.5083746753428616,
+        0.9881206503616518
+       ],
+       "classification": "departure_below_linear",
+       "classification_bootstrap_ci": "departure_below_linear",
+       "classification_t_ci": "departure_below_linear",
+       "classification_within_collection_ci": "departure_below_linear",
+       "classifications_agree": true,
+       "se": 0.06474242559821375,
+       "slope": 0.8121436365346987,
+       "t_ci": [
+        0.6775043919194028,
+        0.9467828811499945
+       ]
+      }
+     },
+     "sources": 24,
+     "t_quantile": 2.079613844727662
+    }
+   },
+   "n_g_varies_within_source": 0,
+   "sources_fitted": 24,
+   "sources_with_pairs": 24,
+   "units": [
+    {
+     "added_median": 1.3167044499987242,
+     "collection": "Task02_Heart",
+     "n_g": 436394.0,
+     "n_g_values": 1,
+     "n_r": 45003.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_003"
+    },
+    {
+     "added_median": 1.4747714000004635,
+     "collection": "Task02_Heart",
+     "n_g": 485604.0,
+     "n_g_values": 1,
+     "n_r": 55444.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_007"
+    },
+    {
+     "added_median": 1.6515456500001164,
+     "collection": "Task02_Heart",
+     "n_g": 574600.0,
+     "n_g_values": 1,
+     "n_r": 47111.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_009"
+    },
+    {
+     "added_median": 1.415943949998109,
+     "collection": "Task02_Heart",
+     "n_g": 462944.0,
+     "n_g_values": 1,
+     "n_r": 58455.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_011"
+    },
+    {
+     "added_median": 1.4239293499995256,
+     "collection": "Task02_Heart",
+     "n_g": 490998.0,
+     "n_g_values": 1,
+     "n_r": 68148.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_014"
+    },
+    {
+     "added_median": 0.9285963499987702,
+     "collection": "Task02_Heart",
+     "n_g": 347616.0,
+     "n_g_values": 1,
+     "n_r": 37779.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_017"
+    },
+    {
+     "added_median": 0.9141524000024219,
+     "collection": "Task02_Heart",
+     "n_g": 313728.0,
+     "n_g_values": 1,
+     "n_r": 32040.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_020"
+    },
+    {
+     "added_median": 1.733541450001212,
+     "collection": "Task02_Heart",
+     "n_g": 412566.0,
+     "n_g_values": 1,
+     "n_r": 39164.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_021"
+    },
+    {
+     "added_median": 1.0642528999997012,
+     "collection": "Task02_Heart",
+     "n_g": 365800.0,
+     "n_g_values": 1,
+     "n_r": 43204.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_023"
+    },
+    {
+     "added_median": 1.1159485000007408,
+     "collection": "Task02_Heart",
+     "n_g": 417120.0,
+     "n_g_values": 1,
+     "n_r": 53865.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_026"
+    },
+    {
+     "added_median": 0.8139623499973823,
+     "collection": "Task02_Heart",
+     "n_g": 284080.0,
+     "n_g_values": 1,
+     "n_r": 32607.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_029"
+    },
+    {
+     "added_median": 1.0102661000000808,
+     "collection": "Task02_Heart",
+     "n_g": 367650.0,
+     "n_g_values": 1,
+     "n_r": 44982.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_030"
+    },
+    {
+     "added_median": 0.0668104999967909,
+     "collection": "Task06_Lung",
+     "n_g": 35496.0,
+     "n_g_values": 1,
+     "n_r": 6086.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_020"
+    },
+    {
+     "added_median": 0.06719205000263173,
+     "collection": "Task06_Lung",
+     "n_g": 43694.0,
+     "n_g_values": 1,
+     "n_r": 6123.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_025"
+    },
+    {
+     "added_median": 1.7348588999975618,
+     "collection": "Task06_Lung",
+     "n_g": 842170.0,
+     "n_g_values": 1,
+     "n_r": 146740.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_028"
+    },
+    {
+     "added_median": 0.058432350002476596,
+     "collection": "Task06_Lung",
+     "n_g": 42672.0,
+     "n_g_values": 1,
+     "n_r": 3924.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_029"
+    },
+    {
+     "added_median": 0.0364235999986704,
+     "collection": "Task06_Lung",
+     "n_g": 21296.0,
+     "n_g_values": 1,
+     "n_r": 756.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_037"
+    },
+    {
+     "added_median": 0.1119832000003953,
+     "collection": "Task06_Lung",
+     "n_g": 82026.0,
+     "n_g_values": 1,
+     "n_r": 3421.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_038"
+    },
+    {
+     "added_median": 0.03568804999849817,
+     "collection": "Task06_Lung",
+     "n_g": 24354.0,
+     "n_g_values": 1,
+     "n_r": 1079.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_069"
+    },
+    {
+     "added_median": 0.048382549999587354,
+     "collection": "Task06_Lung",
+     "n_g": 32084.0,
+     "n_g_values": 1,
+     "n_r": 3080.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_070"
+    },
+    {
+     "added_median": 0.25671295000029204,
+     "collection": "Task06_Lung",
+     "n_g": 110732.0,
+     "n_g_values": 1,
+     "n_r": 24325.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_073"
+    },
+    {
+     "added_median": 1.5853173999985302,
+     "collection": "Task06_Lung",
+     "n_g": 396900.0,
+     "n_g_values": 1,
+     "n_r": 71076.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_074"
+    },
+    {
+     "added_median": 0.12656554999921354,
+     "collection": "Task06_Lung",
+     "n_g": 87840.0,
+     "n_g_values": 1,
+     "n_r": 6275.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_078"
+    },
+    {
+     "added_median": 0.08795835000091756,
+     "collection": "Task06_Lung",
+     "n_g": 62128.0,
+     "n_g_values": 1,
+     "n_r": 5701.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_095"
+    }
+   ],
+   "workflow_kind": "linear_1p5"
+  },
+  {
+   "engine": "pyradiomics",
+   "excluded": {
+    "missing_median_added_time": 0,
+    "missing_n_g_or_n_r": 0,
+    "non_positive_median_added_time": 0
+   },
+   "excluded_sources": [],
+   "log_n_g_log_n_r_correlation": {
+    "pearson": 0.9613676683389187,
+    "sources": 24,
+    "within_collection": 0.936381033622609
+   },
+   "models": {
+    "joint": {
+     "bootstrap": {
+      "degenerate_replicates": 0,
+      "generator": "numpy.random.default_rng(seed) (PCG64)",
+      "replicates": 2000,
+      "resampling": "source bootstrap (Section 9.2 item 3): all fitted sources drawn with replacement, unstratified; rank-deficient replicates counted as degenerate",
+      "secondary_within_collection": {
+       "degenerate_replicates": 0,
+       "resampling": "sources drawn with replacement within collection",
+       "role": "descriptive; not used for the classification",
+       "seed": 20261202,
+       "used_replicates": 2000
+      },
+      "seed": 20261202,
+      "used_replicates": 2000
+     },
+     "collection_effects": {
+      "collection[Task06_Lung]": -0.24429867837725242
+     },
+     "collection_fixed_effect": true,
+     "collections": [
+      "Task02_Heart",
+      "Task06_Lung"
+     ],
+     "df": 20,
+     "estimable": true,
+     "intercept": -11.719801457736846,
+     "predictors": [
+      "n_g",
+      "n_r"
+     ],
+     "residual_variance": 0.18850065725421436,
+     "slopes": {
+      "n_g": {
+       "bootstrap_ci": [
+        0.05430273866538953,
+        2.133735782115777
+       ],
+       "bootstrap_ci_within_collection": [
+        0.0885168735068869,
+        2.053941462680058
+       ],
+       "classification": "consistent_with_linear_cost",
+       "classification_bootstrap_ci": "consistent_with_linear_cost",
+       "classification_t_ci": "consistent_with_linear_cost",
+       "classification_within_collection_ci": "consistent_with_linear_cost",
+       "classifications_agree": true,
+       "se": 0.3510464884639476,
+       "slope": 0.9839887870622338,
+       "t_ci": [
+        0.251718643835411,
+        1.7162589302890567
+       ]
+      },
+      "n_r": {
+       "bootstrap_ci": [
+        -0.5386491145316281,
+        0.8702527779763608
+       ],
+       "bootstrap_ci_within_collection": [
+        -0.48989900969702177,
+        0.8893770564520338
+       ],
+       "classification": "departure_below_linear",
+       "classification_bootstrap_ci": "departure_below_linear",
+       "classification_t_ci": "departure_below_linear",
+       "classification_within_collection_ci": "departure_below_linear",
+       "classifications_agree": true,
+       "se": 0.23880913307225035,
+       "slope": 0.21249879324859605,
+       "t_ci": [
+        -0.28564832921336114,
+        0.7106459157105532
+       ]
+      }
+     },
+     "sources": 24,
+     "t_quantile": 2.0859634472658364
+    },
+    "n_g": {
+     "bootstrap": {
+      "degenerate_replicates": 0,
+      "generator": "numpy.random.default_rng(seed) (PCG64)",
+      "replicates": 2000,
+      "resampling": "source bootstrap (Section 9.2 item 3): all fitted sources drawn with replacement, unstratified; rank-deficient replicates counted as degenerate",
+      "secondary_within_collection": {
+       "degenerate_replicates": 0,
+       "resampling": "sources drawn with replacement within collection",
+       "role": "descriptive; not used for the classification",
+       "seed": 20261202,
+       "used_replicates": 2000
+      },
+      "seed": 20261202,
+      "used_replicates": 2000
+     },
+     "collection_effects": {
+      "collection[Task06_Lung]": -0.16750396392621994
+     },
+     "collection_fixed_effect": true,
+     "collections": [
+      "Task02_Heart",
+      "Task06_Lung"
+     ],
+     "df": 21,
+     "estimable": true,
+     "intercept": -13.000921349628772,
+     "predictors": [
+      "n_g"
+     ],
+     "residual_variance": 0.1866317354598207,
+     "slopes": {
+      "n_g": {
+       "bootstrap_ci": [
+        0.7348290730845237,
+        1.7646238040065918
+       ],
+       "bootstrap_ci_within_collection": [
+        0.7936533195719221,
+        1.7688276295591385
+       ],
+       "classification": "departure_above_linear",
+       "classification_bootstrap_ci": "consistent_with_linear_cost",
+       "classification_t_ci": "departure_above_linear",
+       "classification_within_collection_ci": "consistent_with_linear_cost",
+       "classifications_agree": false,
+       "se": 0.12259977142021748,
+       "slope": 1.2764867040854355,
+       "t_ci": [
+        1.0215265220795045,
+        1.5314468860913666
+       ]
+      }
+     },
+     "sources": 24,
+     "t_quantile": 2.079613844727662
+    },
+    "n_r": {
+     "bootstrap": {
+      "degenerate_replicates": 0,
+      "generator": "numpy.random.default_rng(seed) (PCG64)",
+      "replicates": 2000,
+      "resampling": "source bootstrap (Section 9.2 item 3): all fitted sources drawn with replacement, unstratified; rank-deficient replicates counted as degenerate",
+      "secondary_within_collection": {
+       "degenerate_replicates": 0,
+       "resampling": "sources drawn with replacement within collection",
+       "role": "descriptive; not used for the classification",
+       "seed": 20261202,
+       "used_replicates": 2000
+      },
+      "seed": 20261202,
+      "used_replicates": 2000
+     },
+     "collection_effects": {
+      "collection[Task06_Lung]": -0.6686209603097473
+     },
+     "collection_fixed_effect": true,
+     "collections": [
+      "Task02_Heart",
+      "Task06_Lung"
+     ],
+     "df": 21,
+     "estimable": true,
+     "intercept": -6.46574843467146,
+     "predictors": [
+      "n_r"
+     ],
+     "residual_variance": 0.2500496810175661,
+     "slopes": {
+      "n_r": {
+       "bootstrap_ci": [
+        0.383075385233947,
+        1.1893088886448606
+       ],
+       "bootstrap_ci_within_collection": [
+        0.41288193744615875,
+        1.170269855652612
+       ],
+       "classification": "consistent_with_linear_cost",
+       "classification_bootstrap_ci": "consistent_with_linear_cost",
+       "classification_t_ci": "consistent_with_linear_cost",
+       "classification_within_collection_ci": "consistent_with_linear_cost",
+       "classifications_agree": true,
+       "se": 0.09653757039936021,
+       "slope": 0.839298892989112,
+       "t_ci": [
+        0.6385380250502312,
+        1.040059760927993
+       ]
+      }
+     },
+     "sources": 24,
+     "t_quantile": 2.079613844727662
+    }
+   },
+   "n_g_varies_within_source": 0,
+   "sources_fitted": 24,
+   "sources_with_pairs": 24,
+   "units": [
+    {
+     "added_median": 12.481705050000528,
+     "collection": "Task02_Heart",
+     "n_g": 208962.0,
+     "n_g_values": 1,
+     "n_r": 45003.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_003"
+    },
+    {
+     "added_median": 14.687413950001428,
+     "collection": "Task02_Heart",
+     "n_g": 232064.0,
+     "n_g_values": 1,
+     "n_r": 55444.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_007"
+    },
+    {
+     "added_median": 21.37302120000095,
+     "collection": "Task02_Heart",
+     "n_g": 264000.0,
+     "n_g_values": 1,
+     "n_r": 47111.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_009"
+    },
+    {
+     "added_median": 15.240809650000301,
+     "collection": "Task02_Heart",
+     "n_g": 217152.0,
+     "n_g_values": 1,
+     "n_r": 58455.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_011"
+    },
+    {
+     "added_median": 15.64981854999678,
+     "collection": "Task02_Heart",
+     "n_g": 230736.0,
+     "n_g_values": 1,
+     "n_r": 68148.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_014"
+    },
+    {
+     "added_median": 10.514956450000682,
+     "collection": "Task02_Heart",
+     "n_g": 167200.0,
+     "n_g_values": 1,
+     "n_r": 37779.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_017"
+    },
+    {
+     "added_median": 9.632196900000054,
+     "collection": "Task02_Heart",
+     "n_g": 152456.0,
+     "n_g_values": 1,
+     "n_r": 32040.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_020"
+    },
+    {
+     "added_median": 12.849067999999534,
+     "collection": "Task02_Heart",
+     "n_g": 195360.0,
+     "n_g_values": 1,
+     "n_r": 39164.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_021"
+    },
+    {
+     "added_median": 10.884617650001019,
+     "collection": "Task02_Heart",
+     "n_g": 172224.0,
+     "n_g_values": 1,
+     "n_r": 43204.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_023"
+    },
+    {
+     "added_median": 12.665867249997973,
+     "collection": "Task02_Heart",
+     "n_g": 195840.0,
+     "n_g_values": 1,
+     "n_r": 53865.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_026"
+    },
+    {
+     "added_median": 8.182748200000788,
+     "collection": "Task02_Heart",
+     "n_g": 139072.0,
+     "n_g_values": 1,
+     "n_r": 32607.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_029"
+    },
+    {
+     "added_median": 11.635489050000615,
+     "collection": "Task02_Heart",
+     "n_g": 176528.0,
+     "n_g_values": 1,
+     "n_r": 44982.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_030"
+    },
+    {
+     "added_median": 1.5116350500011322,
+     "collection": "Task06_Lung",
+     "n_g": 18700.0,
+     "n_g_values": 1,
+     "n_r": 6086.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_020"
+    },
+    {
+     "added_median": 0.5010205000016867,
+     "collection": "Task06_Lung",
+     "n_g": 24504.0,
+     "n_g_values": 1,
+     "n_r": 6123.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_025"
+    },
+    {
+     "added_median": 16.34901870000067,
+     "collection": "Task06_Lung",
+     "n_g": 388608.0,
+     "n_g_values": 1,
+     "n_r": 146740.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_028"
+    },
+    {
+     "added_median": 0.47727184999894234,
+     "collection": "Task06_Lung",
+     "n_g": 22616.0,
+     "n_g_values": 1,
+     "n_r": 3924.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_029"
+    },
+    {
+     "added_median": 0.5672773999995115,
+     "collection": "Task06_Lung",
+     "n_g": 11664.0,
+     "n_g_values": 1,
+     "n_r": 756.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_037"
+    },
+    {
+     "added_median": 1.45096619999822,
+     "collection": "Task06_Lung",
+     "n_g": 41800.0,
+     "n_g_values": 1,
+     "n_r": 3421.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_038"
+    },
+    {
+     "added_median": 0.29138195000086853,
+     "collection": "Task06_Lung",
+     "n_g": 13846.0,
+     "n_g_values": 1,
+     "n_r": 1079.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_069"
+    },
+    {
+     "added_median": 0.3903640499993344,
+     "collection": "Task06_Lung",
+     "n_g": 18360.0,
+     "n_g_values": 1,
+     "n_r": 3080.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_070"
+    },
+    {
+     "added_median": 2.086845949997951,
+     "collection": "Task06_Lung",
+     "n_g": 55500.0,
+     "n_g_values": 1,
+     "n_r": 24325.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_073"
+    },
+    {
+     "added_median": 31.53062784999929,
+     "collection": "Task06_Lung",
+     "n_g": 185220.0,
+     "n_g_values": 1,
+     "n_r": 71076.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_074"
+    },
+    {
+     "added_median": 1.0891456500012282,
+     "collection": "Task06_Lung",
+     "n_g": 46846.0,
+     "n_g_values": 1,
+     "n_r": 6275.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_078"
+    },
+    {
+     "added_median": 0.7524250500027847,
+     "collection": "Task06_Lung",
+     "n_g": 34464.0,
+     "n_g_values": 1,
+     "n_r": 5701.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_095"
+    }
+   ],
+   "workflow_kind": "cubic_2"
+  },
+  {
+   "engine": "mirp",
+   "excluded": {
+    "missing_median_added_time": 0,
+    "missing_n_g_or_n_r": 0,
+    "non_positive_median_added_time": 0
+   },
+   "excluded_sources": [],
+   "log_n_g_log_n_r_correlation": {
+    "pearson": 0.9190041110853766,
+    "sources": 24,
+    "within_collection": 0.9686605956224861
+   },
+   "models": {
+    "joint": {
+     "bootstrap": {
+      "degenerate_replicates": 0,
+      "generator": "numpy.random.default_rng(seed) (PCG64)",
+      "replicates": 2000,
+      "resampling": "source bootstrap (Section 9.2 item 3): all fitted sources drawn with replacement, unstratified; rank-deficient replicates counted as degenerate",
+      "secondary_within_collection": {
+       "degenerate_replicates": 0,
+       "resampling": "sources drawn with replacement within collection",
+       "role": "descriptive; not used for the classification",
+       "seed": 20261202,
+       "used_replicates": 2000
+      },
+      "seed": 20261202,
+      "used_replicates": 2000
+     },
+     "collection_effects": {
+      "collection[Task06_Lung]": -0.06371395636479607
+     },
+     "collection_fixed_effect": true,
+     "collections": [
+      "Task02_Heart",
+      "Task06_Lung"
+     ],
+     "df": 20,
+     "estimable": true,
+     "intercept": -13.426132332117728,
+     "predictors": [
+      "n_g",
+      "n_r"
+     ],
+     "residual_variance": 0.061023841410650904,
+     "slopes": {
+      "n_g": {
+       "bootstrap_ci": [
+        0.33112933833765235,
+        1.3675466993900522
+       ],
+       "bootstrap_ci_within_collection": [
+        0.29738225934986123,
+        1.287525362669715
+       ],
+       "classification": "consistent_with_linear_cost",
+       "classification_bootstrap_ci": "consistent_with_linear_cost",
+       "classification_t_ci": "consistent_with_linear_cost",
+       "classification_within_collection_ci": "consistent_with_linear_cost",
+       "classifications_agree": true,
+       "se": 0.2462881261239024,
+       "slope": 0.8841517431011091,
+       "t_ci": [
+        0.3704037145110506,
+        1.3978997716911676
+       ]
+      },
+      "n_r": {
+       "bootstrap_ci": [
+        -0.4197196729454331,
+        0.43307732677724686
+       ],
+       "bootstrap_ci_within_collection": [
+        -0.34731895119900813,
+        0.46481516942269363
+       ],
+       "classification": "departure_below_linear",
+       "classification_bootstrap_ci": "departure_below_linear",
+       "classification_t_ci": "departure_below_linear",
+       "classification_within_collection_ci": "departure_below_linear",
+       "classifications_agree": true,
+       "se": 0.19200042501646716,
+       "slope": 0.0233512257492253,
+       "t_ci": [
+        -0.3771546426946302,
+        0.4238570941930809
+       ]
+      }
+     },
+     "sources": 24,
+     "t_quantile": 2.0859634472658364
+    },
+    "n_g": {
+     "bootstrap": {
+      "degenerate_replicates": 0,
+      "generator": "numpy.random.default_rng(seed) (PCG64)",
+      "replicates": 2000,
+      "resampling": "source bootstrap (Section 9.2 item 3): all fitted sources drawn with replacement, unstratified; rank-deficient replicates counted as degenerate",
+      "secondary_within_collection": {
+       "degenerate_replicates": 0,
+       "resampling": "sources drawn with replacement within collection",
+       "role": "descriptive; not used for the classification",
+       "seed": 20261202,
+       "used_replicates": 2000
+      },
+      "seed": 20261202,
+      "used_replicates": 2000
+     },
+     "collection_effects": {
+      "collection[Task06_Lung]": -0.08851420712410618
+     },
+     "collection_fixed_effect": true,
+     "collections": [
+      "Task02_Heart",
+      "Task06_Lung"
+     ],
+     "df": 21,
+     "estimable": true,
+     "intercept": -13.566184832783831,
+     "predictors": [
+      "n_g"
+     ],
+     "residual_variance": 0.05816092705304158,
+     "slopes": {
+      "n_g": {
+       "bootstrap_ci": [
+        0.752237885986324,
+        1.0282682530716256
+       ],
+       "bootstrap_ci_within_collection": [
+        0.7771282118228026,
+        1.0264754959334976
+       ],
+       "classification": "consistent_with_linear_cost",
+       "classification_bootstrap_ci": "consistent_with_linear_cost",
+       "classification_t_ci": "consistent_with_linear_cost",
+       "classification_within_collection_ci": "consistent_with_linear_cost",
+       "classifications_agree": true,
+       "se": 0.059722799445807405,
+       "slope": 0.9131667447856913,
+       "t_ci": [
+        0.7889663842122966,
+        1.0373671053590858
+       ]
+      }
+     },
+     "sources": 24,
+     "t_quantile": 2.079613844727662
+    },
+    "n_r": {
+     "bootstrap": {
+      "degenerate_replicates": 0,
+      "generator": "numpy.random.default_rng(seed) (PCG64)",
+      "replicates": 2000,
+      "resampling": "source bootstrap (Section 9.2 item 3): all fitted sources drawn with replacement, unstratified; rank-deficient replicates counted as degenerate",
+      "secondary_within_collection": {
+       "degenerate_replicates": 0,
+       "resampling": "sources drawn with replacement within collection",
+       "role": "descriptive; not used for the classification",
+       "seed": 20261202,
+       "used_replicates": 2000
+      },
+      "seed": 20261202,
+      "used_replicates": 2000
+     },
+     "collection_effects": {
+      "collection[Task06_Lung]": 0.6092631348474039
+     },
+     "collection_fixed_effect": true,
+     "collections": [
+      "Task02_Heart",
+      "Task06_Lung"
+     ],
+     "df": 21,
+     "estimable": true,
+     "intercept": -8.687700828000867,
+     "predictors": [
+      "n_r"
+     ],
+     "residual_variance": 0.09556752098010086,
+     "slopes": {
+      "n_r": {
+       "bootstrap_ci": [
+        0.49765540170874334,
+        0.8629469365524516
+       ],
+       "bootstrap_ci_within_collection": [
+        0.5354787653446367,
+        0.8808856336271077
+       ],
+       "classification": "departure_below_linear",
+       "classification_bootstrap_ci": "departure_below_linear",
+       "classification_t_ci": "departure_below_linear",
+       "classification_within_collection_ci": "departure_below_linear",
+       "classifications_agree": true,
+       "se": 0.05968131344975258,
+       "slope": 0.6910139903986495,
+       "t_ci": [
+        0.5668999046770128,
+        0.8151280761202863
+       ]
+      }
+     },
+     "sources": 24,
+     "t_quantile": 2.079613844727662
+    }
+   },
+   "n_g_varies_within_source": 0,
+   "sources_fitted": 24,
+   "sources_with_pairs": 24,
+   "units": [
+    {
+     "added_median": 0.23500795000290964,
+     "collection": "Task02_Heart",
+     "n_g": 750300.0,
+     "n_g_values": 1,
+     "n_r": 45003.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_003"
+    },
+    {
+     "added_median": 0.3569618499986973,
+     "collection": "Task02_Heart",
+     "n_g": 832416.0,
+     "n_g_values": 1,
+     "n_r": 55444.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_007"
+    },
+    {
+     "added_median": 0.43881060000239813,
+     "collection": "Task02_Heart",
+     "n_g": 972800.0,
+     "n_g_values": 1,
+     "n_r": 47111.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_009"
+    },
+    {
+     "added_median": 0.24884535000092,
+     "collection": "Task02_Heart",
+     "n_g": 794808.0,
+     "n_g_values": 1,
+     "n_r": 58455.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_011"
+    },
+    {
+     "added_median": 0.3883421999998973,
+     "collection": "Task02_Heart",
+     "n_g": 838040.0,
+     "n_g_values": 1,
+     "n_r": 68148.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_014"
+    },
+    {
+     "added_median": 0.23177935000057914,
+     "collection": "Task02_Heart",
+     "n_g": 604800.0,
+     "n_g_values": 1,
+     "n_r": 37779.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_017"
+    },
+    {
+     "added_median": 0.2552171500010445,
+     "collection": "Task02_Heart",
+     "n_g": 557280.0,
+     "n_g_values": 1,
+     "n_r": 32040.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_020"
+    },
+    {
+     "added_median": 0.3318340999994689,
+     "collection": "Task02_Heart",
+     "n_g": 706440.0,
+     "n_g_values": 1,
+     "n_r": 39164.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_021"
+    },
+    {
+     "added_median": 0.2380361499981518,
+     "collection": "Task02_Heart",
+     "n_g": 633640.0,
+     "n_g_values": 1,
+     "n_r": 43204.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_023"
+    },
+    {
+     "added_median": 0.28536315000019385,
+     "collection": "Task02_Heart",
+     "n_g": 704700.0,
+     "n_g_values": 1,
+     "n_r": 53865.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_026"
+    },
+    {
+     "added_median": 0.2224496500020905,
+     "collection": "Task02_Heart",
+     "n_g": 494000.0,
+     "n_g_values": 1,
+     "n_r": 32607.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_029"
+    },
+    {
+     "added_median": 0.2060480500003905,
+     "collection": "Task02_Heart",
+     "n_g": 630700.0,
+     "n_g_values": 1,
+     "n_r": 44982.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_030"
+    },
+    {
+     "added_median": 0.1362053000011656,
+     "collection": "Task06_Lung",
+     "n_g": 290532.0,
+     "n_g_values": 1,
+     "n_r": 6086.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_020"
+    },
+    {
+     "added_median": 0.10399465000045893,
+     "collection": "Task06_Lung",
+     "n_g": 266336.0,
+     "n_g_values": 1,
+     "n_r": 6123.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_025"
+    },
+    {
+     "added_median": 0.9284075499981554,
+     "collection": "Task06_Lung",
+     "n_g": 2385216.0,
+     "n_g_values": 1,
+     "n_r": 146740.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_028"
+    },
+    {
+     "added_median": 0.07453755000096862,
+     "collection": "Task06_Lung",
+     "n_g": 182000.0,
+     "n_g_values": 1,
+     "n_r": 3924.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_029"
+    },
+    {
+     "added_median": 0.034148949998780154,
+     "collection": "Task06_Lung",
+     "n_g": 59248.0,
+     "n_g_values": 1,
+     "n_r": 756.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_037"
+    },
+    {
+     "added_median": 0.05368265000106476,
+     "collection": "Task06_Lung",
+     "n_g": 204476.0,
+     "n_g_values": 1,
+     "n_r": 3421.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_038"
+    },
+    {
+     "added_median": 0.060088549998909,
+     "collection": "Task06_Lung",
+     "n_g": 130548.0,
+     "n_g_values": 1,
+     "n_r": 1079.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_069"
+    },
+    {
+     "added_median": 0.10843065000153729,
+     "collection": "Task06_Lung",
+     "n_g": 186560.0,
+     "n_g_values": 1,
+     "n_r": 3080.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_070"
+    },
+    {
+     "added_median": 0.3878548000011506,
+     "collection": "Task06_Lung",
+     "n_g": 1076400.0,
+     "n_g_values": 1,
+     "n_r": 24325.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_073"
+    },
+    {
+     "added_median": 1.2272137499967357,
+     "collection": "Task06_Lung",
+     "n_g": 3737216.0,
+     "n_g_values": 1,
+     "n_r": 71076.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_074"
+    },
+    {
+     "added_median": 0.1520922999989125,
+     "collection": "Task06_Lung",
+     "n_g": 364002.0,
+     "n_g_values": 1,
+     "n_r": 6275.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_078"
+    },
+    {
+     "added_median": 0.0626500499984104,
+     "collection": "Task06_Lung",
+     "n_g": 327360.0,
+     "n_g_values": 1,
+     "n_r": 5701.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_095"
+    }
+   ],
+   "workflow_kind": "identity"
+  },
+  {
+   "engine": "mirp",
+   "excluded": {
+    "missing_median_added_time": 0,
+    "missing_n_g_or_n_r": 0,
+    "non_positive_median_added_time": 0
+   },
+   "excluded_sources": [],
+   "log_n_g_log_n_r_correlation": {
+    "pearson": 0.9571064806463986,
+    "sources": 24,
+    "within_collection": 0.9330357016208732
+   },
+   "models": {
+    "joint": {
+     "bootstrap": {
+      "degenerate_replicates": 0,
+      "generator": "numpy.random.default_rng(seed) (PCG64)",
+      "replicates": 2000,
+      "resampling": "source bootstrap (Section 9.2 item 3): all fitted sources drawn with replacement, unstratified; rank-deficient replicates counted as degenerate",
+      "secondary_within_collection": {
+       "degenerate_replicates": 0,
+       "resampling": "sources drawn with replacement within collection",
+       "role": "descriptive; not used for the classification",
+       "seed": 20261202,
+       "used_replicates": 2000
+      },
+      "seed": 20261202,
+      "used_replicates": 2000
+     },
+     "collection_effects": {
+      "collection[Task06_Lung]": 0.5903544443562397
+     },
+     "collection_fixed_effect": true,
+     "collections": [
+      "Task02_Heart",
+      "Task06_Lung"
+     ],
+     "df": 20,
+     "estimable": true,
+     "intercept": -11.401355429210682,
+     "predictors": [
+      "n_g",
+      "n_r"
+     ],
+     "residual_variance": 0.06573340294590355,
+     "slopes": {
+      "n_g": {
+       "bootstrap_ci": [
+        0.07209797271088833,
+        1.0572695741564957
+       ],
+       "bootstrap_ci_within_collection": [
+        0.036883353700294774,
+        0.9547676510779278
+       ],
+       "classification": "departure_below_linear",
+       "classification_bootstrap_ci": "consistent_with_linear_cost",
+       "classification_t_ci": "departure_below_linear",
+       "classification_within_collection_ci": "departure_below_linear",
+       "classifications_agree": false,
+       "se": 0.20767265644998,
+       "slope": 0.4078949421710786,
+       "t_ci": [
+        -0.025302628180175424,
+        0.8410925125223325
+       ]
+      },
+      "n_r": {
+       "bootstrap_ci": [
+        0.25221893554114583,
+        0.7992549641677659
+       ],
+       "bootstrap_ci_within_collection": [
+        0.31384979537148844,
+        0.811796072888165
+       ],
+       "classification": "departure_below_linear",
+       "classification_bootstrap_ci": "departure_below_linear",
+       "classification_t_ci": "departure_below_linear",
+       "classification_within_collection_ci": "departure_below_linear",
+       "classifications_agree": true,
+       "se": 0.13757346348433275,
+       "slope": 0.6215132216809226,
+       "t_ci": [
+        0.3345400055388432,
+        0.908486437823002
+       ]
+      }
+     },
+     "sources": 24,
+     "t_quantile": 2.0859634472658364
+    },
+    "n_g": {
+     "bootstrap": {
+      "degenerate_replicates": 0,
+      "generator": "numpy.random.default_rng(seed) (PCG64)",
+      "replicates": 2000,
+      "resampling": "source bootstrap (Section 9.2 item 3): all fitted sources drawn with replacement, unstratified; rank-deficient replicates counted as degenerate",
+      "secondary_within_collection": {
+       "degenerate_replicates": 0,
+       "resampling": "sources drawn with replacement within collection",
+       "role": "descriptive; not used for the classification",
+       "seed": 20261202,
+       "used_replicates": 2000
+      },
+      "seed": 20261202,
+      "used_replicates": 2000
+     },
+     "collection_effects": {
+      "collection[Task06_Lung]": 0.88900212690493
+     },
+     "collection_fixed_effect": true,
+     "collections": [
+      "Task02_Heart",
+      "Task06_Lung"
+     ],
+     "df": 21,
+     "estimable": true,
+     "intercept": -16.136763143326,
+     "predictors": [
+      "n_g"
+     ],
+     "residual_variance": 0.12648814144547801,
+     "slopes": {
+      "n_g": {
+       "bootstrap_ci": [
+        1.0143643315369062,
+        1.6781136072587328
+       ],
+       "bootstrap_ci_within_collection": [
+        1.0274310264023374,
+        1.666423066253909
+       ],
+       "classification": "departure_above_linear",
+       "classification_bootstrap_ci": "departure_above_linear",
+       "classification_t_ci": "departure_above_linear",
+       "classification_within_collection_ci": "departure_above_linear",
+       "classifications_agree": true,
+       "se": 0.1036460522475182,
+       "slope": 1.2832682122158987,
+       "t_ci": [
+        1.067724447010593,
+        1.4988119774212043
+       ]
+      }
+     },
+     "sources": 24,
+     "t_quantile": 2.079613844727662
+    },
+    "n_r": {
+     "bootstrap": {
+      "degenerate_replicates": 0,
+      "generator": "numpy.random.default_rng(seed) (PCG64)",
+      "replicates": 2000,
+      "resampling": "source bootstrap (Section 9.2 item 3): all fitted sources drawn with replacement, unstratified; rank-deficient replicates counted as degenerate",
+      "secondary_within_collection": {
+       "degenerate_replicates": 0,
+       "resampling": "sources drawn with replacement within collection",
+       "role": "descriptive; not used for the classification",
+       "seed": 20261202,
+       "used_replicates": 2000
+      },
+      "seed": 20261202,
+      "used_replicates": 2000
+     },
+     "collection_effects": {
+      "collection[Task06_Lung]": 0.38054029911057213
+     },
+     "collection_fixed_effect": true,
+     "collections": [
+      "Task02_Heart",
+      "Task06_Lung"
+     ],
+     "df": 21,
+     "estimable": true,
+     "intercept": -8.79285903001521,
+     "predictors": [
+      "n_r"
+     ],
+     "residual_variance": 0.07467873263464399,
+     "slopes": {
+      "n_r": {
+       "bootstrap_ci": [
+        0.7507395798140246,
+        1.052411517261507
+       ],
+       "bootstrap_ci_within_collection": [
+        0.7558950563946455,
+        1.043701562886187
+       ],
+       "classification": "departure_below_linear",
+       "classification_bootstrap_ci": "consistent_with_linear_cost",
+       "classification_t_ci": "departure_below_linear",
+       "classification_within_collection_ci": "consistent_with_linear_cost",
+       "classifications_agree": false,
+       "se": 0.05275719314523527,
+       "slope": 0.8736301079710849,
+       "t_ci": [
+        0.7639155186972822,
+        0.9833446972448875
+       ]
+      }
+     },
+     "sources": 24,
+     "t_quantile": 2.079613844727662
+    }
+   },
+   "n_g_varies_within_source": 0,
+   "sources_fitted": 24,
+   "sources_with_pairs": 24,
+   "units": [
+    {
+     "added_median": 1.9839551999994,
+     "collection": "Task02_Heart",
+     "n_g": 481950.0,
+     "n_g_values": 1,
+     "n_r": 45003.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_003"
+    },
+    {
+     "added_median": 2.0621394499994494,
+     "collection": "Task02_Heart",
+     "n_g": 541450.0,
+     "n_g_values": 1,
+     "n_r": 55444.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_007"
+    },
+    {
+     "added_median": 3.0797422500018,
+     "collection": "Task02_Heart",
+     "n_g": 629532.0,
+     "n_g_values": 1,
+     "n_r": 47111.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_009"
+    },
+    {
+     "added_median": 2.2556637000016053,
+     "collection": "Task02_Heart",
+     "n_g": 517440.0,
+     "n_g_values": 1,
+     "n_r": 58455.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_011"
+    },
+    {
+     "added_median": 2.208959749999849,
+     "collection": "Task02_Heart",
+     "n_g": 539850.0,
+     "n_g_values": 1,
+     "n_r": 68148.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_014"
+    },
+    {
+     "added_median": 1.3954721500012965,
+     "collection": "Task02_Heart",
+     "n_g": 392200.0,
+     "n_g_values": 1,
+     "n_r": 37779.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_017"
+    },
+    {
+     "added_median": 1.5903827499969339,
+     "collection": "Task02_Heart",
+     "n_g": 355500.0,
+     "n_g_values": 1,
+     "n_r": 32040.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_020"
+    },
+    {
+     "added_median": 1.5595268500001112,
+     "collection": "Task02_Heart",
+     "n_g": 462560.0,
+     "n_g_values": 1,
+     "n_r": 39164.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_021"
+    },
+    {
+     "added_median": 1.553514349998295,
+     "collection": "Task02_Heart",
+     "n_g": 406016.0,
+     "n_g_values": 1,
+     "n_r": 43204.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_023"
+    },
+    {
+     "added_median": 1.5350265499982925,
+     "collection": "Task02_Heart",
+     "n_g": 456960.0,
+     "n_g_values": 1,
+     "n_r": 53865.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_026"
+    },
+    {
+     "added_median": 1.1689490500011743,
+     "collection": "Task02_Heart",
+     "n_g": 323400.0,
+     "n_g_values": 1,
+     "n_r": 32607.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_029"
+    },
+    {
+     "added_median": 1.6272932499996386,
+     "collection": "Task02_Heart",
+     "n_g": 414180.0,
+     "n_g_values": 1,
+     "n_r": 44982.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_030"
+    },
+    {
+     "added_median": 0.3918892500005313,
+     "collection": "Task06_Lung",
+     "n_g": 42108.0,
+     "n_g_values": 1,
+     "n_r": 6086.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_020"
+    },
+    {
+     "added_median": 0.3995188999979291,
+     "collection": "Task06_Lung",
+     "n_g": 52080.0,
+     "n_g_values": 1,
+     "n_r": 6123.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_025"
+    },
+    {
+     "added_median": 4.6199672000002465,
+     "collection": "Task06_Lung",
+     "n_g": 744000.0,
+     "n_g_values": 1,
+     "n_r": 146740.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_028"
+    },
+    {
+     "added_median": 0.19013755000014498,
+     "collection": "Task06_Lung",
+     "n_g": 52200.0,
+     "n_g_values": 1,
+     "n_r": 3924.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_029"
+    },
+    {
+     "added_median": 0.06814284999927622,
+     "collection": "Task06_Lung",
+     "n_g": 27648.0,
+     "n_g_values": 1,
+     "n_r": 756.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_037"
+    },
+    {
+     "added_median": 0.31895390000318,
+     "collection": "Task06_Lung",
+     "n_g": 97614.0,
+     "n_g_values": 1,
+     "n_r": 3421.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_038"
+    },
+    {
+     "added_median": 0.12997374999940803,
+     "collection": "Task06_Lung",
+     "n_g": 32200.0,
+     "n_g_values": 1,
+     "n_r": 1079.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_069"
+    },
+    {
+     "added_median": 0.177734650000275,
+     "collection": "Task06_Lung",
+     "n_g": 40824.0,
+     "n_g_values": 1,
+     "n_r": 3080.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_070"
+    },
+    {
+     "added_median": 1.7314537499987637,
+     "collection": "Task06_Lung",
+     "n_g": 129360.0,
+     "n_g_values": 1,
+     "n_r": 24325.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_073"
+    },
+    {
+     "added_median": 6.623725550000017,
+     "collection": "Task06_Lung",
+     "n_g": 439920.0,
+     "n_g_values": 1,
+     "n_r": 71076.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_074"
+    },
+    {
+     "added_median": 0.5797688500006188,
+     "collection": "Task06_Lung",
+     "n_g": 102144.0,
+     "n_g_values": 1,
+     "n_r": 6275.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_078"
+    },
+    {
+     "added_median": 0.5418611999994027,
+     "collection": "Task06_Lung",
+     "n_g": 74152.0,
+     "n_g_values": 1,
+     "n_r": 5701.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_095"
+    }
+   ],
+   "workflow_kind": "linear_1p5"
+  },
+  {
+   "engine": "mirp",
+   "excluded": {
+    "missing_median_added_time": 0,
+    "missing_n_g_or_n_r": 0,
+    "non_positive_median_added_time": 0
+   },
+   "excluded_sources": [],
+   "log_n_g_log_n_r_correlation": {
+    "pearson": 0.9585534490825984,
+    "sources": 24,
+    "within_collection": 0.9366237586106658
+   },
+   "models": {
+    "joint": {
+     "bootstrap": {
+      "degenerate_replicates": 0,
+      "generator": "numpy.random.default_rng(seed) (PCG64)",
+      "replicates": 2000,
+      "resampling": "source bootstrap (Section 9.2 item 3): all fitted sources drawn with replacement, unstratified; rank-deficient replicates counted as degenerate",
+      "secondary_within_collection": {
+       "degenerate_replicates": 0,
+       "resampling": "sources drawn with replacement within collection",
+       "role": "descriptive; not used for the classification",
+       "seed": 20261202,
+       "used_replicates": 2000
+      },
+      "seed": 20261202,
+      "used_replicates": 2000
+     },
+     "collection_effects": {
+      "collection[Task06_Lung]": 0.0339087575509271
+     },
+     "collection_fixed_effect": true,
+     "collections": [
+      "Task02_Heart",
+      "Task06_Lung"
+     ],
+     "df": 20,
+     "estimable": true,
+     "intercept": -9.697004826106282,
+     "predictors": [
+      "n_g",
+      "n_r"
+     ],
+     "residual_variance": 0.026717761325699568,
+     "slopes": {
+      "n_g": {
+       "bootstrap_ci": [
+        0.3184749716686304,
+        1.0139719310665076
+       ],
+       "bootstrap_ci_within_collection": [
+        0.3482170761667887,
+        1.0011126821443508
+       ],
+       "classification": "departure_below_linear",
+       "classification_bootstrap_ci": "consistent_with_linear_cost",
+       "classification_t_ci": "departure_below_linear",
+       "classification_within_collection_ci": "consistent_with_linear_cost",
+       "classifications_agree": false,
+       "se": 0.1370487878180192,
+       "slope": 0.5955304626558686,
+       "t_ci": [
+        0.3096517007753891,
+        0.8814092245363481
+       ]
+      },
+      "n_r": {
+       "bootstrap_ci": [
+        0.14482270037996053,
+        0.6008809290021592
+       ],
+       "bootstrap_ci_within_collection": [
+        0.1605649780074743,
+        0.5990284048518487
+       ],
+       "classification": "departure_below_linear",
+       "classification_bootstrap_ci": "departure_below_linear",
+       "classification_t_ci": "departure_below_linear",
+       "classification_within_collection_ci": "departure_below_linear",
+       "classifications_agree": true,
+       "se": 0.09007357034975974,
+       "slope": 0.42362787308247957,
+       "t_ci": [
+        0.2357376977681529,
+        0.6115180483968062
+       ]
+      }
+     },
+     "sources": 24,
+     "t_quantile": 2.0859634472658364
+    },
+    "n_g": {
+     "bootstrap": {
+      "degenerate_replicates": 0,
+      "generator": "numpy.random.default_rng(seed) (PCG64)",
+      "replicates": 2000,
+      "resampling": "source bootstrap (Section 9.2 item 3): all fitted sources drawn with replacement, unstratified; rank-deficient replicates counted as degenerate",
+      "secondary_within_collection": {
+       "degenerate_replicates": 0,
+       "resampling": "sources drawn with replacement within collection",
+       "role": "descriptive; not used for the classification",
+       "seed": 20261202,
+       "used_replicates": 2000
+      },
+      "seed": 20261202,
+      "used_replicates": 2000
+     },
+     "collection_effects": {
+      "collection[Task06_Lung]": 0.24625074132336575
+     },
+     "collection_fixed_effect": true,
+     "collections": [
+      "Task02_Heart",
+      "Task06_Lung"
+     ],
+     "df": 21,
+     "estimable": true,
+     "intercept": -12.501661072353276,
+     "predictors": [
+      "n_g"
+     ],
+     "residual_variance": 0.05358749420838772,
+     "slopes": {
+      "n_g": {
+       "bootstrap_ci": [
+        0.987966375543655,
+        1.392255485579417
+       ],
+       "bootstrap_ci_within_collection": [
+        1.0185394821707852,
+        1.392587037459005
+       ],
+       "classification": "departure_above_linear",
+       "classification_bootstrap_ci": "consistent_with_linear_cost",
+       "classification_t_ci": "departure_above_linear",
+       "classification_within_collection_ci": "departure_above_linear",
+       "classifications_agree": false,
+       "se": 0.06799747057986123,
+       "slope": 1.199239278983592,
+       "t_ci": [
+        1.0578307977592507,
+        1.3406477602079332
+       ]
+      }
+     },
+     "sources": 24,
+     "t_quantile": 2.079613844727662
+    },
+    "n_r": {
+     "bootstrap": {
+      "degenerate_replicates": 0,
+      "generator": "numpy.random.default_rng(seed) (PCG64)",
+      "replicates": 2000,
+      "resampling": "source bootstrap (Section 9.2 item 3): all fitted sources drawn with replacement, unstratified; rank-deficient replicates counted as degenerate",
+      "secondary_within_collection": {
+       "degenerate_replicates": 0,
+       "resampling": "sources drawn with replacement within collection",
+       "role": "descriptive; not used for the classification",
+       "seed": 20261202,
+       "used_replicates": 2000
+      },
+      "seed": 20261202,
+      "used_replicates": 2000
+     },
+     "collection_effects": {
+      "collection[Task06_Lung]": -0.2722245465847591
+     },
+     "collection_fixed_effect": true,
+     "collections": [
+      "Task02_Heart",
+      "Task06_Lung"
+     ],
+     "df": 21,
+     "estimable": true,
+     "intercept": -6.380397274631925,
+     "predictors": [
+      "n_r"
+     ],
+     "residual_variance": 0.04946910073955904,
+     "slopes": {
+      "n_r": {
+       "bootstrap_ci": [
+        0.6082905054419478,
+        0.9233852155164618
+       ],
+       "bootstrap_ci_within_collection": [
+        0.6522588662549245,
+        0.9215328756626326
+       ],
+       "classification": "departure_below_linear",
+       "classification_bootstrap_ci": "departure_below_linear",
+       "classification_t_ci": "departure_below_linear",
+       "classification_within_collection_ci": "departure_below_linear",
+       "classifications_agree": true,
+       "se": 0.04293883132579668,
+       "slope": 0.7902269191864474,
+       "t_ci": [
+        0.7009307310848948,
+        0.879523107288
+       ]
+      }
+     },
+     "sources": 24,
+     "t_quantile": 2.079613844727662
+    }
+   },
+   "n_g_varies_within_source": 0,
+   "sources_fitted": 24,
+   "sources_with_pairs": 24,
+   "units": [
+    {
+     "added_median": 8.068066450003244,
+     "collection": "Task02_Heart",
+     "n_g": 208962.0,
+     "n_g_values": 1,
+     "n_r": 45003.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_003"
+    },
+    {
+     "added_median": 9.075115299998288,
+     "collection": "Task02_Heart",
+     "n_g": 232064.0,
+     "n_g_values": 1,
+     "n_r": 55444.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_007"
+    },
+    {
+     "added_median": 10.59323244999905,
+     "collection": "Task02_Heart",
+     "n_g": 264000.0,
+     "n_g_values": 1,
+     "n_r": 47111.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_009"
+    },
+    {
+     "added_median": 10.178787900000316,
+     "collection": "Task02_Heart",
+     "n_g": 217152.0,
+     "n_g_values": 1,
+     "n_r": 58455.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_011"
+    },
+    {
+     "added_median": 9.687465949999023,
+     "collection": "Task02_Heart",
+     "n_g": 230736.0,
+     "n_g_values": 1,
+     "n_r": 68148.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_014"
+    },
+    {
+     "added_median": 6.260272949999489,
+     "collection": "Task02_Heart",
+     "n_g": 167200.0,
+     "n_g_values": 1,
+     "n_r": 37779.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_017"
+    },
+    {
+     "added_median": 7.056529299999966,
+     "collection": "Task02_Heart",
+     "n_g": 152456.0,
+     "n_g_values": 1,
+     "n_r": 32040.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_020"
+    },
+    {
+     "added_median": 8.232614550001017,
+     "collection": "Task02_Heart",
+     "n_g": 195360.0,
+     "n_g_values": 1,
+     "n_r": 39164.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_021"
+    },
+    {
+     "added_median": 6.835439249996853,
+     "collection": "Task02_Heart",
+     "n_g": 172224.0,
+     "n_g_values": 1,
+     "n_r": 43204.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_023"
+    },
+    {
+     "added_median": 8.658340199999657,
+     "collection": "Task02_Heart",
+     "n_g": 195840.0,
+     "n_g_values": 1,
+     "n_r": 53865.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_026"
+    },
+    {
+     "added_median": 7.152526699997907,
+     "collection": "Task02_Heart",
+     "n_g": 139072.0,
+     "n_g_values": 1,
+     "n_r": 32607.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_029"
+    },
+    {
+     "added_median": 6.837427000000389,
+     "collection": "Task02_Heart",
+     "n_g": 176528.0,
+     "n_g_values": 1,
+     "n_r": 44982.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task02_Heart_la_030"
+    },
+    {
+     "added_median": 1.022116799998912,
+     "collection": "Task06_Lung",
+     "n_g": 18700.0,
+     "n_g_values": 1,
+     "n_r": 6086.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_020"
+    },
+    {
+     "added_median": 0.8628984000024502,
+     "collection": "Task06_Lung",
+     "n_g": 23184.0,
+     "n_g_values": 1,
+     "n_r": 6123.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_025"
+    },
+    {
+     "added_median": 14.493789499998456,
+     "collection": "Task06_Lung",
+     "n_g": 309120.0,
+     "n_g_values": 1,
+     "n_r": 146740.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_028"
+    },
+    {
+     "added_median": 0.6111794499993266,
+     "collection": "Task06_Lung",
+     "n_g": 21296.0,
+     "n_g_values": 1,
+     "n_r": 3924.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_029"
+    },
+    {
+     "added_median": 0.31551075000243145,
+     "collection": "Task06_Lung",
+     "n_g": 11664.0,
+     "n_g_values": 1,
+     "n_r": 756.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_037"
+    },
+    {
+     "added_median": 1.0390631000009307,
+     "collection": "Task06_Lung",
+     "n_g": 41800.0,
+     "n_g_values": 1,
+     "n_r": 3421.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_038"
+    },
+    {
+     "added_median": 0.40744679999988875,
+     "collection": "Task06_Lung",
+     "n_g": 13566.0,
+     "n_g_values": 1,
+     "n_r": 1079.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_069"
+    },
+    {
+     "added_median": 0.5315607499996986,
+     "collection": "Task06_Lung",
+     "n_g": 17640.0,
+     "n_g_values": 1,
+     "n_r": 3080.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_070"
+    },
+    {
+     "added_median": 3.9699638499987486,
+     "collection": "Task06_Lung",
+     "n_g": 55500.0,
+     "n_g_values": 1,
+     "n_r": 24325.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_073"
+    },
+    {
+     "added_median": 13.362471399999777,
+     "collection": "Task06_Lung",
+     "n_g": 185220.0,
+     "n_g_values": 1,
+     "n_r": 71076.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_074"
+    },
+    {
+     "added_median": 1.5159383499994874,
+     "collection": "Task06_Lung",
+     "n_g": 44544.0,
+     "n_g_values": 1,
+     "n_r": 6275.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_078"
+    },
+    {
+     "added_median": 1.1906926999981806,
+     "collection": "Task06_Lung",
+     "n_g": 32640.0,
+     "n_g_values": 1,
+     "n_r": 5701.0,
+     "n_r_values": 1,
+     "pairs": 2,
+     "source": "Task06_Lung_lung_095"
+    }
+   ],
+   "workflow_kind": "cubic_2"
+  }
+ ],
+ "checks_passed": true,
+ "footnote": "Revision-stage, post hoc relative to the original frozen evaluation (designed after peer review and after the frozen results were known; prespecified in the revision protocol, SHA-256 e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be, before its own execution; author-run).",
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation."
+}

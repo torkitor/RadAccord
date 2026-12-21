@@ -1,0 +1,107 @@
+{
+ "bootstrap": {
+  "mixed_model": {
+   "replicates": 2000,
+   "seed": 20261201
+  },
+  "scaling": {
+   "replicates": 2000,
+   "seed": 20261202
+  }
+ },
+ "checks_passed": true,
+ "code_equals_e4_freeze": {
+  "scripts/revision_2026_12/analysis/e4_analysis.py": true,
+  "scripts/revision_2026_12/analysis/e4_complexity.json": true,
+  "scripts/revision_2026_12/analysis/e4_complexity.md": true,
+  "scripts/revision_2026_12/preflight.py": true,
+  "scripts/revision_2026_12/timing_model.py": true
+ },
+ "code_sha256": {
+  "scripts/revision_2026_12/analysis/e4_analysis.py": "bef9d04fdf1d25f387a6999ef73b67f47b16c316cb51e1bfce60e0ab2253fdf7",
+  "scripts/revision_2026_12/analysis/e4_complexity.json": "600476520ecb5e4e2d8843a656926d871ee9a8e2186d1deb7283130587b25f58",
+  "scripts/revision_2026_12/analysis/e4_complexity.md": "461e8817045a89292cd0f87b6399e0b509a4b87daffe594869df0bdf7cd2d268",
+  "scripts/revision_2026_12/preflight.py": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88",
+  "scripts/revision_2026_12/timing_model.py": "7ed0a5685d4e5d151b563a97a92ceb93538c11493bfd81dd9369e1c482d9befd"
+ },
+ "complexity_markdown_equals_rendering": true,
+ "environment": {
+  "environment": "ENV_TOOLS",
+  "equal_to_freeze": true,
+  "inventory_sha256": "f746061201104de29528ecc6b7d33fa5d50c120ebb95b87b3a97cc8a3f75817b",
+  "python": "3.13.17",
+  "versions": {
+   "matplotlib": "3.10.8",
+   "numpy": "2.2.6",
+   "pandas": "3.0.2",
+   "python": "3.13.17",
+   "scipy": "1.15.3",
+   "statsmodels": "0.14.6"
+  }
+ },
+ "experiment": "E4",
+ "inputs_sha256": {
+  "results/revision_2026_12/E0b/mirp/cases.jsonl": "5deb5873ec4186522cfaf0bd6a880da3710c2ed3e81bceee473f4b0df29f3391",
+  "results/revision_2026_12/E0b/pyradiomics/cases.jsonl": "9621fb1b33e21bb46ff8dd2b0a8578a459309b2983a846c3d8203625d7207bdf",
+  "results/revision_2026_12/E2a/E2a_heart_mirp/cases.jsonl": "475b33e33064c749a27a71648f2805b6ed2c7d542a3bc4f19b7d4e1a6caabcbc",
+  "results/revision_2026_12/E2a/E2a_heart_pyradiomics/cases.jsonl": "2dcb11c1c8f638f7370ce09295f6fcedd36332f6a9b538e82afb3408f17b58b6",
+  "results/revision_2026_12/E2a/E2a_lung_mirp/cases.jsonl": "34dc2b11ca9793f5999cb443cd308bc241197bbe828de6e274555ea450d91c66",
+  "results/revision_2026_12/E2a/E2a_lung_pyradiomics/cases.jsonl": "130776fd6936cca718a28b781c73dddceb6aba0f6d3c2cca7b2cd6323ccbf871",
+  "results/revision_2026_12/E2b/E2b_mirp/cases.jsonl": "5a3b0656ccdf0e7dbc03c1e21cdd36b2f23f035cc9bb7d73c80ef35e5da3cbac",
+  "results/revision_2026_12/E2b/E2b_pyradiomics/cases.jsonl": "023c6b1f3449b0ae1510b732c7a2d774c5350f472043b9c0c19af3484927a3b4",
+  "results/revision_2026_12/E2c/E2c_full_mirp/cases.jsonl": "0c9aedba47a182c6ddc95413e9a443ffacdb32bbcf07b1d75f174e6e2acf52e0",
+  "results/revision_2026_12/E2c/E2c_full_pyradiomics/cases.jsonl": "cd8f463550f026f566212d27c4dc6f11fdfc5833801b0df80b67e206ffc09f94",
+  "results/revision_2026_12/E4/host_monitor.jsonl": "42b6ba10bdd0ac0bc49714dea2cbed2e2221cdd207d5488c52af2b437d9a7834",
+  "results/revision_2026_12/E4/plan/plan_record.json": "0bf0598d3e2b6c5218e2bc22ab95379e8d411fd415336663796628741cb260b5",
+  "results/revision_2026_12/E4/plan/throughput_plan.json": "8d875ceb5e29e432b0d29fb34291cca3184de047bd973323d0a18a9c929340f8",
+  "results/revision_2026_12/E4/plan/timing_freeze.json": "b9627671563c54db400dafbf7db1f10709d1ad0f9d5a8b2403902788d39fee45",
+  "results/revision_2026_12/E4/plan/timing_plan.json": "ebc7a3ef883ad50801b98e28d7fb0f9617f4b9bbeb6b8da2cc6d246231af76f0",
+  "results/revision_2026_12/E4/run_record.json": "e3b26ebcbf68e6e762a7d43a6c0de3d80cfa0d380555ec8c4df5b9e65fcd2083",
+  "results/revision_2026_12/E4/run_record_start.json": "45faf1b197335c32d556772969e72d554dbd18a9c5e645fca7f85b27be28cee7",
+  "results/revision_2026_12/E4/throughput/job_starts.jsonl": "5d8d8c14a37bc69cd98dabc063505fd3e9268bc2378c1f33419683b25c8e7b95",
+  "results/revision_2026_12/E4/throughput/jobs.jsonl": "8fdc8f7ec7dfa42b0b8f778f64d30f582a2fa56ae1241ca47b86995252538227",
+  "results/revision_2026_12/E4/throughput/runs.jsonl": "6d12853df253f512eda175d65cb81b79316509afa10a86245806fe4fe9b7a949",
+  "results/revision_2026_12/E4/throughput/summary.json": "f230fb2bbf0c5a99ee7e778fa82e4a60bf29f6d9d5fb34aed025df5ad46f9e8a",
+  "results/revision_2026_12/E4/timing/mirp/attempt_starts.jsonl": "83dad77b694431312d3490904abbfbe0c6bfcceccc81b021413d3aee5c64f45a",
+  "results/revision_2026_12/E4/timing/mirp/cases.jsonl": "077fa5016af9e21bef61a6635714bcd891b34856ce8c595a6a1b1148d78c592e",
+  "results/revision_2026_12/E4/timing/mirp/planned_slots.json": "54d0f2371ace486f4b4f2a99476f81f0d6fb681e9a1a268b1ca7a59bfc05dad4",
+  "results/revision_2026_12/E4/timing/mirp/run_metadata.json": "e7bd1150e1978f9a24043300daf1786292358c570e94df511ebcb261a2ebe81c",
+  "results/revision_2026_12/E4/timing/mirp/summary.json": "c4dba8111fe74e669f6cbb8c29c4ab8ddb6dc8c60acab29017d7e02c6a0487a1",
+  "results/revision_2026_12/E4/timing/pyradiomics/attempt_starts.jsonl": "fd57078017b9a92ad946e70992dfa98f59b15bb6544bda185e2bac87fa9b7ff0",
+  "results/revision_2026_12/E4/timing/pyradiomics/cases.jsonl": "f5333a74da37d20322b3661efa1a98623fd11f5552b07a5bdd0c68c9a0fd931f",
+  "results/revision_2026_12/E4/timing/pyradiomics/planned_slots.json": "12937f649e511e3c4b98da921b2f976989e1cc8f0768de80217368bb66f65e6f",
+  "results/revision_2026_12/E4/timing/pyradiomics/run_metadata.json": "3aaca1b7ca6b78b9fdd8e56e815f023fcf6ec6e983c8c78b34ce08310fa91ad9",
+  "results/revision_2026_12/E4/timing/pyradiomics/summary.json": "aa30c27ad58d3bbf85e8923a3e150fee9708238d3873ea0cd00012ecb3b82dee",
+  "scripts/revision_2026_12/analysis/e4_complexity.json": "600476520ecb5e4e2d8843a656926d871ee9a8e2186d1deb7283130587b25f58"
+ },
+ "integrity_checks_passed": true,
+ "interpreter_flags": {
+  "dont_write_bytecode": true,
+  "isolated": true,
+  "utf8_mode": true
+ },
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "outputs_sha256": {
+  "F-E4.pdf": "2a801d552d82b649cf2fc9ad31336c79fa2063d76c6aa808341c56b71d16f784",
+  "F-E4.png": "836a58242dfe9b1ab52a0276173b4808fe001033cfacfc82da89d19a54e39a81",
+  "F-E4_caption.txt": "5ab29d01812734c3be768291a04ae05a1518c00a9610991289c55bea19408df4",
+  "T-E4.1.json": "30bc31016e42954fd24ce3f0d2f9ca7ef6a88c08e9dad54f5f077ae0bd779be5",
+  "T-E4.1.md": "a31b696d7fab745785468468fe6a316ed1a8c1f76a349bab7caaa8344bf30ab2",
+  "T-E4.2.json": "cc82c929c96ef73174ada80a4cc3075af44fbd5850178e529ab62f2ef3694b5c",
+  "T-E4.2.md": "dca2fdf288377223ffb35fb548279afab1c214f8d0eda14053c93f3b2c3db186",
+  "T-E4.3.json": "f1798b4fcd7eb41b94a0868a9c032501fefc4626f0ef2d7e0386b63b4d731936",
+  "T-E4.3.md": "b69ce4395dccac079d6eb5331b981e5ff7246c722baec9cebab35126f403f4cf",
+  "T-E4.4.json": "bb9f1c5e8c578c1c4b9c8f69779364f591cd3ea11e0e9760e21d5060b0b4cee5",
+  "T-E4.4.md": "461e8817045a89292cd0f87b6399e0b509a4b87daffe594869df0bdf7cd2d268",
+  "T-E4.5.json": "538d619b625166a6fc678e15a89d14115811f9fdd82ae9b2e7d7c89cb87ad41d",
+  "T-E4.5.md": "97bd99c8e9d88a2762ad0498463c519e2da5d54a76571b4d7a22880c3eb8c2c6",
+  "T-E4.6.json": "5671b46b74d3cf49be66e2e9f393e78e1dc558fa7511a4d7b7672cddd1e97be3",
+  "T-E4.6.md": "0632ea90704b744c0b41875c0e433220d399f8e8ff7c41128a989b663e7e78fd",
+  "analysis.json": "653983e8255b6e91e59ff73a44510ca484365db6b51cea1c3f281669a8c92f38"
+ },
+ "protocol_replicates": true,
+ "run_complete": true,
+ "runtime_seconds": 122.11401659999683,
+ "schema": "radaccord-revision-analysis-record-1",
+ "written_utc": "2026-12-21T02:55:03.817650+00:00"
+}

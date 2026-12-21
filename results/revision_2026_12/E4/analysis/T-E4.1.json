@@ -1,0 +1,3648 @@
+{
+ "checks_passed": true,
+ "e0b_agreement": {
+  "differing": [],
+  "e0b_present": true,
+  "per_engine": {
+   "mirp": {
+    "compared": 144,
+    "measured_equal": 144,
+    "not_in_e0b": 0,
+    "warmup_equal": 144
+   },
+   "pyradiomics": {
+    "compared": 144,
+    "measured_equal": 144,
+    "not_in_e0b": 0,
+    "warmup_equal": 144
+   }
+  },
+  "rule": "measured and warm-up digests (both arms) equal to the E0b coverage digests of the same engine, input and workflow"
+ },
+ "footnote": "Revision-stage, post hoc relative to the original frozen evaluation (designed after peer review and after the frozen results were known; prespecified in the revision protocol, SHA-256 e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be, before its own execution; author-run).",
+ "groups": [
+  {
+   "analysed_pairs": 24,
+   "background_load_flagged_pairs": 0,
+   "collection": "Task02_Heart",
+   "completed_pairs": 24,
+   "engine": "pyradiomics",
+   "exact_preservation_measured": 24,
+   "exact_preservation_warmup": 24,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "inconsistent_metric_pairs": 0,
+   "outside_python_overlap_pairs": 0,
+   "planned_pairs": 24,
+   "power_compromised_pairs": 0,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 24,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "source_medians": {
+    "added": {
+     "maximum": 0.454232599999159,
+     "median": 0.3333403999977236,
+     "minimum": 0.2269712499983143,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.29147524999780217,
+     "q3": 0.38917059999948833
+    },
+    "audited": {
+     "maximum": 0.7187837000001309,
+     "median": 0.5513861499994164,
+     "minimum": 0.3836986500009516,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.4803164749987445,
+     "q3": 0.6626266124999347
+    },
+    "log_ratio": {
+     "maximum": 0.9994980308962347,
+     "median": 0.9105010639668998,
+     "minimum": 0.8787934549065965,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.8924107976837572,
+     "q3": 0.9438212337242209
+    },
+    "native": {
+     "maximum": 0.2736026000002312,
+     "median": 0.22209572500014474,
+     "minimum": 0.15562279999903694,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.18884122500094236,
+     "q3": 0.2664039250012138
+    },
+    "pair_peak_mib": {
+     "maximum": 123.15625,
+     "median": 118.974609375,
+     "minimum": 116.169921875,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 117.52099609375,
+     "q3": 121.0224609375
+    }
+   },
+   "sources": 12,
+   "warmup_pairs_completed": 24,
+   "workflow": "identity_mr",
+   "workflow_kind": "identity"
+  },
+  {
+   "analysed_pairs": 24,
+   "background_load_flagged_pairs": 0,
+   "collection": "Task02_Heart",
+   "completed_pairs": 24,
+   "engine": "pyradiomics",
+   "exact_preservation_measured": 24,
+   "exact_preservation_warmup": 24,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "inconsistent_metric_pairs": 0,
+   "outside_python_overlap_pairs": 0,
+   "planned_pairs": 24,
+   "power_compromised_pairs": 0,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 0,
+    "unavailable": 24,
+    "violated": 0
+   },
+   "source_medians": {
+    "added": {
+     "maximum": 1.733541450001212,
+     "median": 1.2163264749997325,
+     "minimum": 0.8139623499973823,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.9898486624997531,
+     "q3": 1.43663986249976
+    },
+    "audited": {
+     "maximum": 1.902331649998814,
+     "median": 1.3960623499997382,
+     "minimum": 0.9378365999982634,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 1.1580490999995163,
+     "q3": 1.6467430624998087
+    },
+    "log_ratio": {
+     "maximum": 2.3871978358321693,
+     "median": 2.080866795564409,
+     "minimum": 1.9074977302359786,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 2.02153252632199,
+     "q3": 2.114126980832027
+    },
+    "native": {
+     "maximum": 0.21080115000040678,
+     "median": 0.17756352499964123,
+     "minimum": 0.12387425000088115,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.14786617500067223,
+     "q3": 0.20460487500076852
+    },
+    "pair_peak_mib": {
+     "maximum": 151.2421875,
+     "median": 133.3291015625,
+     "minimum": 128.4296875,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 131.69873046875,
+     "q3": 140.2060546875
+    }
+   },
+   "sources": 12,
+   "warmup_pairs_completed": 24,
+   "workflow": "linear_1p5_mr",
+   "workflow_kind": "linear_1p5"
+  },
+  {
+   "analysed_pairs": 24,
+   "background_load_flagged_pairs": 0,
+   "collection": "Task02_Heart",
+   "completed_pairs": 24,
+   "engine": "pyradiomics",
+   "exact_preservation_measured": 24,
+   "exact_preservation_warmup": 24,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "inconsistent_metric_pairs": 0,
+   "outside_python_overlap_pairs": 0,
+   "planned_pairs": 24,
+   "power_compromised_pairs": 0,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 0,
+    "unavailable": 24,
+    "violated": 0
+   },
+   "source_medians": {
+    "added": {
+     "maximum": 21.37302120000095,
+     "median": 12.57378614999925,
+     "minimum": 8.182748200000788,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 10.792202350000935,
+     "q3": 14.825762875001146
+    },
+    "audited": {
+     "maximum": 21.53479685000093,
+     "median": 12.709133124999425,
+     "minimum": 8.276546600000074,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 10.910418337500232,
+     "q3": 14.995438600000398
+    },
+    "log_ratio": {
+     "maximum": 4.890779766715464,
+     "median": 4.594058274228329,
+     "minimum": 4.425445330229864,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 4.50083481179402,
+     "q3": 4.624665643989042
+    },
+    "native": {
+     "maximum": 0.17814774999897054,
+     "median": 0.12860805000036635,
+     "minimum": 0.09379839999928663,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.11572564999960377,
+     "q3": 0.14547485000048255
+    },
+    "pair_peak_mib": {
+     "maximum": 160.09375,
+     "median": 137.15234375,
+     "minimum": 118.931640625,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 130.24169921875,
+     "q3": 146.32763671875
+    }
+   },
+   "sources": 12,
+   "warmup_pairs_completed": 24,
+   "workflow": "cubic_2_mr",
+   "workflow_kind": "cubic_2"
+  },
+  {
+   "analysed_pairs": 24,
+   "background_load_flagged_pairs": 0,
+   "collection": "Task06_Lung",
+   "completed_pairs": 24,
+   "engine": "pyradiomics",
+   "exact_preservation_measured": 24,
+   "exact_preservation_warmup": 24,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "inconsistent_metric_pairs": 0,
+   "outside_python_overlap_pairs": 10,
+   "planned_pairs": 24,
+   "power_compromised_pairs": 0,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 24,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "source_medians": {
+    "added": {
+     "maximum": 1.7094581000019389,
+     "median": 0.11402164999981323,
+     "minimum": 0.024639749999550986,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.08606027499990887,
+     "q3": 0.22603074999824457
+    },
+    "audited": {
+     "maximum": 2.6725753499995335,
+     "median": 0.17076792500029114,
+     "minimum": 0.05261594999865338,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.136338687499574,
+     "q3": 0.3505530374995942
+    },
+    "log_ratio": {
+     "maximum": 1.113463679984739,
+     "median": 1.007224716555875,
+     "minimum": 0.5786233437274664,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.9310282650909829,
+     "q3": 1.0333318648297118
+    },
+    "native": {
+     "maximum": 1.4470649499999126,
+     "median": 0.05674627500047791,
+     "minimum": 0.02797619999910239,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.05027841249966514,
+     "q3": 0.12452228750134964
+    },
+    "pair_peak_mib": {
+     "maximum": 167.1484375,
+     "median": 112.3271484375,
+     "minimum": 83.072265625,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 101.1474609375,
+     "q3": 116.1513671875
+    }
+   },
+   "sources": 12,
+   "warmup_pairs_completed": 24,
+   "workflow": "identity_ct",
+   "workflow_kind": "identity"
+  },
+  {
+   "analysed_pairs": 24,
+   "background_load_flagged_pairs": 0,
+   "collection": "Task06_Lung",
+   "completed_pairs": 24,
+   "engine": "pyradiomics",
+   "exact_preservation_measured": 24,
+   "exact_preservation_warmup": 24,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "inconsistent_metric_pairs": 0,
+   "outside_python_overlap_pairs": 10,
+   "planned_pairs": 24,
+   "power_compromised_pairs": 0,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 16,
+    "unavailable": 8,
+    "violated": 0
+   },
+   "source_medians": {
+    "added": {
+     "maximum": 1.7348588999975618,
+     "median": 0.07757520000177465,
+     "minimum": 0.03568804999849817,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.055919900001754286,
+     "q3": 0.15910239999948317
+    },
+    "audited": {
+     "maximum": 2.111391549999098,
+     "median": 0.12336167500052397,
+     "minimum": 0.06644925000000512,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.09652918750089157,
+     "q3": 0.21938791249931455
+    },
+    "log_ratio": {
+     "maximum": 2.1788280286429074,
+     "median": 1.0002621846510296,
+     "minimum": 0.6939964640507384,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.8645400721051817,
+     "q3": 1.324771084284909
+    },
+    "native": {
+     "maximum": 0.37653265000153624,
+     "median": 0.04180694999922707,
+     "minimum": 0.030025650001334725,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.03888368750040172,
+     "q3": 0.060285512499831384
+    },
+    "pair_peak_mib": {
+     "maximum": 232.083984375,
+     "median": 91.80078125,
+     "minimum": 79.79296875,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 85.56494140625,
+     "q3": 102.3388671875
+    }
+   },
+   "sources": 12,
+   "warmup_pairs_completed": 24,
+   "workflow": "linear_1p5_ct",
+   "workflow_kind": "linear_1p5"
+  },
+  {
+   "analysed_pairs": 24,
+   "background_load_flagged_pairs": 0,
+   "collection": "Task06_Lung",
+   "completed_pairs": 24,
+   "engine": "pyradiomics",
+   "exact_preservation_measured": 24,
+   "exact_preservation_warmup": 24,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "inconsistent_metric_pairs": 0,
+   "outside_python_overlap_pairs": 12,
+   "planned_pairs": 24,
+   "power_compromised_pairs": 0,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 14,
+    "unavailable": 10,
+    "violated": 0
+   },
+   "source_medians": {
+    "added": {
+     "maximum": 31.53062784999929,
+     "median": 0.9207853500020065,
+     "minimum": 0.29138195000086853,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.49508333750100064,
+     "q3": 1.6554377750003368
+    },
+    "audited": {
+     "maximum": 31.756929299999683,
+     "median": 0.9784818750013073,
+     "minimum": 0.3249227000014798,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.5387167750004664,
+     "q3": 1.7129774875002113
+    },
+    "log_ratio": {
+     "maximum": 4.944004552558941,
+     "median": 3.0067166827486966,
+     "minimum": 2.2708436649346595,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 2.5133452551731734,
+     "q3": 3.534332680457395
+    },
+    "native": {
+     "maximum": 0.26674774999992223,
+     "median": 0.044565300000613206,
+     "minimum": 0.029458800001521013,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.0435613249992457,
+     "q3": 0.06817639999917446
+    },
+    "pair_peak_mib": {
+     "maximum": 263.583984375,
+     "median": 90.7421875,
+     "minimum": 79.90234375,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 85.96240234375,
+     "q3": 104.89111328125
+    }
+   },
+   "sources": 12,
+   "warmup_pairs_completed": 24,
+   "workflow": "cubic_2_ct",
+   "workflow_kind": "cubic_2"
+  },
+  {
+   "analysed_pairs": 24,
+   "background_load_flagged_pairs": 0,
+   "collection": "Task02_Heart",
+   "completed_pairs": 24,
+   "engine": "mirp",
+   "exact_preservation_measured": 24,
+   "exact_preservation_warmup": 24,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "group": "Task02_Heart|mirp|identity_mr",
+   "inconsistent_metric_pairs": 0,
+   "outside_python_overlap_pairs": 6,
+   "planned_pairs": 24,
+   "power_compromised_pairs": 0,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 24,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "source_medians": {
+    "added": {
+     "maximum": 0.43881060000239813,
+     "median": 0.25203125000098225,
+     "minimum": 0.2060480500003905,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.23420080000232701,
+     "q3": 0.338116037499276
+    },
+    "audited": {
+     "maximum": 9.339860800000679,
+     "median": 5.467065475000709,
+     "minimum": 3.3825039499988634,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 4.972160299999359,
+     "q3": 6.344089900000199
+    },
+    "log_ratio": {
+     "maximum": 0.086686090988081,
+     "median": 0.04825267021345281,
+     "minimum": 0.03317368100187131,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.039273311564731885,
+     "q3": 0.06108340446376236
+    },
+    "native": {
+     "maximum": 9.00802670000121,
+     "median": 5.239618775000054,
+     "minimum": 3.1444678000007116,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 4.607353362500362,
+     "q3": 6.041128212499643
+    },
+    "pair_peak_mib": {
+     "maximum": 231.228515625,
+     "median": 209.44921875,
+     "minimum": 193.642578125,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 202.88623046875,
+     "q3": 217.4140625
+    }
+   },
+   "sources": 12,
+   "warmup_pairs_completed": 24,
+   "workflow": "identity_mr",
+   "workflow_kind": "identity"
+  },
+  {
+   "analysed_pairs": 24,
+   "background_load_flagged_pairs": 0,
+   "collection": "Task02_Heart",
+   "completed_pairs": 24,
+   "engine": "mirp",
+   "exact_preservation_measured": 24,
+   "exact_preservation_warmup": 24,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "inconsistent_metric_pairs": 0,
+   "outside_python_overlap_pairs": 6,
+   "planned_pairs": 24,
+   "power_compromised_pairs": 0,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 22,
+    "satisfied": 2,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "source_medians": {
+    "added": {
+     "maximum": 3.0797422500018,
+     "median": 1.6088379999982863,
+     "minimum": 1.1689490500011743,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 1.5488923999982944,
+     "q3": 2.0988445249995493
+    },
+    "audited": {
+     "maximum": 11.001928499999849,
+     "median": 6.426897925000048,
+     "minimum": 4.8319284500012145,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 5.935768962498969,
+     "q3": 8.008134987498579
+    },
+    "log_ratio": {
+     "maximum": 0.44813275412925846,
+     "median": 0.3228322870525671,
+     "minimum": 0.1528192913715065,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.26538016690033484,
+     "q3": 0.37804074185609876
+    },
+    "native": {
+     "maximum": 9.442401649999738,
+     "median": 4.845738025001083,
+     "minimum": 3.3922144999996817,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 3.9927849249993415,
+     "q3": 5.840985712499332
+    },
+    "pair_peak_mib": {
+     "maximum": 244.98828125,
+     "median": 224.4189453125,
+     "minimum": 213.345703125,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 219.1533203125,
+     "q3": 240.12939453125
+    }
+   },
+   "sources": 12,
+   "warmup_pairs_completed": 24,
+   "workflow": "linear_1p5_mr",
+   "workflow_kind": "linear_1p5"
+  },
+  {
+   "analysed_pairs": 24,
+   "background_load_flagged_pairs": 0,
+   "collection": "Task02_Heart",
+   "completed_pairs": 24,
+   "engine": "mirp",
+   "exact_preservation_measured": 24,
+   "exact_preservation_warmup": 24,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "inconsistent_metric_pairs": 0,
+   "outside_python_overlap_pairs": 6,
+   "planned_pairs": 24,
+   "power_compromised_pairs": 0,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 24,
+    "satisfied": 0,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "source_medians": {
+    "added": {
+     "maximum": 10.59323244999905,
+     "median": 8.15034050000213,
+     "minimum": 6.260272949999489,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 7.001753725000071,
+     "q3": 9.228202962498472
+    },
+    "audited": {
+     "maximum": 17.213502349999544,
+     "median": 13.012895699999717,
+     "minimum": 9.941277300000365,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 11.507867262499985,
+     "q3": 14.159410025000398
+    },
+    "log_ratio": {
+     "maximum": 1.287636068350654,
+     "median": 0.9927683162367726,
+     "minimum": 0.650179118633841,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.9598563875417666,
+     "q3": 1.1616442703665146
+    },
+    "native": {
+     "maximum": 8.980887799998527,
+     "median": 4.343564750000041,
+     "minimum": 3.197686450001129,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 3.6889677375002066,
+     "q3": 5.462299750000511
+    },
+    "pair_peak_mib": {
+     "maximum": 266.8125,
+     "median": 238.0751953125,
+     "minimum": 214.1953125,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 228.2763671875,
+     "q3": 249.10205078125
+    }
+   },
+   "sources": 12,
+   "warmup_pairs_completed": 24,
+   "workflow": "cubic_2_mr",
+   "workflow_kind": "cubic_2"
+  },
+  {
+   "analysed_pairs": 24,
+   "background_load_flagged_pairs": 0,
+   "collection": "Task06_Lung",
+   "completed_pairs": 24,
+   "engine": "mirp",
+   "exact_preservation_measured": 24,
+   "exact_preservation_warmup": 24,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "group": "Task06_Lung|mirp|identity_ct",
+   "inconsistent_metric_pairs": 0,
+   "outside_python_overlap_pairs": 0,
+   "planned_pairs": 24,
+   "power_compromised_pairs": 0,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 24,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "source_medians": {
+    "added": {
+     "maximum": 1.2272137499967357,
+     "median": 0.10621265000099811,
+     "minimum": 0.034148949998780154,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.06200967499853505,
+     "q3": 0.21103292499947202
+    },
+    "audited": {
+     "maximum": 13.847340499998609,
+     "median": 2.7026227499991364,
+     "minimum": 1.124885400000494,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 2.3628731625008186,
+     "q3": 4.295567550000214
+    },
+    "log_ratio": {
+     "maximum": 0.13634562763336272,
+     "median": 0.043992674791710595,
+     "minimum": 0.01692516774711216,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.028953320388326494,
+     "q3": 0.06527089839841319
+    },
+    "native": {
+     "maximum": 12.620126750001873,
+     "median": 2.5965323250002257,
+     "minimum": 1.0907364500017138,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 2.2966125124999053,
+     "q3": 4.0964498749990526
+    },
+    "pair_peak_mib": {
+     "maximum": 453.49609375,
+     "median": 190.4208984375,
+     "minimum": 172.158203125,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 179.2314453125,
+     "q3": 241.51513671875
+    }
+   },
+   "sources": 12,
+   "warmup_pairs_completed": 24,
+   "workflow": "identity_ct",
+   "workflow_kind": "identity"
+  },
+  {
+   "analysed_pairs": 24,
+   "background_load_flagged_pairs": 0,
+   "collection": "Task06_Lung",
+   "completed_pairs": 24,
+   "engine": "mirp",
+   "exact_preservation_measured": 24,
+   "exact_preservation_warmup": 24,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "inconsistent_metric_pairs": 0,
+   "outside_python_overlap_pairs": 0,
+   "planned_pairs": 24,
+   "power_compromised_pairs": 0,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 24,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "source_medians": {
+    "added": {
+     "maximum": 6.623725550000017,
+     "median": 0.3957040749992302,
+     "minimum": 0.06814284999927622,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.1870368250001775,
+     "q3": 0.867690075000155
+    },
+    "audited": {
+     "maximum": 13.886377049999282,
+     "median": 2.092780799999673,
+     "minimum": 0.37009149999903457,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 1.4574525375005578,
+     "q3": 3.431731574999503
+    },
+    "log_ratio": {
+     "maximum": 0.8703395552466451,
+     "median": 0.22365808839336204,
+     "minimum": 0.12166618400555562,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.1897505454606938,
+     "q3": 0.4687395914827428
+    },
+    "native": {
+     "maximum": 7.262651499999265,
+     "median": 1.5862223749991244,
+     "minimum": 0.2573255000006611,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 1.1191019375000906,
+     "q3": 2.3308928249994096
+    },
+    "pair_peak_mib": {
+     "maximum": 511.595703125,
+     "median": 177.5205078125,
+     "minimum": 158.130859375,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 169.97216796875,
+     "q3": 202.59326171875
+    }
+   },
+   "sources": 12,
+   "warmup_pairs_completed": 24,
+   "workflow": "linear_1p5_ct",
+   "workflow_kind": "linear_1p5"
+  },
+  {
+   "analysed_pairs": 24,
+   "background_load_flagged_pairs": 0,
+   "collection": "Task06_Lung",
+   "completed_pairs": 24,
+   "engine": "mirp",
+   "exact_preservation_measured": 24,
+   "exact_preservation_warmup": 24,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "inconsistent_metric_pairs": 0,
+   "outside_python_overlap_pairs": 0,
+   "planned_pairs": 24,
+   "power_compromised_pairs": 0,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 24,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "source_medians": {
+    "added": {
+     "maximum": 14.493789499998456,
+     "median": 1.0305899499999214,
+     "minimum": 0.31551075000243145,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.5912747749994196,
+     "q3": 2.1294447249993027
+    },
+    "audited": {
+     "maximum": 19.979833449999205,
+     "median": 1.5526652999997168,
+     "minimum": 0.48327850000168837,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.9774933249991591,
+     "q3": 3.2521426749990496
+    },
+    "log_ratio": {
+     "maximum": 1.5860129968759935,
+     "median": 1.092504964212322,
+     "minimum": 0.8182416892380261,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.9677822474063753,
+     "q3": 1.2671655801994617
+    },
+    "native": {
+     "maximum": 6.617362049999429,
+     "median": 0.5258697499994014,
+     "minimum": 0.1431585999998788,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.29725568750018283,
+     "q3": 1.122697949999747
+    },
+    "pair_peak_mib": {
+     "maximum": 560.185546875,
+     "median": 189.6044921875,
+     "minimum": 163.048828125,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 178.8896484375,
+     "q3": 220.54052734375
+    }
+   },
+   "sources": 12,
+   "warmup_pairs_completed": 24,
+   "workflow": "cubic_2_ct",
+   "workflow_kind": "cubic_2"
+  }
+ ],
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "ledgers": {
+  "mirp": {
+   "checks": {
+    "e4_session_rules_active": true,
+    "every_record_has_a_start": true,
+    "metadata_binds_freeze": true,
+    "metadata_binds_plan": true,
+    "no_duplicate_or_unplanned_records": true,
+    "planned_slots_equal_plan": true,
+    "records_match_planned_slots": true,
+    "summary_binds_records": true
+   },
+   "engine": "mirp",
+   "host": {
+    "clock_info": {
+     "adjustable": false,
+     "implementation": "QueryPerformanceCounter()",
+     "monotonic": true,
+     "resolution": 1e-07
+    },
+    "clock_measurement": "time.perf_counter",
+    "logical_processors": 24,
+    "memory_measurement": "Windows PeakWorkingSetSize for whole worker",
+    "native_threads": 1,
+    "no_hostname_or_hardware_serial_recorded": true,
+    "os": "Microsoft Windows NT 10.0.26100.0",
+    "os_build": "26100.9711",
+    "physical_memory_bytes": 33412722688,
+    "processor": "AMD Ryzen AI 9 HX 370 w/ Radeon 890M           "
+   },
+   "planned": 144,
+   "present": true,
+   "records": 144,
+   "starts": 144,
+   "summary_present": true
+  },
+  "pyradiomics": {
+   "checks": {
+    "e4_session_rules_active": true,
+    "every_record_has_a_start": true,
+    "metadata_binds_freeze": true,
+    "metadata_binds_plan": true,
+    "no_duplicate_or_unplanned_records": true,
+    "planned_slots_equal_plan": true,
+    "records_match_planned_slots": true,
+    "summary_binds_records": true
+   },
+   "engine": "pyradiomics",
+   "host": {
+    "clock_info": {
+     "adjustable": false,
+     "implementation": "QueryPerformanceCounter()",
+     "monotonic": true,
+     "resolution": 1e-07
+    },
+    "clock_measurement": "time.perf_counter",
+    "logical_processors": 24,
+    "memory_measurement": "Windows PeakWorkingSetSize for whole worker",
+    "native_threads": 1,
+    "no_hostname_or_hardware_serial_recorded": true,
+    "os": "Microsoft Windows NT 10.0.26100.0",
+    "os_build": "26100.9711",
+    "physical_memory_bytes": 33412722688,
+    "processor": "AMD Ryzen AI 9 HX 370 w/ Radeon 890M           "
+   },
+   "planned": 144,
+   "present": true,
+   "records": 144,
+   "starts": 144,
+   "summary_present": true
+  }
+ },
+ "slot_final_states": [
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 0
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 1
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 2
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 3
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 4
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 5
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 6
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 7
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 8
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 9
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 10
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 11
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 12
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 13
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 14
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 15
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 16
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 17
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 18
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 19
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 20
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 21
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 22
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 23
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 24
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 25
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 26
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 27
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 28
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 29
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 30
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 31
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 32
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 33
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 34
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 35
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 36
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 37
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 38
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 39
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 40
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 41
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 42
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 43
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 44
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 45
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 46
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 47
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 48
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 49
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 50
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 51
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 52
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 53
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 54
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 55
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 56
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 57
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 58
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 59
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 60
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 61
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 62
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 63
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 64
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 65
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 66
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "reason_code": null,
+   "slot": 67
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 68
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 69
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 70
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "reason_code": null,
+   "slot": 71
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 72
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 73
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 74
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 75
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 76
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 77
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 78
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 79
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 80
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 81
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 82
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 83
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 84
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 85
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 86
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 87
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 88
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 89
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 90
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 91
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 92
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 93
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 94
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 95
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 96
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 97
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 98
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 99
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 100
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 101
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 102
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 103
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 104
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 105
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 106
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 107
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 108
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 109
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 110
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 111
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 112
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 113
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 114
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 115
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 116
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 117
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 118
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 119
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 120
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 121
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 122
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 123
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 124
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 125
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 126
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 127
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 128
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 129
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 130
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 131
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 132
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 133
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 134
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 135
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 136
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 137
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 138
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "reason_code": null,
+   "slot": 139
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 140
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 141
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 142
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "reason_code": null,
+   "slot": 143
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 0
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 1
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 2
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 3
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 4
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 5
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 6
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 7
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 8
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 9
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 10
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 11
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 12
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 13
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 14
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 15
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 16
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 17
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 18
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 19
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 20
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 21
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 22
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 23
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 24
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 25
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 26
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 27
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 28
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 29
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 30
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 31
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 32
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 33
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 34
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 35
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 36
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 37
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 38
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 39
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 40
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 41
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 42
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 43
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 44
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 45
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 46
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 47
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 48
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 49
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 50
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 51
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 52
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 53
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 54
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 55
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 56
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 57
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 58
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 59
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 60
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 61
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 62
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 63
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 64
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 65
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 66
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "reason_code": null,
+   "slot": 67
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 68
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "reason_code": null,
+   "slot": 69
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 70
+  },
+  {
+   "final_state": "completed",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "reason_code": null,
+   "slot": 71
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 72
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 73
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 74
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 75
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 76
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 77
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 78
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 79
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 80
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 81
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 82
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 83
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 84
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 85
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 86
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 87
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 88
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 89
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 90
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 91
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 92
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 93
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 94
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 95
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 96
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 97
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 98
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 99
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 100
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 101
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 102
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 103
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 104
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 105
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 106
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 107
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 108
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 109
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 110
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 111
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 112
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 113
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 114
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 115
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 116
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 117
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 118
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 119
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 120
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 121
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 122
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 123
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 124
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 125
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 126
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 127
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 128
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 129
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 130
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 131
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 132
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 133
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 134
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 135
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 136
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 137
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 138
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "reason_code": null,
+   "slot": 139
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 140
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "reason_code": null,
+   "slot": 141
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 142
+  },
+  {
+   "final_state": "completed",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "reason_code": null,
+   "slot": 143
+  }
+ ],
+ "states": [
+  {
+   "category": "satisfied",
+   "engine": "pyradiomics",
+   "pairs": 48,
+   "source_medians": {
+    "added": {
+     "maximum": 1.7094581000019389,
+     "median": 0.2863149499980864,
+     "minimum": 0.024639749999550986,
+     "n": 24,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.11652339999955075,
+     "q3": 0.38917059999948833
+    },
+    "audited": {
+     "maximum": 2.6725753499995335,
+     "median": 0.47286049999911484,
+     "minimum": 0.05261594999865338,
+     "n": 24,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.17399913750023188,
+     "q3": 0.6626266124999347
+    },
+    "log_ratio": {
+     "maximum": 1.113463679984739,
+     "median": 0.950827051683481,
+     "minimum": 0.5786233437274664,
+     "n": 24,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.8924107976837572,
+     "q3": 1.006872112742465
+    },
+    "native": {
+     "maximum": 1.4470649499999126,
+     "median": 0.18654555000102846,
+     "minimum": 0.02797619999910239,
+     "n": 24,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.057475737500681134,
+     "q3": 0.2501415750002707
+    }
+   },
+   "sources": 24,
+   "states": [
+    "satisfied"
+   ],
+   "workflow_kind": "identity"
+  },
+  {
+   "category": "unresolved",
+   "engine": "pyradiomics",
+   "pairs": 0,
+   "source_medians": {
+    "added": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "audited": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "log_ratio": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "native": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    }
+   },
+   "sources": 0,
+   "states": [
+    "indeterminate",
+    "unavailable"
+   ],
+   "workflow_kind": "identity"
+  },
+  {
+   "category": "violated",
+   "engine": "pyradiomics",
+   "pairs": 0,
+   "source_medians": {
+    "added": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "audited": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "log_ratio": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "native": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    }
+   },
+   "sources": 0,
+   "states": [
+    "violated"
+   ],
+   "workflow_kind": "identity"
+  },
+  {
+   "category": "satisfied",
+   "engine": "pyradiomics",
+   "pairs": 16,
+   "source_medians": {
+    "added": {
+     "maximum": 1.7348588999975618,
+     "median": 0.06700127499971131,
+     "minimum": 0.03568804999849817,
+     "n": 8,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.055919900001754286,
+     "q3": 0.09761015000049156
+    },
+    "audited": {
+     "maximum": 2.111391549999098,
+     "median": 0.10598027499963791,
+     "minimum": 0.0713062999984686,
+     "n": 8,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.09652918750089157,
+     "q3": 0.15007452499958163
+    },
+    "log_ratio": {
+     "maximum": 1.7240786356839322,
+     "median": 0.9916719449551269,
+     "minimum": 0.6939964640507384,
+     "n": 8,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.8645400721051817,
+     "q3": 1.058019364003283
+    },
+    "native": {
+     "maximum": 0.37653265000153624,
+     "median": 0.04026654999870516,
+     "minimum": 0.03561824999997043,
+     "n": 8,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.03888368750040172,
+     "q3": 0.05246437499909007
+    }
+   },
+   "sources": 8,
+   "states": [
+    "satisfied"
+   ],
+   "workflow_kind": "linear_1p5"
+  },
+  {
+   "category": "unresolved",
+   "engine": "pyradiomics",
+   "pairs": 32,
+   "source_medians": {
+    "added": {
+     "maximum": 1.733541450001212,
+     "median": 1.090100700000221,
+     "minimum": 0.0364235999986704,
+     "n": 16,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.889104887501162,
+     "q3": 1.43663986249976
+    },
+    "audited": {
+     "maximum": 1.902331649998814,
+     "median": 1.2552364250004757,
+     "minimum": 0.06644925000000512,
+     "n": 16,
+     "n_missing_or_nonfinite": 0,
+     "q1": 1.0145677875007095,
+     "q3": 1.6467430624998087
+    },
+    "log_ratio": {
+     "maximum": 2.3871978358321693,
+     "median": 2.0597433057392855,
+     "minimum": 0.7939693566220366,
+     "n": 16,
+     "n_missing_or_nonfinite": 0,
+     "q1": 1.9542305956410453,
+     "q3": 2.114126980832027
+    },
+    "native": {
+     "maximum": 0.21080115000040678,
+     "median": 0.17265487499844312,
+     "minimum": 0.030025650001334725,
+     "n": 16,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.12546289999954752,
+     "q3": 0.2027184000012312
+    }
+   },
+   "sources": 16,
+   "states": [
+    "indeterminate",
+    "unavailable"
+   ],
+   "workflow_kind": "linear_1p5"
+  },
+  {
+   "category": "violated",
+   "engine": "pyradiomics",
+   "pairs": 0,
+   "source_medians": {
+    "added": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "audited": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "log_ratio": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "native": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    }
+   },
+   "sources": 0,
+   "states": [
+    "violated"
+   ],
+   "workflow_kind": "linear_1p5"
+  },
+  {
+   "category": "satisfied",
+   "engine": "pyradiomics",
+   "pairs": 14,
+   "source_medians": {
+    "added": {
+     "maximum": 16.34901870000067,
+     "median": 0.5010205000016867,
+     "minimum": 0.29138195000086853,
+     "n": 7,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.43381794999913836,
+     "q3": 0.9207853500020065
+    },
+    "audited": {
+     "maximum": 16.615766450000592,
+     "median": 0.5443015500004549,
+     "minimum": 0.3249227000014798,
+     "n": 7,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.4779906249996202,
+     "q3": 0.9784818750013073
+    },
+    "log_ratio": {
+     "maximum": 4.131782689479486,
+     "median": 2.531848005389868,
+     "minimum": 2.2708436649346595,
+     "n": 7,
+     "n_missing_or_nonfinite": 0,
+     "q1": 2.3773868001218283,
+     "q3": 2.816009193310143
+    },
+    "native": {
+     "maximum": 0.26674774999992223,
+     "median": 0.04469060000155878,
+     "minimum": 0.0335407500006113,
+     "n": 7,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.04346789999908651,
+     "q3": 0.05769652499930089
+    }
+   },
+   "sources": 7,
+   "states": [
+    "satisfied"
+   ],
+   "workflow_kind": "cubic_2"
+  },
+  {
+   "category": "unresolved",
+   "engine": "pyradiomics",
+   "pairs": 34,
+   "source_medians": {
+    "added": {
+     "maximum": 31.53062784999929,
+     "median": 11.635489050000615,
+     "minimum": 0.5672773999995115,
+     "n": 17,
+     "n_missing_or_nonfinite": 0,
+     "q1": 8.182748200000788,
+     "q3": 14.687413950001428
+    },
+    "audited": {
+     "maximum": 31.756929299999683,
+     "median": 11.753813600000285,
+     "minimum": 0.5967362000010326,
+     "n": 17,
+     "n_missing_or_nonfinite": 0,
+     "q1": 8.276546600000074,
+     "q3": 14.865561700000399
+    },
+    "log_ratio": {
+     "maximum": 4.944004552558941,
+     "median": 4.5565110838627225,
+     "minimum": 3.008516433164707,
+     "n": 17,
+     "n_missing_or_nonfinite": 0,
+     "q1": 4.425445330229864,
+     "q3": 4.611870449321991
+    },
+    "native": {
+     "maximum": 0.22630145000039192,
+     "median": 0.12164499999926193,
+     "minimum": 0.029458800001521013,
+     "n": 17,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.09683885000049486,
+     "q3": 0.14425965000009455
+    }
+   },
+   "sources": 17,
+   "states": [
+    "indeterminate",
+    "unavailable"
+   ],
+   "workflow_kind": "cubic_2"
+  },
+  {
+   "category": "violated",
+   "engine": "pyradiomics",
+   "pairs": 0,
+   "source_medians": {
+    "added": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "audited": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "log_ratio": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "native": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    }
+   },
+   "sources": 0,
+   "states": [
+    "violated"
+   ],
+   "workflow_kind": "cubic_2"
+  },
+  {
+   "category": "satisfied",
+   "engine": "mirp",
+   "pairs": 48,
+   "source_medians": {
+    "added": {
+     "maximum": 1.2272137499967357,
+     "median": 0.2333936500017444,
+     "minimum": 0.034148949998780154,
+     "n": 24,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.1073216500012677,
+     "q3": 0.338116037499276
+    },
+    "audited": {
+     "maximum": 13.847340499998609,
+     "median": 4.64922579999984,
+     "minimum": 1.124885400000494,
+     "n": 24,
+     "n_missing_or_nonfinite": 0,
+     "q1": 2.7053088499988007,
+     "q3": 5.791339725000398
+    },
+    "log_ratio": {
+     "maximum": 0.13634562763336272,
+     "median": 0.0460486940109327,
+     "minimum": 0.01692516774711216,
+     "n": 24,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.03575592333182763,
+     "q3": 0.0615969867568531
+    },
+    "native": {
+     "maximum": 12.620126750001873,
+     "median": 4.28158379999968,
+     "minimum": 1.0907364500017138,
+     "n": 24,
+     "n_missing_or_nonfinite": 0,
+     "q1": 2.6168471625005623,
+     "q3": 5.553161699998782
+    }
+   },
+   "sources": 24,
+   "states": [
+    "satisfied"
+   ],
+   "workflow_kind": "identity"
+  },
+  {
+   "category": "unresolved",
+   "engine": "mirp",
+   "pairs": 0,
+   "source_medians": {
+    "added": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "audited": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "log_ratio": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "native": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    }
+   },
+   "sources": 0,
+   "states": [
+    "indeterminate",
+    "unavailable"
+   ],
+   "workflow_kind": "identity"
+  },
+  {
+   "category": "violated",
+   "engine": "mirp",
+   "pairs": 0,
+   "source_medians": {
+    "added": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "audited": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "log_ratio": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "native": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    }
+   },
+   "sources": 0,
+   "states": [
+    "violated"
+   ],
+   "workflow_kind": "identity"
+  },
+  {
+   "category": "satisfied",
+   "engine": "mirp",
+   "pairs": 26,
+   "source_medians": {
+    "added": {
+     "maximum": 6.623725550000017,
+     "median": 0.3995188999979291,
+     "minimum": 0.06814284999927622,
+     "n": 13,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.19013755000014498,
+     "q3": 1.553514349998295
+    },
+    "audited": {
+     "maximum": 13.886377049999282,
+     "median": 2.3597507999984373,
+     "minimum": 0.37009149999903457,
+     "n": 13,
+     "n_missing_or_nonfinite": 0,
+     "q1": 1.6229817500006902,
+     "q3": 3.5358015000001615
+    },
+    "log_ratio": {
+     "maximum": 0.8703395552466451,
+     "median": 0.24279090617326562,
+     "minimum": 0.12166618400555562,
+     "n": 13,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.19108493230881762,
+     "q3": 0.4088596642230757
+    },
+    "native": {
+     "maximum": 7.262651499999265,
+     "median": 1.6655878500005201,
+     "minimum": 0.2573255000006611,
+     "n": 13,
+     "n_missing_or_nonfinite": 0,
+     "q1": 1.231092500000159,
+     "q3": 2.9939403000007587
+    }
+   },
+   "sources": 13,
+   "states": [
+    "satisfied"
+   ],
+   "workflow_kind": "linear_1p5"
+  },
+  {
+   "category": "unresolved",
+   "engine": "mirp",
+   "pairs": 22,
+   "source_medians": {
+    "added": {
+     "maximum": 3.0797422500018,
+     "median": 1.6272932499996386,
+     "minimum": 1.1689490500011743,
+     "n": 11,
+     "n_missing_or_nonfinite": 0,
+     "q1": 1.5472766999992018,
+     "q3": 2.135549599999649
+    },
+    "audited": {
+     "maximum": 11.001928499999849,
+     "median": 6.446347999999489,
+     "minimum": 4.8319284500012145,
+     "n": 11,
+     "n_missing_or_nonfinite": 0,
+     "q1": 6.098978249999163,
+     "q3": 8.457023274998392
+    },
+    "log_ratio": {
+     "maximum": 0.44813275412925846,
+     "median": 0.30470273356985267,
+     "minimum": 0.1528192913715065,
+     "n": 11,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.2567936329497264,
+     "q3": 0.37324305015149417
+    },
+    "native": {
+     "maximum": 9.442401649999738,
+     "median": 4.8724213000023155,
+     "minimum": 3.436456299999918,
+     "n": 11,
+     "n_missing_or_nonfinite": 0,
+     "q1": 4.171713024999008,
+     "q3": 6.106679924999298
+    }
+   },
+   "sources": 11,
+   "states": [
+    "indeterminate",
+    "unavailable"
+   ],
+   "workflow_kind": "linear_1p5"
+  },
+  {
+   "category": "violated",
+   "engine": "mirp",
+   "pairs": 0,
+   "source_medians": {
+    "added": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "audited": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "log_ratio": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "native": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    }
+   },
+   "sources": 0,
+   "states": [
+    "violated"
+   ],
+   "workflow_kind": "linear_1p5"
+  },
+  {
+   "category": "satisfied",
+   "engine": "mirp",
+   "pairs": 24,
+   "source_medians": {
+    "added": {
+     "maximum": 14.493789499998456,
+     "median": 1.0305899499999214,
+     "minimum": 0.31551075000243145,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.5912747749994196,
+     "q3": 2.1294447249993027
+    },
+    "audited": {
+     "maximum": 19.979833449999205,
+     "median": 1.5526652999997168,
+     "minimum": 0.48327850000168837,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.9774933249991591,
+     "q3": 3.2521426749990496
+    },
+    "log_ratio": {
+     "maximum": 1.5860129968759935,
+     "median": 1.092504964212322,
+     "minimum": 0.8182416892380261,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.9677822474063753,
+     "q3": 1.2671655801994617
+    },
+    "native": {
+     "maximum": 6.617362049999429,
+     "median": 0.5258697499994014,
+     "minimum": 0.1431585999998788,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.29725568750018283,
+     "q3": 1.122697949999747
+    }
+   },
+   "sources": 12,
+   "states": [
+    "satisfied"
+   ],
+   "workflow_kind": "cubic_2"
+  },
+  {
+   "category": "unresolved",
+   "engine": "mirp",
+   "pairs": 24,
+   "source_medians": {
+    "added": {
+     "maximum": 10.59323244999905,
+     "median": 8.15034050000213,
+     "minimum": 6.260272949999489,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 7.001753725000071,
+     "q3": 9.228202962498472
+    },
+    "audited": {
+     "maximum": 17.213502349999544,
+     "median": 13.012895699999717,
+     "minimum": 9.941277300000365,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 11.507867262499985,
+     "q3": 14.159410025000398
+    },
+    "log_ratio": {
+     "maximum": 1.287636068350654,
+     "median": 0.9927683162367726,
+     "minimum": 0.650179118633841,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 0.9598563875417666,
+     "q3": 1.1616442703665146
+    },
+    "native": {
+     "maximum": 8.980887799998527,
+     "median": 4.343564750000041,
+     "minimum": 3.197686450001129,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 3.6889677375002066,
+     "q3": 5.462299750000511
+    }
+   },
+   "sources": 12,
+   "states": [
+    "indeterminate",
+    "unavailable"
+   ],
+   "workflow_kind": "cubic_2"
+  },
+  {
+   "category": "violated",
+   "engine": "mirp",
+   "pairs": 0,
+   "source_medians": {
+    "added": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "audited": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "log_ratio": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    },
+    "native": {
+     "maximum": null,
+     "median": null,
+     "minimum": null,
+     "n": 0,
+     "n_missing_or_nonfinite": 0,
+     "q1": null,
+     "q3": null
+    }
+   },
+   "sources": 0,
+   "states": [
+    "violated"
+   ],
+   "workflow_kind": "cubic_2"
+  }
+ ]
+}

@@ -1,0 +1,1920 @@
+{
+ "cases": 1000,
+ "checks_passed": true,
+ "e2_records": {
+  "excluded_on_battery": 0,
+  "folders": [
+   {
+    "arm": "E2a",
+    "excluded_on_battery": 0,
+    "folder": "results/revision_2026_12/E2a",
+    "full_volume_records": 44,
+    "ledgers_not_read": [],
+    "ledgers_read": [
+     "E2a_heart_mirp/cases.jsonl",
+     "E2a_heart_pyradiomics/cases.jsonl",
+     "E2a_lung_mirp/cases.jsonl",
+     "E2a_lung_pyradiomics/cases.jsonl"
+    ],
+    "not_completed": 0,
+    "present": true,
+    "records": 44,
+    "records_not_full_volume": 0,
+    "usable": 44
+   },
+   {
+    "arm": "E2b",
+    "excluded_on_battery": 0,
+    "folder": "results/revision_2026_12/E2b",
+    "full_volume_records": 40,
+    "ledgers_not_read": [
+     "E2b_technical_retry_1/E2b_mirp/cases.jsonl"
+    ],
+    "ledgers_read": [
+     "E2b_mirp/cases.jsonl",
+     "E2b_pyradiomics/cases.jsonl"
+    ],
+    "not_completed": 0,
+    "present": true,
+    "records": 40,
+    "records_not_full_volume": 0,
+    "usable": 40
+   },
+   {
+    "arm": "E2c",
+    "excluded_on_battery": 0,
+    "folder": "results/revision_2026_12/E2c",
+    "full_volume_records": 28,
+    "ledgers_not_read": [
+     "E2c_ctx30_mirp/cases.jsonl",
+     "E2c_ctx30_pyradiomics/cases.jsonl",
+     "E2c_ctx60_mirp/cases.jsonl",
+     "E2c_ctx60_pyradiomics/cases.jsonl"
+    ],
+    "ledgers_read": [
+     "E2c_full_mirp/cases.jsonl",
+     "E2c_full_pyradiomics/cases.jsonl"
+    ],
+    "not_completed": 0,
+    "present": true,
+    "records": 28,
+    "records_not_full_volume": 0,
+    "usable": 28
+   }
+  ],
+  "records": 112,
+  "rule": "first-attempt ledgers of the E2 full-volume plans; records with an input id ending in _full; completed single runs whose worker window shows the AC line online before and after (Section 1.5 item 7); duration = report.elapsed_seconds of the audited arm (coverage mode records no per-arm time), an upper bound on the added time",
+  "usable": 112,
+  "usable_by_arm": {
+   "E2a": 44,
+   "E2b": 40,
+   "E2c": 28
+  }
+ },
+ "footnote": "Revision-stage, post hoc relative to the original frozen evaluation (designed after peer review and after the frozen results were known; prespecified in the revision protocol, SHA-256 e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be, before its own execution; author-run).",
+ "full_volume": {
+  "max_full_volume_peak_bytes": 2966364160,
+  "memory_feasible_workers": 9,
+  "projection_workers": 8,
+  "rows": [
+   {
+    "arms": [
+     "E2a"
+    ],
+    "audited_elapsed_seconds": {
+     "maximum": 12.919737899996107,
+     "median": 11.191312100003415,
+     "minimum": 9.71281249999447,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 10.60190002499985,
+     "q3": 11.830760825001562
+    },
+    "collection": "Task02_Heart",
+    "engine": "pyradiomics",
+    "label": "[X] planning arithmetic from single-run E2a/E2b full-volume audited times (report.elapsed_seconds; not added time); speedup measured on E4c crop batches",
+    "parallel_hours": 0.8632658374440284,
+    "parallel_workers": 8,
+    "serial_hours": 3.1086978055565044,
+    "serial_hours_range": [
+     2.698003472220686,
+     3.588816083332252
+    ],
+    "sources": 12,
+    "speedup": 3.601089804226225,
+    "workflow_kind": "identity"
+   },
+   {
+    "arms": [
+     "E2b"
+    ],
+    "audited_elapsed_seconds": {
+     "maximum": 6.064835500001209,
+     "median": 5.216896850000921,
+     "minimum": 4.479193999999552,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 4.705224900000758,
+     "q3": 5.574909625003784
+    },
+    "collection": "Task02_Heart",
+    "engine": "pyradiomics",
+    "label": "[X] planning arithmetic from single-run E2a/E2b full-volume audited times (report.elapsed_seconds; not added time); speedup measured on E4c crop batches",
+    "parallel_hours": 0.4024165162969393,
+    "parallel_workers": 8,
+    "serial_hours": 1.4491380138891448,
+    "serial_hours_range": [
+     1.244220555555431,
+     1.6846765277781135
+    ],
+    "sources": 12,
+    "speedup": 3.601089804226225,
+    "workflow_kind": "linear_1p5"
+   },
+   {
+    "arms": [
+     "E2b"
+    ],
+    "audited_elapsed_seconds": {
+     "maximum": 29.62141910000355,
+     "median": 19.753704700000526,
+     "minimum": 15.458136000001105,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 18.38211057499575,
+     "q3": 26.96767154999725
+    },
+    "collection": "Task02_Heart",
+    "engine": "pyradiomics",
+    "label": "[X] planning arithmetic from single-run E2a/E2b full-volume audited times (report.elapsed_seconds; not added time); speedup measured on E4c crop batches",
+    "parallel_hours": 1.5237443365074939,
+    "parallel_workers": 8,
+    "serial_hours": 5.48714019444459,
+    "serial_hours_range": [
+     4.293926666666973,
+     8.228171972223208
+    ],
+    "sources": 12,
+    "speedup": 3.601089804226225,
+    "workflow_kind": "cubic_2"
+   },
+   {
+    "arms": [
+     "E2a"
+    ],
+    "audited_elapsed_seconds": {
+     "maximum": 21.434690900001442,
+     "median": 19.230192899995018,
+     "minimum": 16.465250499997637,
+     "n": 12,
+     "n_missing_or_nonfinite": 0,
+     "q1": 17.778816550002375,
+     "q3": 20.62978327500241
+    },
+    "collection": "Task02_Heart",
+    "engine": "mirp",
+    "label": "[X] planning arithmetic from single-run E2a/E2b full-volume audited times (report.elapsed_seconds; not added time); speedup measured on E4c crop batches",
+    "parallel_hours": 1.4833621321327766,
+    "parallel_workers": 8,
+    "serial_hours": 5.341720249998616,
+    "serial_hours_range": [
+     4.573680694443788,
+     5.954080805555956
+    ],
+    "sources": 12,
+    "speedup": 3.601089804226225,
+    "workflow_kind": "identity"
+   },
+   {
+    "arms": [
+     "E2b"
+    ],
+    "audited_elapsed_seconds": {
+     "maximum": 151.34515810000448,
+     "median": 133.3980398499989,
+     "minimum": 108.80647089999547,
+     "n": 8,
+     "n_missing_or_nonfinite": 0,
+     "q1": 118.82752600000276,
+     "q3": 137.88173842499782
+    },
+    "collection": "Task02_Heart",
+    "engine": "mirp",
+    "label": "[X] planning arithmetic from single-run E2a/E2b full-volume audited times (report.elapsed_seconds; not added time); speedup measured on E4c crop batches",
+    "parallel_hours": 10.28994362372094,
+    "parallel_workers": 8,
+    "serial_hours": 37.055011069444134,
+    "serial_hours_range": [
+     30.224019694443186,
+     42.04032169444569
+    ],
+    "sources": 8,
+    "speedup": 3.601089804226225,
+    "workflow_kind": "linear_1p5"
+   },
+   {
+    "arms": [
+     "E2b"
+    ],
+    "audited_elapsed_seconds": {
+     "maximum": 382.43257099999755,
+     "median": 332.27403459999914,
+     "minimum": 275.3836123000001,
+     "n": 8,
+     "n_missing_or_nonfinite": 0,
+     "q1": 323.10333372499736,
+     "q3": 361.1137323499988
+    },
+    "collection": "Task02_Heart",
+    "engine": "mirp",
+    "label": "[X] planning arithmetic from single-run E2a/E2b full-volume audited times (report.elapsed_seconds; not added time); speedup measured on E4c crop batches",
+    "parallel_hours": 25.63066959233375,
+    "parallel_workers": 8,
+    "serial_hours": 92.2983429444442,
+    "serial_hours_range": [
+     76.49544786111113,
+     106.23126972222154
+    ],
+    "sources": 8,
+    "speedup": 3.601089804226225,
+    "workflow_kind": "cubic_2"
+   }
+  ],
+  "speedup": 3.601089804226225
+ },
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "memory_feasible_workers": 12,
+ "projection_workers": 12,
+ "rows": [
+  {
+   "added": {
+    "parallel_hours": 0.025248107544197967,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 0.09259455555492321,
+      "hours_range": [
+       0.0630475694439762,
+       0.1261757222219886
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 0.053410985367608764,
+      "hours_range": [
+       0.03636750334676092,
+       0.07278148928906202
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 0.03280581547549071,
+      "hours_range": [
+       0.022337457283116664,
+       0.04470346486242459
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.025712925972091728,
+      "hours_range": [
+       0.017507913679348907,
+       0.03503820484396398
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.025248107544197967,
+      "hours_range": [
+       0.01719141913022729,
+       0.03440481122281531
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.01719141913022729,
+     0.03440481122281531
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 0.09259455555492321,
+    "serial_hours_range": [
+     0.0630475694439762,
+     0.1261757222219886
+    ],
+    "speedup": 3.667385977061141
+   },
+   "audited": {
+    "parallel_hours": 0.041763485055101655,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 0.15316281944428234,
+      "hours_range": [
+       0.10658295833359767,
+       0.19966213888892526
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 0.08834835978393882,
+      "hours_range": [
+       0.06147986556958597,
+       0.11517039543795128
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 0.05426486646306787,
+      "hours_range": [
+       0.0377618407796117,
+       0.07073935661310721
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.04253235208534123,
+      "hours_range": [
+       0.02959741748414947,
+       0.05544492077220694
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.041763485055101655,
+      "hours_range": [
+       0.029062378217143074,
+       0.0544426302924691
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.029062378217143074,
+     0.0544426302924691
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 0.15316281944428234,
+    "serial_hours_range": [
+     0.10658295833359767,
+     0.19966213888892526
+    ],
+    "speedup": 3.667385977061141
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "group": "Task02_Heart|pyradiomics|identity_mr",
+   "label": "[X] planning arithmetic for this host",
+   "workflow": "identity_mr"
+  },
+  {
+   "added": {
+    "parallel_hours": 0.09212787183869157,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 0.3378684652777035,
+      "hours_range": [
+       0.22610065277705063,
+       0.4815392916670034
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 0.194891454977823,
+      "hours_range": [
+       0.13042082857580875,
+       0.277764582453223
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 0.11970520794079505,
+      "hours_range": [
+       0.08010639771894816,
+       0.17060710591408287
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.0938239487616172,
+      "hours_range": [
+       0.06278672987041306,
+       0.13372043404801257
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.09212787183869157,
+      "hours_range": [
+       0.061651719832946615,
+       0.13130313926021084
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.061651719832946615,
+     0.13130313926021084
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 0.3378684652777035,
+    "serial_hours_range": [
+     0.22610065277705063,
+     0.4815392916670034
+    ],
+    "speedup": 3.667385977061141
+   },
+   "audited": {
+    "parallel_hours": 0.10574155533334646,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 0.3877950972221495,
+      "hours_range": [
+       0.26051016666618426,
+       0.5284254583330039
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 0.22369045500819804,
+      "hours_range": [
+       0.15026914505429667,
+       0.3048097618024085
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 0.13739397878770204,
+      "hours_range": [
+       0.09229752663017964,
+       0.18721865421494985
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.10768826058351409,
+      "hours_range": [
+       0.07234203555836084,
+       0.14674042777629312
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.10574155533334646,
+      "hours_range": [
+       0.07103429208041638,
+       0.14408776759201594
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.07103429208041638,
+     0.14408776759201594
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 0.3877950972221495,
+    "serial_hours_range": [
+     0.26051016666618426,
+     0.5284254583330039
+    ],
+    "speedup": 3.667385977061141
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "group": "Task02_Heart|pyradiomics|linear_1p5_mr",
+   "label": "[X] planning arithmetic for this host",
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "added": {
+    "parallel_hours": 0.9523727245635272,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 3.4927183749997917,
+      "hours_range": [
+       2.27298561111133,
+       5.936950333333597
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 2.0146922127580034,
+      "hours_range": [
+       1.3111181374356473,
+       3.4245897664448663
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 1.2374536907856748,
+      "hours_range": [
+       0.805308110068455,
+       2.1034335761454974
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.9699059353923223,
+      "hours_range": [
+       0.6311938148400972,
+       1.6486537842977464
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.9523727245635272,
+      "hours_range": [
+       0.6197835802744674,
+       1.6188506937824882
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.6197835802744674,
+     1.6188506937824882
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 3.4927183749997917,
+    "serial_hours_range": [
+     2.27298561111133,
+     5.936950333333597
+    ],
+    "speedup": 3.667385977061141
+   },
+   "audited": {
+    "parallel_hours": 0.9626242721725468,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 3.5303147569442848,
+      "hours_range": [
+       2.2990407222222426,
+       5.981888013889147
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 2.0363787989063784,
+      "hours_range": [
+       1.3261474137246936,
+       3.4505110075396854
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 1.2507739120581396,
+      "hours_range": [
+       0.8145393133738266,
+       2.1193547849829595
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.9803462143046588,
+      "hours_range": [
+       0.6384291553973737,
+       1.6611326956825199
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.9626242721725468,
+      "hours_range": [
+       0.6268881259301151,
+       1.6311040210397305
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.6268881259301151,
+     1.6311040210397305
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 3.5303147569442848,
+    "serial_hours_range": [
+     2.2990407222222426,
+     5.981888013889147
+    ],
+    "speedup": 3.667385977061141
+   },
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "group": "Task02_Heart|pyradiomics|cubic_2_mr",
+   "label": "[X] planning arithmetic for this host",
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "added": {
+    "parallel_hours": 0.008636309554982968,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 0.03167268055550368,
+      "hours_range": [
+       0.006844374999875274,
+       0.4748494722227608
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 0.01826963872297574,
+      "hours_range": [
+       0.003948016282144448,
+       0.27390571789788265
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 0.01122148173497843,
+      "hours_range": [
+       0.0024249298670458554,
+       0.16823693435338033
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.008795304276592253,
+      "hours_range": [
+       0.001900639909574802,
+       0.13186271324460702
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.008636309554982968,
+      "hours_range": [
+       0.0018662816083950926,
+       0.129479000899513
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.0018662816083950926,
+     0.129479000899513
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 0.03167268055550368,
+    "serial_hours_range": [
+     0.006844374999875274,
+     0.4748494722227608
+    ],
+    "speedup": 3.667385977061141
+   },
+   "audited": {
+    "parallel_hours": 0.012934426596765131,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 0.047435534722303094,
+      "hours_range": [
+       0.014615541666292605,
+       0.7423820416665371
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 0.027362069354658927,
+      "hours_range": [
+       0.00843063047713419,
+       0.4282255703588037
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 0.016806186819030178,
+      "hours_range": [
+       0.005178217661991336,
+       0.263022465254822
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.013172549783855136,
+      "hours_range": [
+       0.0040586440385740625,
+       0.2061548259072241
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.012934426596765131,
+      "hours_range": [
+       0.003985275004515551,
+       0.20242811809556102
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.003985275004515551,
+     0.20242811809556102
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 0.047435534722303094,
+    "serial_hours_range": [
+     0.014615541666292605,
+     0.7423820416665371
+    ],
+    "speedup": 3.667385977061141
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "group": "Task06_Lung|pyradiomics|identity_ct",
+   "label": "[X] planning arithmetic for this host",
+   "workflow": "identity_ct"
+  },
+  {
+   "added": {
+    "parallel_hours": 0.005875756411226627,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 0.021548666667159624,
+      "hours_range": [
+       0.009913347221805048,
+       0.4819052499993227
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 0.012429840104027009,
+      "hours_range": [
+       0.005718280521296828,
+       0.2779756768854552
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 0.007634591236915434,
+      "hours_range": [
+       0.003512252289067911,
+       0.17073676322978396
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.005983929265487962,
+      "hours_range": [
+       0.002752874202184789,
+       0.1338220583762617
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.005875756411226627,
+      "hours_range": [
+       0.002703109867303661,
+       0.13140292650229782
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.002703109867303661,
+     0.13140292650229782
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 0.021548666667159624,
+    "serial_hours_range": [
+     0.009913347221805048,
+     0.4819052499993227
+    ],
+    "speedup": 3.667385977061141
+   },
+   "audited": {
+    "parallel_hours": 0.009343748424334096,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 0.034267131944589996,
+      "hours_range": [
+       0.01845812500000142,
+       0.5864976527775272
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 0.019766186812104656,
+      "hours_range": [
+       0.010647134039147632,
+       0.3383073374336406
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 0.012140683658033299,
+      "hours_range": [
+       0.006539626861909946,
+       0.20779335953953904
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.00951576711704724,
+      "hours_range": [
+       0.005125705273536649,
+       0.16286671109651746
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.009343748424334096,
+      "hours_range": [
+       0.00503304673013797,
+       0.15992253241026924
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.00503304673013797,
+     0.15992253241026924
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 0.034267131944589996,
+    "serial_hours_range": [
+     0.01845812500000142,
+     0.5864976527775272
+    ],
+    "speedup": 3.667385977061141
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "group": "Task06_Lung|pyradiomics|linear_1p5_ct",
+   "label": "[X] planning arithmetic for this host",
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "added": {
+    "parallel_hours": 0.06974278407937168,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 0.2557737083338907,
+      "hours_range": [
+       0.08093943055579682,
+       8.758507736110914
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 0.14753703078295202,
+      "hours_range": [
+       0.04668800141833387,
+       5.05213860287961
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 0.09061942172298121,
+      "hours_range": [
+       0.028676459513105625,
+       3.1030980915619866
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.0710267508557314,
+      "hours_range": [
+       0.022476371031015838,
+       2.4321825370286416
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.06974278407937168,
+      "hours_range": [
+       0.022070060545047298,
+       2.3882154185280338
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.022070060545047298,
+     2.3882154185280338
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 0.2557737083338907,
+    "serial_hours_range": [
+     0.08093943055579682,
+     8.758507736110914
+    ],
+    "speedup": 3.667385977061141
+   },
+   "audited": {
+    "parallel_hours": 0.07411287563778705,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 0.2718005208336965,
+      "hours_range": [
+       0.09025630555596661,
+       8.821369249999911
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 0.15678171955311182,
+      "hours_range": [
+       0.0520622210074191,
+       5.088398784467926
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 0.09629764600277757,
+      "hours_range": [
+       0.031977384499807304,
+       3.125369630237165
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.07547729593266807,
+      "hours_range": [
+       0.025063608647038504,
+       2.449638784250031
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.07411287563778705,
+      "hours_range": [
+       0.024610528076538452,
+       2.4053561051866468
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.024610528076538452,
+     2.4053561051866468
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 0.2718005208336965,
+    "serial_hours_range": [
+     0.09025630555596661,
+     8.821369249999911
+    ],
+    "speedup": 3.667385977061141
+   },
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "group": "Task06_Lung|pyradiomics|cubic_2_ct",
+   "label": "[X] planning arithmetic for this host",
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "added": {
+    "parallel_hours": 0.019089531615630446,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 0.0700086805558284,
+      "hours_range": [
+       0.057235569444552915,
+       0.12189183333399949
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 0.040382856101674254,
+      "hours_range": [
+       0.03301498823326045,
+       0.07031042902702392
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 0.024803746205518312,
+      "hours_range": [
+       0.020278293022518892,
+       0.04318570318049162
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.01944097047334573,
+      "hours_range": [
+       0.015893957817264503,
+       0.033848595830891996
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.019089531615630446,
+      "hours_range": [
+       0.01560663911640373,
+       0.03323670704322142
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.01560663911640373,
+     0.03323670704322142
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 0.0700086805558284,
+    "serial_hours_range": [
+     0.057235569444552915,
+     0.12189183333399949
+    ],
+    "speedup": 3.667385977061141
+   },
+   "audited": {
+    "parallel_hours": 0.41409039247847623,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 1.518629298611308,
+      "hours_range": [
+       0.9395844305552399,
+       2.5944057777779665
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 0.8759854913806308,
+      "hours_range": [
+       0.5419771170266248,
+       1.4965217793215155
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 0.5380432169833721,
+      "hours_range": [
+       0.3328903440133239,
+       0.919185763182872
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.42171380919994006,
+      "hours_range": [
+       0.2609166895678489,
+       0.7204501744813978
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.41409039247847623,
+      "hours_range": [
+       0.25620003905565886,
+       0.7074264323432335
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.25620003905565886,
+     0.7074264323432335
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 1.518629298611308,
+    "serial_hours_range": [
+     0.9395844305552399,
+     2.5944057777779665
+    ],
+    "speedup": 3.667385977061141
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "group": "Task02_Heart|mirp|identity_mr",
+   "label": "[X] planning arithmetic for this host",
+   "workflow": "identity_mr"
+  },
+  {
+   "added": {
+    "parallel_hours": 0.12185776115174307,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 0.4468994444439684,
+      "hours_range": [
+       0.32470806944477065,
+       0.8554839583338334
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 0.25778340362388785,
+      "hours_range": [
+       0.18730019105250748,
+       0.49346574328217035
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 0.15833437098612033,
+      "hours_range": [
+       0.11504254160266976,
+       0.30309394230738795
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.12410116624125533,
+      "hours_range": [
+       0.09016938957303829,
+       0.23756251713851753
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.12185776115174307,
+      "hours_range": [
+       0.0885393769501664,
+       0.2332680453283991
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.0885393769501664,
+     0.2332680453283991
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 0.4468994444439684,
+    "serial_hours_range": [
+     0.32470806944477065,
+     0.8554839583338334
+    ],
+    "speedup": 3.667385977061141
+   },
+   "audited": {
+    "parallel_hours": 0.4867907099982244,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 1.7852494236111245,
+      "hours_range": [
+       1.3422023472225595,
+       3.056091249999958
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 1.0297790217856488,
+      "hours_range": [
+       0.7742177658096941,
+       1.7628341543148767
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 0.6325054731103869,
+      "hours_range": [
+       0.4755359780050549,
+       1.0827587542584163
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.49575254177664846,
+      "hours_range": [
+       0.3727211539260576,
+       0.8486573276826757
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.4867907099982244,
+      "hours_range": [
+       0.3659833886091622,
+       0.8333159555921508
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.3659833886091622,
+     0.8333159555921508
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 1.7852494236111245,
+    "serial_hours_range": [
+     1.3422023472225595,
+     3.056091249999958
+    ],
+    "speedup": 3.667385977061141
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "group": "Task02_Heart|mirp|linear_1p5_mr",
+   "label": "[X] planning arithmetic for this host",
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "added": {
+    "parallel_hours": 0.6173289330284937,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 2.263983472222814,
+      "hours_range": [
+       1.7389647083331914,
+       2.9425645694441807
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 1.305925465948969,
+      "hours_range": [
+       1.003080775483389,
+       1.6973489663612376
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 0.802118694605618,
+      "hours_range": [
+       0.6161070162071314,
+       1.042536785358218
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.6286939774636587,
+      "hours_range": [
+       0.4828995673177462,
+       0.8171316821898743
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.6173289330284937,
+      "hours_range": [
+       0.47417008169036806,
+       0.8023602063838954
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.47417008169036806,
+     0.8023602063838954
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 2.263983472222814,
+    "serial_hours_range": [
+     1.7389647083331914,
+     2.9425645694441807
+    ],
+    "speedup": 3.667385977061141
+   },
+   "audited": {
+    "parallel_hours": 0.9856320748918158,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 3.6146932499999216,
+      "hours_range": [
+       2.761465916666768,
+       4.781528430555429
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 2.085050542411452,
+      "hours_range": [
+       1.5928864800344835,
+       2.7581118944700473
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 1.280668815237855,
+      "hours_range": [
+       0.9783743845532187,
+       1.6940730310063445
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 1.0037775913718485,
+      "hours_range": [
+       0.766841724809507,
+       1.3278003855787894
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.9856320748918158,
+      "hours_range": [
+       0.7529793520341888,
+       1.303797435138558
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.7529793520341888,
+     1.303797435138558
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 3.6146932499999216,
+    "serial_hours_range": [
+     2.761465916666768,
+     4.781528430555429
+    ],
+    "speedup": 3.667385977061141
+   },
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "group": "Task02_Heart|mirp|cubic_2_mr",
+   "label": "[X] planning arithmetic for this host",
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "added": {
+    "parallel_hours": 0.008044834678898122,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 0.029503513889166142,
+      "hours_range": [
+       0.009485819444105599,
+       0.3408927083324266
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 0.01701840609508179,
+      "hours_range": [
+       0.0054716712067199354,
+       0.19663591825188773
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 0.010452956188687055,
+      "hours_range": [
+       0.0033607812084865537,
+       0.12077668302927831
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.008192940330047013,
+      "hours_range": [
+       0.002634152426016446,
+       0.09466376204568856
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.008044834678898122,
+      "hours_range": [
+       0.002586534251763448,
+       0.0929525036264661
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.002586534251763448,
+     0.0929525036264661
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 0.029503513889166142,
+    "serial_hours_range": [
+     0.009485819444105599,
+     0.3408927083324266
+    ],
+    "speedup": 3.667385977061141
+   },
+   "audited": {
+    "parallel_hours": 0.20470398980693683,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 0.7507285416664268,
+      "hours_range": [
+       0.3124681666668039,
+       3.846483472221836
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 0.4330400520169659,
+      "hours_range": [
+       0.18023989183451336,
+       2.2187532649231017
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 0.26597959094349327,
+      "hours_range": [
+       0.11070600162399091,
+       1.3627910006478243
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.2084725964860345,
+      "hours_range": [
+       0.08677044551904606,
+       1.0681442789090174
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.20470398980693683,
+      "hours_range": [
+       0.0852018763831344,
+       1.0488351911363893
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.0852018763831344,
+     1.0488351911363893
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 0.7507285416664268,
+    "serial_hours_range": [
+     0.3124681666668039,
+     3.846483472221836
+    ],
+    "speedup": 3.667385977061141
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "group": "Task06_Lung|mirp|identity_ct",
+   "label": "[X] planning arithmetic for this host",
+   "workflow": "identity_ct"
+  },
+  {
+   "added": {
+    "parallel_hours": 0.029971701723901966,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 0.10991779861089729,
+      "hours_range": [
+       0.018928569444243395,
+       1.8399237638888937
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 0.0634034895255162,
+      "hours_range": [
+       0.010918498820555072,
+       1.0613166253851114
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 0.038943359003028546,
+      "hours_range": [
+       0.006706303115570644,
+       0.651876334686938
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.03052348166432789,
+      "hours_range": [
+       0.005256344738203668,
+       0.5109352623557364
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.029971701723901966,
+      "hours_range": [
+       0.005161324595403454,
+       0.5016989690742386
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.005161324595403454,
+     0.5016989690742386
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 0.10991779861089729,
+    "serial_hours_range": [
+     0.018928569444243395,
+     1.8399237638888937
+    ],
+    "speedup": 3.667385977061141
+   },
+   "audited": {
+    "parallel_hours": 0.1585129036419985,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 0.5813279999999091,
+      "hours_range": [
+       0.10280319444417627,
+       3.857326958333134
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 0.3353253451641578,
+      "hours_range": [
+       0.05929959792230346,
+       2.225008074123853
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 0.20596177587807526,
+      "hours_range": [
+       0.03642268821330632,
+       1.3666327967701384
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.16143113101974432,
+      "hours_range": [
+       0.02854780081394439,
+       1.0711554468333975
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.1585129036419985,
+      "hours_range": [
+       0.02803173570690195,
+       1.0517919254913557
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.02803173570690195,
+     1.0517919254913557
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 0.5813279999999091,
+    "serial_hours_range": [
+     0.10280319444417627,
+     3.857326958333134
+    ],
+    "speedup": 3.667385977061141
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "group": "Task06_Lung|mirp|linear_1p5_ct",
+   "label": "[X] planning arithmetic for this host",
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "added": {
+    "parallel_hours": 0.07805968280996037,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 0.28627498611108926,
+      "hours_range": [
+       0.0876418750006754,
+       4.02605263888846
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 0.16513097344284206,
+      "hours_range": [
+       0.0505541484075084,
+       2.322333503262448
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 0.1014258809637941,
+      "hours_range": [
+       0.03105110405214649,
+       1.4264115117183556
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.07949676394493635,
+      "hours_range": [
+       0.02433759771772957,
+       1.1180095076116958
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.07805968280996037,
+      "hours_range": [
+       0.023897641412401104,
+       1.097798994725594
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.023897641412401104,
+     1.097798994725594
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 0.28627498611108926,
+    "serial_hours_range": [
+     0.0876418750006754,
+     4.02605263888846
+    ],
+    "speedup": 3.667385977061141
+   },
+   "audited": {
+    "parallel_hours": 0.11760308823894422,
+    "parallel_hours_by_pool": [
+     {
+      "hours": 0.431295916666588,
+      "hours_range": [
+       0.13424402777824676,
+       5.54995373611089
+      ],
+      "memory_feasible": true,
+      "speedup": 1.0,
+      "workers": 1
+     },
+     {
+      "hours": 0.24878287666195,
+      "hours_range": [
+       0.07743550104411695,
+       3.2013599073273302
+      ],
+      "memory_feasible": true,
+      "speedup": 1.7336238026246458,
+      "workers": 2
+     },
+     {
+      "hours": 0.15280611449238074,
+      "hours_range": [
+       0.04756202756832235,
+       1.9663225021515156
+      ],
+      "memory_feasible": true,
+      "speedup": 2.822504309460034,
+      "workers": 4
+     },
+     {
+      "hours": 0.11976816467071184,
+      "hours_range": [
+       0.037278722574676834,
+       1.5411872621442224
+      ],
+      "memory_feasible": true,
+      "speedup": 3.601089804226225,
+      "workers": 8
+     },
+     {
+      "hours": 0.11760308823894422,
+      "hours_range": [
+       0.0366048266034499,
+       1.5133268684629548
+      ],
+      "memory_feasible": true,
+      "speedup": 3.667385977061141,
+      "workers": 12
+     }
+    ],
+    "parallel_hours_range": [
+     0.0366048266034499,
+     1.5133268684629548
+    ],
+    "parallel_workers": 12,
+    "serial_hours": 0.431295916666588,
+    "serial_hours_range": [
+     0.13424402777824676,
+     5.54995373611089
+    ],
+    "speedup": 3.667385977061141
+   },
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "group": "Task06_Lung|mirp|cubic_2_ct",
+   "label": "[X] planning arithmetic for this host",
+   "workflow": "cubic_2_ct"
+  }
+ ],
+ "speedup_at_projection_workers": 3.667385977061141,
+ "speedup_batch": "audited_only"
+}

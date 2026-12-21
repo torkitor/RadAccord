@@ -1,0 +1,277 @@
+{
+ "bootstrap": {
+  "converged_replicates": 2000,
+  "failed_fraction": 0.0,
+  "failed_replicate_indices": [],
+  "failed_replicates": 0,
+  "generator": "numpy.random.default_rng(seed) (PCG64)",
+  "group_estimates_absent": 0,
+  "optimiser_used_counts": {
+   "lbfgs": 2000
+  },
+  "replicates": 2000,
+  "resampling": "sources with replacement within collection; each draw a new cluster",
+  "seed": 20261201,
+  "strata": {
+   "Task02_Heart": 12,
+   "Task06_Lung": 12
+  }
+ },
+ "checks_passed": true,
+ "estimand": "exp(beta_g), the geometric-mean audited/native ratio of group g",
+ "estimates": {
+  "Task02_Heart|mirp|cubic_2_mr": {
+   "beta": 1.0123012974170915,
+   "beta_wald_ci": [
+    0.8434356672191812,
+    1.1811669276150019
+   ],
+   "bootstrap_ci": [
+    2.4638693187419785,
+    3.065021242683175
+   ],
+   "bootstrap_estimates": 2000,
+   "ratio": 2.751926735431429,
+   "se": 0.0861575169390361,
+   "wald_ci": [
+    2.324338929517541,
+    3.2581740386520215
+   ]
+  },
+  "Task02_Heart|mirp|identity_mr": {
+   "beta": 0.05274795697205454,
+   "beta_wald_ci": [
+    -0.11611767322585437,
+    0.22161358716996343
+   ],
+   "bootstrap_ci": [
+    1.045121449406345,
+    1.064315271330434
+   ],
+   "bootstrap_estimates": 2000,
+   "ratio": 1.0541639169677153,
+   "se": 0.08615751693903534,
+   "wald_ci": [
+    0.8903704443703618,
+    1.2480890070677946
+   ]
+  },
+  "Task02_Heart|mirp|linear_1p5_mr": {
+   "beta": 0.31456012259445437,
+   "beta_wald_ci": [
+    0.14569449239654456,
+    0.4834257527923642
+   ],
+   "bootstrap_ci": [
+    1.3014578609731233,
+    1.4349926872566126
+   ],
+   "bootstrap_estimates": 2000,
+   "ratio": 1.3696566973941302,
+   "se": 0.08615751693903581,
+   "wald_ci": [
+    1.1568427098145508,
+    1.6216201673754975
+   ]
+  },
+  "Task02_Heart|pyradiomics|cubic_2_mr": {
+   "beta": 4.589913151267834,
+   "beta_wald_ci": [
+    4.421047521069924,
+    4.758778781465744
+   ],
+   "bootstrap_ci": [
+    92.87392231240156,
+    105.41237350242528
+   ],
+   "bootstrap_estimates": 2000,
+   "ratio": 98.48587641700767,
+   "se": 0.08615751693903605,
+   "wald_ci": [
+    83.18337607480555,
+    116.6034406310165
+   ]
+  },
+  "Task02_Heart|pyradiomics|identity_mr": {
+   "beta": 0.9220487391619809,
+   "beta_wald_ci": [
+    0.7531831089640713,
+    1.0909143693598906
+   ],
+   "bootstrap_ci": [
+    2.4648003570199237,
+    2.5726863983260304
+   ],
+   "bootstrap_estimates": 2000,
+   "ratio": 2.514436541187735,
+   "se": 0.0861575169390357,
+   "wald_ci": [
+    2.1237493946465276,
+    2.976994901374616
+   ]
+  },
+  "Task02_Heart|pyradiomics|linear_1p5_mr": {
+   "beta": 2.0865774179193735,
+   "beta_wald_ci": [
+    1.9177117877214638,
+    2.255443048117283
+   ],
+   "bootstrap_ci": [
+    7.60093929456284,
+    8.644898031753634
+   ],
+   "bootstrap_estimates": 2000,
+   "ratio": 8.057291178186032,
+   "se": 0.08615751693903576,
+   "wald_ci": [
+    6.805368511738387,
+    9.53951883988294
+   ]
+  },
+  "Task06_Lung|mirp|cubic_2_ct": {
+   "beta": 1.141269595944003,
+   "beta_wald_ci": [
+    0.9724039657460926,
+    1.3101352261419132
+   ],
+   "bootstrap_ci": [
+    2.7708603310177473,
+    3.5523259692957443
+   ],
+   "bootstrap_estimates": 2000,
+   "ratio": 3.130740618665321,
+   "se": 0.0861575169390361,
+   "wald_ci": [
+    2.6442936159943997,
+    3.7066749176698375
+   ]
+  },
+  "Task06_Lung|mirp|identity_ct": {
+   "beta": 0.0531428116019925,
+   "beta_wald_ci": [
+    -0.1157228185959164,
+    0.2220084417999014
+   ],
+   "bootstrap_ci": [
+    1.0358849291516614,
+    1.0759871092293096
+   ],
+   "bootstrap_estimates": 2000,
+   "ratio": 1.054580240659303,
+   "se": 0.08615751693903534,
+   "wald_ci": [
+    0.8907220806807254,
+    1.2485819180985072
+   ]
+  },
+  "Task06_Lung|mirp|linear_1p5_ct": {
+   "beta": 0.35272395682573177,
+   "beta_wald_ci": [
+    0.18385832662782195,
+    0.5215895870236416
+   ],
+   "bootstrap_ci": [
+    1.2578571858951908,
+    1.6375401670230363
+   ],
+   "bootstrap_estimates": 2000,
+   "ratio": 1.4229382968105426,
+   "se": 0.08615751693903581,
+   "wald_ci": [
+    1.201845541523699,
+    1.6847035052134125
+   ]
+  },
+  "Task06_Lung|pyradiomics|cubic_2_ct": {
+   "beta": 3.122702946794436,
+   "beta_wald_ci": [
+    2.953837316596526,
+    3.291568576992346
+   ],
+   "bootstrap_ci": [
+    15.243159677980882,
+    35.98129317897771
+   ],
+   "bootstrap_estimates": 2000,
+   "ratio": 22.707674403357387,
+   "se": 0.08615751693903605,
+   "wald_ci": [
+    19.179410169238402,
+    26.885001794055057
+   ]
+  },
+  "Task06_Lung|pyradiomics|identity_ct": {
+   "beta": 0.9408058708453079,
+   "beta_wald_ci": [
+    0.7719402406473983,
+    1.1096715010432174
+   ],
+   "bootstrap_ci": [
+    2.311443628617657,
+    2.7859337684954926
+   ],
+   "bootstrap_estimates": 2000,
+   "ratio": 2.5620452642037495,
+   "se": 0.0861575169390357,
+   "wald_ci": [
+    2.1639607879463543,
+    3.033361774571854
+   ]
+  },
+  "Task06_Lung|pyradiomics|linear_1p5_ct": {
+   "beta": 1.1669583323147525,
+   "beta_wald_ci": [
+    0.9980927021168429,
+    1.3358239625126622
+   ],
+   "bootstrap_ci": [
+    2.589108079075697,
+    4.118657030033284
+   ],
+   "bootstrap_estimates": 2000,
+   "ratio": 3.2122072970605355,
+   "se": 0.08615751693903576,
+   "wald_ci": [
+    2.713102196402628,
+    3.803128290917393
+   ]
+  }
+ },
+ "footnote": "Revision-stage, post hoc relative to the original frozen evaluation (designed after peer review and after the frozen results were known; prespecified in the revision protocol, SHA-256 e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be, before its own execution; author-run).",
+ "formula": "log_ratio ~ 0 + C(group)",
+ "groups": "source",
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "log_likelihood": 151.68369643080007,
+ "observations": 288,
+ "optimisers": [
+  "lbfgs",
+  "powell",
+  "nm"
+ ],
+ "primary_ci": "bootstrap",
+ "primary_ci_rule": "cluster bootstrap percentile CI, unless more than 10 % of the refits fail to converge, in which case the Wald CI is primary",
+ "primary_fit": {
+  "attempts": [
+   {
+    "converged": true,
+    "exception_type": null,
+    "method": "lbfgs",
+    "warnings": []
+   }
+  ],
+  "converged": true,
+  "optimiser_used": "lbfgs"
+ },
+ "re_formula": "1",
+ "reml": true,
+ "sources": 24,
+ "variance_components": {
+  "residual_repeat": 0.0021499003988459664,
+  "source_engine_workflow": 0.06690118657262285,
+  "source_intercept": 0.02110127592915711
+ },
+ "vc_formula": {
+  "cell": "0 + C(cell)"
+ },
+ "wald_z": 1.959963984540054
+}

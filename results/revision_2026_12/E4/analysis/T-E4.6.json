@@ -1,0 +1,1423 @@
+{
+ "checks_passed": true,
+ "excluded_runs": [],
+ "footnote": "Revision-stage, post hoc relative to the original frozen evaluation (designed after peer review and after the frozen results were known; prespecified in the revision protocol, SHA-256 e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be, before its own execution; author-run).",
+ "jobs_without_observable_peak": {
+  "completed": 0,
+  "failed": 0,
+  "timeout": 0
+ },
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "max_job_peak_bytes": 573812736,
+ "memory_feasible_workers": 12,
+ "memory_rule": "W_mem = floor(0.8 x 31.12 GiB / maximum observed per-job peak), capped at 12; the maximum is taken over every job record with an observed peak: completed and failed jobs as reported by the job, timed-out jobs as read by the controller before termination",
+ "output_agreement": {
+  "identical_output_in_every_execution": 48,
+  "source_engine_pairs": 48
+ },
+ "peaks_observed": {
+  "completed": 960,
+  "failed": 0,
+  "timeout": 0
+ },
+ "records": {
+  "accounting": {
+   "final_states": {
+    "completed": 960,
+    "failed": 0,
+    "timeout": 0
+   },
+   "planned_job_executions": 960,
+   "runs_started_without_record": [],
+   "runs_unstarted": [],
+   "runs_with_record": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "started_without_record": 0,
+   "unstarted": 0
+  },
+  "attempt": "first attempt",
+  "checks": {
+   "concurrency_within_pool": true,
+   "every_job_record_has_a_start": true,
+   "jobs_follow_plan": true,
+   "no_duplicate_job_records": true,
+   "runs_follow_plan": true,
+   "summary_binds_job_starts": true,
+   "summary_binds_jobs": true,
+   "summary_binds_plans": true,
+   "summary_binds_runs": true,
+   "summary_present": true
+  },
+  "present": true,
+  "stage_gates": {
+   "checker": {
+    "all_equal": true,
+    "files_checked": 13
+   },
+   "environments": {
+    "mirp": {
+     "environment": "ENV_MIRP_B",
+     "equal_to_freeze": true,
+     "inventory_sha256": "e5c860cd54e9dc4266eeaa2cb8ef665dfa3cff46a28329b915f00a9b1a8f0bcf",
+     "python": "3.13.5"
+    },
+    "pyradiomics": {
+     "environment": "ENV_PYR",
+     "equal_to_freeze": true,
+     "inventory_sha256": "2b642d7bd81b2f5a006456df734c98e2e59554714cf1d3fbf58489eb841d214f",
+     "python": "3.10.11"
+    }
+   },
+   "passed": true
+  },
+  "stage_status": "completed"
+ },
+ "rows": [
+  {
+   "S": 1.0,
+   "S_by_pass": {
+    "pass_1": 1.0,
+    "pass_2": 1.0
+   },
+   "T_seconds": 122.32271460000266,
+   "batch": "native_only",
+   "batches_background_load_flagged": 0,
+   "batches_outside_python_overlap": 0,
+   "batches_power_compromised": 0,
+   "batches_with_mid_batch_wait": 0,
+   "busy_fraction_beyond_running_jobs": {
+    "maximum": 0.11164617919148401,
+    "median": 0.07116542251819813,
+    "minimum": 0.023527882490575802,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.06456576769314484,
+    "q3": 0.08542375189872892
+   },
+   "completed_jobs_by_pass": {
+    "pass_1": 48,
+    "pass_2": 48
+   },
+   "concurrent_peak_bound_mib": 219.66015625,
+   "efficiency": 1.0,
+   "final_states": {
+    "completed": 96,
+    "failed": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "idle_fraction_before_job_launches": {
+    "maximum": 0.9764721175094242,
+    "median": 0.9288345774818019,
+    "minimum": 0.888353820808516,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.9145762481012711,
+    "q3": 0.9354342323068552
+   },
+   "job_peak_mib": {
+    "mirp": {
+     "maximum": 219.66015625,
+     "median": 160.015625,
+     "minimum": 142.41796875,
+     "n": 48,
+     "n_missing_or_nonfinite": 0,
+     "q1": 152.2939453125,
+     "q3": 163.7900390625
+    },
+    "pyradiomics": {
+     "maximum": 110.0390625,
+     "median": 73.2109375,
+     "minimum": 68.82421875,
+     "n": 48,
+     "n_missing_or_nonfinite": 0,
+     "q1": 70.626953125,
+     "q3": 75.5712890625
+    }
+   },
+   "job_seconds": {
+    "maximum": 9.59489069999836,
+    "median": 0.4195791000020108,
+    "minimum": 0.03250099999422673,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.11177402500288736,
+    "q3": 4.0049035500014725
+   },
+   "job_wall_seconds": {
+    "maximum": 10.516796500000055,
+    "median": 1.3092928500009293,
+    "minimum": 0.4751462999993237,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.5819587750002029,
+    "q3": 4.873808975001339
+   },
+   "jobs_per_hour": 1412.656680854892,
+   "makespan_seconds_by_pass": {
+    "pass_1": 120.13795640000171,
+    "pass_2": 124.5074728000036
+   },
+   "makespan_seconds_by_pass_all_recorded": {
+    "pass_1": 120.13795640000171,
+    "pass_2": 124.5074728000036
+   },
+   "mid_batch_waited_seconds": 0,
+   "passes_invalid_makespan": [],
+   "planned_jobs": 48,
+   "planned_jobs_total": 96,
+   "planned_runs": 2,
+   "runs": 2,
+   "runs_excluded": [],
+   "runs_invalid_makespan": [],
+   "runs_started_without_record": [],
+   "runs_unstarted": [],
+   "runs_used": 2,
+   "runs_with_record": 2,
+   "workers": 1
+  },
+  {
+   "S": 1.7871832703710675,
+   "S_by_pass": {
+    "pass_1": 1.7822438965861223,
+    "pass_2": 1.7919753232664346
+   },
+   "T_seconds": 68.44441564999943,
+   "batch": "native_only",
+   "batches_background_load_flagged": 0,
+   "batches_outside_python_overlap": 0,
+   "batches_power_compromised": 0,
+   "batches_with_mid_batch_wait": 0,
+   "busy_fraction_beyond_running_jobs": {
+    "maximum": 0.1339245598987052,
+    "median": 0.07350442927891745,
+    "minimum": -0.02019861164674123,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.06744649955716456,
+    "q3": 0.08844454616508016
+   },
+   "completed_jobs_by_pass": {
+    "pass_1": 48,
+    "pass_2": 48
+   },
+   "concurrent_peak_bound_mib": 380.6796875,
+   "efficiency": 0.8935916351855338,
+   "final_states": {
+    "completed": 96,
+    "failed": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "idle_fraction_before_job_launches": {
+    "maximum": 0.9786054903982472,
+    "median": 0.8848289040544159,
+    "minimum": 0.8244087734346282,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.8698887871682532,
+    "q3": 0.8908868337761688
+   },
+   "job_peak_mib": {
+    "mirp": {
+     "maximum": 219.15625,
+     "median": 160.02734375,
+     "minimum": 142.42578125,
+     "n": 48,
+     "n_missing_or_nonfinite": 0,
+     "q1": 151.4462890625,
+     "q3": 163.9970703125
+    },
+    "pyradiomics": {
+     "maximum": 109.92578125,
+     "median": 73.36328125,
+     "minimum": 68.859375,
+     "n": 48,
+     "n_missing_or_nonfinite": 0,
+     "q1": 70.822265625,
+     "q3": 75.6708984375
+    }
+   },
+   "job_seconds": {
+    "maximum": 10.843568100000994,
+    "median": 0.4540493999993487,
+    "minimum": 0.03682640000261017,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.11792312499983382,
+    "q3": 4.504998200000955
+   },
+   "job_wall_seconds": {
+    "maximum": 11.942979699997522,
+    "median": 1.204716099999132,
+    "minimum": 0.544848000001366,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.643460549998963,
+    "q3": 5.481561575000342
+   },
+   "jobs_per_hour": 2524.6763868017833,
+   "makespan_seconds_by_pass": {
+    "pass_1": 67.40825799999948,
+    "pass_2": 69.48057329999938
+   },
+   "makespan_seconds_by_pass_all_recorded": {
+    "pass_1": 67.40825799999948,
+    "pass_2": 69.48057329999938
+   },
+   "mid_batch_waited_seconds": 0,
+   "passes_invalid_makespan": [],
+   "planned_jobs": 48,
+   "planned_jobs_total": 96,
+   "planned_runs": 2,
+   "runs": 2,
+   "runs_excluded": [],
+   "runs_invalid_makespan": [],
+   "runs_started_without_record": [],
+   "runs_unstarted": [],
+   "runs_used": 2,
+   "runs_with_record": 2,
+   "workers": 2
+  },
+  {
+   "S": 2.910093108018622,
+   "S_by_pass": {
+    "pass_1": 2.922723072233967,
+    "pass_2": 2.898009432107828
+   },
+   "T_seconds": 42.033952199999476,
+   "batch": "native_only",
+   "batches_background_load_flagged": 0,
+   "batches_outside_python_overlap": 0,
+   "batches_power_compromised": 0,
+   "batches_with_mid_batch_wait": 0,
+   "busy_fraction_beyond_running_jobs": {
+    "maximum": 0.13412590017382664,
+    "median": 0.08500488299702758,
+    "minimum": -0.10477780551741356,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.06696463602917699,
+    "q3": 0.10476778024956132
+   },
+   "completed_jobs_by_pass": {
+    "pass_1": 48,
+    "pass_2": 48
+   },
+   "concurrent_peak_bound_mib": 726.12109375,
+   "efficiency": 0.7275232770046555,
+   "final_states": {
+    "completed": 96,
+    "failed": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "idle_fraction_before_job_launches": {
+    "maximum": 0.981044438865177,
+    "median": 0.7899951170029724,
+    "minimum": 0.7408740998261734,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.7702322197504387,
+    "q3": 0.808035363970823
+   },
+   "job_peak_mib": {
+    "mirp": {
+     "maximum": 219.1015625,
+     "median": 160.740234375,
+     "minimum": 142.59765625,
+     "n": 48,
+     "n_missing_or_nonfinite": 0,
+     "q1": 152.7939453125,
+     "q3": 163.75
+    },
+    "pyradiomics": {
+     "maximum": 110.20703125,
+     "median": 73.2734375,
+     "minimum": 68.76171875,
+     "n": 48,
+     "n_missing_or_nonfinite": 0,
+     "q1": 70.412109375,
+     "q3": 75.6923828125
+    }
+   },
+   "job_seconds": {
+    "maximum": 12.48262479999903,
+    "median": 0.5455448499997146,
+    "minimum": 0.04223429999910877,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.1354988000002777,
+    "q3": 5.292242749998877
+   },
+   "job_wall_seconds": {
+    "maximum": 13.829366800000571,
+    "median": 1.5282060499994259,
+    "minimum": 0.696548799998709,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.8230694250023589,
+    "q3": 6.6177674749988
+   },
+   "jobs_per_hour": 4110.962470952283,
+   "makespan_seconds_by_pass": {
+    "pass_1": 41.10480309999912,
+    "pass_2": 42.963101299999835
+   },
+   "makespan_seconds_by_pass_all_recorded": {
+    "pass_1": 41.10480309999912,
+    "pass_2": 42.963101299999835
+   },
+   "mid_batch_waited_seconds": 0,
+   "passes_invalid_makespan": [],
+   "planned_jobs": 48,
+   "planned_jobs_total": 96,
+   "planned_runs": 2,
+   "runs": 2,
+   "runs_excluded": [],
+   "runs_invalid_makespan": [],
+   "runs_started_without_record": [],
+   "runs_unstarted": [],
+   "runs_used": 2,
+   "runs_with_record": 2,
+   "workers": 4
+  },
+  {
+   "S": 4.21700623437395,
+   "S_by_pass": {
+    "pass_1": 4.131590954863148,
+    "pass_2": 4.302840020527162
+   },
+   "T_seconds": 29.007003499998973,
+   "batch": "native_only",
+   "batches_background_load_flagged": 0,
+   "batches_outside_python_overlap": 0,
+   "batches_power_compromised": 0,
+   "batches_with_mid_batch_wait": 0,
+   "busy_fraction_beyond_running_jobs": {
+    "maximum": 0.13232718106468427,
+    "median": 0.08638058147654759,
+    "minimum": -0.25772637185680664,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": -0.04391868102237201,
+    "q3": 0.10368106549473374
+   },
+   "completed_jobs_by_pass": {
+    "pass_1": 48,
+    "pass_2": 48
+   },
+   "concurrent_peak_bound_mib": 1359.3828125,
+   "efficiency": 0.5271257792967438,
+   "final_states": {
+    "completed": 96,
+    "failed": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "idle_fraction_before_job_launches": {
+    "maximum": 0.9699059561128527,
+    "median": 0.6219527518567858,
+    "minimum": 0.576006152268649,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.6046522678385996,
+    "q3": 0.8386450214418378
+   },
+   "job_peak_mib": {
+    "mirp": {
+     "maximum": 219.5078125,
+     "median": 159.966796875,
+     "minimum": 142.4609375,
+     "n": 48,
+     "n_missing_or_nonfinite": 0,
+     "q1": 152.376953125,
+     "q3": 164.0703125
+    },
+    "pyradiomics": {
+     "maximum": 109.7734375,
+     "median": 73.40625,
+     "minimum": 68.68359375,
+     "n": 48,
+     "n_missing_or_nonfinite": 0,
+     "q1": 70.498046875,
+     "q3": 75.7294921875
+    }
+   },
+   "job_seconds": {
+    "maximum": 17.000413599998865,
+    "median": 0.7271369500031142,
+    "minimum": 0.05073940000147559,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.1654887749982663,
+    "q3": 6.828076475000671
+   },
+   "job_wall_seconds": {
+    "maximum": 18.484282299999904,
+    "median": 1.9163972000005742,
+    "minimum": 0.8881303999987722,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 1.002879849999772,
+    "q3": 8.397280799999862
+   },
+   "jobs_per_hour": 5957.182030195091,
+   "makespan_seconds_by_pass": {
+    "pass_1": 29.07789219999904,
+    "pass_2": 28.936114799998904
+   },
+   "makespan_seconds_by_pass_all_recorded": {
+    "pass_1": 29.07789219999904,
+    "pass_2": 28.936114799998904
+   },
+   "mid_batch_waited_seconds": 0,
+   "passes_invalid_makespan": [],
+   "planned_jobs": 48,
+   "planned_jobs_total": 96,
+   "planned_runs": 2,
+   "runs": 2,
+   "runs_excluded": [],
+   "runs_invalid_makespan": [],
+   "runs_started_without_record": [],
+   "runs_unstarted": [],
+   "runs_used": 2,
+   "runs_with_record": 2,
+   "workers": 8
+  },
+  {
+   "S": 4.937917963004524,
+   "S_by_pass": {
+    "pass_1": 4.825085560576068,
+    "pass_2": 5.05190858455874
+   },
+   "T_seconds": 24.77212370000052,
+   "batch": "native_only",
+   "batches_background_load_flagged": 0,
+   "batches_outside_python_overlap": 0,
+   "batches_power_compromised": 0,
+   "batches_with_mid_batch_wait": 0,
+   "busy_fraction_beyond_running_jobs": {
+    "maximum": 0.14954187109489664,
+    "median": 0.06914763512686095,
+    "minimum": -0.427059102265874,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": -0.1912670783739438,
+    "q3": 0.10823329390926478
+   },
+   "completed_jobs_by_pass": {
+    "pass_1": 48,
+    "pass_2": 48
+   },
+   "concurrent_peak_bound_mib": 1948.5078125,
+   "efficiency": 0.4114931635837103,
+   "final_states": {
+    "completed": 96,
+    "failed": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "idle_fraction_before_job_launches": {
+    "maximum": 0.9740634005763689,
+    "median": 0.4725190315398057,
+    "minimum": 0.39212479557177005,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.43343337275740185,
+    "q3": 0.8770818975093161
+   },
+   "job_peak_mib": {
+    "mirp": {
+     "maximum": 218.8046875,
+     "median": 159.416015625,
+     "minimum": 142.99609375,
+     "n": 48,
+     "n_missing_or_nonfinite": 0,
+     "q1": 151.8671875,
+     "q3": 164.361328125
+    },
+    "pyradiomics": {
+     "maximum": 110.125,
+     "median": 73.28515625,
+     "minimum": 69.0078125,
+     "n": 48,
+     "n_missing_or_nonfinite": 0,
+     "q1": 70.537109375,
+     "q3": 75.4365234375
+    }
+   },
+   "job_seconds": {
+    "maximum": 18.396134500002518,
+    "median": 0.7429847999992489,
+    "minimum": 0.05282529999749386,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.20037264999973559,
+    "q3": 7.555914975000633
+   },
+   "job_wall_seconds": {
+    "maximum": 20.215763000000152,
+    "median": 2.1958720500006166,
+    "minimum": 1.0385218000010354,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 1.2057735000007597,
+    "q3": 9.311885074998827
+   },
+   "jobs_per_hour": 6975.5827999517205,
+   "makespan_seconds_by_pass": {
+    "pass_1": 24.898616800001037,
+    "pass_2": 24.645630600000004
+   },
+   "makespan_seconds_by_pass_all_recorded": {
+    "pass_1": 24.898616800001037,
+    "pass_2": 24.645630600000004
+   },
+   "mid_batch_waited_seconds": 0,
+   "passes_invalid_makespan": [],
+   "planned_jobs": 48,
+   "planned_jobs_total": 96,
+   "planned_runs": 2,
+   "runs": 2,
+   "runs_excluded": [],
+   "runs_invalid_makespan": [],
+   "runs_started_without_record": [],
+   "runs_unstarted": [],
+   "runs_used": 2,
+   "runs_with_record": 2,
+   "workers": 12
+  },
+  {
+   "S": 1.0,
+   "S_by_pass": {
+    "pass_1": 1.0,
+    "pass_2": 1.0
+   },
+   "T_seconds": 460.68935279999823,
+   "batch": "audited_only",
+   "batches_background_load_flagged": 0,
+   "batches_outside_python_overlap": 0,
+   "batches_power_compromised": 0,
+   "batches_with_mid_batch_wait": 0,
+   "busy_fraction_beyond_running_jobs": {
+    "maximum": 0.1431358205315777,
+    "median": 0.07789272827723281,
+    "minimum": 0.026818559392429053,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.07028533409628149,
+    "q3": 0.08885546612538073
+   },
+   "completed_jobs_by_pass": {
+    "pass_1": 48,
+    "pass_2": 48
+   },
+   "concurrent_peak_bound_mib": 546.53125,
+   "efficiency": 1.0,
+   "final_states": {
+    "completed": 96,
+    "failed": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "idle_fraction_before_job_launches": {
+    "maximum": 0.973181440607571,
+    "median": 0.9221072717227672,
+    "minimum": 0.8568641794684223,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.9111445338746192,
+    "q3": 0.9297146659037185
+   },
+   "job_peak_mib": {
+    "mirp": {
+     "maximum": 546.53125,
+     "median": 218.845703125,
+     "minimum": 155.3984375,
+     "n": 48,
+     "n_missing_or_nonfinite": 0,
+     "q1": 181.650390625,
+     "q3": 239.8076171875
+    },
+    "pyradiomics": {
+     "maximum": 253.28515625,
+     "median": 121.15625,
+     "minimum": 72.7421875,
+     "n": 48,
+     "n_missing_or_nonfinite": 0,
+     "q1": 83.6259765625,
+     "q3": 134.93359375
+    }
+   },
+   "job_seconds": {
+    "maximum": 29.91205259999697,
+    "median": 10.483979450000334,
+    "minimum": 0.34399459999985993,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 1.6597621499995512,
+    "q3": 13.728168075000212
+   },
+   "job_wall_seconds": {
+    "maximum": 30.4096765999966,
+    "median": 11.202974800000447,
+    "minimum": 0.7957710000009683,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 2.31615199999942,
+    "q3": 14.551155774999643
+   },
+   "jobs_per_hour": 375.0900665486373,
+   "makespan_seconds_by_pass": {
+    "pass_1": 451.3736871000001,
+    "pass_2": 470.00501849999637
+   },
+   "makespan_seconds_by_pass_all_recorded": {
+    "pass_1": 451.3736871000001,
+    "pass_2": 470.00501849999637
+   },
+   "mid_batch_waited_seconds": 0,
+   "passes_invalid_makespan": [],
+   "planned_jobs": 48,
+   "planned_jobs_total": 96,
+   "planned_runs": 2,
+   "runs": 2,
+   "runs_excluded": [],
+   "runs_invalid_makespan": [],
+   "runs_started_without_record": [],
+   "runs_unstarted": [],
+   "runs_used": 2,
+   "runs_with_record": 2,
+   "workers": 1
+  },
+  {
+   "S": 1.7336238026246458,
+   "S_by_pass": {
+    "pass_1": 1.7202774385542057,
+    "pass_2": 1.7466375088740405
+   },
+   "T_seconds": 265.737787,
+   "batch": "audited_only",
+   "batches_background_load_flagged": 0,
+   "batches_outside_python_overlap": 0,
+   "batches_power_compromised": 0,
+   "batches_with_mid_batch_wait": 0,
+   "busy_fraction_beyond_running_jobs": {
+    "maximum": 0.35681701362117707,
+    "median": 0.08475721184094734,
+    "minimum": -0.020650048875855344,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.0769945370583911,
+    "q3": 0.09920327737163462
+   },
+   "completed_jobs_by_pass": {
+    "pass_1": 48,
+    "pass_2": 48
+   },
+   "concurrent_peak_bound_mib": 799.37109375,
+   "efficiency": 0.8668119013123229,
+   "final_states": {
+    "completed": 96,
+    "failed": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "idle_fraction_before_job_launches": {
+    "maximum": 0.9791845230806906,
+    "median": 0.8735761214923861,
+    "minimum": 0.6015163197121562,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.8591300559616988,
+    "q3": 0.8813387962749423
+   },
+   "job_peak_mib": {
+    "mirp": {
+     "maximum": 546.91015625,
+     "median": 218.546875,
+     "minimum": 155.91796875,
+     "n": 48,
+     "n_missing_or_nonfinite": 0,
+     "q1": 182.6103515625,
+     "q3": 240.21875
+    },
+    "pyradiomics": {
+     "maximum": 252.55078125,
+     "median": 121.189453125,
+     "minimum": 72.796875,
+     "n": 48,
+     "n_missing_or_nonfinite": 0,
+     "q1": 83.818359375,
+     "q3": 135.26953125
+    }
+   },
+   "job_seconds": {
+    "maximum": 33.980369699998846,
+    "median": 12.125422600001912,
+    "minimum": 0.3844475000005332,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 1.8487505000002784,
+    "q3": 15.760407800001303
+   },
+   "job_wall_seconds": {
+    "maximum": 34.54098879999947,
+    "median": 12.900277849999839,
+    "minimum": 0.9675008000012895,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 2.5914662750010393,
+    "q3": 16.699137775000054
+   },
+   "jobs_per_hour": 650.2650674967801,
+   "makespan_seconds_by_pass": {
+    "pass_1": 262.38423930000135,
+    "pass_2": 269.0913346999987
+   },
+   "makespan_seconds_by_pass_all_recorded": {
+    "pass_1": 262.38423930000135,
+    "pass_2": 269.0913346999987
+   },
+   "mid_batch_waited_seconds": 0,
+   "passes_invalid_makespan": [],
+   "planned_jobs": 48,
+   "planned_jobs_total": 96,
+   "planned_runs": 2,
+   "runs": 2,
+   "runs_excluded": [],
+   "runs_invalid_makespan": [],
+   "runs_started_without_record": [],
+   "runs_unstarted": [],
+   "runs_used": 2,
+   "runs_with_record": 2,
+   "workers": 2
+  },
+  {
+   "S": 2.822504309460034,
+   "S_by_pass": {
+    "pass_1": 2.7607332243752523,
+    "pass_2": 2.8844859343052356
+   },
+   "T_seconds": 163.2200706500007,
+   "batch": "audited_only",
+   "batches_background_load_flagged": 0,
+   "batches_outside_python_overlap": 0,
+   "batches_power_compromised": 0,
+   "batches_with_mid_batch_wait": 0,
+   "busy_fraction_beyond_running_jobs": {
+    "maximum": 0.12126095925734914,
+    "median": 0.09561594657218309,
+    "minimum": -0.10134922631777588,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.08360143977591053,
+    "q3": 0.10544513457556937
+   },
+   "completed_jobs_by_pass": {
+    "pass_1": 48,
+    "pass_2": 48
+   },
+   "concurrent_peak_bound_mib": 1403.73046875,
+   "efficiency": 0.7056260773650085,
+   "final_states": {
+    "completed": 96,
+    "failed": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "idle_fraction_before_job_launches": {
+    "maximum": 0.9770711933113757,
+    "median": 0.7793840534278169,
+    "minimum": 0.7537390407426509,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.7695548654244306,
+    "q3": 0.7913985602240895
+   },
+   "job_peak_mib": {
+    "mirp": {
+     "maximum": 547.23046875,
+     "median": 218.5,
+     "minimum": 155.62109375,
+     "n": 48,
+     "n_missing_or_nonfinite": 0,
+     "q1": 182.7314453125,
+     "q3": 239.9638671875
+    },
+    "pyradiomics": {
+     "maximum": 252.4296875,
+     "median": 121.396484375,
+     "minimum": 72.5234375,
+     "n": 48,
+     "n_missing_or_nonfinite": 0,
+     "q1": 83.974609375,
+     "q3": 134.771484375
+    }
+   },
+   "job_seconds": {
+    "maximum": 40.82189119999748,
+    "median": 14.459998250000353,
+    "minimum": 0.4475099000010232,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 2.252802900000461,
+    "q3": 18.856164224999702
+   },
+   "job_wall_seconds": {
+    "maximum": 41.65654759999961,
+    "median": 15.794270700002016,
+    "minimum": 1.3011866999986523,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 3.562210475000029,
+    "q3": 20.178331199999775
+   },
+   "jobs_per_hour": 1058.69332926918,
+   "makespan_seconds_by_pass": {
+    "pass_1": 163.49775600000066,
+    "pass_2": 162.94238530000075
+   },
+   "makespan_seconds_by_pass_all_recorded": {
+    "pass_1": 163.49775600000066,
+    "pass_2": 162.94238530000075
+   },
+   "mid_batch_waited_seconds": 0,
+   "passes_invalid_makespan": [],
+   "planned_jobs": 48,
+   "planned_jobs_total": 96,
+   "planned_runs": 2,
+   "runs": 2,
+   "runs_excluded": [],
+   "runs_invalid_makespan": [],
+   "runs_started_without_record": [],
+   "runs_unstarted": [],
+   "runs_used": 2,
+   "runs_with_record": 2,
+   "workers": 4
+  },
+  {
+   "S": 3.601089804226225,
+   "S_by_pass": {
+    "pass_1": 3.4547619260816047,
+    "pass_2": 3.7537801310386976
+   },
+   "T_seconds": 127.93053710000095,
+   "batch": "audited_only",
+   "batches_background_load_flagged": 0,
+   "batches_outside_python_overlap": 0,
+   "batches_power_compromised": 0,
+   "batches_with_mid_batch_wait": 0,
+   "busy_fraction_beyond_running_jobs": {
+    "maximum": 0.20942265795206977,
+    "median": 0.11779244275755185,
+    "minimum": -0.2564707771355171,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.09674855130793067,
+    "q3": 0.14226462282055455
+   },
+   "completed_jobs_by_pass": {
+    "pass_1": 48,
+    "pass_2": 48
+   },
+   "concurrent_peak_bound_mib": 2151.1328125,
+   "efficiency": 0.45013622552827814,
+   "final_states": {
+    "completed": 96,
+    "failed": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "idle_fraction_before_job_launches": {
+    "maximum": 0.9688721021099245,
+    "median": 0.5905408905757814,
+    "minimum": 0.4989106753812636,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.5660687105127787,
+    "q3": 0.6115847820254027
+   },
+   "job_peak_mib": {
+    "mirp": {
+     "maximum": 546.00390625,
+     "median": 218.697265625,
+     "minimum": 155.62890625,
+     "n": 48,
+     "n_missing_or_nonfinite": 0,
+     "q1": 182.4169921875,
+     "q3": 239.720703125
+    },
+    "pyradiomics": {
+     "maximum": 253.265625,
+     "median": 121.6484375,
+     "minimum": 72.51953125,
+     "n": 48,
+     "n_missing_or_nonfinite": 0,
+     "q1": 83.3193359375,
+     "q3": 134.9755859375
+    }
+   },
+   "job_seconds": {
+    "maximum": 47.98358249999728,
+    "median": 21.222418800000014,
+    "minimum": 0.6227239999971061,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 3.0898884250000265,
+    "q3": 27.727866925000853
+   },
+   "job_wall_seconds": {
+    "maximum": 48.949669800000265,
+    "median": 23.026941649997752,
+    "minimum": 1.8345432999994955,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 4.891119774998515,
+    "q3": 29.74288599999909
+   },
+   "jobs_per_hour": 1350.7330143148342,
+   "makespan_seconds_by_pass": {
+    "pass_1": 130.6526171000005,
+    "pass_2": 125.2084571000014
+   },
+   "makespan_seconds_by_pass_all_recorded": {
+    "pass_1": 130.6526171000005,
+    "pass_2": 125.2084571000014
+   },
+   "mid_batch_waited_seconds": 0,
+   "passes_invalid_makespan": [],
+   "planned_jobs": 48,
+   "planned_jobs_total": 96,
+   "planned_runs": 2,
+   "runs": 2,
+   "runs_excluded": [],
+   "runs_invalid_makespan": [],
+   "runs_started_without_record": [],
+   "runs_unstarted": [],
+   "runs_used": 2,
+   "runs_with_record": 2,
+   "workers": 8
+  },
+  {
+   "S": 3.667385977061141,
+   "S_by_pass": {
+    "pass_1": 3.641311578051405,
+    "pass_2": 3.692780714516214
+   },
+   "T_seconds": 125.61790759999894,
+   "batch": "audited_only",
+   "batches_background_load_flagged": 0,
+   "batches_outside_python_overlap": 0,
+   "batches_power_compromised": 0,
+   "batches_with_mid_batch_wait": 0,
+   "busy_fraction_beyond_running_jobs": {
+    "maximum": 0.2599085365853659,
+    "median": 0.1558246894820296,
+    "minimum": -0.4200663726380421,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.12263597956274261,
+    "q3": 0.18389938014938023
+   },
+   "completed_jobs_by_pass": {
+    "pass_1": 48,
+    "pass_2": 48
+   },
+   "concurrent_peak_bound_mib": 2904.56640625,
+   "efficiency": 0.3056154980884284,
+   "final_states": {
+    "completed": 96,
+    "failed": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "idle_fraction_before_job_launches": {
+    "maximum": 0.9661464585834334,
+    "median": 0.3858419771846371,
+    "minimum": 0.2817581300813008,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 0.3577672865172865,
+    "q3": 0.5320224039347328
+   },
+   "job_peak_mib": {
+    "mirp": {
+     "maximum": 546.09765625,
+     "median": 218.947265625,
+     "minimum": 156.15625,
+     "n": 48,
+     "n_missing_or_nonfinite": 0,
+     "q1": 181.498046875,
+     "q3": 240.248046875
+    },
+    "pyradiomics": {
+     "maximum": 252.13671875,
+     "median": 120.96875,
+     "minimum": 73.00390625,
+     "n": 48,
+     "n_missing_or_nonfinite": 0,
+     "q1": 83.728515625,
+     "q3": 134.9580078125
+    }
+   },
+   "job_seconds": {
+    "maximum": 63.244207700001425,
+    "median": 29.47683319999851,
+    "minimum": 0.7555466999983764,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 4.305901125000673,
+    "q3": 38.44478257500214
+   },
+   "job_wall_seconds": {
+    "maximum": 64.30618479999976,
+    "median": 31.747068099999524,
+    "minimum": 2.3896005999995396,
+    "n": 96,
+    "n_missing_or_nonfinite": 0,
+    "q1": 7.066382150002028,
+    "q3": 41.46739397500096
+   },
+   "jobs_per_hour": 1375.6000501954027,
+   "makespan_seconds_by_pass": {
+    "pass_1": 123.95909479999682,
+    "pass_2": 127.27672040000107
+   },
+   "makespan_seconds_by_pass_all_recorded": {
+    "pass_1": 123.95909479999682,
+    "pass_2": 127.27672040000107
+   },
+   "mid_batch_waited_seconds": 0,
+   "passes_invalid_makespan": [],
+   "planned_jobs": 48,
+   "planned_jobs_total": 96,
+   "planned_runs": 2,
+   "runs": 2,
+   "runs_excluded": [],
+   "runs_invalid_makespan": [],
+   "runs_started_without_record": [],
+   "runs_unstarted": [],
+   "runs_used": 2,
+   "runs_with_record": 2,
+   "workers": 12
+  }
+ ],
+ "speedups": {
+  "audited_only": [
+   {
+    "S": 1.0,
+    "S_by_pass": {
+     "pass_1": 1.0,
+     "pass_2": 1.0
+    },
+    "T_seconds": 460.68935279999823,
+    "completed_jobs_by_pass": {
+     "pass_1": 48,
+     "pass_2": 48
+    },
+    "jobs_per_hour": 375.0900665486373,
+    "makespan_seconds_by_pass": {
+     "pass_1": 451.3736871000001,
+     "pass_2": 470.00501849999637
+    },
+    "makespan_seconds_by_pass_all_recorded": {
+     "pass_1": 451.3736871000001,
+     "pass_2": 470.00501849999637
+    },
+    "passes_invalid_makespan": [],
+    "planned_jobs": 48,
+    "runs": 2,
+    "runs_excluded": [],
+    "runs_invalid_makespan": [],
+    "runs_used": 2,
+    "workers": 1
+   },
+   {
+    "S": 1.7336238026246458,
+    "S_by_pass": {
+     "pass_1": 1.7202774385542057,
+     "pass_2": 1.7466375088740405
+    },
+    "T_seconds": 265.737787,
+    "completed_jobs_by_pass": {
+     "pass_1": 48,
+     "pass_2": 48
+    },
+    "jobs_per_hour": 650.2650674967801,
+    "makespan_seconds_by_pass": {
+     "pass_1": 262.38423930000135,
+     "pass_2": 269.0913346999987
+    },
+    "makespan_seconds_by_pass_all_recorded": {
+     "pass_1": 262.38423930000135,
+     "pass_2": 269.0913346999987
+    },
+    "passes_invalid_makespan": [],
+    "planned_jobs": 48,
+    "runs": 2,
+    "runs_excluded": [],
+    "runs_invalid_makespan": [],
+    "runs_used": 2,
+    "workers": 2
+   },
+   {
+    "S": 2.822504309460034,
+    "S_by_pass": {
+     "pass_1": 2.7607332243752523,
+     "pass_2": 2.8844859343052356
+    },
+    "T_seconds": 163.2200706500007,
+    "completed_jobs_by_pass": {
+     "pass_1": 48,
+     "pass_2": 48
+    },
+    "jobs_per_hour": 1058.69332926918,
+    "makespan_seconds_by_pass": {
+     "pass_1": 163.49775600000066,
+     "pass_2": 162.94238530000075
+    },
+    "makespan_seconds_by_pass_all_recorded": {
+     "pass_1": 163.49775600000066,
+     "pass_2": 162.94238530000075
+    },
+    "passes_invalid_makespan": [],
+    "planned_jobs": 48,
+    "runs": 2,
+    "runs_excluded": [],
+    "runs_invalid_makespan": [],
+    "runs_used": 2,
+    "workers": 4
+   },
+   {
+    "S": 3.601089804226225,
+    "S_by_pass": {
+     "pass_1": 3.4547619260816047,
+     "pass_2": 3.7537801310386976
+    },
+    "T_seconds": 127.93053710000095,
+    "completed_jobs_by_pass": {
+     "pass_1": 48,
+     "pass_2": 48
+    },
+    "jobs_per_hour": 1350.7330143148342,
+    "makespan_seconds_by_pass": {
+     "pass_1": 130.6526171000005,
+     "pass_2": 125.2084571000014
+    },
+    "makespan_seconds_by_pass_all_recorded": {
+     "pass_1": 130.6526171000005,
+     "pass_2": 125.2084571000014
+    },
+    "passes_invalid_makespan": [],
+    "planned_jobs": 48,
+    "runs": 2,
+    "runs_excluded": [],
+    "runs_invalid_makespan": [],
+    "runs_used": 2,
+    "workers": 8
+   },
+   {
+    "S": 3.667385977061141,
+    "S_by_pass": {
+     "pass_1": 3.641311578051405,
+     "pass_2": 3.692780714516214
+    },
+    "T_seconds": 125.61790759999894,
+    "completed_jobs_by_pass": {
+     "pass_1": 48,
+     "pass_2": 48
+    },
+    "jobs_per_hour": 1375.6000501954027,
+    "makespan_seconds_by_pass": {
+     "pass_1": 123.95909479999682,
+     "pass_2": 127.27672040000107
+    },
+    "makespan_seconds_by_pass_all_recorded": {
+     "pass_1": 123.95909479999682,
+     "pass_2": 127.27672040000107
+    },
+    "passes_invalid_makespan": [],
+    "planned_jobs": 48,
+    "runs": 2,
+    "runs_excluded": [],
+    "runs_invalid_makespan": [],
+    "runs_used": 2,
+    "workers": 12
+   }
+  ],
+  "native_only": [
+   {
+    "S": 1.0,
+    "S_by_pass": {
+     "pass_1": 1.0,
+     "pass_2": 1.0
+    },
+    "T_seconds": 122.32271460000266,
+    "completed_jobs_by_pass": {
+     "pass_1": 48,
+     "pass_2": 48
+    },
+    "jobs_per_hour": 1412.656680854892,
+    "makespan_seconds_by_pass": {
+     "pass_1": 120.13795640000171,
+     "pass_2": 124.5074728000036
+    },
+    "makespan_seconds_by_pass_all_recorded": {
+     "pass_1": 120.13795640000171,
+     "pass_2": 124.5074728000036
+    },
+    "passes_invalid_makespan": [],
+    "planned_jobs": 48,
+    "runs": 2,
+    "runs_excluded": [],
+    "runs_invalid_makespan": [],
+    "runs_used": 2,
+    "workers": 1
+   },
+   {
+    "S": 1.7871832703710675,
+    "S_by_pass": {
+     "pass_1": 1.7822438965861223,
+     "pass_2": 1.7919753232664346
+    },
+    "T_seconds": 68.44441564999943,
+    "completed_jobs_by_pass": {
+     "pass_1": 48,
+     "pass_2": 48
+    },
+    "jobs_per_hour": 2524.6763868017833,
+    "makespan_seconds_by_pass": {
+     "pass_1": 67.40825799999948,
+     "pass_2": 69.48057329999938
+    },
+    "makespan_seconds_by_pass_all_recorded": {
+     "pass_1": 67.40825799999948,
+     "pass_2": 69.48057329999938
+    },
+    "passes_invalid_makespan": [],
+    "planned_jobs": 48,
+    "runs": 2,
+    "runs_excluded": [],
+    "runs_invalid_makespan": [],
+    "runs_used": 2,
+    "workers": 2
+   },
+   {
+    "S": 2.910093108018622,
+    "S_by_pass": {
+     "pass_1": 2.922723072233967,
+     "pass_2": 2.898009432107828
+    },
+    "T_seconds": 42.033952199999476,
+    "completed_jobs_by_pass": {
+     "pass_1": 48,
+     "pass_2": 48
+    },
+    "jobs_per_hour": 4110.962470952283,
+    "makespan_seconds_by_pass": {
+     "pass_1": 41.10480309999912,
+     "pass_2": 42.963101299999835
+    },
+    "makespan_seconds_by_pass_all_recorded": {
+     "pass_1": 41.10480309999912,
+     "pass_2": 42.963101299999835
+    },
+    "passes_invalid_makespan": [],
+    "planned_jobs": 48,
+    "runs": 2,
+    "runs_excluded": [],
+    "runs_invalid_makespan": [],
+    "runs_used": 2,
+    "workers": 4
+   },
+   {
+    "S": 4.21700623437395,
+    "S_by_pass": {
+     "pass_1": 4.131590954863148,
+     "pass_2": 4.302840020527162
+    },
+    "T_seconds": 29.007003499998973,
+    "completed_jobs_by_pass": {
+     "pass_1": 48,
+     "pass_2": 48
+    },
+    "jobs_per_hour": 5957.182030195091,
+    "makespan_seconds_by_pass": {
+     "pass_1": 29.07789219999904,
+     "pass_2": 28.936114799998904
+    },
+    "makespan_seconds_by_pass_all_recorded": {
+     "pass_1": 29.07789219999904,
+     "pass_2": 28.936114799998904
+    },
+    "passes_invalid_makespan": [],
+    "planned_jobs": 48,
+    "runs": 2,
+    "runs_excluded": [],
+    "runs_invalid_makespan": [],
+    "runs_used": 2,
+    "workers": 8
+   },
+   {
+    "S": 4.937917963004524,
+    "S_by_pass": {
+     "pass_1": 4.825085560576068,
+     "pass_2": 5.05190858455874
+    },
+    "T_seconds": 24.77212370000052,
+    "completed_jobs_by_pass": {
+     "pass_1": 48,
+     "pass_2": 48
+    },
+    "jobs_per_hour": 6975.5827999517205,
+    "makespan_seconds_by_pass": {
+     "pass_1": 24.898616800001037,
+     "pass_2": 24.645630600000004
+    },
+    "makespan_seconds_by_pass_all_recorded": {
+     "pass_1": 24.898616800001037,
+     "pass_2": 24.645630600000004
+    },
+    "passes_invalid_makespan": [],
+    "planned_jobs": 48,
+    "runs": 2,
+    "runs_excluded": [],
+    "runs_invalid_makespan": [],
+    "runs_used": 2,
+    "workers": 12
+   }
+  ]
+ }
+}
