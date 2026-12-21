@@ -1,0 +1,80 @@
+[
+  {
+    "slot": 0,
+    "mode": "coverage",
+    "input_id": "Task06_Lung_lung_037_full",
+    "source_kind": "image",
+    "modality": "ct",
+    "engine": "mirp",
+    "workflow": "linear_1p5_ct",
+    "collection": "Task06_Lung",
+    "repeat": 0,
+    "order": "AB",
+    "config_sha256": "99bf0671940cde1ede7df547291f6a32563a9cb3e745bdaa6abdfae7610a842f"
+  },
+  {
+    "slot": 1,
+    "mode": "coverage",
+    "input_id": "Task06_Lung_lung_037_full",
+    "source_kind": "image",
+    "modality": "ct",
+    "engine": "mirp",
+    "workflow": "cubic_2_ct",
+    "collection": "Task06_Lung",
+    "repeat": 0,
+    "order": "BA",
+    "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef"
+  },
+  {
+    "slot": 2,
+    "mode": "coverage",
+    "input_id": "Task06_Lung_lung_038_full",
+    "source_kind": "image",
+    "modality": "ct",
+    "engine": "mirp",
+    "workflow": "linear_1p5_ct",
+    "collection": "Task06_Lung",
+    "repeat": 0,
+    "order": "BA",
+    "config_sha256": "99bf0671940cde1ede7df547291f6a32563a9cb3e745bdaa6abdfae7610a842f"
+  },
+  {
+    "slot": 3,
+    "mode": "coverage",
+    "input_id": "Task06_Lung_lung_038_full",
+    "source_kind": "image",
+    "modality": "ct",
+    "engine": "mirp",
+    "workflow": "cubic_2_ct",
+    "collection": "Task06_Lung",
+    "repeat": 0,
+    "order": "BA",
+    "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef"
+  },
+  {
+    "slot": 4,
+    "mode": "coverage",
+    "input_id": "Task06_Lung_lung_078_full",
+    "source_kind": "image",
+    "modality": "ct",
+    "engine": "mirp",
+    "workflow": "linear_1p5_ct",
+    "collection": "Task06_Lung",
+    "repeat": 0,
+    "order": "BA",
+    "config_sha256": "99bf0671940cde1ede7df547291f6a32563a9cb3e745bdaa6abdfae7610a842f"
+  },
+  {
+    "slot": 5,
+    "mode": "coverage",
+    "input_id": "Task06_Lung_lung_078_full",
+    "source_kind": "image",
+    "modality": "ct",
+    "engine": "mirp",
+    "workflow": "cubic_2_ct",
+    "collection": "Task06_Lung",
+    "repeat": 0,
+    "order": "AB",
+    "config_sha256": "374e8d08f315d447f1ad749fb049d5a97dc554b53f2a5c351b2733a5f1b3cdef"
+  }
+]
