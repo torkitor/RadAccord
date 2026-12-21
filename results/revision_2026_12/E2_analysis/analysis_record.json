@@ -1,0 +1,3950 @@
+{
+ "analysed_utc": "2026-12-21T02:53:10.104918+00:00",
+ "analysis_code_sha256": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+ "checks": {
+  "revision_freeze_sha256_frozen": true,
+  "roots_manifest_sha256_frozen": true
+ },
+ "code_check": {
+  "bound_other_sha256": [],
+  "deviation": null,
+  "deviation_entry": null,
+  "deviation_problem": null,
+  "deviation_recorded": false,
+  "files_not_parsed": [],
+  "head_problems": [],
+  "head_sha256": {
+   "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+   "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+  },
+  "newest_record_utc": "2026-12-21T02:52:55.826367+00:00",
+  "observed_sha256": {
+   "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+   "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+  },
+  "passed": true,
+  "plan_index_generators_equal_current": {
+   "E2a": true,
+   "E2b": true,
+   "E2c": true,
+   "E2c_full": true,
+   "E2d": true,
+   "E2e_hippocampus": true,
+   "E2e_prostate": true
+  },
+  "plan_index_generators_sha256": {
+   "E2a": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06",
+   "E2b": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06",
+   "E2c": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06",
+   "E2c_full": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06",
+   "E2d": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06",
+   "E2e_hippocampus": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06",
+   "E2e_prostate": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+  },
+  "problems": [],
+  "records": [
+   {
+    "code_commit": "538f2789fccd88de08d219b3797e086d967a8708",
+    "experiment": "E2a",
+    "file": "results/revision_2026_12/E2a/E2a_run/preflight.json",
+    "passed": true,
+    "schema": "radaccord-revision-preflight-1",
+    "utc": "2026-12-06T09:48:02.790025+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   },
+   {
+    "code_commit": "538f2789fccd88de08d219b3797e086d967a8708",
+    "experiment": "E2",
+    "file": "results/revision_2026_12/E2a/E2a_run/run_record.json",
+    "passed": true,
+    "schema": "radaccord-revision-run-record-1",
+    "utc": "2026-12-06T11:26:41.908762+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   },
+   {
+    "code_commit": "2a7dfe069709f22d54fedee690bdb6725162871e",
+    "experiment": "E2b",
+    "file": "results/revision_2026_12/E2b/E2b_run/preflight.json",
+    "passed": true,
+    "schema": "radaccord-revision-preflight-1",
+    "utc": "2026-12-06T11:26:47.287105+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   },
+   {
+    "code_commit": "2a7dfe069709f22d54fedee690bdb6725162871e",
+    "experiment": "E2",
+    "file": "results/revision_2026_12/E2b/E2b_run/run_record.json",
+    "passed": true,
+    "schema": "radaccord-revision-run-record-1",
+    "utc": "2026-12-20T22:25:37.838494+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   },
+   {
+    "code_commit": "45157c8f4277b839ac7263529d2a627ef58e0ad5",
+    "experiment": "E2b",
+    "file": "results/revision_2026_12/E2b/E2b_technical_retry_1/run/preflight.json",
+    "passed": true,
+    "schema": "radaccord-revision-preflight-1",
+    "utc": "2026-12-20T22:25:42.760170+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   },
+   {
+    "code_commit": "45157c8f4277b839ac7263529d2a627ef58e0ad5",
+    "experiment": "E2",
+    "file": "results/revision_2026_12/E2b/E2b_technical_retry_1/run/run_record.json",
+    "passed": true,
+    "schema": "radaccord-revision-run-record-1",
+    "utc": "2026-12-21T00:41:37.208819+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   },
+   {
+    "code_commit": "160c53023779288e39fbab23698cf5cee49c3eed",
+    "experiment": "E2c_full",
+    "file": "results/revision_2026_12/E2c/E2c_full_run/preflight.json",
+    "passed": true,
+    "schema": "radaccord-revision-preflight-1",
+    "utc": "2026-12-21T01:15:34.200144+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   },
+   {
+    "code_commit": "160c53023779288e39fbab23698cf5cee49c3eed",
+    "experiment": "E2",
+    "file": "results/revision_2026_12/E2c/E2c_full_run/run_record.json",
+    "passed": true,
+    "schema": "radaccord-revision-run-record-1",
+    "utc": "2026-12-21T02:52:55.826367+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   },
+   {
+    "code_commit": "7f99ab2bc22523db1d81dc413499291686418bd9",
+    "experiment": "E2c",
+    "file": "results/revision_2026_12/E2c/E2c_run/preflight.json",
+    "passed": true,
+    "schema": "radaccord-revision-preflight-1",
+    "utc": "2026-12-21T00:41:42.126997+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   },
+   {
+    "code_commit": "7f99ab2bc22523db1d81dc413499291686418bd9",
+    "experiment": "E2",
+    "file": "results/revision_2026_12/E2c/E2c_run/run_record.json",
+    "passed": true,
+    "schema": "radaccord-revision-run-record-1",
+    "utc": "2026-12-21T01:15:27.221070+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   },
+   {
+    "code_commit": "b6d429f5a0e13d9028c8a25710f235f5d9ac9507",
+    "experiment": "E2c-preparation",
+    "file": "results/revision_2026_12/E2c/prepare_preflight.json",
+    "passed": true,
+    "schema": "radaccord-revision-preflight-1",
+    "utc": "2026-12-06T07:05:54.104017+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   },
+   {
+    "code_commit": "f0c1de9d94158fb9b49983a25f076d0a7cb4ab0a",
+    "experiment": "E2d",
+    "file": "results/revision_2026_12/E2d/E2d_run/preflight.json",
+    "passed": true,
+    "schema": "radaccord-revision-preflight-1",
+    "utc": "2026-12-06T08:38:31.081463+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   },
+   {
+    "code_commit": "f0c1de9d94158fb9b49983a25f076d0a7cb4ab0a",
+    "experiment": "E2",
+    "file": "results/revision_2026_12/E2d/E2d_run/run_record.json",
+    "passed": true,
+    "schema": "radaccord-revision-run-record-1",
+    "utc": "2026-12-06T09:02:42.646516+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   },
+   {
+    "code_commit": "b6d429f5a0e13d9028c8a25710f235f5d9ac9507",
+    "experiment": "E2d-preparation",
+    "file": "results/revision_2026_12/E2d/prepare_preflight.json",
+    "passed": true,
+    "schema": "radaccord-revision-preflight-1",
+    "utc": "2026-12-06T06:58:06.015986+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   },
+   {
+    "code_commit": "3250154c30a034577419736ee99c81c021a0ee68",
+    "experiment": "E2e_hippocampus",
+    "file": "results/revision_2026_12/E2e/E2e_hippocampus_run/preflight.json",
+    "passed": true,
+    "schema": "radaccord-revision-preflight-1",
+    "utc": "2026-12-06T09:02:48.858568+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   },
+   {
+    "code_commit": "3250154c30a034577419736ee99c81c021a0ee68",
+    "experiment": "E2",
+    "file": "results/revision_2026_12/E2e/E2e_hippocampus_run/run_record.json",
+    "passed": true,
+    "schema": "radaccord-revision-run-record-1",
+    "utc": "2026-12-06T09:08:22.308403+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   },
+   {
+    "code_commit": "c8c568aa53c68df876f30a8374d1abedaafb6032",
+    "experiment": "E2e_prostate",
+    "file": "results/revision_2026_12/E2e/E2e_prostate_run/preflight.json",
+    "passed": true,
+    "schema": "radaccord-revision-preflight-1",
+    "utc": "2026-12-06T09:08:28.035855+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   },
+   {
+    "code_commit": "c8c568aa53c68df876f30a8374d1abedaafb6032",
+    "experiment": "E2",
+    "file": "results/revision_2026_12/E2e/E2e_prostate_run/run_record.json",
+    "passed": true,
+    "schema": "radaccord-revision-run-record-1",
+    "utc": "2026-12-06T09:47:56.640293+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   },
+   {
+    "code_commit": "b6d429f5a0e13d9028c8a25710f235f5d9ac9507",
+    "experiment": "E2e",
+    "file": "results/revision_2026_12/E2e/hippocampus_preflight_20261206T070501087765Z.json",
+    "passed": true,
+    "schema": "radaccord-revision-preflight-1",
+    "utc": "2026-12-06T07:05:01.149182+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   },
+   {
+    "code_commit": "b6d429f5a0e13d9028c8a25710f235f5d9ac9507",
+    "experiment": "E2e",
+    "file": "results/revision_2026_12/E2e/prostate_download_preflight_20261206T070503778806Z.json",
+    "passed": true,
+    "schema": "radaccord-revision-preflight-1",
+    "utc": "2026-12-06T07:05:03.839094+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   },
+   {
+    "code_commit": "b6d429f5a0e13d9028c8a25710f235f5d9ac9507",
+    "experiment": "E2e",
+    "file": "results/revision_2026_12/E2e/prostate_extract_preflight_20261206T070531515662Z.json",
+    "passed": true,
+    "schema": "radaccord-revision-preflight-1",
+    "utc": "2026-12-06T07:05:31.578379+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   },
+   {
+    "code_commit": "b6d429f5a0e13d9028c8a25710f235f5d9ac9507",
+    "experiment": "E2e",
+    "file": "results/revision_2026_12/E2e/prostate_prepare_preflight_20261206T070534065285Z.json",
+    "passed": true,
+    "schema": "radaccord-revision-preflight-1",
+    "utc": "2026-12-06T07:05:34.130720+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   },
+   {
+    "code_commit": "958e0febada40ce41b71ceefbde0ede81c54d456",
+    "experiment": "E2P",
+    "file": "results/revision_2026_12/E2P/predictions.json",
+    "passed": true,
+    "schema": "radaccord-revision-preflight-1",
+    "utc": "2026-12-06T07:16:05.345797+00:00",
+    "values": {
+     "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+     "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06"
+    }
+   }
+  ]
+ },
+ "cutoff": {
+  "now_utc": "2026-12-21T02:53:03.104056+00:00",
+  "passed": false,
+  "plan_sets_not_executed_time": [],
+  "utc": "2027-01-04 23:59 UTC"
+ },
+ "e2p_scoring": {
+  "prospective": {
+   "commit_check_verdict": "committed before the first E2 worker and unchanged since",
+   "launcher_records": {
+    "passed": true,
+    "problems": [],
+    "records": [
+     {
+      "equal": true,
+      "file": "results/revision_2026_12/E2a/E2a_run/run_metadata.json",
+      "kind": "run_metadata",
+      "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+     },
+     {
+      "equal": true,
+      "file": "results/revision_2026_12/E2a/E2a_run/run_record.json",
+      "kind": "run_record",
+      "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+     },
+     {
+      "equal": true,
+      "file": "results/revision_2026_12/E2b/E2b_run/run_metadata.json",
+      "kind": "run_metadata",
+      "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+     },
+     {
+      "equal": true,
+      "file": "results/revision_2026_12/E2b/E2b_run/run_record.json",
+      "kind": "run_record",
+      "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+     },
+     {
+      "equal": true,
+      "file": "results/revision_2026_12/E2b/E2b_technical_retry_1/run/run_metadata.json",
+      "kind": "run_metadata",
+      "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+     },
+     {
+      "equal": true,
+      "file": "results/revision_2026_12/E2b/E2b_technical_retry_1/run/run_record.json",
+      "kind": "run_record",
+      "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+     },
+     {
+      "equal": true,
+      "file": "results/revision_2026_12/E2c/E2c_run/run_metadata.json",
+      "kind": "run_metadata",
+      "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+     },
+     {
+      "equal": true,
+      "file": "results/revision_2026_12/E2c/E2c_run/run_record.json",
+      "kind": "run_record",
+      "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+     },
+     {
+      "equal": true,
+      "file": "results/revision_2026_12/E2c/E2c_full_run/run_metadata.json",
+      "kind": "run_metadata",
+      "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+     },
+     {
+      "equal": true,
+      "file": "results/revision_2026_12/E2c/E2c_full_run/run_record.json",
+      "kind": "run_record",
+      "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+     },
+     {
+      "equal": true,
+      "file": "results/revision_2026_12/E2d/E2d_run/run_metadata.json",
+      "kind": "run_metadata",
+      "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+     },
+     {
+      "equal": true,
+      "file": "results/revision_2026_12/E2d/E2d_run/run_record.json",
+      "kind": "run_record",
+      "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+     },
+     {
+      "equal": true,
+      "file": "results/revision_2026_12/E2e/E2e_hippocampus_run/run_metadata.json",
+      "kind": "run_metadata",
+      "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+     },
+     {
+      "equal": true,
+      "file": "results/revision_2026_12/E2e/E2e_hippocampus_run/run_record.json",
+      "kind": "run_record",
+      "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+     },
+     {
+      "equal": true,
+      "file": "results/revision_2026_12/E2e/E2e_prostate_run/run_metadata.json",
+      "kind": "run_metadata",
+      "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+     },
+     {
+      "equal": true,
+      "file": "results/revision_2026_12/E2e/E2e_prostate_run/run_record.json",
+      "kind": "run_record",
+      "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+     }
+    ],
+    "run_metadata": 8
+   },
+   "passed": true,
+   "problems": []
+  },
+  "status": "evaluated"
+ },
+ "environment": {
+  "environment": "ENV_TOOLS",
+  "equal_to_freeze": true,
+  "inventory_probe_equal_to_runs": true,
+  "inventory_probe_sha256": "d372a078e259985336b90aae2c0492732ef7687be4de93d678ee694f585b4759",
+  "inventory_sha256": "f746061201104de29528ecc6b7d33fa5d50c120ebb95b87b3a97cc8a3f75817b",
+  "probes_named_by_e2_records": [
+   "d372a078e259985336b90aae2c0492732ef7687be4de93d678ee694f585b4759"
+  ],
+  "python": "3.13.17",
+  "revision_freeze_sha256_equal": true
+ },
+ "figure": {
+  "bars": 32,
+  "height_mm": 130.81,
+  "mathtext_labels": false,
+  "maximum_height_mm": 234.0,
+  "minimum_font_pt_measured": 8.0,
+  "panels": [
+   {
+    "collection": "Task02_Heart",
+    "letter": "a"
+   },
+   {
+    "collection": "Task06_Lung",
+    "letter": "b"
+   }
+  ],
+  "width_mm": 174.0
+ },
+ "files_not_parsed": [],
+ "final_state_counts": {
+  "completed": 1184,
+  "failed": 46,
+  "not_attempted": 36
+ },
+ "folders_not_analysed": [],
+ "freeze_state": {
+  "available": true,
+  "covered_by": {},
+  "current_e2_files_sha256": {
+   "scripts/revision_2026_12/analysis/e2_analysis.py": "b6d1fd289d5cd45e3a3f8b647f993f87665e2df1455115e5cb6ebc9d4b69322a",
+   "scripts/revision_2026_12/e2_plans.py": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06",
+   "scripts/revision_2026_12/e2_prepare_crops.py": "37b961f43deeb955ef75a4730f91b8f6c6494f84f397b20268d5e7f2f85b0b1f",
+   "scripts/revision_2026_12/e2e_prepare.py": "7c1eed55b3af43e0ffc0cc58db0ddd4091b78e5c92a0d0adb748ad3be4976700",
+   "scripts/revision_2026_12/predict_states.py": "9a4fbbf325c49ee7bbac56dbbe41d87ae357251abbf6da3535bab8171b983e65",
+   "scripts/revision_2026_12/preflight.py": "d956f76ae467f981c93b6b0d8fbb391e0088e23e4b020310955f405253520b88",
+   "scripts/revision_2026_12/revision_harness.py": "0b8453f9b8490a34fce73742b6a8639deee35eb56791c56039349ea7806f8d27",
+   "scripts/revision_2026_12/run_e2.py": "77522dcd9f06bcbc9045a97dab1182f9e346472598c21a2e5d0743a7275cd676",
+   "scripts/revision_2026_12/selftest_e2_analysis.py": "589f974e1396de883e3df80569fdd469db5c7110676abc6c4f6ca18fcd9909b9",
+   "scripts/revision_2026_12/selftest_e2_launcher.py": "5e2dc33faf9d64b688cb4f44dba0754b1064e91af2038a913d05a2d5d1ed215e",
+   "scripts/revision_2026_12/selftest_e2_plans.py": "d771a395aa84878f80550d44bd6455375c5f5036a2399cc0f56a3f6deb80cb09",
+   "scripts/revision_2026_12/selftest_e2_prepare_crops.py": "17207fb41e6cf64877a4913b2f8401e9477ff690011dc2ee3478f86965eb4ff7",
+   "scripts/revision_2026_12/selftest_e2e_prepare.py": "43c65b0bd7c04ef7a85b8988536a56b0ef41f13fa1bb7128026321557588a7f5",
+   "scripts/revision_2026_12/selftest_e2p.py": "9b8dd3e7fc40ac6cd6c93c87dad420d08ac572abc1e31379bcef0fc08aa680b5"
+  },
+  "deviations": [],
+  "differing": {},
+  "passed": true,
+  "problems": [],
+  "records": [
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2c/prepare_preflight.json",
+    "kind": "preparation_preflight",
+    "sha256": "41461fbc6df60fa312f12b43166f20264b0232d86c8212494c05153e44ee8390",
+    "utc": "2026-12-06T07:05:53.088456+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2d/prepare_preflight.json",
+    "kind": "preparation_preflight",
+    "sha256": "d9526b73813ce0075e994e7d39a2b2a496479faa5ecb23f502e5400f961035de",
+    "utc": "2026-12-06T06:58:00.473484+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2e/hippocampus_preflight_20261206T070501087765Z.json",
+    "kind": "preparation_preflight",
+    "sha256": "fc6866224f874ea443ca9bbf8fbb9adcb699a247bed3136bfa169918746a136b",
+    "utc": "2026-12-06T07:05:01.149182+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2e/prostate_download_preflight_20261206T070503778806Z.json",
+    "kind": "preparation_preflight",
+    "sha256": "72547f4dad20971eb6f97a41b5abaa9bb8ba5f78a09f2c483100153c953f104c",
+    "utc": "2026-12-06T07:05:03.839094+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2e/prostate_extract_preflight_20261206T070531515662Z.json",
+    "kind": "preparation_preflight",
+    "sha256": "53219a3303610314aac37b151486f8d03b33cfdff8dfb04ee58e7219db4eb33b",
+    "utc": "2026-12-06T07:05:31.578379+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2e/prostate_prepare_preflight_20261206T070534065285Z.json",
+    "kind": "preparation_preflight",
+    "sha256": "952d531cfa0ba3c4ed94f2cb3e4055db0105c9cbe4fd24198f97a74affae2ca5",
+    "utc": "2026-12-06T07:05:34.130720+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2a/plans/E2a_plan_index.json",
+    "kind": "plan_index",
+    "sha256": "b8d3f2c3666a92b31bca951c0bf985531bda44f86aab5d5c358726b26af2ccef",
+    "utc": "2026-12-06T07:09:33.431365+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2b/plans/E2b_plan_index.json",
+    "kind": "plan_index",
+    "sha256": "a4b9606534ef8c48458eb7e8308786d0e0781aa45be48079472a811989bc2f64",
+    "utc": "2026-12-06T07:09:38.077246+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2c/plans/E2c_plan_index.json",
+    "kind": "plan_index",
+    "sha256": "bebbad88b3ddedf07059aa8c2e8927808b17a96c7813e540b433ca490fc69d46",
+    "utc": "2026-12-06T07:09:42.017431+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2c/plans/E2c_full_plan_index.json",
+    "kind": "plan_index",
+    "sha256": "30bb5f41a8cd2dd40d3a4d74c48d62d94544ecbc002d837cd803cb5a5ff68b4b",
+    "utc": "2026-12-06T07:09:46.925048+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2d/plans/E2d_plan_index.json",
+    "kind": "plan_index",
+    "sha256": "129ad11e3d6a1a28b9ce029e4ec72f207d1d678ad351f7a9cf040cc7dfcc97d4",
+    "utc": "2026-12-06T07:09:51.666651+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2e/plans/E2e_hippocampus_plan_index.json",
+    "kind": "plan_index",
+    "sha256": "aa0818905ce4b2ecf7dc2bc81b994d2f973850ef248ea75a0a2173ff7b355fb3",
+    "utc": "2026-12-06T07:09:55.708306+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2e/plans/E2e_prostate_plan_index.json",
+    "kind": "plan_index",
+    "sha256": "2206465d60e469b951c89cfd2726525845f05e1090f0759b1493c992e837efd0",
+    "utc": "2026-12-06T07:09:59.872448+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2P/predictions.json",
+    "kind": "predictions",
+    "sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+    "utc": "2026-12-06T08:38:23.887242+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2a/E2a_run/run_metadata.json",
+    "kind": "run_metadata",
+    "sha256": "7499a8ddd3871e4520ed02c37ebf29bf23737f3e97a6a455e44cb181857c3044",
+    "utc": "2026-12-06T09:48:08.913451+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2b/E2b_run/run_metadata.json",
+    "kind": "run_metadata",
+    "sha256": "e0cf14168e2907af3ea9e89be13d8f2073985a0d232537720f119dd9f7318514",
+    "utc": "2026-12-06T11:26:51.687175+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2b/E2b_technical_retry_1/run/run_metadata.json",
+    "kind": "run_metadata",
+    "sha256": "6b395deb62ec6a6e1fda646370c2a98b44bdf741aad00cd61b08dc472610d79c",
+    "utc": "2026-12-20T22:25:54.664459+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2c/E2c_run/run_metadata.json",
+    "kind": "run_metadata",
+    "sha256": "868fe373a8e4afa8b87e2577136919513bb6dcde241a69b0dfc9ce8f48079c75",
+    "utc": "2026-12-21T00:41:53.520934+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2c/E2c_full_run/run_metadata.json",
+    "kind": "run_metadata",
+    "sha256": "40c3139e638ecdd2bc5f675535d39dbd56d89e79d3c818331f8c9672d5afe4d3",
+    "utc": "2026-12-21T01:15:39.002853+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2d/E2d_run/run_metadata.json",
+    "kind": "run_metadata",
+    "sha256": "eddb603aa512bae5dcc2a6f3d4e6e4117e09712cb44ff3dd21ebebc235c4f27f",
+    "utc": "2026-12-06T08:38:41.625321+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2e/E2e_hippocampus_run/run_metadata.json",
+    "kind": "run_metadata",
+    "sha256": "a89cdb956558ca6921c80c9abbe0c8f7240bcbc68ab55694871cbd385a9a34f4",
+    "utc": "2026-12-06T09:02:54.294980+00:00"
+   },
+   {
+    "e2_files_differing": [],
+    "file": "results/revision_2026_12/E2e/E2e_prostate_run/run_metadata.json",
+    "kind": "run_metadata",
+    "sha256": "3675a59dc602345f1d6a29151a5c7aaf97158693e2751b7a98f2591e0e1b4b9c",
+    "utc": "2026-12-06T09:08:33.994910+00:00"
+   }
+  ]
+ },
+ "inputs": {
+  "crop_receipt_sha256": "9756050d585e1e0b0502c95526955ddddf66d98c180a8777c70acc97d8001387",
+  "e0b_gate_sha256": "e1113aee0a35f8a1a3d3ffdabe1ccfe0ffa0bc62873bdf6f2f2a1a5bbb95dde2",
+  "e0b_ledgers_sha256": {
+   "mirp": "5deb5873ec4186522cfaf0bd6a880da3710c2ed3e81bceee473f4b0df29f3391",
+   "pyradiomics": "9621fb1b33e21bb46ff8dd2b0a8578a459309b2983a846c3d8203625d7207bdf"
+  },
+  "e2c_prepared_receipt_sha256": "92a9067a83f0bf7b6702c34de27a5ae38dad0c0d8d53eac27a9bee859bc3b471",
+  "launcher_records_sha256": {
+   "E2a": {
+    "first": {
+     "run_metadata": "7499a8ddd3871e4520ed02c37ebf29bf23737f3e97a6a455e44cb181857c3044",
+     "run_record": "a95dcf0a6c81abf17d3e7f779e7d452ae68ae2618189c6559cb626361207ffce"
+    }
+   },
+   "E2b": {
+    "first": {
+     "run_metadata": "e0cf14168e2907af3ea9e89be13d8f2073985a0d232537720f119dd9f7318514",
+     "run_record": "214ff1bcdc69f1d2a1a5610d37e1068cebf78de7c9616ba53e8a192b3d0f16dd"
+    },
+    "technical_retry_1": {
+     "run_metadata": "6b395deb62ec6a6e1fda646370c2a98b44bdf741aad00cd61b08dc472610d79c",
+     "run_record": "dac8ae14df7fab460dd8091506087021daf2e91db6e7b50f74f35c2f60134769"
+    }
+   },
+   "E2c": {
+    "first": {
+     "run_metadata": "868fe373a8e4afa8b87e2577136919513bb6dcde241a69b0dfc9ce8f48079c75",
+     "run_record": "d97466d6dd19acefadc3f8834368f78fbaa7e00ba2d322e614bfb8ac369ace45"
+    }
+   },
+   "E2c_full": {
+    "first": {
+     "run_metadata": "40c3139e638ecdd2bc5f675535d39dbd56d89e79d3c818331f8c9672d5afe4d3",
+     "run_record": "a770a595998ada64be164d5a309c890f632e122473a838db0f56bf41dfaf2b51"
+    }
+   },
+   "E2d": {
+    "first": {
+     "run_metadata": "eddb603aa512bae5dcc2a6f3d4e6e4117e09712cb44ff3dd21ebebc235c4f27f",
+     "run_record": "074d9fc23a3b869a403ecde4330a2f687cca0bb238a5b49a5be7c20c967dad30"
+    }
+   },
+   "E2e_hippocampus": {
+    "first": {
+     "run_metadata": "a89cdb956558ca6921c80c9abbe0c8f7240bcbc68ab55694871cbd385a9a34f4",
+     "run_record": "dc1ebfa69dd00338bc34a2184ae1dd5b119a6f107a6770b855d62e9f631d2ed9"
+    }
+   },
+   "E2e_prostate": {
+    "first": {
+     "run_metadata": "3675a59dc602345f1d6a29151a5c7aaf97158693e2751b7a98f2591e0e1b4b9c",
+     "run_record": "17dc89670becd6583e273fc95dd8d542e4296d3d0c63b1ba3faa2581e403f91f"
+    }
+   }
+  },
+  "not_planned_records_sha256": {
+   "E2a": "dbfec4174486eaf4f62742b630809976d0e9189d1c4df1465d4b9ff8d8961d98",
+   "E2b": "aa6c2ae9d9e89c724a06c1176abe588c32ce9c57643ba68412a8b9fa8345f547",
+   "E2c": "bb0000c080bf34b83bea7380c52621ab7d43d058aabcc9ce05c4848f3d78f1f9",
+   "E2c_full": "440efebedcd1e47cc642ddfafe15da266377c747c684c481bde7e85652d3d2b1",
+   "E2d": "735f9178a27f7ca46d0a17ca28232ca03e3a1d2a50c41725da201b4c86b1db49",
+   "E2e_hippocampus": "ce40041ff420c79807be7f79c915154e6244bc4b43469996fd5320e5590df39a",
+   "E2e_prostate": "49e12d715ddb60a5386fe9a3447cbb0da6fd049b46d1a731eceb24d53d9e239c"
+  },
+  "plan_indexes_sha256": {
+   "E2a": "b8d3f2c3666a92b31bca951c0bf985531bda44f86aab5d5c358726b26af2ccef",
+   "E2b": "a4b9606534ef8c48458eb7e8308786d0e0781aa45be48079472a811989bc2f64",
+   "E2c": "bebbad88b3ddedf07059aa8c2e8927808b17a96c7813e540b433ca490fc69d46",
+   "E2c_full": "30bb5f41a8cd2dd40d3a4d74c48d62d94544ecbc002d837cd803cb5a5ff68b4b",
+   "E2d": "129ad11e3d6a1a28b9ce029e4ec72f207d1d678ad351f7a9cf040cc7dfcc97d4",
+   "E2e_hippocampus": "aa0818905ce4b2ecf7dc2bc81b994d2f973850ef248ea75a0a2173ff7b355fb3",
+   "E2e_prostate": "2206465d60e469b951c89cfd2726525845f05e1090f0759b1493c992e837efd0"
+  },
+  "plans_sha256": {
+   "E2a_heart_mirp": "f96d9f2689ed907440689e40cb8b8caf3f177e25d2002024ba476cdc66e08233",
+   "E2a_heart_pyradiomics": "661e65c29f6f760c2e85137ddea4155424cab59b6a8ab51261210c1f4cc73b31",
+   "E2a_lung_mirp": "698794a70665bdc26698bf5523a4a5f3309233186fddc6a9f4ed8de965ae9303",
+   "E2a_lung_pyradiomics": "bc85076a9c85b67f99412a930a9867773baba40474cab415c618c05b1a28f75b",
+   "E2b_mirp": "b4d179363ab5b7d0131f4550604b9b57091f2bf3cbd3427794561c34848a18f1",
+   "E2b_pyradiomics": "a4da58d051b453d451769610d60610f39523d7cbe607f02558c423bf538cc026",
+   "E2c_ctx30_mirp": "4c5bee8cc7f0af91146bfa9cf4da4358edd4be71be27a0828ec9c8f56d2a60ce",
+   "E2c_ctx30_pyradiomics": "f18c52308b808e8d46aed1720e8c750388ef09659fa98d2cd4bb581550e9e495",
+   "E2c_ctx60_mirp": "b74e31b17e21243b03c88ba29e1fc656bf6e249a5acf6934591e8f2687dd9460",
+   "E2c_ctx60_pyradiomics": "bdde19a387c7dd669c974e4abcd2fb98d37e3e583a52f2c9f5ff1ba9803e02ee",
+   "E2c_full_mirp": "8a45e73018b20605fe706a98602dedc393326bf7b4d91d10fb331e2389c224b5",
+   "E2c_full_pyradiomics": "f5dda8b01a8d57ab439b59bd27729189c9a4ed48d8d1ba8cfe05debb56b67316",
+   "E2d_heart_mirp": "f9dc45b4f32c7fd62eb776f6616941de94ea5de0cb9f72bd0694c3c867037335",
+   "E2d_heart_pyradiomics": "533606c6191a8a0cef37da8a5991180e16c15d58f40da804c0a70acef48483cb",
+   "E2d_lung_mirp": "dfdaca62c767bd919c3d97535cb55a2b95cdca56099942af4d675e3522a122af",
+   "E2d_lung_pyradiomics": "4d6526ebb41669f90482c5725a413b5c240e56586aa074963ac274a791ad11a0",
+   "E2e_hippocampus_label1_mirp": "32f89bd91e89c048eab97d6e6647780e18452d4ec97eb3b2b852ea6bbae95561",
+   "E2e_hippocampus_label1_pyradiomics": "31ca752d68ab4b629b35b945e11a2a998ec246aca2392766c926db14a088abd4",
+   "E2e_hippocampus_label2_mirp": "2fb7ede2c09055a6b6a8d7ac9995ec01875378f1f8e9ad62b22ef6086cd3fdd4",
+   "E2e_hippocampus_label2_pyradiomics": "91d3eee9a317a8fe0b56f65736f5ed08cfe34809fee81ce98232b1f9acf28538",
+   "E2e_prostate_label1_mirp": "b336fa37d734bee8f46c2af64743acba9c7e3421d0e7681efd51f35a95ffb536",
+   "E2e_prostate_label1_pyradiomics": "253455956c3fc98e816585805ee00072660f101699803c1ec49b14d797ae73ba",
+   "E2e_prostate_label2_mirp": "5546c4e8bb5b80afa4adc10adc217b5c1f363fbbd3fa8bd76d88739a7a70185a",
+   "E2e_prostate_label2_pyradiomics": "06517fc0a4fe499f9d6f553973a43507a197556840518e0f4753c20d7f029d82"
+  },
+  "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+  "runs_sha256": {
+   "E2a_heart_mirp": {
+    "first": {
+     "attempt_starts.jsonl": "0dbf8a8d325294f80bd1289d0d5609a7482aae0758534e0d184a0b809036966a",
+     "cases.jsonl": "475b33e33064c749a27a71648f2805b6ed2c7d542a3bc4f19b7d4e1a6caabcbc",
+     "planned_slots.json": "bb242935105a49ddfa3314064ee65217ed716a2f8ef55450cf63fd6bb4d1cbd9",
+     "run_metadata.json": "d8d80df3466e5fe31c16ff018c34e735ce9e374d70a2a454a591bfaad393e5bb",
+     "summary.json": "175f6c0e819e96ea060cc0d54d0558493b945d69ae254910660d299732e71ef9"
+    }
+   },
+   "E2a_heart_pyradiomics": {
+    "first": {
+     "attempt_starts.jsonl": "82b151eee8cc9e42d12f272550a4e90717956c14807c5bf2603ac43aa3fe1d79",
+     "cases.jsonl": "2dcb11c1c8f638f7370ce09295f6fcedd36332f6a9b538e82afb3408f17b58b6",
+     "planned_slots.json": "a22570201b230dac72e4cea498c249f905cad07cbbc38925f6e49ddbd5ee0151",
+     "run_metadata.json": "fc446f1f6d0c9c081e8160370a822644a2f73596342f43d2c35b63c033b1ef8b",
+     "summary.json": "d2d00b58d361a4e7c5397464ae7f29c7f609c42ed325b1c1b3998b98d70936a5"
+    }
+   },
+   "E2a_lung_mirp": {
+    "first": {
+     "attempt_starts.jsonl": "d154d010db8f1f1d82af842539f0dbfc763ec7771de76aa717d0dc7829abcb6e",
+     "cases.jsonl": "34dc2b11ca9793f5999cb443cd308bc241197bbe828de6e274555ea450d91c66",
+     "planned_slots.json": "537efedf2536e3444a29d28eee13b2de3edf1a5dc8a45a2eda404c9a8b4b4a87",
+     "run_metadata.json": "e162ac1fe3e43fb7ca2a6e0e53da773f4ae22d27fc79ef64ea931e24ebb86701",
+     "summary.json": "07c3e6da8f97a221d174d752a71d619d290095bf7b52334eeab9f698796c0673"
+    }
+   },
+   "E2a_lung_pyradiomics": {
+    "first": {
+     "attempt_starts.jsonl": "2fb5b77fd9ab9961198479085a756dcc3973ee826e1509c5096c6db80065a73a",
+     "cases.jsonl": "130776fd6936cca718a28b781c73dddceb6aba0f6d3c2cca7b2cd6323ccbf871",
+     "planned_slots.json": "aac76c301fb2ec7887cda58ee2d5911839ebd437fb1baeaae2491c78bbb0c1c6",
+     "run_metadata.json": "0a1ec214ba4a090e8e8a2f32ce2c46711da2429bbf042ccf135d394682415816",
+     "summary.json": "bdf4651cfbb3e58ccea3a2040df6ad77d71f7da049fb8ed78dad0ff027f57250"
+    }
+   },
+   "E2b_mirp": {
+    "first": {
+     "attempt_starts.jsonl": "39eb6b27819354f219f8e10a3443639627e5e1acdf5f65e938d8d34a6884c7c0",
+     "cases.jsonl": "5a3b0656ccdf0e7dbc03c1e21cdd36b2f23f035cc9bb7d73c80ef35e5da3cbac",
+     "planned_slots.json": "67be0b3de69d2a537e23a9ac96c48c0af8c0f58a70830dafaa771d32ff068b1f",
+     "run_metadata.json": "d2b6bbfba0dc62e208b20583d5b873c2ef7013c0afb4171f6b89e26d2d72558d"
+    },
+    "technical_retry_1": {
+     "attempt_starts.jsonl": "ff8648bafc4297a17b297bbc0ff7d0f9dfebe380ef1d8476d6a162356dd39f48",
+     "cases.jsonl": "c3d6d968f1f482241c0d6ed3db464999ed885c8395af4ee7c11748fc11995cfd",
+     "planned_slots.json": "67be0b3de69d2a537e23a9ac96c48c0af8c0f58a70830dafaa771d32ff068b1f",
+     "run_metadata.json": "a43356d4b67ccc7fd8e069d1110478e88340bb732190578798cdbeafe7ad2d0f",
+     "summary.json": "30a5963a2ed52e2f19351cc08abf67b26f376f27b9fd7242c06e2b5959981010"
+    }
+   },
+   "E2b_pyradiomics": {
+    "first": {
+     "attempt_starts.jsonl": "39a102c1c203b2c4a1dcf9d1da57c73f7d58cd05610f17c715df394f8e5cd55c",
+     "cases.jsonl": "023c6b1f3449b0ae1510b732c7a2d774c5350f472043b9c0c19af3484927a3b4",
+     "planned_slots.json": "6e89e7dc7535554d658856098f70beee43dfe171963364966ba86cbba49ae730",
+     "run_metadata.json": "1b6c26cf4a2da0f1acf436edc52dabb552908b8134c0178adcb03caca8ab2b7e",
+     "summary.json": "81b451fc995513ec0fca58d38adce14bb2bf731508a9056044a3cbca286eb366"
+    }
+   },
+   "E2c_ctx30_mirp": {
+    "first": {
+     "attempt_starts.jsonl": "278275e640fb73b2dd3de7c9b1cbbba4d9ce42ba93b636b22b97cb1c42d250d3",
+     "cases.jsonl": "eee77f75cbb824d41575a2de89a0910bf8966e84c58692b69c7f710b67cb638c",
+     "planned_slots.json": "181172e696d8b2b4596924a3006329b3965f37eeb619c2790de694b225fb40d3",
+     "run_metadata.json": "253d9fb0f5c836a422bd196c46e52347b78fedd3a3600355530915c42b803041",
+     "summary.json": "87307f9dc6872312464acab89a9d7aeed08cb7be5d833d2fc0272a46268ea779"
+    }
+   },
+   "E2c_ctx30_pyradiomics": {
+    "first": {
+     "attempt_starts.jsonl": "eeffc96e91289ae974a24bfee0ed0c1731228ce5258f6e6751d37bbae6776ee0",
+     "cases.jsonl": "bd482cc053bb9b2c52f614f3784e01cce5e54c872a136a522448a49414ba2fb6",
+     "planned_slots.json": "fe7e48a382ca086dc36aedb956c3842f664a4d1f57e2ea376859db5ea2269e10",
+     "run_metadata.json": "431247ce83e7101fe4ff5d70c97def51526e8f1ba982c587aca0371bb4d0ac8e",
+     "summary.json": "96845e1884995c9ea88a79a2ddc1ae72830da55e95d5f9faa89453c1c2e2f1bb"
+    }
+   },
+   "E2c_ctx60_mirp": {
+    "first": {
+     "attempt_starts.jsonl": "927ac7368da5ffe4db44a814009c56a42ecdd3dbe42e599229f83e82096df2bf",
+     "cases.jsonl": "98b5b7102014318a1ec45ae5c936a76fec8013ce842ab33fbf8e70175c7e1472",
+     "planned_slots.json": "371e912d99e6fedfa474bfab006bd19fb8f4c51628f60bab0e084ab8958866cb",
+     "run_metadata.json": "4bdb2a97ef38bf1986e2dde358e09916d3508bd28eb091976fd817833bdcc53e",
+     "summary.json": "cb8afe341b3b83944a4b82c00101b5cd925cd29c7d92777fa796065033e8336c"
+    }
+   },
+   "E2c_ctx60_pyradiomics": {
+    "first": {
+     "attempt_starts.jsonl": "8205f1f8571891fc010a57781809998fa0f5dab096536428fedc2506a709da73",
+     "cases.jsonl": "daa9a2448c96562046d0ebfa423e494beefecf8e7ce1aa073b6a997cee408d0b",
+     "planned_slots.json": "16c366d91620858decbb337271604fde92604119addbd02cb225fea0a12aa645",
+     "run_metadata.json": "174872003b9409cc51964a15710f3f06a76661d64bbeb703a53a48a32d08a70e",
+     "summary.json": "6f039135d8c05e92399f59e5046988cc5f59611a37ddf97de36c0f857d78369e"
+    }
+   },
+   "E2c_full_mirp": {
+    "first": {
+     "attempt_starts.jsonl": "e2539de5b5f9dc59c679688628f6b34ec04f93875f4c9e836518656bcf78a2a5",
+     "cases.jsonl": "0c9aedba47a182c6ddc95413e9a443ffacdb32bbcf07b1d75f174e6e2acf52e0",
+     "planned_slots.json": "55707c958ae71563b8f844ba59ce44ed5beb5ba979a00709755428f18a4f0e3d",
+     "run_metadata.json": "b7604eef03aa4338951b42d5409b062f3454be6121cf6aeee196c172fe3e35c4",
+     "summary.json": "3585c5c5972c083babb53451831b185c2f730d35cc8a0cc56d37ce0455e230e3"
+    }
+   },
+   "E2c_full_pyradiomics": {
+    "first": {
+     "attempt_starts.jsonl": "fed65e6f11b2bd46554d8f620dca0ef7628f5411943901332d25113fa208090f",
+     "cases.jsonl": "cd8f463550f026f566212d27c4dc6f11fdfc5833801b0df80b67e206ffc09f94",
+     "planned_slots.json": "613174fa208315647eceb1a95abac59a3db301dcc9e48bd230446ec15d07d4f3",
+     "run_metadata.json": "468ef809c423d70640d5b6d47b562032fada493967f14eac623dddbf2475fbd7",
+     "summary.json": "41431b145cd21b9699812556dabe152e0c59f90ce3e9438056b3e8562400f52d"
+    }
+   },
+   "E2d_heart_mirp": {
+    "first": {
+     "attempt_starts.jsonl": "7371ce7f1f3bb9c44d8d4b31a7160094d79f0cff1b6dfd38b664436d9466091d",
+     "cases.jsonl": "66e1ffc4f33eafa1e059f638e8105bea9f609e0e14c765d87477820379042a78",
+     "planned_slots.json": "cdf03db0e7644ac5699e445466cfd7776fc5bae9b9adc7ff564baa33a56db81a",
+     "run_metadata.json": "67963dd5f841f2cedf1ee93fc7c3f06ed0294516008163c476d64b2fbdbbcbcc",
+     "summary.json": "d5cfe45ec77eff8876d0a4e7d5c539e3344fe1abbb80a975ad5d74ceb2b04e22"
+    }
+   },
+   "E2d_heart_pyradiomics": {
+    "first": {
+     "attempt_starts.jsonl": "776927b2fdbbdc1ab86123270168c1814b11662c3bed5260363896dbd4553463",
+     "cases.jsonl": "34ecbc695d1982e031358ed2f788f0f395832a70544ad76c74bfbae14e9d91a0",
+     "planned_slots.json": "bf222944d9266eb8402d1cbe75e5ac79f72ebeaba130a3c9c4a3d2e57c8d3404",
+     "run_metadata.json": "6f461a7841e321c5fa4f3adbcda2ea51c4efdc92e509b7aa6d035db7f2b71b82",
+     "summary.json": "39c9510bfcbfd40e08d88d62bdfa88ecc67b7c35d093cfe605d2e293eedaffb9"
+    }
+   },
+   "E2d_lung_mirp": {
+    "first": {
+     "attempt_starts.jsonl": "da7f93b4c142667a39f4ca0df499410429c4dffb2522b7fd6fcca0adbf61a445",
+     "cases.jsonl": "5c271b0cb1dc380c0bd40b8d4bee484705e3fb603711cb72ff8bfa3385e5636b",
+     "planned_slots.json": "e5e22f6d5ca9c1715601d2ae8b7840f25f51e557da11e10a1f34f166b21e4572",
+     "run_metadata.json": "8812e6eb23e78195544e21a55fe8c5bcf8006ed7a4f032974b2057139ab12984",
+     "summary.json": "720ed6b63a5d86b6a3579a4ad2e9f420e2e23adaee5787f922c34950f5ffd9e9"
+    }
+   },
+   "E2d_lung_pyradiomics": {
+    "first": {
+     "attempt_starts.jsonl": "976021fec6067554f68db6f5e58bf0c118e8337cf0513dfbcc6d832764233beb",
+     "cases.jsonl": "07d67922a2668e530d976ceb65cddd59511ed8af24792d7f6bffb894cb1394e5",
+     "planned_slots.json": "278433e09a43b774d7e889b8fc3a7f5e3c2f7dca067a3f4ff4224aef73cea570",
+     "run_metadata.json": "d8d8c7e3be1ff0cdcabf182cc27dab0fbad1012d5a4d0c4575641f906c8e8b63",
+     "summary.json": "78b022f3fcb42eb979bd943e151672d3070335dd8ff97936ebeafd89de2910ac"
+    }
+   },
+   "E2e_hippocampus_label1_mirp": {
+    "first": {
+     "attempt_starts.jsonl": "d03ae4a3d9d6463151bf037426eb939376562bead39caee524328e2b87570cc7",
+     "cases.jsonl": "21506777956e766fbdfdf76a58390878e85297b1e217039af07b3e4f063a5173",
+     "planned_slots.json": "0ea7d5c0f99a6a64ca83deb82e279a25295d439879047de7eccd841974513857",
+     "run_metadata.json": "b8f4df70f3d775fe2fd6cd71f33624422b5cbdb65fe4a0a59525a19fbd644155",
+     "summary.json": "d3be8d6dd0f56fa2d8d8291e6e5476726bdb45f74b06e8fc37d15e0c2303e1aa"
+    }
+   },
+   "E2e_hippocampus_label1_pyradiomics": {
+    "first": {
+     "attempt_starts.jsonl": "76fb35fc9792a769bfa113f819ad867684a894e7782855b31ac3f3f17ef81eca",
+     "cases.jsonl": "6961c1d71b6a52bb7428d27e540910417b8fa0b639344aef8682286c90aea322",
+     "planned_slots.json": "98d5f840f5112ae4bfd97f1caea88538b9507296564fc192c444098d9f561b57",
+     "run_metadata.json": "efd71fa3940fb05958ab5e5f789f3cb48a1543abd276ae018bd0b7ef8dab40c8",
+     "summary.json": "d424bb40409269b5d5931f965825ca48950bb675e2773586672bea116f80d703"
+    }
+   },
+   "E2e_hippocampus_label2_mirp": {
+    "first": {
+     "attempt_starts.jsonl": "e699dad4eaa6695e6994215019613c4521485632468cbcf57837ca0bccdc33d9",
+     "cases.jsonl": "9d4ec4212f010dba1bfce168a7389c826b16db47106fde0683511a7c8a66aef6",
+     "planned_slots.json": "0ea7d5c0f99a6a64ca83deb82e279a25295d439879047de7eccd841974513857",
+     "run_metadata.json": "402b2c4e2fa94efdfcbd9c58f539aa930ecc732d1561a4e122337ad0730513ea",
+     "summary.json": "ec1cc8df62a08ee515d8a1c2c2431bdb16b3f1a0553dc2200b2fcf3a05e0116e"
+    }
+   },
+   "E2e_hippocampus_label2_pyradiomics": {
+    "first": {
+     "attempt_starts.jsonl": "384e5c6687472d9f4c7c21d7d21f0675a03c543a3b106fca7e820d3c04d100c1",
+     "cases.jsonl": "18efb7288ea20df7cd9a226445b52292ea90811dce9024a11fecf28195ad7ef6",
+     "planned_slots.json": "98d5f840f5112ae4bfd97f1caea88538b9507296564fc192c444098d9f561b57",
+     "run_metadata.json": "bd60842ce423fd85db537587551549dca7859a189c13acbed5d908fddc869651",
+     "summary.json": "b641f14a9dd4bde4ddededaf3462a0df6970bd8892ba06638410ef5249064347"
+    }
+   },
+   "E2e_prostate_label1_mirp": {
+    "first": {
+     "attempt_starts.jsonl": "154b495b9a4a74a6b2c63c7761f1d49820e46910604abd6abbb84f424479d994",
+     "cases.jsonl": "ae71c118e6d6011c64943c60da74e271d1703ca101dcdda3668e4d00f75d6ba2",
+     "planned_slots.json": "42b85e967e47b15e23528c3ecfd2a92a4e6e6e41cd93c6f7b04a33e21f2c932f",
+     "run_metadata.json": "2d31512db6e528d9ca3e6f0a94eaddff07670cba2553fc86083af6aa2043c273",
+     "summary.json": "63d83ca95591b5345f402dbf8ef26ea84e649414f2c88e01d878cef539c8176d"
+    }
+   },
+   "E2e_prostate_label1_pyradiomics": {
+    "first": {
+     "attempt_starts.jsonl": "6045cd84622078722c01b0150f4599f2532423ade5a8c209b057c7664bf0f73c",
+     "cases.jsonl": "1e73befc1d20654d8f20f230c2f004ca308fb93c39b591b9ac8a05f1ca668ff7",
+     "planned_slots.json": "0ca13ba06e17dae76dfba87ec9d3886200f3a3c7fc8cc472a38215028755d897",
+     "run_metadata.json": "07dcc3be05dbc6eb9c4ba59717d556556fce4bd10f813d5514216dc43e83f61b",
+     "summary.json": "6ac41bb5638f7968c352d54d78a78a4a673c5c8d86e42c67a2eb692086c53ee6"
+    }
+   },
+   "E2e_prostate_label2_mirp": {
+    "first": {
+     "attempt_starts.jsonl": "2ea736fd99df4fd9091ec49f5f0ac3ae0cfcf0fb757fbfb07ca0d0893354c8c1",
+     "cases.jsonl": "bb4a1346a6d1d9d3def00ac8943d9ec0b2d7b2a2d7e31f2d0bea264d7d9d3b08",
+     "planned_slots.json": "383fbb4a072f49e6a1c225a50e6687a32b0ef25a98ca2f4cdf29d44408eb0b9b",
+     "run_metadata.json": "b5b0e54b20c7eaeb541c147cae1f358cc05845702078d715a0f2db5c7852786d",
+     "summary.json": "8c0728ad5020bca057a5308b9cf8a440930b32337f571971b925fa7bdf8509e1"
+    }
+   },
+   "E2e_prostate_label2_pyradiomics": {
+    "first": {
+     "attempt_starts.jsonl": "e64a10fd58a8cff2826d6b88051a099bb98a914b8cd6862341cd267d2b1736d3",
+     "cases.jsonl": "abe045f6fb62e2c135891c9f1243775886a9d6f657993dc18be64463860cecd2",
+     "planned_slots.json": "24001c7a1fbbfa5289ac238972a4cc583b3704af0dac549b1f14708ba7043f7e",
+     "run_metadata.json": "ee9f01be8138bb46c6963c92386db14f463b1514deb7e7619bd617d876d7aaf6",
+     "summary.json": "971c23544d0e750e3c636106128121660cced8719674cb8a0165b6143fa86070"
+    }
+   }
+  }
+ },
+ "intention_to_evaluate_slots": 1266,
+ "interrupted_runs_confirmed": [
+  "E2b_mirp"
+ ],
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "label_full": "Revision-stage, post hoc relative to the original frozen evaluation. (designed after peer review and after the frozen results were known; prespecified in the revision protocol, SHA-256 e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be, before its own execution; author-run)",
+ "launcher_run_records": {
+  "E2a": {
+   "agree": true,
+   "attempts": [
+    {
+     "agree": true,
+     "analysis_final_state_counts_attempt_alone": {
+      "completed": 44,
+      "failed": 0,
+      "not_attempted": 4,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "analysis_final_state_counts_through_attempt": {
+      "completed": 44,
+      "failed": 0,
+      "not_attempted": 4,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "attempt": "first",
+     "attempt_alone_agree": true,
+     "basis": "through_attempt",
+     "closed_out_by": false,
+     "closed_out_utc": null,
+     "exit": "completed",
+     "file": "results/revision_2026_12/E2a/E2a_run/run_record.json",
+     "finished_utc": "2026-12-06T11:26:41.908762+00:00",
+     "folder": "results/revision_2026_12/E2a/E2a_run",
+     "interrupted": null,
+     "launcher_attempt_final_state_counts": {
+      "completed": 44,
+      "failed": 0,
+      "not_attempted": 4,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "launcher_final_state_counts": {
+      "completed": 44,
+      "failed": 0,
+      "not_attempted": 4,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "metadata_file": "results/revision_2026_12/E2a/E2a_run/run_metadata.json",
+     "metadata_predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+     "metadata_present": true,
+     "metadata_sha256": "7499a8ddd3871e4520ed02c37ebf29bf23737f3e97a6a455e44cb181857c3044",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+     "present": true,
+     "run_folder_present": true,
+     "run_interrupted": false,
+     "sha256": "a95dcf0a6c81abf17d3e7f779e7d452ae68ae2618189c6559cb626361207ffce",
+     "status": null,
+     "stop_reason": null
+    }
+   ],
+   "table": "T-E2.1"
+  },
+  "E2b": {
+   "agree": true,
+   "attempts": [
+    {
+     "agree": true,
+     "analysis_final_state_counts_attempt_alone": {
+      "completed": 40,
+      "failed": 0,
+      "not_attempted": 0,
+      "not_constructible": 0,
+      "started_without_record": 1,
+      "timeout": 0,
+      "unstarted": 7
+     },
+     "analysis_final_state_counts_through_attempt": {
+      "completed": 40,
+      "failed": 0,
+      "not_attempted": 0,
+      "not_constructible": 0,
+      "started_without_record": 1,
+      "timeout": 0,
+      "unstarted": 7
+     },
+     "attempt": "first",
+     "attempt_alone_agree": true,
+     "basis": "through_attempt",
+     "closed_out_by": true,
+     "closed_out_utc": "2026-12-20T22:25:37.838494+00:00",
+     "exit": "interrupted",
+     "file": "results/revision_2026_12/E2b/E2b_run/run_record.json",
+     "finished_utc": null,
+     "folder": "results/revision_2026_12/E2b/E2b_run",
+     "interrupted": "launcher_ended_without_run_record",
+     "launcher_attempt_final_state_counts": {
+      "completed": 40,
+      "failed": 0,
+      "not_attempted": 0,
+      "not_constructible": 0,
+      "started_without_record": 1,
+      "timeout": 0,
+      "unstarted": 7
+     },
+     "launcher_final_state_counts": {
+      "completed": 40,
+      "failed": 0,
+      "not_attempted": 0,
+      "not_constructible": 0,
+      "started_without_record": 1,
+      "timeout": 0,
+      "unstarted": 7
+     },
+     "metadata_file": "results/revision_2026_12/E2b/E2b_run/run_metadata.json",
+     "metadata_predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+     "metadata_present": true,
+     "metadata_sha256": "e0cf14168e2907af3ea9e89be13d8f2073985a0d232537720f119dd9f7318514",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+     "present": true,
+     "run_folder_present": true,
+     "run_interrupted": true,
+     "sha256": "214ff1bcdc69f1d2a1a5610d37e1068cebf78de7c9616ba53e8a192b3d0f16dd",
+     "status": null,
+     "stop_reason": "launcher_ended_without_run_record"
+    },
+    {
+     "agree": true,
+     "analysis_final_state_counts_attempt_alone": {
+      "completed": 24,
+      "failed": 0,
+      "not_attempted": 0,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 24
+     },
+     "analysis_final_state_counts_through_attempt": {
+      "completed": 48,
+      "failed": 0,
+      "not_attempted": 0,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "attempt": "technical_retry_1",
+     "attempt_alone_agree": false,
+     "basis": "through_attempt",
+     "closed_out_by": false,
+     "closed_out_utc": null,
+     "exit": "completed",
+     "file": "results/revision_2026_12/E2b/E2b_technical_retry_1/run/run_record.json",
+     "finished_utc": "2026-12-21T00:41:37.208819+00:00",
+     "folder": "results/revision_2026_12/E2b/E2b_technical_retry_1/run",
+     "interrupted": null,
+     "launcher_attempt_final_state_counts": {
+      "completed": 24,
+      "failed": 0,
+      "not_attempted": 0,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "launcher_final_state_counts": {
+      "completed": 48,
+      "failed": 0,
+      "not_attempted": 0,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "metadata_file": "results/revision_2026_12/E2b/E2b_technical_retry_1/run/run_metadata.json",
+     "metadata_predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+     "metadata_present": true,
+     "metadata_sha256": "6b395deb62ec6a6e1fda646370c2a98b44bdf741aad00cd61b08dc472610d79c",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+     "present": true,
+     "run_folder_present": true,
+     "run_interrupted": false,
+     "sha256": "dac8ae14df7fab460dd8091506087021daf2e91db6e7b50f74f35c2f60134769",
+     "status": null,
+     "stop_reason": null
+    }
+   ],
+   "table": "T-E2.2"
+  },
+  "E2c": {
+   "agree": true,
+   "attempts": [
+    {
+     "agree": true,
+     "analysis_final_state_counts_attempt_alone": {
+      "completed": 96,
+      "failed": 0,
+      "not_attempted": 0,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "analysis_final_state_counts_through_attempt": {
+      "completed": 96,
+      "failed": 0,
+      "not_attempted": 0,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "attempt": "first",
+     "attempt_alone_agree": true,
+     "basis": "through_attempt",
+     "closed_out_by": false,
+     "closed_out_utc": null,
+     "exit": "completed",
+     "file": "results/revision_2026_12/E2c/E2c_run/run_record.json",
+     "finished_utc": "2026-12-21T01:15:27.221070+00:00",
+     "folder": "results/revision_2026_12/E2c/E2c_run",
+     "interrupted": null,
+     "launcher_attempt_final_state_counts": {
+      "completed": 96,
+      "failed": 0,
+      "not_attempted": 0,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "launcher_final_state_counts": {
+      "completed": 96,
+      "failed": 0,
+      "not_attempted": 0,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "metadata_file": "results/revision_2026_12/E2c/E2c_run/run_metadata.json",
+     "metadata_predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+     "metadata_present": true,
+     "metadata_sha256": "868fe373a8e4afa8b87e2577136919513bb6dcde241a69b0dfc9ce8f48079c75",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+     "present": true,
+     "run_folder_present": true,
+     "run_interrupted": false,
+     "sha256": "d97466d6dd19acefadc3f8834368f78fbaa7e00ba2d322e614bfb8ac369ace45",
+     "status": null,
+     "stop_reason": null
+    }
+   ],
+   "table": "T-E2.2"
+  },
+  "E2c_full": {
+   "agree": true,
+   "attempts": [
+    {
+     "agree": true,
+     "analysis_final_state_counts_attempt_alone": {
+      "completed": 28,
+      "failed": 0,
+      "not_attempted": 20,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "analysis_final_state_counts_through_attempt": {
+      "completed": 28,
+      "failed": 0,
+      "not_attempted": 20,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "attempt": "first",
+     "attempt_alone_agree": true,
+     "basis": "through_attempt",
+     "closed_out_by": false,
+     "closed_out_utc": null,
+     "exit": "completed",
+     "file": "results/revision_2026_12/E2c/E2c_full_run/run_record.json",
+     "finished_utc": "2026-12-21T02:52:55.826367+00:00",
+     "folder": "results/revision_2026_12/E2c/E2c_full_run",
+     "interrupted": null,
+     "launcher_attempt_final_state_counts": {
+      "completed": 28,
+      "failed": 0,
+      "not_attempted": 20,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "launcher_final_state_counts": {
+      "completed": 28,
+      "failed": 0,
+      "not_attempted": 20,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "metadata_file": "results/revision_2026_12/E2c/E2c_full_run/run_metadata.json",
+     "metadata_predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+     "metadata_present": true,
+     "metadata_sha256": "40c3139e638ecdd2bc5f675535d39dbd56d89e79d3c818331f8c9672d5afe4d3",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+     "present": true,
+     "run_folder_present": true,
+     "run_interrupted": false,
+     "sha256": "a770a595998ada64be164d5a309c890f632e122473a838db0f56bf41dfaf2b51",
+     "status": null,
+     "stop_reason": null
+    }
+   ],
+   "table": "T-E2.2"
+  },
+  "E2d": {
+   "agree": true,
+   "attempts": [
+    {
+     "agree": true,
+     "analysis_final_state_counts_attempt_alone": {
+      "completed": 354,
+      "failed": 0,
+      "not_attempted": 0,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "analysis_final_state_counts_through_attempt": {
+      "completed": 354,
+      "failed": 0,
+      "not_attempted": 0,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "attempt": "first",
+     "attempt_alone_agree": true,
+     "basis": "through_attempt",
+     "closed_out_by": false,
+     "closed_out_utc": null,
+     "exit": "completed",
+     "file": "results/revision_2026_12/E2d/E2d_run/run_record.json",
+     "finished_utc": "2026-12-06T09:02:42.646516+00:00",
+     "folder": "results/revision_2026_12/E2d/E2d_run",
+     "interrupted": null,
+     "launcher_attempt_final_state_counts": {
+      "completed": 354,
+      "failed": 0,
+      "not_attempted": 0,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "launcher_final_state_counts": {
+      "completed": 354,
+      "failed": 0,
+      "not_attempted": 0,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "metadata_file": "results/revision_2026_12/E2d/E2d_run/run_metadata.json",
+     "metadata_predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+     "metadata_present": true,
+     "metadata_sha256": "eddb603aa512bae5dcc2a6f3d4e6e4117e09712cb44ff3dd21ebebc235c4f27f",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+     "present": true,
+     "run_folder_present": true,
+     "run_interrupted": false,
+     "sha256": "074d9fc23a3b869a403ecde4330a2f687cca0bb238a5b49a5be7c20c967dad30",
+     "status": null,
+     "stop_reason": null
+    }
+   ],
+   "table": "T-E2.3"
+  },
+  "E2e_hippocampus": {
+   "agree": true,
+   "attempts": [
+    {
+     "agree": true,
+     "analysis_final_state_counts_attempt_alone": {
+      "completed": 288,
+      "failed": 0,
+      "not_attempted": 0,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "analysis_final_state_counts_through_attempt": {
+      "completed": 288,
+      "failed": 0,
+      "not_attempted": 0,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "attempt": "first",
+     "attempt_alone_agree": true,
+     "basis": "through_attempt",
+     "closed_out_by": false,
+     "closed_out_utc": null,
+     "exit": "completed",
+     "file": "results/revision_2026_12/E2e/E2e_hippocampus_run/run_record.json",
+     "finished_utc": "2026-12-06T09:08:22.308403+00:00",
+     "folder": "results/revision_2026_12/E2e/E2e_hippocampus_run",
+     "interrupted": null,
+     "launcher_attempt_final_state_counts": {
+      "completed": 288,
+      "failed": 0,
+      "not_attempted": 0,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "launcher_final_state_counts": {
+      "completed": 288,
+      "failed": 0,
+      "not_attempted": 0,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "metadata_file": "results/revision_2026_12/E2e/E2e_hippocampus_run/run_metadata.json",
+     "metadata_predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+     "metadata_present": true,
+     "metadata_sha256": "a89cdb956558ca6921c80c9abbe0c8f7240bcbc68ab55694871cbd385a9a34f4",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+     "present": true,
+     "run_folder_present": true,
+     "run_interrupted": false,
+     "sha256": "dc1ebfa69dd00338bc34a2184ae1dd5b119a6f107a6770b855d62e9f631d2ed9",
+     "status": null,
+     "stop_reason": null
+    }
+   ],
+   "table": "T-E2.4"
+  },
+  "E2e_prostate": {
+   "agree": true,
+   "attempts": [
+    {
+     "agree": true,
+     "analysis_final_state_counts_attempt_alone": {
+      "completed": 326,
+      "failed": 46,
+      "not_attempted": 12,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "analysis_final_state_counts_through_attempt": {
+      "completed": 326,
+      "failed": 46,
+      "not_attempted": 12,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "attempt": "first",
+     "attempt_alone_agree": true,
+     "basis": "through_attempt",
+     "closed_out_by": false,
+     "closed_out_utc": null,
+     "exit": "completed",
+     "file": "results/revision_2026_12/E2e/E2e_prostate_run/run_record.json",
+     "finished_utc": "2026-12-06T09:47:56.640293+00:00",
+     "folder": "results/revision_2026_12/E2e/E2e_prostate_run",
+     "interrupted": null,
+     "launcher_attempt_final_state_counts": {
+      "completed": 326,
+      "failed": 46,
+      "not_attempted": 12,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "launcher_final_state_counts": {
+      "completed": 326,
+      "failed": 46,
+      "not_attempted": 12,
+      "not_constructible": 0,
+      "started_without_record": 0,
+      "timeout": 0,
+      "unstarted": 0
+     },
+     "metadata_file": "results/revision_2026_12/E2e/E2e_prostate_run/run_metadata.json",
+     "metadata_predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+     "metadata_present": true,
+     "metadata_sha256": "3675a59dc602345f1d6a29151a5c7aaf97158693e2751b7a98f2591e0e1b4b9c",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+     "present": true,
+     "run_folder_present": true,
+     "run_interrupted": false,
+     "sha256": "17dc89670becd6583e273fc95dd8d542e4296d3d0c63b1ba3faa2581e403f91f",
+     "status": null,
+     "stop_reason": null
+    }
+   ],
+   "table": "T-E2.4"
+  }
+ },
+ "not_executed": {},
+ "not_pooled": "Not pooled: rows are never combined across E2 arms, collections, extents or labels, nor with the frozen 24-source results (Section 7).",
+ "outputs_sha256": {
+  "E2_slots.csv": "1e4ec241d91c4b57e1571757164bedfba71e64264daf7a8b0c126bea71c88742",
+  "E2_tables.md": "b5840b30f4fa44f3b68f7a1f0b7f9fc5b1ba9aab4deed91fc15e8f00dd8d6b37",
+  "F-E2.pdf": "9dbf3b8e42d3bc84529d25a1dfac123665cf08c70ce6254530d95a074f254e3c",
+  "F-E2.png": "8af59c6138e82aeb82bdd77629d641f03140fdd10e425163a729d49debe7d01e",
+  "F-E2_caption.txt": "a1845cc8d10a10df723097ef5e16c2bf145bce7e4310fdee0f275ee952be3496",
+  "T-E2.1.csv": "95b5af95fe78cbeae3371b4d05d2a27c15f7d76dc3b7f4bd16458b61dbc0e3df",
+  "T-E2.1.json": "a4b7545566613a1e3309a720658bd04569b3d7e3303ef9bc17769de5d251be5d",
+  "T-E2.1_slots.csv": "e5328406e84c09c8fcdb6bf658e247aba338f2787dc4fd261bba837dba1a6996",
+  "T-E2.2.csv": "78f58f6bbb3ccbb19e592d3988bfe844031e01b3da6392f928ebf4ce1a37180b",
+  "T-E2.2.json": "b2a56bc84e017b3464206de1e5f5629ea291fc594afeed9a60d193bebf0f25a0",
+  "T-E2.2_features.csv": "e98e42b92f46daa0882241681de8584d0dade9e5877509d3bdcf2ed64d85d88e",
+  "T-E2.2_slots.csv": "b7da3ebd0060b71f0cff8012927c2f4f1d938f57df5b9e06a7fb71e490f2d5ab",
+  "T-E2.3.csv": "119be53627fb8879513a2bdc6f8f073752d60c4061e7afe46815a704108a0002",
+  "T-E2.3.json": "1d2733e6a85d74cb14281506d137882accd9ee2f6ef8e62123182528ab4eaf82",
+  "T-E2.3_obligations.csv": "6cef4d37ba15aa906ff3701da07a1021bdc7ca2b57037a5ddf36cf984e900b53",
+  "T-E2.3_sources.csv": "33d944a2959beba2257ee03f0652585a85afa2e8c34cd1d546838ec88156a162",
+  "T-E2.4.csv": "59fbdff6412bdb936369e36a271eed797d14c835f25a67ecb44589f9cb6cb762",
+  "T-E2.4.json": "4ba1dcf809f06e529cf3bac59dbdc707419ba05b34a44fd4721c10b2c231833b",
+  "T-E2.4_obligations.csv": "3dff1aedd1c2362d5ee3a3e65e3adcfa36bad03d160ca5beec004c176ac1fbb5",
+  "T-E2.4_sources.csv": "2ba0714686d477fe49ec9baaf0eed23f1fa882d72665dfe696f47186bfcda2ba",
+  "T-E2.5.csv": "a90ab40f08509774e64ca559b7511eb2f212beef9a7278450a9907dba6eaf244",
+  "T-E2.5.json": "a203e2360b252ff3c8a5905536e62207bd160427045892a904a02ed145197ee5",
+  "T-E2.5_confusion.csv": "05371ebf720ff9d7232e01a12d01f55f6516a3b5f7bfd4c4fb780489bfabc512",
+  "T-E2.5_disagreements.csv": "490ea5cc3d33571476b2f04d47e9255948080d78f352b7a34d1352028d0dbb39",
+  "T-E2.5_tie_plane_rule.csv": "f16838ec052afb38ee4c2a6f35a916fa83d77db60b8ea6319b9f358b9c86b1e5"
+ },
+ "plan_sets": {
+  "E2a": {
+   "attempts": [
+    "first"
+   ],
+   "plans_created": 4,
+   "run_interrupted": false,
+   "runs_present": 4,
+   "runs_without_summary": [],
+   "state": "planned"
+  },
+  "E2b": {
+   "attempts": [
+    "first",
+    "technical_retry_1"
+   ],
+   "plans_created": 2,
+   "run_interrupted": true,
+   "runs_present": 2,
+   "runs_without_summary": [
+    "E2b_mirp"
+   ],
+   "state": "planned"
+  },
+  "E2c": {
+   "attempts": [
+    "first"
+   ],
+   "plans_created": 4,
+   "run_interrupted": false,
+   "runs_present": 4,
+   "runs_without_summary": [],
+   "state": "planned"
+  },
+  "E2c_full": {
+   "attempts": [
+    "first"
+   ],
+   "plans_created": 2,
+   "run_interrupted": false,
+   "runs_present": 2,
+   "runs_without_summary": [],
+   "state": "planned"
+  },
+  "E2d": {
+   "attempts": [
+    "first"
+   ],
+   "plans_created": 4,
+   "run_interrupted": false,
+   "runs_present": 4,
+   "runs_without_summary": [],
+   "state": "planned"
+  },
+  "E2e_hippocampus": {
+   "attempts": [
+    "first"
+   ],
+   "plans_created": 4,
+   "run_interrupted": false,
+   "runs_present": 4,
+   "runs_without_summary": [],
+   "state": "planned"
+  },
+  "E2e_prostate": {
+   "attempts": [
+    "first"
+   ],
+   "plans_created": 4,
+   "run_interrupted": false,
+   "runs_present": 4,
+   "runs_without_summary": [],
+   "state": "planned"
+  }
+ },
+ "plan_sets_without_index": [],
+ "plans_code_sha256": "0ced171b6f93a771c0bb14275b0440204fbc95f9186946cf593a2662bc37ad06",
+ "predictions_file": {
+  "carried_over_entries": 36,
+  "carried_over_entries_of_planned_slots": [],
+  "commit_check": {
+   "commit": "f0c1de9d94158fb9b49983a25f076d0a7cb4ab0a",
+   "commits_touching_file": 1,
+   "committed": true,
+   "committed_before_first_worker": true,
+   "committed_utc": "2026-12-06T09:38:26+01:00",
+   "earlier_versions_replaced": 0,
+   "first_worker_utc": "2026-12-06T08:38:42.261921+00:00",
+   "unchanged_since_commit": true,
+   "verdict": "committed before the first E2 worker and unchanged since"
+  },
+  "duplicate_keys": [],
+  "e2p_work_items": {
+   "attempts": {
+    "1": 1230
+   },
+   "concurrent_workers": {
+    "1": 48,
+    "5": 2,
+    "6": 1180
+   },
+   "final_state_and_reason": {
+    "completed": 1157,
+    "failed (analyse_raised)": 36,
+    "not_attempted (predicted_to_exceed_host_memory)": 1,
+    "not_constructible (harness_input_construction_failed)": 36
+   },
+   "memo": {
+    "grids": 1661,
+    "grids_not_verified": 0,
+    "items_not_recorded": 133,
+    "items_with_memo_records": 1097,
+    "memo_calls": 19716,
+    "memo_entries": 3690,
+    "memo_hits": 16026
+   },
+   "memo_verification_failed": 0,
+   "planned_items": 1230,
+   "power_compromised_items": 0,
+   "predictions_attempts": [
+    {
+     "attempt": 1,
+     "final_state_counts_in_journal": {
+      "completed": 1157,
+      "failed": 36,
+      "not_attempted": 1,
+      "not_constructible": 36
+     },
+     "items_run": 1230,
+     "items_used": 1230,
+     "journal_sha256": "024aa34774734e225fd4ccfface42b274a32ab3a5186da073b573a7eb5e9f391",
+     "note": "the run record of this attempt is written after predictions.json",
+     "run_record_sha256": null,
+     "status": "completed",
+     "technical_retry": null,
+     "work_plan_sha256": "30e2d78811ecc41fce0a5d6b56102bddb8da3bee4aed7f2d04b8f79fdb2c7d41"
+    }
+   ],
+   "reason_codes_outside_the_e2p_terms": {},
+   "serial_items": 48,
+   "source_image_datatypes": {
+    "float32": 1158,
+    "uint8": 72
+   },
+   "terms": "E2-P terms, not the harness final states"
+  },
+  "file": "results/revision_2026_12/E2P/predictions.json",
+  "harness_slot_mismatch": [],
+  "inconsistent": [],
+  "invalid_entries": [],
+  "memo_not_verified": [],
+  "not_planned_slot_predictions": 0,
+  "planned_slots_not_predicted_by_e2p": [
+   {
+    "final_state": "not_attempted",
+    "reason_code": "predicted_to_exceed_host_memory",
+    "slot": [
+     "E2a",
+     "pyradiomics",
+     "Task06_Lung_lung_073_full",
+     "identity_ct",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_320",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_320",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_087",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_087",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_166",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_166",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_143",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_143",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_123",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_123",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_177",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_177",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_320",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_087",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_166",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_143",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_123",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_177",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_320",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_320",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_087",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_087",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_166",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_166",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_143",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_143",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_123",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_123",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_177",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_177",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_320",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_087",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_166",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_143",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_123",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_177",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_00",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_00",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_00",
+     "cubic_2_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_04",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_04",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_04",
+     "cubic_2_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_31",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_31",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_31",
+     "cubic_2_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_34",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_34",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_34",
+     "cubic_2_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_37",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_37",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_37",
+     "cubic_2_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_42",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_42",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_42",
+     "cubic_2_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_00",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_00",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_00",
+     "cubic_2_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_04",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_04",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_04",
+     "cubic_2_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_31",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_31",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_31",
+     "cubic_2_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_34",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_34",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_34",
+     "cubic_2_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_37",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_37",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_37",
+     "cubic_2_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_42",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_42",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_42",
+     "cubic_2_mr",
+     2
+    ]
+   }
+  ],
+  "planned_slots_without_prediction": [
+   [
+    "E2a",
+    "pyradiomics",
+    "Task06_Lung_lung_073_full",
+    "identity_ct",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_320",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_087",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_166",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_143",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_123",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_177",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_320",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_087",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_166",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_143",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_123",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_177",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_320",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_087",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_166",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_143",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_123",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_177",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_320",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_087",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_166",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_143",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_123",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_177",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_320",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_087",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_166",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_143",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_123",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_177",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_320",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_087",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_166",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_143",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_123",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_177",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_00",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_04",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_31",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_34",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_37",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_42",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_00",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_04",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_31",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_34",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_37",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_42",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_00",
+    "cubic_2_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_04",
+    "cubic_2_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_31",
+    "cubic_2_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_34",
+    "cubic_2_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_37",
+    "cubic_2_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_42",
+    "cubic_2_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_00",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_04",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_31",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_34",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_37",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_42",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_00",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_04",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_31",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_34",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_37",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_42",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_00",
+    "cubic_2_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_04",
+    "cubic_2_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_31",
+    "cubic_2_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_34",
+    "cubic_2_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_37",
+    "cubic_2_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_42",
+    "cubic_2_mr",
+    2
+   ]
+  ],
+  "schema_valid": true,
+  "sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+  "sha256_recorded_in": [
+   "results/revision_2026_12/E2a/E2a_run/run_metadata.json",
+   "results/revision_2026_12/E2a/E2a_run/run_record.json",
+   "results/revision_2026_12/E2b/E2b_run/run_metadata.json",
+   "results/revision_2026_12/E2b/E2b_run/run_record.json",
+   "results/revision_2026_12/E2b/E2b_technical_retry_1/run/run_metadata.json",
+   "results/revision_2026_12/E2b/E2b_technical_retry_1/run/run_record.json",
+   "results/revision_2026_12/E2c/E2c_full_run/run_metadata.json",
+   "results/revision_2026_12/E2c/E2c_full_run/run_record.json",
+   "results/revision_2026_12/E2c/E2c_run/run_metadata.json",
+   "results/revision_2026_12/E2c/E2c_run/run_record.json",
+   "results/revision_2026_12/E2d/E2d_run/run_metadata.json",
+   "results/revision_2026_12/E2d/E2d_run/run_record.json",
+   "results/revision_2026_12/E2e/E2e_hippocampus_run/run_metadata.json",
+   "results/revision_2026_12/E2e/E2e_hippocampus_run/run_record.json",
+   "results/revision_2026_12/E2e/E2e_prostate_run/run_metadata.json",
+   "results/revision_2026_12/E2e/E2e_prostate_run/run_record.json"
+  ],
+  "unmatched_entries": [],
+  "valid_predictions": 1157,
+  "without_checkpoints": []
+ },
+ "protocol_id": "radaccord-revision-2026-12",
+ "protocol_section": "7",
+ "readings": {
+  "binding": {
+   "clarifications": {
+    "commit": "6cf05a5dd532a08b2fe779fdfa9be7b20d8cffdc",
+    "committed_utc": "2026-12-06T03:57:39+01:00",
+    "file": "protocol/revision_2026-12/CLARIFICATIONS.md",
+    "pushed": true,
+    "working_file_equal_to_head": true
+   },
+   "deviations": {
+    "commit": "6cf05a5dd532a08b2fe779fdfa9be7b20d8cffdc",
+    "committed_utc": "2026-12-06T03:57:39+01:00",
+    "file": "protocol/revision_2026-12/DEVIATIONS.md",
+    "pushed": true,
+    "working_file_equal_to_head": true
+   },
+   "entry": "D13",
+   "entry_sha256": "eb4bb98a9906902cd5e765ec7f6193480da86721afb6b9b8cf37265212b48e52",
+   "first_worker_utc": "2026-12-06T08:38:42.261921+00:00",
+   "passed": true,
+   "problems": [],
+   "readings_sha256": "517ac26797c2a04ec3b12140f63d0927b902d0766c9ad18b38aab73dae439e56"
+  },
+  "deviations_entry": "D13",
+  "deviations_entry_sha256": "eb4bb98a9906902cd5e765ec7f6193480da86721afb6b9b8cf37265212b48e52",
+  "entries": [
+   "E2-AN01",
+   "E2-AN02",
+   "E2-AN03",
+   "E2-AN04",
+   "E2-AN05",
+   "E2-AN06",
+   "E2-AN07",
+   "E2-AN08"
+  ],
+  "readings_sha256": "517ac26797c2a04ec3b12140f63d0927b902d0766c9ad18b38aab73dae439e56",
+  "title": "E2 analysis pre-execution amendment: readings bound before execution"
+ },
+ "runs": {
+  "E2a_heart_mirp": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "0dbf8a8d325294f80bd1289d0d5609a7482aae0758534e0d184a0b809036966a",
+      "cases.jsonl": "475b33e33064c749a27a71648f2805b6ed2c7d542a3bc4f19b7d4e1a6caabcbc",
+      "planned_slots.json": "bb242935105a49ddfa3314064ee65217ed716a2f8ef55450cf63fd6bb4d1cbd9",
+      "run_metadata.json": "d8d80df3466e5fe31c16ff018c34e735ce9e374d70a2a454a591bfaad393e5bb",
+      "summary.json": "175f6c0e819e96ea060cc0d54d0558493b945d69ae254910660d299732e71ef9"
+     },
+     "recorded": 12,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 12,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "0dbf8a8d325294f80bd1289d0d5609a7482aae0758534e0d184a0b809036966a",
+    "cases.jsonl": "475b33e33064c749a27a71648f2805b6ed2c7d542a3bc4f19b7d4e1a6caabcbc",
+    "planned_slots.json": "bb242935105a49ddfa3314064ee65217ed716a2f8ef55450cf63fd6bb4d1cbd9",
+    "run_metadata.json": "d8d80df3466e5fe31c16ff018c34e735ce9e374d70a2a454a591bfaad393e5bb",
+    "summary.json": "175f6c0e819e96ea060cc0d54d0558493b945d69ae254910660d299732e71ef9"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2a",
+   "planned": 12,
+   "recorded": 12,
+   "run_present": true,
+   "started": 12,
+   "summary_present": true,
+   "truncated": []
+  },
+  "E2a_heart_pyradiomics": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "82b151eee8cc9e42d12f272550a4e90717956c14807c5bf2603ac43aa3fe1d79",
+      "cases.jsonl": "2dcb11c1c8f638f7370ce09295f6fcedd36332f6a9b538e82afb3408f17b58b6",
+      "planned_slots.json": "a22570201b230dac72e4cea498c249f905cad07cbbc38925f6e49ddbd5ee0151",
+      "run_metadata.json": "fc446f1f6d0c9c081e8160370a822644a2f73596342f43d2c35b63c033b1ef8b",
+      "summary.json": "d2d00b58d361a4e7c5397464ae7f29c7f609c42ed325b1c1b3998b98d70936a5"
+     },
+     "recorded": 12,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 12,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "82b151eee8cc9e42d12f272550a4e90717956c14807c5bf2603ac43aa3fe1d79",
+    "cases.jsonl": "2dcb11c1c8f638f7370ce09295f6fcedd36332f6a9b538e82afb3408f17b58b6",
+    "planned_slots.json": "a22570201b230dac72e4cea498c249f905cad07cbbc38925f6e49ddbd5ee0151",
+    "run_metadata.json": "fc446f1f6d0c9c081e8160370a822644a2f73596342f43d2c35b63c033b1ef8b",
+    "summary.json": "d2d00b58d361a4e7c5397464ae7f29c7f609c42ed325b1c1b3998b98d70936a5"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2a",
+   "planned": 12,
+   "recorded": 12,
+   "run_present": true,
+   "started": 12,
+   "summary_present": true,
+   "truncated": []
+  },
+  "E2a_lung_mirp": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "d154d010db8f1f1d82af842539f0dbfc763ec7771de76aa717d0dc7829abcb6e",
+      "cases.jsonl": "34dc2b11ca9793f5999cb443cd308bc241197bbe828de6e274555ea450d91c66",
+      "planned_slots.json": "537efedf2536e3444a29d28eee13b2de3edf1a5dc8a45a2eda404c9a8b4b4a87",
+      "run_metadata.json": "e162ac1fe3e43fb7ca2a6e0e53da773f4ae22d27fc79ef64ea931e24ebb86701",
+      "summary.json": "07c3e6da8f97a221d174d752a71d619d290095bf7b52334eeab9f698796c0673"
+     },
+     "recorded": 8,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 8,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "d154d010db8f1f1d82af842539f0dbfc763ec7771de76aa717d0dc7829abcb6e",
+    "cases.jsonl": "34dc2b11ca9793f5999cb443cd308bc241197bbe828de6e274555ea450d91c66",
+    "planned_slots.json": "537efedf2536e3444a29d28eee13b2de3edf1a5dc8a45a2eda404c9a8b4b4a87",
+    "run_metadata.json": "e162ac1fe3e43fb7ca2a6e0e53da773f4ae22d27fc79ef64ea931e24ebb86701",
+    "summary.json": "07c3e6da8f97a221d174d752a71d619d290095bf7b52334eeab9f698796c0673"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2a",
+   "planned": 8,
+   "recorded": 8,
+   "run_present": true,
+   "started": 8,
+   "summary_present": true,
+   "truncated": []
+  },
+  "E2a_lung_pyradiomics": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "2fb5b77fd9ab9961198479085a756dcc3973ee826e1509c5096c6db80065a73a",
+      "cases.jsonl": "130776fd6936cca718a28b781c73dddceb6aba0f6d3c2cca7b2cd6323ccbf871",
+      "planned_slots.json": "aac76c301fb2ec7887cda58ee2d5911839ebd437fb1baeaae2491c78bbb0c1c6",
+      "run_metadata.json": "0a1ec214ba4a090e8e8a2f32ce2c46711da2429bbf042ccf135d394682415816",
+      "summary.json": "bdf4651cfbb3e58ccea3a2040df6ad77d71f7da049fb8ed78dad0ff027f57250"
+     },
+     "recorded": 12,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 12,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "2fb5b77fd9ab9961198479085a756dcc3973ee826e1509c5096c6db80065a73a",
+    "cases.jsonl": "130776fd6936cca718a28b781c73dddceb6aba0f6d3c2cca7b2cd6323ccbf871",
+    "planned_slots.json": "aac76c301fb2ec7887cda58ee2d5911839ebd437fb1baeaae2491c78bbb0c1c6",
+    "run_metadata.json": "0a1ec214ba4a090e8e8a2f32ce2c46711da2429bbf042ccf135d394682415816",
+    "summary.json": "bdf4651cfbb3e58ccea3a2040df6ad77d71f7da049fb8ed78dad0ff027f57250"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2a",
+   "planned": 12,
+   "recorded": 12,
+   "run_present": true,
+   "started": 12,
+   "summary_present": true,
+   "truncated": []
+  },
+  "E2b_mirp": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "39eb6b27819354f219f8e10a3443639627e5e1acdf5f65e938d8d34a6884c7c0",
+      "cases.jsonl": "5a3b0656ccdf0e7dbc03c1e21cdd36b2f23f035cc9bb7d73c80ef35e5da3cbac",
+      "planned_slots.json": "67be0b3de69d2a537e23a9ac96c48c0af8c0f58a70830dafaa771d32ff068b1f",
+      "run_metadata.json": "d2b6bbfba0dc62e208b20583d5b873c2ef7013c0afb4171f6b89e26d2d72558d"
+     },
+     "recorded": 16,
+     "run_interrupted": true,
+     "run_present": true,
+     "started": 17,
+     "summary_present": false,
+     "truncated_final_line": []
+    },
+    {
+     "attempt": "technical_retry_1",
+     "hashes": {
+      "attempt_starts.jsonl": "ff8648bafc4297a17b297bbc0ff7d0f9dfebe380ef1d8476d6a162356dd39f48",
+      "cases.jsonl": "c3d6d968f1f482241c0d6ed3db464999ed885c8395af4ee7c11748fc11995cfd",
+      "planned_slots.json": "67be0b3de69d2a537e23a9ac96c48c0af8c0f58a70830dafaa771d32ff068b1f",
+      "run_metadata.json": "a43356d4b67ccc7fd8e069d1110478e88340bb732190578798cdbeafe7ad2d0f",
+      "summary.json": "30a5963a2ed52e2f19351cc08abf67b26f376f27b9fd7242c06e2b5959981010"
+     },
+     "recorded": 24,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 24,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "39eb6b27819354f219f8e10a3443639627e5e1acdf5f65e938d8d34a6884c7c0",
+    "cases.jsonl": "5a3b0656ccdf0e7dbc03c1e21cdd36b2f23f035cc9bb7d73c80ef35e5da3cbac",
+    "planned_slots.json": "67be0b3de69d2a537e23a9ac96c48c0af8c0f58a70830dafaa771d32ff068b1f",
+    "run_metadata.json": "d2b6bbfba0dc62e208b20583d5b873c2ef7013c0afb4171f6b89e26d2d72558d"
+   },
+   "interrupted_confirmed": true,
+   "plan_set": "E2b",
+   "planned": 24,
+   "recorded": 16,
+   "run_present": true,
+   "started": 17,
+   "summary_present": false,
+   "truncated": []
+  },
+  "E2b_pyradiomics": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "39a102c1c203b2c4a1dcf9d1da57c73f7d58cd05610f17c715df394f8e5cd55c",
+      "cases.jsonl": "023c6b1f3449b0ae1510b732c7a2d774c5350f472043b9c0c19af3484927a3b4",
+      "planned_slots.json": "6e89e7dc7535554d658856098f70beee43dfe171963364966ba86cbba49ae730",
+      "run_metadata.json": "1b6c26cf4a2da0f1acf436edc52dabb552908b8134c0178adcb03caca8ab2b7e",
+      "summary.json": "81b451fc995513ec0fca58d38adce14bb2bf731508a9056044a3cbca286eb366"
+     },
+     "recorded": 24,
+     "run_interrupted": true,
+     "run_present": true,
+     "started": 24,
+     "summary_present": true,
+     "truncated_final_line": []
+    },
+    {
+     "attempt": "technical_retry_1",
+     "hashes": {},
+     "recorded": 0,
+     "run_interrupted": false,
+     "run_present": false,
+     "started": 0,
+     "summary_present": false,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "39a102c1c203b2c4a1dcf9d1da57c73f7d58cd05610f17c715df394f8e5cd55c",
+    "cases.jsonl": "023c6b1f3449b0ae1510b732c7a2d774c5350f472043b9c0c19af3484927a3b4",
+    "planned_slots.json": "6e89e7dc7535554d658856098f70beee43dfe171963364966ba86cbba49ae730",
+    "run_metadata.json": "1b6c26cf4a2da0f1acf436edc52dabb552908b8134c0178adcb03caca8ab2b7e",
+    "summary.json": "81b451fc995513ec0fca58d38adce14bb2bf731508a9056044a3cbca286eb366"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2b",
+   "planned": 24,
+   "recorded": 24,
+   "run_present": true,
+   "started": 24,
+   "summary_present": true,
+   "truncated": []
+  },
+  "E2c_ctx30_mirp": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "278275e640fb73b2dd3de7c9b1cbbba4d9ce42ba93b636b22b97cb1c42d250d3",
+      "cases.jsonl": "eee77f75cbb824d41575a2de89a0910bf8966e84c58692b69c7f710b67cb638c",
+      "planned_slots.json": "181172e696d8b2b4596924a3006329b3965f37eeb619c2790de694b225fb40d3",
+      "run_metadata.json": "253d9fb0f5c836a422bd196c46e52347b78fedd3a3600355530915c42b803041",
+      "summary.json": "87307f9dc6872312464acab89a9d7aeed08cb7be5d833d2fc0272a46268ea779"
+     },
+     "recorded": 24,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 24,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "278275e640fb73b2dd3de7c9b1cbbba4d9ce42ba93b636b22b97cb1c42d250d3",
+    "cases.jsonl": "eee77f75cbb824d41575a2de89a0910bf8966e84c58692b69c7f710b67cb638c",
+    "planned_slots.json": "181172e696d8b2b4596924a3006329b3965f37eeb619c2790de694b225fb40d3",
+    "run_metadata.json": "253d9fb0f5c836a422bd196c46e52347b78fedd3a3600355530915c42b803041",
+    "summary.json": "87307f9dc6872312464acab89a9d7aeed08cb7be5d833d2fc0272a46268ea779"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2c",
+   "planned": 24,
+   "recorded": 24,
+   "run_present": true,
+   "started": 24,
+   "summary_present": true,
+   "truncated": []
+  },
+  "E2c_ctx30_pyradiomics": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "eeffc96e91289ae974a24bfee0ed0c1731228ce5258f6e6751d37bbae6776ee0",
+      "cases.jsonl": "bd482cc053bb9b2c52f614f3784e01cce5e54c872a136a522448a49414ba2fb6",
+      "planned_slots.json": "fe7e48a382ca086dc36aedb956c3842f664a4d1f57e2ea376859db5ea2269e10",
+      "run_metadata.json": "431247ce83e7101fe4ff5d70c97def51526e8f1ba982c587aca0371bb4d0ac8e",
+      "summary.json": "96845e1884995c9ea88a79a2ddc1ae72830da55e95d5f9faa89453c1c2e2f1bb"
+     },
+     "recorded": 24,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 24,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "eeffc96e91289ae974a24bfee0ed0c1731228ce5258f6e6751d37bbae6776ee0",
+    "cases.jsonl": "bd482cc053bb9b2c52f614f3784e01cce5e54c872a136a522448a49414ba2fb6",
+    "planned_slots.json": "fe7e48a382ca086dc36aedb956c3842f664a4d1f57e2ea376859db5ea2269e10",
+    "run_metadata.json": "431247ce83e7101fe4ff5d70c97def51526e8f1ba982c587aca0371bb4d0ac8e",
+    "summary.json": "96845e1884995c9ea88a79a2ddc1ae72830da55e95d5f9faa89453c1c2e2f1bb"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2c",
+   "planned": 24,
+   "recorded": 24,
+   "run_present": true,
+   "started": 24,
+   "summary_present": true,
+   "truncated": []
+  },
+  "E2c_ctx60_mirp": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "927ac7368da5ffe4db44a814009c56a42ecdd3dbe42e599229f83e82096df2bf",
+      "cases.jsonl": "98b5b7102014318a1ec45ae5c936a76fec8013ce842ab33fbf8e70175c7e1472",
+      "planned_slots.json": "371e912d99e6fedfa474bfab006bd19fb8f4c51628f60bab0e084ab8958866cb",
+      "run_metadata.json": "4bdb2a97ef38bf1986e2dde358e09916d3508bd28eb091976fd817833bdcc53e",
+      "summary.json": "cb8afe341b3b83944a4b82c00101b5cd925cd29c7d92777fa796065033e8336c"
+     },
+     "recorded": 24,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 24,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "927ac7368da5ffe4db44a814009c56a42ecdd3dbe42e599229f83e82096df2bf",
+    "cases.jsonl": "98b5b7102014318a1ec45ae5c936a76fec8013ce842ab33fbf8e70175c7e1472",
+    "planned_slots.json": "371e912d99e6fedfa474bfab006bd19fb8f4c51628f60bab0e084ab8958866cb",
+    "run_metadata.json": "4bdb2a97ef38bf1986e2dde358e09916d3508bd28eb091976fd817833bdcc53e",
+    "summary.json": "cb8afe341b3b83944a4b82c00101b5cd925cd29c7d92777fa796065033e8336c"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2c",
+   "planned": 24,
+   "recorded": 24,
+   "run_present": true,
+   "started": 24,
+   "summary_present": true,
+   "truncated": []
+  },
+  "E2c_ctx60_pyradiomics": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "8205f1f8571891fc010a57781809998fa0f5dab096536428fedc2506a709da73",
+      "cases.jsonl": "daa9a2448c96562046d0ebfa423e494beefecf8e7ce1aa073b6a997cee408d0b",
+      "planned_slots.json": "16c366d91620858decbb337271604fde92604119addbd02cb225fea0a12aa645",
+      "run_metadata.json": "174872003b9409cc51964a15710f3f06a76661d64bbeb703a53a48a32d08a70e",
+      "summary.json": "6f039135d8c05e92399f59e5046988cc5f59611a37ddf97de36c0f857d78369e"
+     },
+     "recorded": 24,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 24,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "8205f1f8571891fc010a57781809998fa0f5dab096536428fedc2506a709da73",
+    "cases.jsonl": "daa9a2448c96562046d0ebfa423e494beefecf8e7ce1aa073b6a997cee408d0b",
+    "planned_slots.json": "16c366d91620858decbb337271604fde92604119addbd02cb225fea0a12aa645",
+    "run_metadata.json": "174872003b9409cc51964a15710f3f06a76661d64bbeb703a53a48a32d08a70e",
+    "summary.json": "6f039135d8c05e92399f59e5046988cc5f59611a37ddf97de36c0f857d78369e"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2c",
+   "planned": 24,
+   "recorded": 24,
+   "run_present": true,
+   "started": 24,
+   "summary_present": true,
+   "truncated": []
+  },
+  "E2c_full_mirp": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "e2539de5b5f9dc59c679688628f6b34ec04f93875f4c9e836518656bcf78a2a5",
+      "cases.jsonl": "0c9aedba47a182c6ddc95413e9a443ffacdb32bbcf07b1d75f174e6e2acf52e0",
+      "planned_slots.json": "55707c958ae71563b8f844ba59ce44ed5beb5ba979a00709755428f18a4f0e3d",
+      "run_metadata.json": "b7604eef03aa4338951b42d5409b062f3454be6121cf6aeee196c172fe3e35c4",
+      "summary.json": "3585c5c5972c083babb53451831b185c2f730d35cc8a0cc56d37ce0455e230e3"
+     },
+     "recorded": 6,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 6,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "e2539de5b5f9dc59c679688628f6b34ec04f93875f4c9e836518656bcf78a2a5",
+    "cases.jsonl": "0c9aedba47a182c6ddc95413e9a443ffacdb32bbcf07b1d75f174e6e2acf52e0",
+    "planned_slots.json": "55707c958ae71563b8f844ba59ce44ed5beb5ba979a00709755428f18a4f0e3d",
+    "run_metadata.json": "b7604eef03aa4338951b42d5409b062f3454be6121cf6aeee196c172fe3e35c4",
+    "summary.json": "3585c5c5972c083babb53451831b185c2f730d35cc8a0cc56d37ce0455e230e3"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2c_full",
+   "planned": 6,
+   "recorded": 6,
+   "run_present": true,
+   "started": 6,
+   "summary_present": true,
+   "truncated": []
+  },
+  "E2c_full_pyradiomics": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "fed65e6f11b2bd46554d8f620dca0ef7628f5411943901332d25113fa208090f",
+      "cases.jsonl": "cd8f463550f026f566212d27c4dc6f11fdfc5833801b0df80b67e206ffc09f94",
+      "planned_slots.json": "613174fa208315647eceb1a95abac59a3db301dcc9e48bd230446ec15d07d4f3",
+      "run_metadata.json": "468ef809c423d70640d5b6d47b562032fada493967f14eac623dddbf2475fbd7",
+      "summary.json": "41431b145cd21b9699812556dabe152e0c59f90ce3e9438056b3e8562400f52d"
+     },
+     "recorded": 22,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 22,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "fed65e6f11b2bd46554d8f620dca0ef7628f5411943901332d25113fa208090f",
+    "cases.jsonl": "cd8f463550f026f566212d27c4dc6f11fdfc5833801b0df80b67e206ffc09f94",
+    "planned_slots.json": "613174fa208315647eceb1a95abac59a3db301dcc9e48bd230446ec15d07d4f3",
+    "run_metadata.json": "468ef809c423d70640d5b6d47b562032fada493967f14eac623dddbf2475fbd7",
+    "summary.json": "41431b145cd21b9699812556dabe152e0c59f90ce3e9438056b3e8562400f52d"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2c_full",
+   "planned": 22,
+   "recorded": 22,
+   "run_present": true,
+   "started": 22,
+   "summary_present": true,
+   "truncated": []
+  },
+  "E2d_heart_mirp": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "7371ce7f1f3bb9c44d8d4b31a7160094d79f0cff1b6dfd38b664436d9466091d",
+      "cases.jsonl": "66e1ffc4f33eafa1e059f638e8105bea9f609e0e14c765d87477820379042a78",
+      "planned_slots.json": "cdf03db0e7644ac5699e445466cfd7776fc5bae9b9adc7ff564baa33a56db81a",
+      "run_metadata.json": "67963dd5f841f2cedf1ee93fc7c3f06ed0294516008163c476d64b2fbdbbcbcc",
+      "summary.json": "d5cfe45ec77eff8876d0a4e7d5c539e3344fe1abbb80a975ad5d74ceb2b04e22"
+     },
+     "recorded": 24,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 24,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "7371ce7f1f3bb9c44d8d4b31a7160094d79f0cff1b6dfd38b664436d9466091d",
+    "cases.jsonl": "66e1ffc4f33eafa1e059f638e8105bea9f609e0e14c765d87477820379042a78",
+    "planned_slots.json": "cdf03db0e7644ac5699e445466cfd7776fc5bae9b9adc7ff564baa33a56db81a",
+    "run_metadata.json": "67963dd5f841f2cedf1ee93fc7c3f06ed0294516008163c476d64b2fbdbbcbcc",
+    "summary.json": "d5cfe45ec77eff8876d0a4e7d5c539e3344fe1abbb80a975ad5d74ceb2b04e22"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2d",
+   "planned": 24,
+   "recorded": 24,
+   "run_present": true,
+   "started": 24,
+   "summary_present": true,
+   "truncated": []
+  },
+  "E2d_heart_pyradiomics": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "776927b2fdbbdc1ab86123270168c1814b11662c3bed5260363896dbd4553463",
+      "cases.jsonl": "34ecbc695d1982e031358ed2f788f0f395832a70544ad76c74bfbae14e9d91a0",
+      "planned_slots.json": "bf222944d9266eb8402d1cbe75e5ac79f72ebeaba130a3c9c4a3d2e57c8d3404",
+      "run_metadata.json": "6f461a7841e321c5fa4f3adbcda2ea51c4efdc92e509b7aa6d035db7f2b71b82",
+      "summary.json": "39c9510bfcbfd40e08d88d62bdfa88ecc67b7c35d093cfe605d2e293eedaffb9"
+     },
+     "recorded": 24,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 24,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "776927b2fdbbdc1ab86123270168c1814b11662c3bed5260363896dbd4553463",
+    "cases.jsonl": "34ecbc695d1982e031358ed2f788f0f395832a70544ad76c74bfbae14e9d91a0",
+    "planned_slots.json": "bf222944d9266eb8402d1cbe75e5ac79f72ebeaba130a3c9c4a3d2e57c8d3404",
+    "run_metadata.json": "6f461a7841e321c5fa4f3adbcda2ea51c4efdc92e509b7aa6d035db7f2b71b82",
+    "summary.json": "39c9510bfcbfd40e08d88d62bdfa88ecc67b7c35d093cfe605d2e293eedaffb9"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2d",
+   "planned": 24,
+   "recorded": 24,
+   "run_present": true,
+   "started": 24,
+   "summary_present": true,
+   "truncated": []
+  },
+  "E2d_lung_mirp": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "da7f93b4c142667a39f4ca0df499410429c4dffb2522b7fd6fcca0adbf61a445",
+      "cases.jsonl": "5c271b0cb1dc380c0bd40b8d4bee484705e3fb603711cb72ff8bfa3385e5636b",
+      "planned_slots.json": "e5e22f6d5ca9c1715601d2ae8b7840f25f51e557da11e10a1f34f166b21e4572",
+      "run_metadata.json": "8812e6eb23e78195544e21a55fe8c5bcf8006ed7a4f032974b2057139ab12984",
+      "summary.json": "720ed6b63a5d86b6a3579a4ad2e9f420e2e23adaee5787f922c34950f5ffd9e9"
+     },
+     "recorded": 153,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 153,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "da7f93b4c142667a39f4ca0df499410429c4dffb2522b7fd6fcca0adbf61a445",
+    "cases.jsonl": "5c271b0cb1dc380c0bd40b8d4bee484705e3fb603711cb72ff8bfa3385e5636b",
+    "planned_slots.json": "e5e22f6d5ca9c1715601d2ae8b7840f25f51e557da11e10a1f34f166b21e4572",
+    "run_metadata.json": "8812e6eb23e78195544e21a55fe8c5bcf8006ed7a4f032974b2057139ab12984",
+    "summary.json": "720ed6b63a5d86b6a3579a4ad2e9f420e2e23adaee5787f922c34950f5ffd9e9"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2d",
+   "planned": 153,
+   "recorded": 153,
+   "run_present": true,
+   "started": 153,
+   "summary_present": true,
+   "truncated": []
+  },
+  "E2d_lung_pyradiomics": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "976021fec6067554f68db6f5e58bf0c118e8337cf0513dfbcc6d832764233beb",
+      "cases.jsonl": "07d67922a2668e530d976ceb65cddd59511ed8af24792d7f6bffb894cb1394e5",
+      "planned_slots.json": "278433e09a43b774d7e889b8fc3a7f5e3c2f7dca067a3f4ff4224aef73cea570",
+      "run_metadata.json": "d8d8c7e3be1ff0cdcabf182cc27dab0fbad1012d5a4d0c4575641f906c8e8b63",
+      "summary.json": "78b022f3fcb42eb979bd943e151672d3070335dd8ff97936ebeafd89de2910ac"
+     },
+     "recorded": 153,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 153,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "976021fec6067554f68db6f5e58bf0c118e8337cf0513dfbcc6d832764233beb",
+    "cases.jsonl": "07d67922a2668e530d976ceb65cddd59511ed8af24792d7f6bffb894cb1394e5",
+    "planned_slots.json": "278433e09a43b774d7e889b8fc3a7f5e3c2f7dca067a3f4ff4224aef73cea570",
+    "run_metadata.json": "d8d8c7e3be1ff0cdcabf182cc27dab0fbad1012d5a4d0c4575641f906c8e8b63",
+    "summary.json": "78b022f3fcb42eb979bd943e151672d3070335dd8ff97936ebeafd89de2910ac"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2d",
+   "planned": 153,
+   "recorded": 153,
+   "run_present": true,
+   "started": 153,
+   "summary_present": true,
+   "truncated": []
+  },
+  "E2e_hippocampus_label1_mirp": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "d03ae4a3d9d6463151bf037426eb939376562bead39caee524328e2b87570cc7",
+      "cases.jsonl": "21506777956e766fbdfdf76a58390878e85297b1e217039af07b3e4f063a5173",
+      "planned_slots.json": "0ea7d5c0f99a6a64ca83deb82e279a25295d439879047de7eccd841974513857",
+      "run_metadata.json": "b8f4df70f3d775fe2fd6cd71f33624422b5cbdb65fe4a0a59525a19fbd644155",
+      "summary.json": "d3be8d6dd0f56fa2d8d8291e6e5476726bdb45f74b06e8fc37d15e0c2303e1aa"
+     },
+     "recorded": 72,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 72,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "d03ae4a3d9d6463151bf037426eb939376562bead39caee524328e2b87570cc7",
+    "cases.jsonl": "21506777956e766fbdfdf76a58390878e85297b1e217039af07b3e4f063a5173",
+    "planned_slots.json": "0ea7d5c0f99a6a64ca83deb82e279a25295d439879047de7eccd841974513857",
+    "run_metadata.json": "b8f4df70f3d775fe2fd6cd71f33624422b5cbdb65fe4a0a59525a19fbd644155",
+    "summary.json": "d3be8d6dd0f56fa2d8d8291e6e5476726bdb45f74b06e8fc37d15e0c2303e1aa"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2e_hippocampus",
+   "planned": 72,
+   "recorded": 72,
+   "run_present": true,
+   "started": 72,
+   "summary_present": true,
+   "truncated": []
+  },
+  "E2e_hippocampus_label1_pyradiomics": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "76fb35fc9792a769bfa113f819ad867684a894e7782855b31ac3f3f17ef81eca",
+      "cases.jsonl": "6961c1d71b6a52bb7428d27e540910417b8fa0b639344aef8682286c90aea322",
+      "planned_slots.json": "98d5f840f5112ae4bfd97f1caea88538b9507296564fc192c444098d9f561b57",
+      "run_metadata.json": "efd71fa3940fb05958ab5e5f789f3cb48a1543abd276ae018bd0b7ef8dab40c8",
+      "summary.json": "d424bb40409269b5d5931f965825ca48950bb675e2773586672bea116f80d703"
+     },
+     "recorded": 72,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 72,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "76fb35fc9792a769bfa113f819ad867684a894e7782855b31ac3f3f17ef81eca",
+    "cases.jsonl": "6961c1d71b6a52bb7428d27e540910417b8fa0b639344aef8682286c90aea322",
+    "planned_slots.json": "98d5f840f5112ae4bfd97f1caea88538b9507296564fc192c444098d9f561b57",
+    "run_metadata.json": "efd71fa3940fb05958ab5e5f789f3cb48a1543abd276ae018bd0b7ef8dab40c8",
+    "summary.json": "d424bb40409269b5d5931f965825ca48950bb675e2773586672bea116f80d703"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2e_hippocampus",
+   "planned": 72,
+   "recorded": 72,
+   "run_present": true,
+   "started": 72,
+   "summary_present": true,
+   "truncated": []
+  },
+  "E2e_hippocampus_label2_mirp": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "e699dad4eaa6695e6994215019613c4521485632468cbcf57837ca0bccdc33d9",
+      "cases.jsonl": "9d4ec4212f010dba1bfce168a7389c826b16db47106fde0683511a7c8a66aef6",
+      "planned_slots.json": "0ea7d5c0f99a6a64ca83deb82e279a25295d439879047de7eccd841974513857",
+      "run_metadata.json": "402b2c4e2fa94efdfcbd9c58f539aa930ecc732d1561a4e122337ad0730513ea",
+      "summary.json": "ec1cc8df62a08ee515d8a1c2c2431bdb16b3f1a0553dc2200b2fcf3a05e0116e"
+     },
+     "recorded": 72,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 72,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "e699dad4eaa6695e6994215019613c4521485632468cbcf57837ca0bccdc33d9",
+    "cases.jsonl": "9d4ec4212f010dba1bfce168a7389c826b16db47106fde0683511a7c8a66aef6",
+    "planned_slots.json": "0ea7d5c0f99a6a64ca83deb82e279a25295d439879047de7eccd841974513857",
+    "run_metadata.json": "402b2c4e2fa94efdfcbd9c58f539aa930ecc732d1561a4e122337ad0730513ea",
+    "summary.json": "ec1cc8df62a08ee515d8a1c2c2431bdb16b3f1a0553dc2200b2fcf3a05e0116e"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2e_hippocampus",
+   "planned": 72,
+   "recorded": 72,
+   "run_present": true,
+   "started": 72,
+   "summary_present": true,
+   "truncated": []
+  },
+  "E2e_hippocampus_label2_pyradiomics": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "384e5c6687472d9f4c7c21d7d21f0675a03c543a3b106fca7e820d3c04d100c1",
+      "cases.jsonl": "18efb7288ea20df7cd9a226445b52292ea90811dce9024a11fecf28195ad7ef6",
+      "planned_slots.json": "98d5f840f5112ae4bfd97f1caea88538b9507296564fc192c444098d9f561b57",
+      "run_metadata.json": "bd60842ce423fd85db537587551549dca7859a189c13acbed5d908fddc869651",
+      "summary.json": "b641f14a9dd4bde4ddededaf3462a0df6970bd8892ba06638410ef5249064347"
+     },
+     "recorded": 72,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 72,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "384e5c6687472d9f4c7c21d7d21f0675a03c543a3b106fca7e820d3c04d100c1",
+    "cases.jsonl": "18efb7288ea20df7cd9a226445b52292ea90811dce9024a11fecf28195ad7ef6",
+    "planned_slots.json": "98d5f840f5112ae4bfd97f1caea88538b9507296564fc192c444098d9f561b57",
+    "run_metadata.json": "bd60842ce423fd85db537587551549dca7859a189c13acbed5d908fddc869651",
+    "summary.json": "b641f14a9dd4bde4ddededaf3462a0df6970bd8892ba06638410ef5249064347"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2e_hippocampus",
+   "planned": 72,
+   "recorded": 72,
+   "run_present": true,
+   "started": 72,
+   "summary_present": true,
+   "truncated": []
+  },
+  "E2e_prostate_label1_mirp": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "154b495b9a4a74a6b2c63c7761f1d49820e46910604abd6abbb84f424479d994",
+      "cases.jsonl": "ae71c118e6d6011c64943c60da74e271d1703ca101dcdda3668e4d00f75d6ba2",
+      "planned_slots.json": "42b85e967e47b15e23528c3ecfd2a92a4e6e6e41cd93c6f7b04a33e21f2c932f",
+      "run_metadata.json": "2d31512db6e528d9ca3e6f0a94eaddff07670cba2553fc86083af6aa2043c273",
+      "summary.json": "63d83ca95591b5345f402dbf8ef26ea84e649414f2c88e01d878cef539c8176d"
+     },
+     "recorded": 96,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 96,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "154b495b9a4a74a6b2c63c7761f1d49820e46910604abd6abbb84f424479d994",
+    "cases.jsonl": "ae71c118e6d6011c64943c60da74e271d1703ca101dcdda3668e4d00f75d6ba2",
+    "planned_slots.json": "42b85e967e47b15e23528c3ecfd2a92a4e6e6e41cd93c6f7b04a33e21f2c932f",
+    "run_metadata.json": "2d31512db6e528d9ca3e6f0a94eaddff07670cba2553fc86083af6aa2043c273",
+    "summary.json": "63d83ca95591b5345f402dbf8ef26ea84e649414f2c88e01d878cef539c8176d"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2e_prostate",
+   "planned": 96,
+   "recorded": 96,
+   "run_present": true,
+   "started": 96,
+   "summary_present": true,
+   "truncated": []
+  },
+  "E2e_prostate_label1_pyradiomics": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "6045cd84622078722c01b0150f4599f2532423ade5a8c209b057c7664bf0f73c",
+      "cases.jsonl": "1e73befc1d20654d8f20f230c2f004ca308fb93c39b591b9ac8a05f1ca668ff7",
+      "planned_slots.json": "0ca13ba06e17dae76dfba87ec9d3886200f3a3c7fc8cc472a38215028755d897",
+      "run_metadata.json": "07dcc3be05dbc6eb9c4ba59717d556556fce4bd10f813d5514216dc43e83f61b",
+      "summary.json": "6ac41bb5638f7968c352d54d78a78a4a673c5c8d86e42c67a2eb692086c53ee6"
+     },
+     "recorded": 96,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 96,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "6045cd84622078722c01b0150f4599f2532423ade5a8c209b057c7664bf0f73c",
+    "cases.jsonl": "1e73befc1d20654d8f20f230c2f004ca308fb93c39b591b9ac8a05f1ca668ff7",
+    "planned_slots.json": "0ca13ba06e17dae76dfba87ec9d3886200f3a3c7fc8cc472a38215028755d897",
+    "run_metadata.json": "07dcc3be05dbc6eb9c4ba59717d556556fce4bd10f813d5514216dc43e83f61b",
+    "summary.json": "6ac41bb5638f7968c352d54d78a78a4a673c5c8d86e42c67a2eb692086c53ee6"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2e_prostate",
+   "planned": 96,
+   "recorded": 96,
+   "run_present": true,
+   "started": 96,
+   "summary_present": true,
+   "truncated": []
+  },
+  "E2e_prostate_label2_mirp": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "2ea736fd99df4fd9091ec49f5f0ac3ae0cfcf0fb757fbfb07ca0d0893354c8c1",
+      "cases.jsonl": "bb4a1346a6d1d9d3def00ac8943d9ec0b2d7b2a2d7e31f2d0bea264d7d9d3b08",
+      "planned_slots.json": "383fbb4a072f49e6a1c225a50e6687a32b0ef25a98ca2f4cdf29d44408eb0b9b",
+      "run_metadata.json": "b5b0e54b20c7eaeb541c147cae1f358cc05845702078d715a0f2db5c7852786d",
+      "summary.json": "8c0728ad5020bca057a5308b9cf8a440930b32337f571971b925fa7bdf8509e1"
+     },
+     "recorded": 90,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 90,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "2ea736fd99df4fd9091ec49f5f0ac3ae0cfcf0fb757fbfb07ca0d0893354c8c1",
+    "cases.jsonl": "bb4a1346a6d1d9d3def00ac8943d9ec0b2d7b2a2d7e31f2d0bea264d7d9d3b08",
+    "planned_slots.json": "383fbb4a072f49e6a1c225a50e6687a32b0ef25a98ca2f4cdf29d44408eb0b9b",
+    "run_metadata.json": "b5b0e54b20c7eaeb541c147cae1f358cc05845702078d715a0f2db5c7852786d",
+    "summary.json": "8c0728ad5020bca057a5308b9cf8a440930b32337f571971b925fa7bdf8509e1"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2e_prostate",
+   "planned": 90,
+   "recorded": 90,
+   "run_present": true,
+   "started": 90,
+   "summary_present": true,
+   "truncated": []
+  },
+  "E2e_prostate_label2_pyradiomics": {
+   "attempts": [
+    {
+     "attempt": "first",
+     "hashes": {
+      "attempt_starts.jsonl": "e64a10fd58a8cff2826d6b88051a099bb98a914b8cd6862341cd267d2b1736d3",
+      "cases.jsonl": "abe045f6fb62e2c135891c9f1243775886a9d6f657993dc18be64463860cecd2",
+      "planned_slots.json": "24001c7a1fbbfa5289ac238972a4cc583b3704af0dac549b1f14708ba7043f7e",
+      "run_metadata.json": "ee9f01be8138bb46c6963c92386db14f463b1514deb7e7619bd617d876d7aaf6",
+      "summary.json": "971c23544d0e750e3c636106128121660cced8719674cb8a0165b6143fa86070"
+     },
+     "recorded": 90,
+     "run_interrupted": false,
+     "run_present": true,
+     "started": 90,
+     "summary_present": true,
+     "truncated_final_line": []
+    }
+   ],
+   "hashes": {
+    "attempt_starts.jsonl": "e64a10fd58a8cff2826d6b88051a099bb98a914b8cd6862341cd267d2b1736d3",
+    "cases.jsonl": "abe045f6fb62e2c135891c9f1243775886a9d6f657993dc18be64463860cecd2",
+    "planned_slots.json": "24001c7a1fbbfa5289ac238972a4cc583b3704af0dac549b1f14708ba7043f7e",
+    "run_metadata.json": "ee9f01be8138bb46c6963c92386db14f463b1514deb7e7619bd617d876d7aaf6",
+    "summary.json": "971c23544d0e750e3c636106128121660cced8719674cb8a0165b6143fa86070"
+   },
+   "interrupted_confirmed": false,
+   "plan_set": "E2e_prostate",
+   "planned": 90,
+   "recorded": 90,
+   "run_present": true,
+   "started": 90,
+   "summary_present": true,
+   "truncated": []
+  }
+ },
+ "schema": "radaccord-revision-e2-analysis-record-1",
+ "slots_by_attempt": {
+  "first": 1222,
+  "none": 36,
+  "technical_retry_1": 8
+ },
+ "value_convention": "nonfinite numbers are written as the strings 'nan', 'inf' or '-inf'; null means not applicable"
+}

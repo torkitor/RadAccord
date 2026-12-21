@@ -1,0 +1,3 @@
+plan_set,plan_id,engine,collection,workflow,roi_label,input_id,source_id,harness_slot,status_label,predicted_state,observed_state,category,attribution,attribution_conditions_not_met,prediction_consistency_problems,retained_evidence,checkpoints
+# Revision-stage, post hoc relative to the original frozen evaluation.
+# E2-P scoring: evaluated

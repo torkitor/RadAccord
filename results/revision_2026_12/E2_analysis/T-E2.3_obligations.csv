@@ -1,0 +1,16 @@
+plan_set,collection,roi_label,level,engine,workflow,status_label,observed_checkpoints,coverage_obligation_counts,reuse_obligation_counts,checkpoints_without_coverage_field,checkpoints_without_reuse_field,checkpoint_outcomes
+E2d,Task02_Heart,,engine x workflow,pyradiomics,identity_mr,,24,satisfied: 24,requires_reextraction: 24,0,0,"{""indeterminate"": 0, ""satisfied"": 24, ""unavailable"": 0, ""violated"": 0}"
+E2d,Task02_Heart,,engine x workflow,pyradiomics,linear_1p5_mr,,24,satisfied: 16,blocked: 16,8,8,"{""indeterminate"": 16, ""satisfied"": 0, ""unavailable"": 8, ""violated"": 0}"
+E2d,Task02_Heart,,engine x workflow,pyradiomics,cubic_2_mr,,24,satisfied: 16,blocked: 16,8,8,"{""indeterminate"": 16, ""satisfied"": 0, ""unavailable"": 8, ""violated"": 0}"
+E2d,Task02_Heart,,engine x workflow,mirp,identity_mr,,16,satisfied: 16,requires_reextraction: 16,0,0,"{""indeterminate"": 0, ""satisfied"": 16, ""unavailable"": 0, ""violated"": 0}"
+E2d,Task02_Heart,,engine x workflow,mirp,linear_1p5_mr,,16,satisfied: 16,blocked: 14; requires_reextraction: 2,0,0,"{""indeterminate"": 14, ""satisfied"": 2, ""unavailable"": 0, ""violated"": 0}"
+E2d,Task02_Heart,,engine x workflow,mirp,cubic_2_mr,,16,satisfied: 16,blocked: 16,0,0,"{""indeterminate"": 16, ""satisfied"": 0, ""unavailable"": 0, ""violated"": 0}"
+E2d,Task06_Lung,,engine x workflow,pyradiomics,identity_ct,,153,satisfied: 153,requires_reextraction: 153,0,0,"{""indeterminate"": 0, ""satisfied"": 153, ""unavailable"": 0, ""violated"": 0}"
+E2d,Task06_Lung,,engine x workflow,pyradiomics,linear_1p5_ct,,153,indeterminate: 3; satisfied: 109; violated: 14,blocked: 71; requires_reextraction: 55,27,27,"{""indeterminate"": 54, ""satisfied"": 72, ""unavailable"": 27, ""violated"": 0}"
+E2d,Task06_Lung,,engine x workflow,pyradiomics,cubic_2_ct,,153,satisfied: 102; violated: 18,blocked: 90; requires_reextraction: 30,33,33,"{""indeterminate"": 72, ""satisfied"": 48, ""unavailable"": 33, ""violated"": 0}"
+E2d,Task06_Lung,,engine x workflow,mirp,identity_ct,,102,satisfied: 102,requires_reextraction: 102,0,0,"{""indeterminate"": 0, ""satisfied"": 102, ""unavailable"": 0, ""violated"": 0}"
+E2d,Task06_Lung,,engine x workflow,mirp,linear_1p5_ct,,102,satisfied: 102,requires_reextraction: 102,0,0,"{""indeterminate"": 0, ""satisfied"": 102, ""unavailable"": 0, ""violated"": 0}"
+E2d,Task06_Lung,,engine x workflow,mirp,cubic_2_ct,,102,satisfied: 102,requires_reextraction: 102,0,0,"{""indeterminate"": 0, ""satisfied"": 102, ""unavailable"": 0, ""violated"": 0}"
+E2d,Task02_Heart,,collection,,,,120,satisfied: 104,blocked: 62; requires_reextraction: 42,16,16,"{""indeterminate"": 62, ""satisfied"": 42, ""unavailable"": 16, ""violated"": 0}"
+E2d,Task06_Lung,,collection,,,,765,indeterminate: 3; satisfied: 670; violated: 32,blocked: 161; requires_reextraction: 544,60,60,"{""indeterminate"": 126, ""satisfied"": 579, ""unavailable"": 60, ""violated"": 0}"
+# Revision-stage, post hoc relative to the original frozen evaluation.

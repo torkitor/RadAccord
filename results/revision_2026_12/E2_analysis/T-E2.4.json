@@ -1,0 +1,5110 @@
+{
+ "content": "E2e per collection x label x engine x workflow in the Table 3 format",
+ "footnotes": [
+  "Revision-stage, post hoc relative to the original frozen evaluation.",
+  "Not pooled: rows are never combined across E2 arms, collections, extents or labels, nor with the frozen 24-source results (Section 7).",
+  "Complete / planned: completed pairs over intention-to-evaluate slots; ineligible sources and failed preparations stay in the denominator with their reason codes (not_attempted: ineligible; not_constructible: preparation failed). Exact = exact native-output preservation. S/V/I/U: completed pair-level states.",
+  "Feature values: only digests are kept and no feature value is analysed (Section 7.5).",
+  "Obligations: coverage and reuse obligation counts over the observed checkpoints of completed pairs, with the checkpoints that do not emit the field counted separately; they are not added to pair denominators.",
+  "E2-P agreement: predicted versus observed pair state, completed slots with a valid prediction (T-E2.5); scored.",
+  "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+  "PyRadiomics receives the label natively in both arms; for MIRP the harness builds the binary mask from mask == label, so MIRP label handling is not exercised (Section 7.6).",
+  "Per-label eligibility: at least 8 voxels and a bounding-box extent of at least 2 on each axis (Section 7.6); label-ineligible slots are not attempted.",
+  "Final states (Section 1.5 item 1), in the terms of the frozen aggregator (scripts/build_prospective_plans.py lines 288-289; E2-AN01): completed; failed, with its reason code, for every recorded ledger row that did not complete (memory_cap, worker_incomplete and worker_record_unavailable included; reason_code_missing for a row without a code); timeout (worker_timeout); started_without_record, an attempt start without a ledger row (attempt_start_without_ledger_row); unstarted, a planned slot without an attempt start (not_started, the stop reason of an interrupted run, run_not_started for a created plan whose run never started, not_executed_time for a set not started by the cut-off); not_attempted and not_constructible from the not-planned record. A slot takes the ledger row of the first attempt, otherwise that of the earliest technical retry (E2-AN02)."
+ ],
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "label_full": "Revision-stage, post hoc relative to the original frozen evaluation. (designed after peer review and after the frozen results were known; prespecified in the revision protocol, SHA-256 e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be, before its own execution; author-run)",
+ "obligations": [
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 72,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 0,
+   "checkpoints_without_reuse_field": 0,
+   "collection": "Task04_Hippocampus",
+   "coverage_obligation_counts": "satisfied: 72",
+   "engine": "pyradiomics",
+   "level": "engine x workflow",
+   "observed_checkpoints": 72,
+   "plan_set": "E2e_hippocampus",
+   "reuse_obligation_counts": "requires_reextraction: 72",
+   "roi_label": 1,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "identity_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 27,
+    "satisfied": 27,
+    "unavailable": 18,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 0,
+   "checkpoints_without_reuse_field": 0,
+   "collection": "Task04_Hippocampus",
+   "coverage_obligation_counts": "indeterminate: 19; satisfied: 51; violated: 2",
+   "engine": "pyradiomics",
+   "level": "engine x workflow",
+   "observed_checkpoints": 72,
+   "plan_set": "E2e_hippocampus",
+   "reuse_obligation_counts": "blocked: 56; requires_reextraction: 16",
+   "roi_label": 1,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 36,
+    "satisfied": 0,
+    "unavailable": 36,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 24,
+   "checkpoints_without_reuse_field": 24,
+   "collection": "Task04_Hippocampus",
+   "coverage_obligation_counts": "satisfied: 48",
+   "engine": "pyradiomics",
+   "level": "engine x workflow",
+   "observed_checkpoints": 72,
+   "plan_set": "E2e_hippocampus",
+   "reuse_obligation_counts": "blocked: 48",
+   "roi_label": 1,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 48,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 0,
+   "checkpoints_without_reuse_field": 0,
+   "collection": "Task04_Hippocampus",
+   "coverage_obligation_counts": "satisfied: 48",
+   "engine": "mirp",
+   "level": "engine x workflow",
+   "observed_checkpoints": 48,
+   "plan_set": "E2e_hippocampus",
+   "reuse_obligation_counts": "requires_reextraction: 48",
+   "roi_label": 1,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "identity_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 24,
+    "satisfied": 12,
+    "unavailable": 12,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 12,
+   "checkpoints_without_reuse_field": 12,
+   "collection": "Task04_Hippocampus",
+   "coverage_obligation_counts": "satisfied: 36",
+   "engine": "mirp",
+   "level": "engine x workflow",
+   "observed_checkpoints": 48,
+   "plan_set": "E2e_hippocampus",
+   "reuse_obligation_counts": "blocked: 24; requires_reextraction: 12",
+   "roi_label": 1,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 8,
+    "satisfied": 28,
+    "unavailable": 12,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 12,
+   "checkpoints_without_reuse_field": 12,
+   "collection": "Task04_Hippocampus",
+   "coverage_obligation_counts": "satisfied: 36",
+   "engine": "mirp",
+   "level": "engine x workflow",
+   "observed_checkpoints": 48,
+   "plan_set": "E2e_hippocampus",
+   "reuse_obligation_counts": "blocked: 8; requires_reextraction: 28",
+   "roi_label": 1,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 72,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 0,
+   "checkpoints_without_reuse_field": 0,
+   "collection": "Task04_Hippocampus",
+   "coverage_obligation_counts": "satisfied: 72",
+   "engine": "pyradiomics",
+   "level": "engine x workflow",
+   "observed_checkpoints": 72,
+   "plan_set": "E2e_hippocampus",
+   "reuse_obligation_counts": "requires_reextraction: 72",
+   "roi_label": 2,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "identity_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 21,
+    "satisfied": 33,
+    "unavailable": 18,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 0,
+   "checkpoints_without_reuse_field": 0,
+   "collection": "Task04_Hippocampus",
+   "coverage_obligation_counts": "indeterminate: 15; satisfied: 51; violated: 6",
+   "engine": "pyradiomics",
+   "level": "engine x workflow",
+   "observed_checkpoints": 72,
+   "plan_set": "E2e_hippocampus",
+   "reuse_obligation_counts": "blocked: 48; requires_reextraction: 24",
+   "roi_label": 2,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 36,
+    "satisfied": 0,
+    "unavailable": 36,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 24,
+   "checkpoints_without_reuse_field": 24,
+   "collection": "Task04_Hippocampus",
+   "coverage_obligation_counts": "satisfied: 48",
+   "engine": "pyradiomics",
+   "level": "engine x workflow",
+   "observed_checkpoints": 72,
+   "plan_set": "E2e_hippocampus",
+   "reuse_obligation_counts": "blocked: 48",
+   "roi_label": 2,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 48,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 0,
+   "checkpoints_without_reuse_field": 0,
+   "collection": "Task04_Hippocampus",
+   "coverage_obligation_counts": "satisfied: 48",
+   "engine": "mirp",
+   "level": "engine x workflow",
+   "observed_checkpoints": 48,
+   "plan_set": "E2e_hippocampus",
+   "reuse_obligation_counts": "requires_reextraction: 48",
+   "roi_label": 2,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "identity_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 24,
+    "satisfied": 12,
+    "unavailable": 12,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 12,
+   "checkpoints_without_reuse_field": 12,
+   "collection": "Task04_Hippocampus",
+   "coverage_obligation_counts": "satisfied: 36",
+   "engine": "mirp",
+   "level": "engine x workflow",
+   "observed_checkpoints": 48,
+   "plan_set": "E2e_hippocampus",
+   "reuse_obligation_counts": "blocked: 24; requires_reextraction: 12",
+   "roi_label": 2,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 8,
+    "satisfied": 28,
+    "unavailable": 12,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 12,
+   "checkpoints_without_reuse_field": 12,
+   "collection": "Task04_Hippocampus",
+   "coverage_obligation_counts": "satisfied: 36",
+   "engine": "mirp",
+   "level": "engine x workflow",
+   "observed_checkpoints": 48,
+   "plan_set": "E2e_hippocampus",
+   "reuse_obligation_counts": "blocked: 8; requires_reextraction: 28",
+   "roi_label": 2,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 78,
+    "unavailable": 3,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 3,
+   "checkpoints_without_reuse_field": 3,
+   "collection": "Task05_Prostate",
+   "coverage_obligation_counts": "satisfied: 78",
+   "engine": "pyradiomics",
+   "level": "engine x workflow",
+   "observed_checkpoints": 81,
+   "plan_set": "E2e_prostate",
+   "reuse_obligation_counts": "requires_reextraction: 78",
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "identity_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 42,
+    "satisfied": 15,
+    "unavailable": 39,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 39,
+   "checkpoints_without_reuse_field": 39,
+   "collection": "Task05_Prostate",
+   "coverage_obligation_counts": "satisfied: 52; violated: 5",
+   "engine": "pyradiomics",
+   "level": "engine x workflow",
+   "observed_checkpoints": 96,
+   "plan_set": "E2e_prostate",
+   "reuse_obligation_counts": "blocked: 47; requires_reextraction: 10",
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 42,
+    "satisfied": 15,
+    "unavailable": 39,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 39,
+   "checkpoints_without_reuse_field": 39,
+   "collection": "Task05_Prostate",
+   "coverage_obligation_counts": "satisfied: 52; violated: 5",
+   "engine": "pyradiomics",
+   "level": "engine x workflow",
+   "observed_checkpoints": 96,
+   "plan_set": "E2e_prostate",
+   "reuse_obligation_counts": "blocked: 47; requires_reextraction: 10",
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 8,
+    "satisfied": 44,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 0,
+   "checkpoints_without_reuse_field": 0,
+   "collection": "Task05_Prostate",
+   "coverage_obligation_counts": "satisfied: 52",
+   "engine": "mirp",
+   "level": "engine x workflow",
+   "observed_checkpoints": 52,
+   "plan_set": "E2e_prostate",
+   "reuse_obligation_counts": "blocked: 8; requires_reextraction: 44",
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "identity_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 36,
+    "satisfied": 16,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 0,
+   "checkpoints_without_reuse_field": 0,
+   "collection": "Task05_Prostate",
+   "coverage_obligation_counts": "satisfied: 52",
+   "engine": "mirp",
+   "level": "engine x workflow",
+   "observed_checkpoints": 52,
+   "plan_set": "E2e_prostate",
+   "reuse_obligation_counts": "blocked: 36; requires_reextraction: 16",
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 12,
+    "satisfied": 40,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 0,
+   "checkpoints_without_reuse_field": 0,
+   "collection": "Task05_Prostate",
+   "coverage_obligation_counts": "satisfied: 52",
+   "engine": "mirp",
+   "level": "engine x workflow",
+   "observed_checkpoints": 52,
+   "plan_set": "E2e_prostate",
+   "reuse_obligation_counts": "blocked: 12; requires_reextraction: 40",
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 72,
+    "unavailable": 3,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 3,
+   "checkpoints_without_reuse_field": 3,
+   "collection": "Task05_Prostate",
+   "coverage_obligation_counts": "satisfied: 72",
+   "engine": "pyradiomics",
+   "level": "engine x workflow",
+   "observed_checkpoints": 75,
+   "plan_set": "E2e_prostate",
+   "reuse_obligation_counts": "requires_reextraction: 72",
+   "roi_label": 2,
+   "status_label": null,
+   "workflow": "identity_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 38,
+    "satisfied": 15,
+    "unavailable": 37,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 37,
+   "checkpoints_without_reuse_field": 37,
+   "collection": "Task05_Prostate",
+   "coverage_obligation_counts": "satisfied: 50; violated: 3",
+   "engine": "pyradiomics",
+   "level": "engine x workflow",
+   "observed_checkpoints": 90,
+   "plan_set": "E2e_prostate",
+   "reuse_obligation_counts": "blocked: 41; requires_reextraction: 12",
+   "roi_label": 2,
+   "status_label": null,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 38,
+    "satisfied": 15,
+    "unavailable": 37,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 37,
+   "checkpoints_without_reuse_field": 37,
+   "collection": "Task05_Prostate",
+   "coverage_obligation_counts": "satisfied: 49; violated: 4",
+   "engine": "pyradiomics",
+   "level": "engine x workflow",
+   "observed_checkpoints": 90,
+   "plan_set": "E2e_prostate",
+   "reuse_obligation_counts": "blocked: 42; requires_reextraction: 11",
+   "roi_label": 2,
+   "status_label": null,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 18,
+    "satisfied": 30,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 0,
+   "checkpoints_without_reuse_field": 0,
+   "collection": "Task05_Prostate",
+   "coverage_obligation_counts": "satisfied: 48",
+   "engine": "mirp",
+   "level": "engine x workflow",
+   "observed_checkpoints": 48,
+   "plan_set": "E2e_prostate",
+   "reuse_obligation_counts": "blocked: 18; requires_reextraction: 30",
+   "roi_label": 2,
+   "status_label": null,
+   "workflow": "identity_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 34,
+    "satisfied": 14,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 0,
+   "checkpoints_without_reuse_field": 0,
+   "collection": "Task05_Prostate",
+   "coverage_obligation_counts": "satisfied: 48",
+   "engine": "mirp",
+   "level": "engine x workflow",
+   "observed_checkpoints": 48,
+   "plan_set": "E2e_prostate",
+   "reuse_obligation_counts": "blocked: 34; requires_reextraction: 14",
+   "roi_label": 2,
+   "status_label": null,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 12,
+    "satisfied": 36,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 0,
+   "checkpoints_without_reuse_field": 0,
+   "collection": "Task05_Prostate",
+   "coverage_obligation_counts": "satisfied: 48",
+   "engine": "mirp",
+   "level": "engine x workflow",
+   "observed_checkpoints": 48,
+   "plan_set": "E2e_prostate",
+   "reuse_obligation_counts": "blocked: 12; requires_reextraction: 36",
+   "roi_label": 2,
+   "status_label": null,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 95,
+    "satisfied": 187,
+    "unavailable": 78,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 48,
+   "checkpoints_without_reuse_field": 48,
+   "collection": "Task04_Hippocampus",
+   "coverage_obligation_counts": "indeterminate: 19; satisfied: 291; violated: 2",
+   "engine": null,
+   "level": "collection",
+   "observed_checkpoints": 360,
+   "plan_set": "E2e_hippocampus",
+   "reuse_obligation_counts": "blocked: 136; requires_reextraction: 176",
+   "roi_label": 1,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": null
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 89,
+    "satisfied": 193,
+    "unavailable": 78,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 48,
+   "checkpoints_without_reuse_field": 48,
+   "collection": "Task04_Hippocampus",
+   "coverage_obligation_counts": "indeterminate: 15; satisfied: 291; violated: 6",
+   "engine": null,
+   "level": "collection",
+   "observed_checkpoints": 360,
+   "plan_set": "E2e_hippocampus",
+   "reuse_obligation_counts": "blocked: 128; requires_reextraction: 184",
+   "roi_label": 2,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": null
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 140,
+    "satisfied": 208,
+    "unavailable": 81,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 81,
+   "checkpoints_without_reuse_field": 81,
+   "collection": "Task05_Prostate",
+   "coverage_obligation_counts": "satisfied: 338; violated: 10",
+   "engine": null,
+   "level": "collection",
+   "observed_checkpoints": 429,
+   "plan_set": "E2e_prostate",
+   "reuse_obligation_counts": "blocked: 150; requires_reextraction: 198",
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": null
+  },
+  {
+   "checkpoint_outcomes": {
+    "indeterminate": 140,
+    "satisfied": 182,
+    "unavailable": 77,
+    "violated": 0
+   },
+   "checkpoints_without_coverage_field": 77,
+   "checkpoints_without_reuse_field": 77,
+   "collection": "Task05_Prostate",
+   "coverage_obligation_counts": "satisfied: 315; violated: 7",
+   "engine": null,
+   "level": "collection",
+   "observed_checkpoints": 399,
+   "plan_set": "E2e_prostate",
+   "reuse_obligation_counts": "blocked: 147; requires_reextraction: 175",
+   "roi_label": 2,
+   "status_label": null,
+   "workflow": null
+  }
+ ],
+ "protocol_section": "7.6",
+ "rows": [
+  {
+   "attempted_pairs": 24,
+   "checkpoint_count": 72,
+   "checkpoint_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 72,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "collection": "Task04_Hippocampus",
+   "complete_planned": "24/24",
+   "completed_pairs": 24,
+   "coverage_field_absent": 0,
+   "e2p_agreement": "18/18",
+   "engine": "pyradiomics",
+   "exact_complete": "24/24",
+   "exact_preservation_pairs": 24,
+   "failed_recorded_pairs": 0,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "not_attempted": 0,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 24,
+   "native_planned_pairs": 24,
+   "not_completed": 0,
+   "not_completed_reasons": {},
+   "not_native_planned_pairs": 0,
+   "plan_set": "E2e_hippocampus",
+   "prepared_volume_slots": 24,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 24,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "satisfied": 72
+   },
+   "reported_reuse_obligations": {
+    "requires_reextraction": 72
+   },
+   "reuse_field_absent": 0,
+   "roi_label": 1,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 24,
+   "slots_by_attempt": {
+    "first": 24
+   },
+   "source_eligible_volume_slots": 24,
+   "source_or_preparation_outcomes": {
+    "input_ready": 24
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "24/0/0/0",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "unstarted_pairs": 0,
+   "workflow": "identity_mr"
+  },
+  {
+   "attempted_pairs": 24,
+   "checkpoint_count": 72,
+   "checkpoint_outcomes": {
+    "indeterminate": 27,
+    "satisfied": 27,
+    "unavailable": 18,
+    "violated": 0
+   },
+   "collection": "Task04_Hippocampus",
+   "complete_planned": "24/24",
+   "completed_pairs": 24,
+   "coverage_field_absent": 0,
+   "e2p_agreement": "18/18",
+   "engine": "pyradiomics",
+   "exact_complete": "24/24",
+   "exact_preservation_pairs": 24,
+   "failed_recorded_pairs": 0,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "not_attempted": 0,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 24,
+   "native_planned_pairs": 24,
+   "not_completed": 0,
+   "not_completed_reasons": {},
+   "not_native_planned_pairs": 0,
+   "plan_set": "E2e_hippocampus",
+   "prepared_volume_slots": 24,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 10,
+    "satisfied": 8,
+    "unavailable": 6,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "indeterminate": 19,
+    "satisfied": 51,
+    "violated": 2
+   },
+   "reported_reuse_obligations": {
+    "blocked": 56,
+    "requires_reextraction": 16
+   },
+   "reuse_field_absent": 0,
+   "roi_label": 1,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 24,
+   "slots_by_attempt": {
+    "first": 24
+   },
+   "source_eligible_volume_slots": 24,
+   "source_or_preparation_outcomes": {
+    "input_ready": 24
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "8/0/10/6",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "unstarted_pairs": 0,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "attempted_pairs": 24,
+   "checkpoint_count": 72,
+   "checkpoint_outcomes": {
+    "indeterminate": 36,
+    "satisfied": 0,
+    "unavailable": 36,
+    "violated": 0
+   },
+   "collection": "Task04_Hippocampus",
+   "complete_planned": "24/24",
+   "completed_pairs": 24,
+   "coverage_field_absent": 24,
+   "e2p_agreement": "24/24",
+   "engine": "pyradiomics",
+   "exact_complete": "24/24",
+   "exact_preservation_pairs": 24,
+   "failed_recorded_pairs": 0,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "not_attempted": 0,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 24,
+   "native_planned_pairs": 24,
+   "not_completed": 0,
+   "not_completed_reasons": {},
+   "not_native_planned_pairs": 0,
+   "plan_set": "E2e_hippocampus",
+   "prepared_volume_slots": 24,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 0,
+    "unavailable": 24,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "satisfied": 48
+   },
+   "reported_reuse_obligations": {
+    "blocked": 48
+   },
+   "reuse_field_absent": 24,
+   "roi_label": 1,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 24,
+   "slots_by_attempt": {
+    "first": 24
+   },
+   "source_eligible_volume_slots": 24,
+   "source_or_preparation_outcomes": {
+    "input_ready": 24
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "0/0/0/24",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "unstarted_pairs": 0,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "attempted_pairs": 24,
+   "checkpoint_count": 48,
+   "checkpoint_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 48,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "collection": "Task04_Hippocampus",
+   "complete_planned": "24/24",
+   "completed_pairs": 24,
+   "coverage_field_absent": 0,
+   "e2p_agreement": "18/18",
+   "engine": "mirp",
+   "exact_complete": "24/24",
+   "exact_preservation_pairs": 24,
+   "failed_recorded_pairs": 0,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "not_attempted": 0,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 24,
+   "native_planned_pairs": 24,
+   "not_completed": 0,
+   "not_completed_reasons": {},
+   "not_native_planned_pairs": 0,
+   "plan_set": "E2e_hippocampus",
+   "prepared_volume_slots": 24,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 24,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "satisfied": 48
+   },
+   "reported_reuse_obligations": {
+    "requires_reextraction": 48
+   },
+   "reuse_field_absent": 0,
+   "roi_label": 1,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 24,
+   "slots_by_attempt": {
+    "first": 24
+   },
+   "source_eligible_volume_slots": 24,
+   "source_or_preparation_outcomes": {
+    "input_ready": 24
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "24/0/0/0",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "unstarted_pairs": 0,
+   "workflow": "identity_mr"
+  },
+  {
+   "attempted_pairs": 24,
+   "checkpoint_count": 48,
+   "checkpoint_outcomes": {
+    "indeterminate": 24,
+    "satisfied": 12,
+    "unavailable": 12,
+    "violated": 0
+   },
+   "collection": "Task04_Hippocampus",
+   "complete_planned": "24/24",
+   "completed_pairs": 24,
+   "coverage_field_absent": 12,
+   "e2p_agreement": "24/24",
+   "engine": "mirp",
+   "exact_complete": "24/24",
+   "exact_preservation_pairs": 24,
+   "failed_recorded_pairs": 0,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "not_attempted": 0,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 24,
+   "native_planned_pairs": 24,
+   "not_completed": 0,
+   "not_completed_reasons": {},
+   "not_native_planned_pairs": 0,
+   "plan_set": "E2e_hippocampus",
+   "prepared_volume_slots": 24,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 12,
+    "satisfied": 6,
+    "unavailable": 6,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "satisfied": 36
+   },
+   "reported_reuse_obligations": {
+    "blocked": 24,
+    "requires_reextraction": 12
+   },
+   "reuse_field_absent": 12,
+   "roi_label": 1,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 24,
+   "slots_by_attempt": {
+    "first": 24
+   },
+   "source_eligible_volume_slots": 24,
+   "source_or_preparation_outcomes": {
+    "input_ready": 24
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "6/0/12/6",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "unstarted_pairs": 0,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "attempted_pairs": 24,
+   "checkpoint_count": 48,
+   "checkpoint_outcomes": {
+    "indeterminate": 8,
+    "satisfied": 28,
+    "unavailable": 12,
+    "violated": 0
+   },
+   "collection": "Task04_Hippocampus",
+   "complete_planned": "24/24",
+   "completed_pairs": 24,
+   "coverage_field_absent": 12,
+   "e2p_agreement": "24/24",
+   "engine": "mirp",
+   "exact_complete": "24/24",
+   "exact_preservation_pairs": 24,
+   "failed_recorded_pairs": 0,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "not_attempted": 0,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 24,
+   "native_planned_pairs": 24,
+   "not_completed": 0,
+   "not_completed_reasons": {},
+   "not_native_planned_pairs": 0,
+   "plan_set": "E2e_hippocampus",
+   "prepared_volume_slots": 24,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 4,
+    "satisfied": 14,
+    "unavailable": 6,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "satisfied": 36
+   },
+   "reported_reuse_obligations": {
+    "blocked": 8,
+    "requires_reextraction": 28
+   },
+   "reuse_field_absent": 12,
+   "roi_label": 1,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 24,
+   "slots_by_attempt": {
+    "first": 24
+   },
+   "source_eligible_volume_slots": 24,
+   "source_or_preparation_outcomes": {
+    "input_ready": 24
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "14/0/4/6",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "unstarted_pairs": 0,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "attempted_pairs": 24,
+   "checkpoint_count": 72,
+   "checkpoint_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 72,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "collection": "Task04_Hippocampus",
+   "complete_planned": "24/24",
+   "completed_pairs": 24,
+   "coverage_field_absent": 0,
+   "e2p_agreement": "18/18",
+   "engine": "pyradiomics",
+   "exact_complete": "24/24",
+   "exact_preservation_pairs": 24,
+   "failed_recorded_pairs": 0,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "not_attempted": 0,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 24,
+   "native_planned_pairs": 24,
+   "not_completed": 0,
+   "not_completed_reasons": {},
+   "not_native_planned_pairs": 0,
+   "plan_set": "E2e_hippocampus",
+   "prepared_volume_slots": 24,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 24,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "satisfied": 72
+   },
+   "reported_reuse_obligations": {
+    "requires_reextraction": 72
+   },
+   "reuse_field_absent": 0,
+   "roi_label": 2,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 24,
+   "slots_by_attempt": {
+    "first": 24
+   },
+   "source_eligible_volume_slots": 24,
+   "source_or_preparation_outcomes": {
+    "input_ready": 24
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "24/0/0/0",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "unstarted_pairs": 0,
+   "workflow": "identity_mr"
+  },
+  {
+   "attempted_pairs": 24,
+   "checkpoint_count": 72,
+   "checkpoint_outcomes": {
+    "indeterminate": 21,
+    "satisfied": 33,
+    "unavailable": 18,
+    "violated": 0
+   },
+   "collection": "Task04_Hippocampus",
+   "complete_planned": "24/24",
+   "completed_pairs": 24,
+   "coverage_field_absent": 0,
+   "e2p_agreement": "18/18",
+   "engine": "pyradiomics",
+   "exact_complete": "24/24",
+   "exact_preservation_pairs": 24,
+   "failed_recorded_pairs": 0,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "not_attempted": 0,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 24,
+   "native_planned_pairs": 24,
+   "not_completed": 0,
+   "not_completed_reasons": {},
+   "not_native_planned_pairs": 0,
+   "plan_set": "E2e_hippocampus",
+   "prepared_volume_slots": 24,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 7,
+    "satisfied": 11,
+    "unavailable": 6,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "indeterminate": 15,
+    "satisfied": 51,
+    "violated": 6
+   },
+   "reported_reuse_obligations": {
+    "blocked": 48,
+    "requires_reextraction": 24
+   },
+   "reuse_field_absent": 0,
+   "roi_label": 2,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 24,
+   "slots_by_attempt": {
+    "first": 24
+   },
+   "source_eligible_volume_slots": 24,
+   "source_or_preparation_outcomes": {
+    "input_ready": 24
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "11/0/7/6",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "unstarted_pairs": 0,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "attempted_pairs": 24,
+   "checkpoint_count": 72,
+   "checkpoint_outcomes": {
+    "indeterminate": 36,
+    "satisfied": 0,
+    "unavailable": 36,
+    "violated": 0
+   },
+   "collection": "Task04_Hippocampus",
+   "complete_planned": "24/24",
+   "completed_pairs": 24,
+   "coverage_field_absent": 24,
+   "e2p_agreement": "24/24",
+   "engine": "pyradiomics",
+   "exact_complete": "24/24",
+   "exact_preservation_pairs": 24,
+   "failed_recorded_pairs": 0,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "not_attempted": 0,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 24,
+   "native_planned_pairs": 24,
+   "not_completed": 0,
+   "not_completed_reasons": {},
+   "not_native_planned_pairs": 0,
+   "plan_set": "E2e_hippocampus",
+   "prepared_volume_slots": 24,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 0,
+    "unavailable": 24,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "satisfied": 48
+   },
+   "reported_reuse_obligations": {
+    "blocked": 48
+   },
+   "reuse_field_absent": 24,
+   "roi_label": 2,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 24,
+   "slots_by_attempt": {
+    "first": 24
+   },
+   "source_eligible_volume_slots": 24,
+   "source_or_preparation_outcomes": {
+    "input_ready": 24
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "0/0/0/24",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "unstarted_pairs": 0,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "attempted_pairs": 24,
+   "checkpoint_count": 48,
+   "checkpoint_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 48,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "collection": "Task04_Hippocampus",
+   "complete_planned": "24/24",
+   "completed_pairs": 24,
+   "coverage_field_absent": 0,
+   "e2p_agreement": "18/18",
+   "engine": "mirp",
+   "exact_complete": "24/24",
+   "exact_preservation_pairs": 24,
+   "failed_recorded_pairs": 0,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "not_attempted": 0,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 24,
+   "native_planned_pairs": 24,
+   "not_completed": 0,
+   "not_completed_reasons": {},
+   "not_native_planned_pairs": 0,
+   "plan_set": "E2e_hippocampus",
+   "prepared_volume_slots": 24,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 24,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "satisfied": 48
+   },
+   "reported_reuse_obligations": {
+    "requires_reextraction": 48
+   },
+   "reuse_field_absent": 0,
+   "roi_label": 2,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 24,
+   "slots_by_attempt": {
+    "first": 24
+   },
+   "source_eligible_volume_slots": 24,
+   "source_or_preparation_outcomes": {
+    "input_ready": 24
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "24/0/0/0",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "unstarted_pairs": 0,
+   "workflow": "identity_mr"
+  },
+  {
+   "attempted_pairs": 24,
+   "checkpoint_count": 48,
+   "checkpoint_outcomes": {
+    "indeterminate": 24,
+    "satisfied": 12,
+    "unavailable": 12,
+    "violated": 0
+   },
+   "collection": "Task04_Hippocampus",
+   "complete_planned": "24/24",
+   "completed_pairs": 24,
+   "coverage_field_absent": 12,
+   "e2p_agreement": "24/24",
+   "engine": "mirp",
+   "exact_complete": "24/24",
+   "exact_preservation_pairs": 24,
+   "failed_recorded_pairs": 0,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "not_attempted": 0,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 24,
+   "native_planned_pairs": 24,
+   "not_completed": 0,
+   "not_completed_reasons": {},
+   "not_native_planned_pairs": 0,
+   "plan_set": "E2e_hippocampus",
+   "prepared_volume_slots": 24,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 12,
+    "satisfied": 6,
+    "unavailable": 6,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "satisfied": 36
+   },
+   "reported_reuse_obligations": {
+    "blocked": 24,
+    "requires_reextraction": 12
+   },
+   "reuse_field_absent": 12,
+   "roi_label": 2,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 24,
+   "slots_by_attempt": {
+    "first": 24
+   },
+   "source_eligible_volume_slots": 24,
+   "source_or_preparation_outcomes": {
+    "input_ready": 24
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "6/0/12/6",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "unstarted_pairs": 0,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "attempted_pairs": 24,
+   "checkpoint_count": 48,
+   "checkpoint_outcomes": {
+    "indeterminate": 8,
+    "satisfied": 28,
+    "unavailable": 12,
+    "violated": 0
+   },
+   "collection": "Task04_Hippocampus",
+   "complete_planned": "24/24",
+   "completed_pairs": 24,
+   "coverage_field_absent": 12,
+   "e2p_agreement": "24/24",
+   "engine": "mirp",
+   "exact_complete": "24/24",
+   "exact_preservation_pairs": 24,
+   "failed_recorded_pairs": 0,
+   "final_states": {
+    "completed": 24,
+    "failed": 0,
+    "not_attempted": 0,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 24,
+   "native_planned_pairs": 24,
+   "not_completed": 0,
+   "not_completed_reasons": {},
+   "not_native_planned_pairs": 0,
+   "plan_set": "E2e_hippocampus",
+   "prepared_volume_slots": 24,
+   "recorded_pairs": 24,
+   "relationship_outcomes": {
+    "indeterminate": 4,
+    "satisfied": 14,
+    "unavailable": 6,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "satisfied": 36
+   },
+   "reported_reuse_obligations": {
+    "blocked": 8,
+    "requires_reextraction": 28
+   },
+   "reuse_field_absent": 12,
+   "roi_label": 2,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 24,
+   "slots_by_attempt": {
+    "first": 24
+   },
+   "source_eligible_volume_slots": 24,
+   "source_or_preparation_outcomes": {
+    "input_ready": 24
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "14/0/4/6",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "unstarted_pairs": 0,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "attempted_pairs": 32,
+   "checkpoint_count": 81,
+   "checkpoint_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 78,
+    "unavailable": 3,
+    "violated": 0
+   },
+   "collection": "Task05_Prostate",
+   "complete_planned": "27/32",
+   "completed_pairs": 27,
+   "coverage_field_absent": 3,
+   "e2p_agreement": "27/27",
+   "engine": "pyradiomics",
+   "exact_complete": "27/27",
+   "exact_preservation_pairs": 27,
+   "failed_recorded_pairs": 5,
+   "final_states": {
+    "completed": 27,
+    "failed": 5,
+    "not_attempted": 0,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 32,
+   "native_planned_pairs": 32,
+   "not_completed": 5,
+   "not_completed_reasons": {
+    "failed (coverage_pair_incomplete)": 5
+   },
+   "not_native_planned_pairs": 0,
+   "plan_set": "E2e_prostate",
+   "prepared_volume_slots": 32,
+   "recorded_pairs": 32,
+   "relationship_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 26,
+    "unavailable": 1,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "satisfied": 78
+   },
+   "reported_reuse_obligations": {
+    "requires_reextraction": 78
+   },
+   "reuse_field_absent": 3,
+   "roi_label": 1,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 32,
+   "slots_by_attempt": {
+    "first": 32
+   },
+   "source_eligible_volume_slots": 32,
+   "source_or_preparation_outcomes": {
+    "input_ready": 32
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "26/0/0/1",
+   "status_label": null,
+   "unstarted_pairs": 0,
+   "workflow": "identity_mr"
+  },
+  {
+   "attempted_pairs": 32,
+   "checkpoint_count": 96,
+   "checkpoint_outcomes": {
+    "indeterminate": 42,
+    "satisfied": 15,
+    "unavailable": 39,
+    "violated": 0
+   },
+   "collection": "Task05_Prostate",
+   "complete_planned": "32/32",
+   "completed_pairs": 32,
+   "coverage_field_absent": 39,
+   "e2p_agreement": "32/32",
+   "engine": "pyradiomics",
+   "exact_complete": "32/32",
+   "exact_preservation_pairs": 32,
+   "failed_recorded_pairs": 0,
+   "final_states": {
+    "completed": 32,
+    "failed": 0,
+    "not_attempted": 0,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 32,
+   "native_planned_pairs": 32,
+   "not_completed": 0,
+   "not_completed_reasons": {},
+   "not_native_planned_pairs": 0,
+   "plan_set": "E2e_prostate",
+   "prepared_volume_slots": 32,
+   "recorded_pairs": 32,
+   "relationship_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 5,
+    "unavailable": 27,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "satisfied": 52,
+    "violated": 5
+   },
+   "reported_reuse_obligations": {
+    "blocked": 47,
+    "requires_reextraction": 10
+   },
+   "reuse_field_absent": 39,
+   "roi_label": 1,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 32,
+   "slots_by_attempt": {
+    "first": 32
+   },
+   "source_eligible_volume_slots": 32,
+   "source_or_preparation_outcomes": {
+    "input_ready": 32
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "5/0/0/27",
+   "status_label": null,
+   "unstarted_pairs": 0,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "attempted_pairs": 32,
+   "checkpoint_count": 96,
+   "checkpoint_outcomes": {
+    "indeterminate": 42,
+    "satisfied": 15,
+    "unavailable": 39,
+    "violated": 0
+   },
+   "collection": "Task05_Prostate",
+   "complete_planned": "32/32",
+   "completed_pairs": 32,
+   "coverage_field_absent": 39,
+   "e2p_agreement": "32/32",
+   "engine": "pyradiomics",
+   "exact_complete": "32/32",
+   "exact_preservation_pairs": 32,
+   "failed_recorded_pairs": 0,
+   "final_states": {
+    "completed": 32,
+    "failed": 0,
+    "not_attempted": 0,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 32,
+   "native_planned_pairs": 32,
+   "not_completed": 0,
+   "not_completed_reasons": {},
+   "not_native_planned_pairs": 0,
+   "plan_set": "E2e_prostate",
+   "prepared_volume_slots": 32,
+   "recorded_pairs": 32,
+   "relationship_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 5,
+    "unavailable": 27,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "satisfied": 52,
+    "violated": 5
+   },
+   "reported_reuse_obligations": {
+    "blocked": 47,
+    "requires_reextraction": 10
+   },
+   "reuse_field_absent": 39,
+   "roi_label": 1,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 32,
+   "slots_by_attempt": {
+    "first": 32
+   },
+   "source_eligible_volume_slots": 32,
+   "source_or_preparation_outcomes": {
+    "input_ready": 32
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "5/0/0/27",
+   "status_label": null,
+   "unstarted_pairs": 0,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "attempted_pairs": 32,
+   "checkpoint_count": 52,
+   "checkpoint_outcomes": {
+    "indeterminate": 8,
+    "satisfied": 44,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "collection": "Task05_Prostate",
+   "complete_planned": "26/32",
+   "completed_pairs": 26,
+   "coverage_field_absent": 0,
+   "e2p_agreement": "26/26",
+   "engine": "mirp",
+   "exact_complete": "26/26",
+   "exact_preservation_pairs": 26,
+   "failed_recorded_pairs": 6,
+   "final_states": {
+    "completed": 26,
+    "failed": 6,
+    "not_attempted": 0,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 32,
+   "native_planned_pairs": 32,
+   "not_completed": 6,
+   "not_completed_reasons": {
+    "failed (benchmark_worker_failed)": 6
+   },
+   "not_native_planned_pairs": 0,
+   "plan_set": "E2e_prostate",
+   "prepared_volume_slots": 32,
+   "recorded_pairs": 32,
+   "relationship_outcomes": {
+    "indeterminate": 4,
+    "satisfied": 22,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "satisfied": 52
+   },
+   "reported_reuse_obligations": {
+    "blocked": 8,
+    "requires_reextraction": 44
+   },
+   "reuse_field_absent": 0,
+   "roi_label": 1,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 32,
+   "slots_by_attempt": {
+    "first": 32
+   },
+   "source_eligible_volume_slots": 32,
+   "source_or_preparation_outcomes": {
+    "input_ready": 32
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "22/0/4/0",
+   "status_label": null,
+   "unstarted_pairs": 0,
+   "workflow": "identity_mr"
+  },
+  {
+   "attempted_pairs": 32,
+   "checkpoint_count": 52,
+   "checkpoint_outcomes": {
+    "indeterminate": 36,
+    "satisfied": 16,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "collection": "Task05_Prostate",
+   "complete_planned": "26/32",
+   "completed_pairs": 26,
+   "coverage_field_absent": 0,
+   "e2p_agreement": "26/26",
+   "engine": "mirp",
+   "exact_complete": "26/26",
+   "exact_preservation_pairs": 26,
+   "failed_recorded_pairs": 6,
+   "final_states": {
+    "completed": 26,
+    "failed": 6,
+    "not_attempted": 0,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 32,
+   "native_planned_pairs": 32,
+   "not_completed": 6,
+   "not_completed_reasons": {
+    "failed (benchmark_worker_failed)": 6
+   },
+   "not_native_planned_pairs": 0,
+   "plan_set": "E2e_prostate",
+   "prepared_volume_slots": 32,
+   "recorded_pairs": 32,
+   "relationship_outcomes": {
+    "indeterminate": 18,
+    "satisfied": 8,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "satisfied": 52
+   },
+   "reported_reuse_obligations": {
+    "blocked": 36,
+    "requires_reextraction": 16
+   },
+   "reuse_field_absent": 0,
+   "roi_label": 1,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 32,
+   "slots_by_attempt": {
+    "first": 32
+   },
+   "source_eligible_volume_slots": 32,
+   "source_or_preparation_outcomes": {
+    "input_ready": 32
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "8/0/18/0",
+   "status_label": null,
+   "unstarted_pairs": 0,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "attempted_pairs": 32,
+   "checkpoint_count": 52,
+   "checkpoint_outcomes": {
+    "indeterminate": 12,
+    "satisfied": 40,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "collection": "Task05_Prostate",
+   "complete_planned": "26/32",
+   "completed_pairs": 26,
+   "coverage_field_absent": 0,
+   "e2p_agreement": "26/26",
+   "engine": "mirp",
+   "exact_complete": "26/26",
+   "exact_preservation_pairs": 26,
+   "failed_recorded_pairs": 6,
+   "final_states": {
+    "completed": 26,
+    "failed": 6,
+    "not_attempted": 0,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 32,
+   "native_planned_pairs": 32,
+   "not_completed": 6,
+   "not_completed_reasons": {
+    "failed (benchmark_worker_failed)": 6
+   },
+   "not_native_planned_pairs": 0,
+   "plan_set": "E2e_prostate",
+   "prepared_volume_slots": 32,
+   "recorded_pairs": 32,
+   "relationship_outcomes": {
+    "indeterminate": 6,
+    "satisfied": 20,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "satisfied": 52
+   },
+   "reported_reuse_obligations": {
+    "blocked": 12,
+    "requires_reextraction": 40
+   },
+   "reuse_field_absent": 0,
+   "roi_label": 1,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 32,
+   "slots_by_attempt": {
+    "first": 32
+   },
+   "source_eligible_volume_slots": 32,
+   "source_or_preparation_outcomes": {
+    "input_ready": 32
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "20/0/6/0",
+   "status_label": null,
+   "unstarted_pairs": 0,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "attempted_pairs": 30,
+   "checkpoint_count": 75,
+   "checkpoint_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 72,
+    "unavailable": 3,
+    "violated": 0
+   },
+   "collection": "Task05_Prostate",
+   "complete_planned": "25/32",
+   "completed_pairs": 25,
+   "coverage_field_absent": 3,
+   "e2p_agreement": "25/25",
+   "engine": "pyradiomics",
+   "exact_complete": "25/25",
+   "exact_preservation_pairs": 25,
+   "failed_recorded_pairs": 5,
+   "final_states": {
+    "completed": 25,
+    "failed": 5,
+    "not_attempted": 2,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 32,
+   "native_planned_pairs": 30,
+   "not_completed": 7,
+   "not_completed_reasons": {
+    "failed (coverage_pair_incomplete)": 5,
+    "not_attempted (mask:foreground_fewer_than_8_voxels)": 2
+   },
+   "not_native_planned_pairs": 2,
+   "plan_set": "E2e_prostate",
+   "prepared_volume_slots": 30,
+   "recorded_pairs": 30,
+   "relationship_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 24,
+    "unavailable": 1,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "satisfied": 72
+   },
+   "reported_reuse_obligations": {
+    "requires_reextraction": 72
+   },
+   "reuse_field_absent": 3,
+   "roi_label": 2,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 32,
+   "slots_by_attempt": {
+    "first": 30,
+    "none": 2
+   },
+   "source_eligible_volume_slots": 32,
+   "source_or_preparation_outcomes": {
+    "input_ready": 30,
+    "label_ineligible": 2
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "24/0/0/1",
+   "status_label": null,
+   "unstarted_pairs": 0,
+   "workflow": "identity_mr"
+  },
+  {
+   "attempted_pairs": 30,
+   "checkpoint_count": 90,
+   "checkpoint_outcomes": {
+    "indeterminate": 38,
+    "satisfied": 15,
+    "unavailable": 37,
+    "violated": 0
+   },
+   "collection": "Task05_Prostate",
+   "complete_planned": "30/32",
+   "completed_pairs": 30,
+   "coverage_field_absent": 37,
+   "e2p_agreement": "30/30",
+   "engine": "pyradiomics",
+   "exact_complete": "30/30",
+   "exact_preservation_pairs": 30,
+   "failed_recorded_pairs": 0,
+   "final_states": {
+    "completed": 30,
+    "failed": 0,
+    "not_attempted": 2,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 32,
+   "native_planned_pairs": 30,
+   "not_completed": 2,
+   "not_completed_reasons": {
+    "not_attempted (mask:foreground_fewer_than_8_voxels)": 2
+   },
+   "not_native_planned_pairs": 2,
+   "plan_set": "E2e_prostate",
+   "prepared_volume_slots": 30,
+   "recorded_pairs": 30,
+   "relationship_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 5,
+    "unavailable": 25,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "satisfied": 50,
+    "violated": 3
+   },
+   "reported_reuse_obligations": {
+    "blocked": 41,
+    "requires_reextraction": 12
+   },
+   "reuse_field_absent": 37,
+   "roi_label": 2,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 32,
+   "slots_by_attempt": {
+    "first": 30,
+    "none": 2
+   },
+   "source_eligible_volume_slots": 32,
+   "source_or_preparation_outcomes": {
+    "input_ready": 30,
+    "label_ineligible": 2
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "5/0/0/25",
+   "status_label": null,
+   "unstarted_pairs": 0,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "attempted_pairs": 30,
+   "checkpoint_count": 90,
+   "checkpoint_outcomes": {
+    "indeterminate": 38,
+    "satisfied": 15,
+    "unavailable": 37,
+    "violated": 0
+   },
+   "collection": "Task05_Prostate",
+   "complete_planned": "30/32",
+   "completed_pairs": 30,
+   "coverage_field_absent": 37,
+   "e2p_agreement": "30/30",
+   "engine": "pyradiomics",
+   "exact_complete": "30/30",
+   "exact_preservation_pairs": 30,
+   "failed_recorded_pairs": 0,
+   "final_states": {
+    "completed": 30,
+    "failed": 0,
+    "not_attempted": 2,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 32,
+   "native_planned_pairs": 30,
+   "not_completed": 2,
+   "not_completed_reasons": {
+    "not_attempted (mask:foreground_fewer_than_8_voxels)": 2
+   },
+   "not_native_planned_pairs": 2,
+   "plan_set": "E2e_prostate",
+   "prepared_volume_slots": 30,
+   "recorded_pairs": 30,
+   "relationship_outcomes": {
+    "indeterminate": 0,
+    "satisfied": 5,
+    "unavailable": 25,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "satisfied": 49,
+    "violated": 4
+   },
+   "reported_reuse_obligations": {
+    "blocked": 42,
+    "requires_reextraction": 11
+   },
+   "reuse_field_absent": 37,
+   "roi_label": 2,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 32,
+   "slots_by_attempt": {
+    "first": 30,
+    "none": 2
+   },
+   "source_eligible_volume_slots": 32,
+   "source_or_preparation_outcomes": {
+    "input_ready": 30,
+    "label_ineligible": 2
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "5/0/0/25",
+   "status_label": null,
+   "unstarted_pairs": 0,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "attempted_pairs": 30,
+   "checkpoint_count": 48,
+   "checkpoint_outcomes": {
+    "indeterminate": 18,
+    "satisfied": 30,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "collection": "Task05_Prostate",
+   "complete_planned": "24/32",
+   "completed_pairs": 24,
+   "coverage_field_absent": 0,
+   "e2p_agreement": "24/24",
+   "engine": "mirp",
+   "exact_complete": "24/24",
+   "exact_preservation_pairs": 24,
+   "failed_recorded_pairs": 6,
+   "final_states": {
+    "completed": 24,
+    "failed": 6,
+    "not_attempted": 2,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 32,
+   "native_planned_pairs": 30,
+   "not_completed": 8,
+   "not_completed_reasons": {
+    "failed (benchmark_worker_failed)": 6,
+    "not_attempted (mask:foreground_fewer_than_8_voxels)": 2
+   },
+   "not_native_planned_pairs": 2,
+   "plan_set": "E2e_prostate",
+   "prepared_volume_slots": 30,
+   "recorded_pairs": 30,
+   "relationship_outcomes": {
+    "indeterminate": 9,
+    "satisfied": 15,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "satisfied": 48
+   },
+   "reported_reuse_obligations": {
+    "blocked": 18,
+    "requires_reextraction": 30
+   },
+   "reuse_field_absent": 0,
+   "roi_label": 2,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 32,
+   "slots_by_attempt": {
+    "first": 30,
+    "none": 2
+   },
+   "source_eligible_volume_slots": 32,
+   "source_or_preparation_outcomes": {
+    "input_ready": 30,
+    "label_ineligible": 2
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "15/0/9/0",
+   "status_label": null,
+   "unstarted_pairs": 0,
+   "workflow": "identity_mr"
+  },
+  {
+   "attempted_pairs": 30,
+   "checkpoint_count": 48,
+   "checkpoint_outcomes": {
+    "indeterminate": 34,
+    "satisfied": 14,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "collection": "Task05_Prostate",
+   "complete_planned": "24/32",
+   "completed_pairs": 24,
+   "coverage_field_absent": 0,
+   "e2p_agreement": "24/24",
+   "engine": "mirp",
+   "exact_complete": "24/24",
+   "exact_preservation_pairs": 24,
+   "failed_recorded_pairs": 6,
+   "final_states": {
+    "completed": 24,
+    "failed": 6,
+    "not_attempted": 2,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 32,
+   "native_planned_pairs": 30,
+   "not_completed": 8,
+   "not_completed_reasons": {
+    "failed (benchmark_worker_failed)": 6,
+    "not_attempted (mask:foreground_fewer_than_8_voxels)": 2
+   },
+   "not_native_planned_pairs": 2,
+   "plan_set": "E2e_prostate",
+   "prepared_volume_slots": 30,
+   "recorded_pairs": 30,
+   "relationship_outcomes": {
+    "indeterminate": 17,
+    "satisfied": 7,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "satisfied": 48
+   },
+   "reported_reuse_obligations": {
+    "blocked": 34,
+    "requires_reextraction": 14
+   },
+   "reuse_field_absent": 0,
+   "roi_label": 2,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 32,
+   "slots_by_attempt": {
+    "first": 30,
+    "none": 2
+   },
+   "source_eligible_volume_slots": 32,
+   "source_or_preparation_outcomes": {
+    "input_ready": 30,
+    "label_ineligible": 2
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "7/0/17/0",
+   "status_label": null,
+   "unstarted_pairs": 0,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "attempted_pairs": 30,
+   "checkpoint_count": 48,
+   "checkpoint_outcomes": {
+    "indeterminate": 12,
+    "satisfied": 36,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "collection": "Task05_Prostate",
+   "complete_planned": "24/32",
+   "completed_pairs": 24,
+   "coverage_field_absent": 0,
+   "e2p_agreement": "24/24",
+   "engine": "mirp",
+   "exact_complete": "24/24",
+   "exact_preservation_pairs": 24,
+   "failed_recorded_pairs": 6,
+   "final_states": {
+    "completed": 24,
+    "failed": 6,
+    "not_attempted": 2,
+    "not_constructible": 0,
+    "started_without_record": 0,
+    "timeout": 0,
+    "unstarted": 0
+   },
+   "flags": [],
+   "intention_to_evaluate_pairs": 32,
+   "native_planned_pairs": 30,
+   "not_completed": 8,
+   "not_completed_reasons": {
+    "failed (benchmark_worker_failed)": 6,
+    "not_attempted (mask:foreground_fewer_than_8_voxels)": 2
+   },
+   "not_native_planned_pairs": 2,
+   "plan_set": "E2e_prostate",
+   "prepared_volume_slots": 30,
+   "recorded_pairs": 30,
+   "relationship_outcomes": {
+    "indeterminate": 6,
+    "satisfied": 18,
+    "unavailable": 0,
+    "violated": 0
+   },
+   "reported_coverage_obligations": {
+    "satisfied": 48
+   },
+   "reported_reuse_obligations": {
+    "blocked": 12,
+    "requires_reextraction": 36
+   },
+   "reuse_field_absent": 0,
+   "roi_label": 2,
+   "run_interrupted_pairs": 0,
+   "selected_volume_slots": 32,
+   "slots_by_attempt": {
+    "first": 30,
+    "none": 2
+   },
+   "source_eligible_volume_slots": 32,
+   "source_or_preparation_outcomes": {
+    "input_ready": 30,
+    "label_ineligible": 2
+   },
+   "started_without_record_pairs": 0,
+   "states_svIu": "18/0/6/0",
+   "status_label": null,
+   "unstarted_pairs": 0,
+   "workflow": "cubic_2_mr"
+  }
+ ],
+ "sources": [
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_320",
+   "label_eligibility": {
+    "bbox_extent": [
+     18,
+     13,
+     11
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1054
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 1,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_320",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_026",
+   "label_eligibility": {
+    "bbox_extent": [
+     24,
+     17,
+     16
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1863
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 2,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_026",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_257",
+   "label_eligibility": {
+    "bbox_extent": [
+     20,
+     15,
+     13
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1188
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 3,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_257",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_087",
+   "label_eligibility": {
+    "bbox_extent": [
+     19,
+     18,
+     14
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1933
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 4,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_087",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_045",
+   "label_eligibility": {
+    "bbox_extent": [
+     20,
+     15,
+     13
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1246
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 5,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_045",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_166",
+   "label_eligibility": {
+    "bbox_extent": [
+     19,
+     13,
+     13
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1402
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 6,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_166",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_189",
+   "label_eligibility": {
+    "bbox_extent": [
+     21,
+     17,
+     13
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1781
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 7,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_189",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_143",
+   "label_eligibility": {
+    "bbox_extent": [
+     20,
+     13,
+     14
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1193
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 8,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_143",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_052",
+   "label_eligibility": {
+    "bbox_extent": [
+     22,
+     18,
+     16
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1847
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 9,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_052",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_074",
+   "label_eligibility": {
+    "bbox_extent": [
+     19,
+     15,
+     15
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1438
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 10,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_074",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_368",
+   "label_eligibility": {
+    "bbox_extent": [
+     25,
+     20,
+     18
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 2593
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 11,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_368",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_373",
+   "label_eligibility": {
+    "bbox_extent": [
+     24,
+     15,
+     15
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1882
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 12,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_373",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_123",
+   "label_eligibility": {
+    "bbox_extent": [
+     19,
+     18,
+     14
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1712
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 13,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_123",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_019",
+   "label_eligibility": {
+    "bbox_extent": [
+     23,
+     15,
+     15
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1888
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 14,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_019",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_317",
+   "label_eligibility": {
+    "bbox_extent": [
+     21,
+     21,
+     14
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1656
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 15,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_317",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_195",
+   "label_eligibility": {
+    "bbox_extent": [
+     20,
+     19,
+     12
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1831
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 16,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_195",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_180",
+   "label_eligibility": {
+    "bbox_extent": [
+     21,
+     15,
+     13
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1397
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 17,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_180",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_305",
+   "label_eligibility": {
+    "bbox_extent": [
+     22,
+     19,
+     12
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1649
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 18,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_305",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_269",
+   "label_eligibility": {
+    "bbox_extent": [
+     21,
+     17,
+     15
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1725
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 19,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_269",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_298",
+   "label_eligibility": {
+    "bbox_extent": [
+     24,
+     18,
+     14
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1798
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 20,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_298",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_067",
+   "label_eligibility": {
+    "bbox_extent": [
+     21,
+     14,
+     16
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1521
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 21,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_067",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_181",
+   "label_eligibility": {
+    "bbox_extent": [
+     21,
+     16,
+     16
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1963
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 22,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_181",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_340",
+   "label_eligibility": {
+    "bbox_extent": [
+     23,
+     16,
+     15
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1592
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 23,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_340",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_177",
+   "label_eligibility": {
+    "bbox_extent": [
+     18,
+     13,
+     13
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1054
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": 24,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_177",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_320",
+   "label_eligibility": {
+    "bbox_extent": [
+     16,
+     23,
+     21
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1397
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 1,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_320",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_026",
+   "label_eligibility": {
+    "bbox_extent": [
+     22,
+     22,
+     19
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1765
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 2,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_026",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_257",
+   "label_eligibility": {
+    "bbox_extent": [
+     23,
+     25,
+     17
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1675
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 3,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_257",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_087",
+   "label_eligibility": {
+    "bbox_extent": [
+     17,
+     26,
+     19
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1774
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 4,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_087",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_045",
+   "label_eligibility": {
+    "bbox_extent": [
+     25,
+     23,
+     23
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1622
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 5,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_045",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_166",
+   "label_eligibility": {
+    "bbox_extent": [
+     20,
+     24,
+     18
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1625
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 6,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_166",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_189",
+   "label_eligibility": {
+    "bbox_extent": [
+     21,
+     24,
+     17
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1674
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 7,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_189",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_143",
+   "label_eligibility": {
+    "bbox_extent": [
+     15,
+     19,
+     24
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1204
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 8,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_143",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_052",
+   "label_eligibility": {
+    "bbox_extent": [
+     18,
+     23,
+     22
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1514
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 9,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_052",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_074",
+   "label_eligibility": {
+    "bbox_extent": [
+     20,
+     18,
+     23
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1562
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 10,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_074",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_368",
+   "label_eligibility": {
+    "bbox_extent": [
+     23,
+     26,
+     22
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1808
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 11,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_368",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_373",
+   "label_eligibility": {
+    "bbox_extent": [
+     20,
+     24,
+     21
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1807
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 12,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_373",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_123",
+   "label_eligibility": {
+    "bbox_extent": [
+     16,
+     24,
+     20
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1517
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 13,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_123",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_019",
+   "label_eligibility": {
+    "bbox_extent": [
+     19,
+     22,
+     22
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1468
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 14,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_019",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_317",
+   "label_eligibility": {
+    "bbox_extent": [
+     22,
+     21,
+     17
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1629
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 15,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_317",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_195",
+   "label_eligibility": {
+    "bbox_extent": [
+     21,
+     25,
+     15
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1830
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 16,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_195",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_180",
+   "label_eligibility": {
+    "bbox_extent": [
+     19,
+     20,
+     19
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1281
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 17,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_180",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_305",
+   "label_eligibility": {
+    "bbox_extent": [
+     23,
+     22,
+     16
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1380
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 18,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_305",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_269",
+   "label_eligibility": {
+    "bbox_extent": [
+     22,
+     23,
+     19
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1714
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 19,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_269",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_298",
+   "label_eligibility": {
+    "bbox_extent": [
+     21,
+     23,
+     17
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1059
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 20,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_298",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_067",
+   "label_eligibility": {
+    "bbox_extent": [
+     17,
+     16,
+     21
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1290
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 21,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_067",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_181",
+   "label_eligibility": {
+    "bbox_extent": [
+     19,
+     22,
+     22
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1729
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 22,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_181",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_340",
+   "label_eligibility": {
+    "bbox_extent": [
+     26,
+     22,
+     21
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1618
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 23,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_340",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task04_Hippocampus",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task04_Hippocampus_hippocampus_177",
+   "label_eligibility": {
+    "bbox_extent": [
+     18,
+     22,
+     25
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 1539
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_hippocampus",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": 24,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task04_Hippocampus_hippocampus_177",
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 2,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_00",
+   "label_eligibility": {
+    "bbox_extent": [
+     75,
+     53,
+     11
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 5813
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_00",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_01",
+   "label_eligibility": {
+    "bbox_extent": [
+     94,
+     55,
+     10
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 12273
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_01",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_02",
+   "label_eligibility": {
+    "bbox_extent": [
+     89,
+     57,
+     11
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 14770
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_02",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 2,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_04",
+   "label_eligibility": {
+    "bbox_extent": [
+     104,
+     70,
+     9
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 10847
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_04",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_06",
+   "label_eligibility": {
+    "bbox_extent": [
+     83,
+     58,
+     10
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 10730
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_06",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_07",
+   "label_eligibility": {
+    "bbox_extent": [
+     60,
+     48,
+     9
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 5746
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_07",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_10",
+   "label_eligibility": {
+    "bbox_extent": [
+     102,
+     49,
+     9
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 12719
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_10",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_13",
+   "label_eligibility": {
+    "bbox_extent": [
+     74,
+     53,
+     11
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 8849
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_13",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_14",
+   "label_eligibility": {
+    "bbox_extent": [
+     79,
+     59,
+     9
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 9701
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_14",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_16",
+   "label_eligibility": {
+    "bbox_extent": [
+     132,
+     40,
+     10
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 8264
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_16",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_17",
+   "label_eligibility": {
+    "bbox_extent": [
+     72,
+     54,
+     9
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 13179
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_17",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_18",
+   "label_eligibility": {
+    "bbox_extent": [
+     78,
+     62,
+     17
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 45166
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_18",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_20",
+   "label_eligibility": {
+    "bbox_extent": [
+     95,
+     63,
+     10
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 9786
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_20",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_21",
+   "label_eligibility": {
+    "bbox_extent": [
+     80,
+     58,
+     11
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 14387
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_21",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_24",
+   "label_eligibility": {
+    "bbox_extent": [
+     89,
+     63,
+     15
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 5375
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_24",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_25",
+   "label_eligibility": {
+    "bbox_extent": [
+     82,
+     51,
+     14
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 5635
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_25",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_28",
+   "label_eligibility": {
+    "bbox_extent": [
+     82,
+     69,
+     8
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 14398
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_28",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_29",
+   "label_eligibility": {
+    "bbox_extent": [
+     109,
+     80,
+     8
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 17513
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_29",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 2,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_31",
+   "label_eligibility": {
+    "bbox_extent": [
+     86,
+     55,
+     12
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 10401
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_31",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_32",
+   "label_eligibility": {
+    "bbox_extent": [
+     87,
+     58,
+     11
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 25688
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_32",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 2,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_34",
+   "label_eligibility": {
+    "bbox_extent": [
+     89,
+     70,
+     10
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 15128
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_34",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_35",
+   "label_eligibility": {
+    "bbox_extent": [
+     93,
+     63,
+     9
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 6849
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_35",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 3,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_37",
+   "label_eligibility": {
+    "bbox_extent": [
+     70,
+     36,
+     11
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 2777
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_37",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_38",
+   "label_eligibility": {
+    "bbox_extent": [
+     112,
+     65,
+     13
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 8844
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_38",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_39",
+   "label_eligibility": {
+    "bbox_extent": [
+     82,
+     56,
+     8
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 5229
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_39",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_40",
+   "label_eligibility": {
+    "bbox_extent": [
+     72,
+     61,
+     10
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 8229
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_40",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_41",
+   "label_eligibility": {
+    "bbox_extent": [
+     68,
+     49,
+     12
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 11608
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_41",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 2,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_42",
+   "label_eligibility": {
+    "bbox_extent": [
+     83,
+     67,
+     10
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 10883
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_42",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_43",
+   "label_eligibility": {
+    "bbox_extent": [
+     97,
+     73,
+     9
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 24021
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_43",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_44",
+   "label_eligibility": {
+    "bbox_extent": [
+     80,
+     71,
+     8
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 14079
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_44",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_46",
+   "label_eligibility": {
+    "bbox_extent": [
+     75,
+     53,
+     8
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 10644
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_46",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_47",
+   "label_eligibility": {
+    "bbox_extent": [
+     86,
+     77,
+     11
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 14677
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 1,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_47",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 2,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_00",
+   "label_eligibility": {
+    "bbox_extent": [
+     76,
+     50,
+     14
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 27033
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_00",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_01",
+   "label_eligibility": {
+    "bbox_extent": [
+     94,
+     66,
+     16
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 38380
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_01",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_02",
+   "label_eligibility": {
+    "bbox_extent": [
+     83,
+     71,
+     18
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 35864
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_02",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 2,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_04",
+   "label_eligibility": {
+    "bbox_extent": [
+     104,
+     87,
+     14
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 64808
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_04",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_06",
+   "label_eligibility": {
+    "bbox_extent": [
+     80,
+     64,
+     17
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 32557
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_06",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_07",
+   "label_eligibility": {
+    "bbox_extent": [
+     54,
+     44,
+     9
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 5653
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_07",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_10",
+   "label_eligibility": {
+    "bbox_extent": [
+     77,
+     49,
+     11
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 14751
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_10",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_13",
+   "label_eligibility": {
+    "bbox_extent": [
+     73,
+     53,
+     12
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 15043
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_13",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_14",
+   "label_eligibility": {
+    "bbox_extent": [
+     75,
+     59,
+     14
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 24729
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_14",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_16",
+   "label_eligibility": {
+    "bbox_extent": [
+     150,
+     129,
+     20
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 216023
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_16",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_17",
+   "label_eligibility": {
+    "bbox_extent": [
+     57,
+     53,
+     13
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 11245
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_17",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 0,
+   "detailed_reason_codes": [
+    "mask:foreground_fewer_than_8_voxels"
+   ],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_18",
+   "label_eligibility": null,
+   "not_planned_reasons": [
+    "not_attempted: label ineligible (mask:foreground_fewer_than_8_voxels)"
+   ],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_18",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_20",
+   "label_eligibility": {
+    "bbox_extent": [
+     99,
+     74,
+     17
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 54898
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_20",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_21",
+   "label_eligibility": {
+    "bbox_extent": [
+     80,
+     56,
+     14
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 24185
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_21",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_24",
+   "label_eligibility": {
+    "bbox_extent": [
+     91,
+     78,
+     18
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 70590
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_24",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_25",
+   "label_eligibility": {
+    "bbox_extent": [
+     81,
+     68,
+     19
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 42130
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_25",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_28",
+   "label_eligibility": {
+    "bbox_extent": [
+     64,
+     75,
+     10
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 17965
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_28",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_29",
+   "label_eligibility": {
+    "bbox_extent": [
+     102,
+     74,
+     14
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 51072
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_29",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 2,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_31",
+   "label_eligibility": {
+    "bbox_extent": [
+     81,
+     82,
+     16
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 37781
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_31",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 0,
+   "detailed_reason_codes": [
+    "mask:foreground_fewer_than_8_voxels"
+   ],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_32",
+   "label_eligibility": null,
+   "not_planned_reasons": [
+    "not_attempted: label ineligible (mask:foreground_fewer_than_8_voxels)"
+   ],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_32",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 2,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_34",
+   "label_eligibility": {
+    "bbox_extent": [
+     85,
+     60,
+     13
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 28664
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_34",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_35",
+   "label_eligibility": {
+    "bbox_extent": [
+     94,
+     75,
+     18
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 60768
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_35",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 3,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_37",
+   "label_eligibility": {
+    "bbox_extent": [
+     70,
+     57,
+     15
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 27630
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_37",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_38",
+   "label_eligibility": {
+    "bbox_extent": [
+     117,
+     108,
+     20
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 135048
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_38",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_39",
+   "label_eligibility": {
+    "bbox_extent": [
+     79,
+     70,
+     15
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 34938
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_39",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_40",
+   "label_eligibility": {
+    "bbox_extent": [
+     69,
+     61,
+     10
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 15818
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_40",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_41",
+   "label_eligibility": {
+    "bbox_extent": [
+     55,
+     41,
+     16
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 16715
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_41",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 2,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_42",
+   "label_eligibility": {
+    "bbox_extent": [
+     82,
+     77,
+     19
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 52634
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_42",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_43",
+   "label_eligibility": {
+    "bbox_extent": [
+     64,
+     51,
+     13
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 13578
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_43",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_44",
+   "label_eligibility": {
+    "bbox_extent": [
+     78,
+     70,
+     11
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 16753
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_44",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_46",
+   "label_eligibility": {
+    "bbox_extent": [
+     70,
+     50,
+     11
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 14290
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_46",
+   "status_label": null
+  },
+  {
+   "collection": "Task05_Prostate",
+   "completed": 6,
+   "detailed_reason_codes": [],
+   "flags": [],
+   "input_id": "Task05_Prostate_prostate_47",
+   "label_eligibility": {
+    "bbox_extent": [
+     80,
+     70,
+     18
+    ],
+    "eligible": true,
+    "reason_code": null,
+    "voxels": 36929
+   },
+   "not_planned_reasons": [],
+   "plan_set": "E2e_prostate",
+   "released_image_shared_with": null,
+   "roi_label": 2,
+   "selection_rank": null,
+   "slots": 6,
+   "source_eligible": true,
+   "source_id": "Task05_Prostate_prostate_47",
+   "status_label": null
+  }
+ ],
+ "status_labels": {
+  "Task04_Hippocampus": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6)."
+ },
+ "value_convention": "nonfinite numbers are written as the strings 'nan', 'inf' or '-inf'; null means not applicable"
+}

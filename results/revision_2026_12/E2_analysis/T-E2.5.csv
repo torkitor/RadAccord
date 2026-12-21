@@ -1,0 +1,15 @@
+plan_set,collection,extent,roi_label,status_label,agree,N,planned,without_valid_prediction,not_completed,flags
+E2a,Task02_Heart,full volume,1,,24,24,24,0,0,"[""Section 3 item 1: the full-volume identity probe on la_014 (PyRadiomics) printed the pair state, checkpoint states, ambiguity counts, preservation, feature count, timings and memory before the protocol; no feature value was printed and crop-versus-full equality was not computed.""]"
+E2a,Task06_Lung,full volume,1,,19,19,20,1,0,[]
+E2b,Task02_Heart,full volume,1,,48,48,48,0,0,[]
+E2c,Task06_Lung,30 mm,1,,48,48,48,0,0,[]
+E2c,Task06_Lung,60 mm,1,,48,48,48,0,0,[]
+E2c_full,Task06_Lung,full volume,1,,28,28,28,0,0,[]
+E2d,Task02_Heart,10 mm,1,,48,48,48,0,0,[]
+E2d,Task06_Lung,10 mm,1,,306,306,306,0,0,[]
+E2e_hippocampus,Task04_Hippocampus,full released volume,1,"development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",126,126,144,18,0,[]
+E2e_hippocampus,Task04_Hippocampus,full released volume,2,"development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",126,126,144,18,0,[]
+E2e_prostate,Task05_Prostate,full released volume,1,,169,169,192,18,23,[]
+E2e_prostate,Task05_Prostate,full released volume,2,,157,157,180,18,23,[]
+# Revision-stage, post hoc relative to the original frozen evaluation.
+# E2-P scoring: evaluated

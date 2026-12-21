@@ -1,0 +1,5596 @@
+{
+ "confusion_rows": [
+  {
+   "N": 12,
+   "agree": 12,
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "extent": "full volume",
+   "flags": [
+    "Section 3 item 1: the full-volume identity probe on la_014 (PyRadiomics) printed the pair state, checkpoint states, ambiguity counts, preservation, feature count, timings and memory before the protocol; no feature value was printed and crop-versus-full equality was not computed."
+   ],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 12,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2a",
+   "planned": 12,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "identity_mr"
+  },
+  {
+   "N": 12,
+   "agree": 12,
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "extent": "full volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 12,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2a",
+   "planned": 12,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "identity_mr"
+  },
+  {
+   "N": 11,
+   "agree": 11,
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "extent": "full volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 1,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 11,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2a",
+   "planned": 12,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "identity_ct"
+  },
+  {
+   "N": 8,
+   "agree": 8,
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "extent": "full volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 8,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2a",
+   "planned": 8,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "identity_ct"
+  },
+  {
+   "N": 12,
+   "agree": 12,
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "extent": "full volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 12,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2b",
+   "planned": 12,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "N": 12,
+   "agree": 12,
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "extent": "full volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 12,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2b",
+   "planned": 12,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "N": 12,
+   "agree": 12,
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "extent": "full volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 12,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2b",
+   "planned": 12,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "N": 12,
+   "agree": 12,
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "extent": "full volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 12,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2b",
+   "planned": 12,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "N": 12,
+   "agree": 12,
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "extent": "30 mm",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 9,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 3,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2c",
+   "planned": 12,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "N": 12,
+   "agree": 12,
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "extent": "30 mm",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 7,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 5,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2c",
+   "planned": 12,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "N": 12,
+   "agree": 12,
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "extent": "30 mm",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 12,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2c",
+   "planned": 12,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "N": 12,
+   "agree": 12,
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "extent": "30 mm",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 12,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2c",
+   "planned": 12,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "N": 12,
+   "agree": 12,
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "extent": "60 mm",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 9,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 3,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2c",
+   "planned": 12,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "N": 12,
+   "agree": 12,
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "extent": "60 mm",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 2,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 5,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 5,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2c",
+   "planned": 12,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "N": 12,
+   "agree": 12,
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "extent": "60 mm",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 12,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2c",
+   "planned": 12,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "N": 12,
+   "agree": 12,
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "extent": "60 mm",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 12,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2c",
+   "planned": 12,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "N": 11,
+   "agree": 11,
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "extent": "full volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 9,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 2,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2c_full",
+   "planned": 11,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "N": 11,
+   "agree": 11,
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "extent": "full volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 2,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 5,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 4,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2c_full",
+   "planned": 11,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "N": 3,
+   "agree": 3,
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "extent": "full volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 3,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2c_full",
+   "planned": 3,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "N": 3,
+   "agree": 3,
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "extent": "full volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 3,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2c_full",
+   "planned": 3,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "N": 8,
+   "agree": 8,
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "extent": "10 mm",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 8,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2d",
+   "planned": 8,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "identity_mr"
+  },
+  {
+   "N": 8,
+   "agree": 8,
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "extent": "10 mm",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 8,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2d",
+   "planned": 8,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "N": 8,
+   "agree": 8,
+   "collection": "Task02_Heart",
+   "engine": "pyradiomics",
+   "extent": "10 mm",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 8,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2d",
+   "planned": 8,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "N": 8,
+   "agree": 8,
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "extent": "10 mm",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 8,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2d",
+   "planned": 8,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "identity_mr"
+  },
+  {
+   "N": 8,
+   "agree": 8,
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "extent": "10 mm",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 7,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 1,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2d",
+   "planned": 8,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "N": 8,
+   "agree": 8,
+   "collection": "Task02_Heart",
+   "engine": "mirp",
+   "extent": "10 mm",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 8,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2d",
+   "planned": 8,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "N": 51,
+   "agree": 51,
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "extent": "10 mm",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 51,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2d",
+   "planned": 51,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "identity_ct"
+  },
+  {
+   "N": 51,
+   "agree": 51,
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "extent": "10 mm",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 24,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 27,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2d",
+   "planned": 51,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "N": 51,
+   "agree": 51,
+   "collection": "Task06_Lung",
+   "engine": "pyradiomics",
+   "extent": "10 mm",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 3,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 15,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 33,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2d",
+   "planned": 51,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "N": 51,
+   "agree": 51,
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "extent": "10 mm",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 51,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2d",
+   "planned": 51,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "identity_ct"
+  },
+  {
+   "N": 51,
+   "agree": 51,
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "extent": "10 mm",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 51,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2d",
+   "planned": 51,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "linear_1p5_ct"
+  },
+  {
+   "N": 51,
+   "agree": 51,
+   "collection": "Task06_Lung",
+   "engine": "mirp",
+   "extent": "10 mm",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 51,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2d",
+   "planned": 51,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "cubic_2_ct"
+  },
+  {
+   "N": 18,
+   "agree": 18,
+   "collection": "Task04_Hippocampus",
+   "engine": "pyradiomics",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 6,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 18,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_hippocampus",
+   "planned": 24,
+   "roi_label": 1,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "identity_mr"
+  },
+  {
+   "N": 18,
+   "agree": 18,
+   "collection": "Task04_Hippocampus",
+   "engine": "pyradiomics",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 10,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 6,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 8,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_hippocampus",
+   "planned": 24,
+   "roi_label": 1,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "N": 24,
+   "agree": 24,
+   "collection": "Task04_Hippocampus",
+   "engine": "pyradiomics",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 24,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_hippocampus",
+   "planned": 24,
+   "roi_label": 1,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "N": 18,
+   "agree": 18,
+   "collection": "Task04_Hippocampus",
+   "engine": "mirp",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 6,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 18,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_hippocampus",
+   "planned": 24,
+   "roi_label": 1,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "identity_mr"
+  },
+  {
+   "N": 24,
+   "agree": 24,
+   "collection": "Task04_Hippocampus",
+   "engine": "mirp",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 12,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 6,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 6,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_hippocampus",
+   "planned": 24,
+   "roi_label": 1,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "N": 24,
+   "agree": 24,
+   "collection": "Task04_Hippocampus",
+   "engine": "mirp",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 4,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 14,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 6,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_hippocampus",
+   "planned": 24,
+   "roi_label": 1,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "N": 18,
+   "agree": 18,
+   "collection": "Task04_Hippocampus",
+   "engine": "pyradiomics",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 6,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 18,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_hippocampus",
+   "planned": 24,
+   "roi_label": 2,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "identity_mr"
+  },
+  {
+   "N": 18,
+   "agree": 18,
+   "collection": "Task04_Hippocampus",
+   "engine": "pyradiomics",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 7,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 6,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 11,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_hippocampus",
+   "planned": 24,
+   "roi_label": 2,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "N": 24,
+   "agree": 24,
+   "collection": "Task04_Hippocampus",
+   "engine": "pyradiomics",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 24,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_hippocampus",
+   "planned": 24,
+   "roi_label": 2,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "N": 18,
+   "agree": 18,
+   "collection": "Task04_Hippocampus",
+   "engine": "mirp",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 6,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 18,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_hippocampus",
+   "planned": 24,
+   "roi_label": 2,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "identity_mr"
+  },
+  {
+   "N": 24,
+   "agree": 24,
+   "collection": "Task04_Hippocampus",
+   "engine": "mirp",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 12,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 6,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 6,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_hippocampus",
+   "planned": 24,
+   "roi_label": 2,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "N": 24,
+   "agree": 24,
+   "collection": "Task04_Hippocampus",
+   "engine": "mirp",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 4,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 14,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 6,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_hippocampus",
+   "planned": 24,
+   "roi_label": 2,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "N": 27,
+   "agree": 27,
+   "collection": "Task05_Prostate",
+   "engine": "pyradiomics",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 26,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 5,
+     "satisfied": 0,
+     "unavailable": 1,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_prostate",
+   "planned": 32,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "identity_mr"
+  },
+  {
+   "N": 32,
+   "agree": 32,
+   "collection": "Task05_Prostate",
+   "engine": "pyradiomics",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 5,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 27,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_prostate",
+   "planned": 32,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "N": 32,
+   "agree": 32,
+   "collection": "Task05_Prostate",
+   "engine": "pyradiomics",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 5,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 27,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_prostate",
+   "planned": 32,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "N": 26,
+   "agree": 26,
+   "collection": "Task05_Prostate",
+   "engine": "mirp",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 4,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 6,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 22,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_prostate",
+   "planned": 32,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "identity_mr"
+  },
+  {
+   "N": 26,
+   "agree": 26,
+   "collection": "Task05_Prostate",
+   "engine": "mirp",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 18,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 6,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 8,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_prostate",
+   "planned": 32,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "N": 26,
+   "agree": 26,
+   "collection": "Task05_Prostate",
+   "engine": "mirp",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 6,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 6,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 20,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_prostate",
+   "planned": 32,
+   "roi_label": 1,
+   "status_label": null,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "N": 25,
+   "agree": 25,
+   "collection": "Task05_Prostate",
+   "engine": "pyradiomics",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 24,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 5,
+     "satisfied": 0,
+     "unavailable": 1,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_prostate",
+   "planned": 30,
+   "roi_label": 2,
+   "status_label": null,
+   "workflow": "identity_mr"
+  },
+  {
+   "N": 30,
+   "agree": 30,
+   "collection": "Task05_Prostate",
+   "engine": "pyradiomics",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 5,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 25,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_prostate",
+   "planned": 30,
+   "roi_label": 2,
+   "status_label": null,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "N": 30,
+   "agree": 30,
+   "collection": "Task05_Prostate",
+   "engine": "pyradiomics",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 5,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 25,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_prostate",
+   "planned": 30,
+   "roi_label": 2,
+   "status_label": null,
+   "workflow": "cubic_2_mr"
+  },
+  {
+   "N": 24,
+   "agree": 24,
+   "collection": "Task05_Prostate",
+   "engine": "mirp",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 9,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 6,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 15,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_prostate",
+   "planned": 30,
+   "roi_label": 2,
+   "status_label": null,
+   "workflow": "identity_mr"
+  },
+  {
+   "N": 24,
+   "agree": 24,
+   "collection": "Task05_Prostate",
+   "engine": "mirp",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 17,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 6,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 7,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_prostate",
+   "planned": 30,
+   "roi_label": 2,
+   "status_label": null,
+   "workflow": "linear_1p5_mr"
+  },
+  {
+   "N": 24,
+   "agree": 24,
+   "collection": "Task05_Prostate",
+   "engine": "mirp",
+   "extent": "full released volume",
+   "flags": [],
+   "matrix": {
+    "indeterminate": {
+     "indeterminate": 6,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "no valid prediction": {
+     "indeterminate": 0,
+     "not completed": 6,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "satisfied": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 18,
+     "unavailable": 0,
+     "violated": 0
+    },
+    "unavailable": {
+     "indeterminate": 0,
+     "not completed": 0,
+     "satisfied": 0,
+     "unavailable": 0,
+     "violated": 0
+    }
+   },
+   "plan_set": "E2e_prostate",
+   "planned": 30,
+   "roi_label": 2,
+   "status_label": null,
+   "workflow": "cubic_2_mr"
+  }
+ ],
+ "content": "E2-P agreement and confusion",
+ "disagreements": [],
+ "e2p_work_items": {
+  "attempts": {
+   "1": 1230
+  },
+  "concurrent_workers": {
+   "1": 48,
+   "5": 2,
+   "6": 1180
+  },
+  "final_state_and_reason": {
+   "completed": 1157,
+   "failed (analyse_raised)": 36,
+   "not_attempted (predicted_to_exceed_host_memory)": 1,
+   "not_constructible (harness_input_construction_failed)": 36
+  },
+  "memo": {
+   "grids": 1661,
+   "grids_not_verified": 0,
+   "items_not_recorded": 133,
+   "items_with_memo_records": 1097,
+   "memo_calls": 19716,
+   "memo_entries": 3690,
+   "memo_hits": 16026
+  },
+  "memo_verification_failed": 0,
+  "planned_items": 1230,
+  "power_compromised_items": 0,
+  "predictions_attempts": [
+   {
+    "attempt": 1,
+    "final_state_counts_in_journal": {
+     "completed": 1157,
+     "failed": 36,
+     "not_attempted": 1,
+     "not_constructible": 36
+    },
+    "items_run": 1230,
+    "items_used": 1230,
+    "journal_sha256": "024aa34774734e225fd4ccfface42b274a32ab3a5186da073b573a7eb5e9f391",
+    "note": "the run record of this attempt is written after predictions.json",
+    "run_record_sha256": null,
+    "status": "completed",
+    "technical_retry": null,
+    "work_plan_sha256": "30e2d78811ecc41fce0a5d6b56102bddb8da3bee4aed7f2d04b8f79fdb2c7d41"
+   }
+  ],
+  "reason_codes_outside_the_e2p_terms": {},
+  "serial_items": 48,
+  "source_image_datatypes": {
+   "float32": 1158,
+   "uint8": 72
+  },
+  "terms": "E2-P terms, not the harness final states"
+ },
+ "footnotes": [
+  "Revision-stage, post hoc relative to the original frozen evaluation.",
+  "Not pooled: rows are never combined across E2 arms, collections, extents or labels, nor with the frozen 24-source results (Section 7).",
+  "E2-P scoring: evaluated (E2-AN04).",
+  "Agreement n/N: N = completed slots with a valid prediction; slots not completed and slots without a valid prediction are shown in the confusion matrices and never counted as agreement. Predicted states are S, I or U (U > I > S; V is never predicted). An entry that breaks its own rules, is duplicated, or is completed with a memo of numerics._gradient_limits not shown verified gives its slot no valid prediction and is listed.",
+  "Disagreements are listed with their checkpoint evidence in T-E2.5_disagreements.csv; 0 predicted-S / observed-I disagreement(s) are attributed to the candidate-dependent criterion (compatible & ~stable, numerics.py line 356), which source-only prediction cannot see (Section 7.1) (E2-AN05); the others are not attributable from the checkpoint evidence.",
+  "Observed V (sampling violations), listed individually: 0.",
+  "Tie-plane rule (PyRadiomics): ties iff target/source spacing = P/Q in lowest terms with P even and Q odd, checked per axis against the planes of the declared grid and per slot against the source-only ROI ambiguity of the full prediction (T-E2.5_tie_plane_rule.csv). P/Q is rebuilt from the declared scale (denominator at most 65,536, within 4 ulp) and compared with the exact rational of the declared spacings that E2-P records; where they differ the exact rational is used (E2-AN06). Slots where they differ: E2b Task02_Heart_la_014_full (Linear 1.5 mm); E2b Task02_Heart_la_007_full (Linear 1.5 mm); E2b Task02_Heart_la_029_full (Linear 1.5 mm); E2b Task02_Heart_la_009_full (Linear 1.5 mm); E2b Task02_Heart_la_003_full (Linear 1.5 mm); E2b Task02_Heart_la_017_full (Linear 1.5 mm); E2b Task02_Heart_la_011_full (Linear 1.5 mm); E2b Task02_Heart_la_030_full (Linear 1.5 mm); E2b Task02_Heart_la_020_full (Linear 1.5 mm); E2b Task02_Heart_la_021_full (Linear 1.5 mm); E2b Task02_Heart_la_026_full (Linear 1.5 mm); E2b Task02_Heart_la_023_full (Linear 1.5 mm); E2b Task02_Heart_la_014_full (Cubic 2 mm); E2b Task02_Heart_la_007_full (Cubic 2 mm); E2b Task02_Heart_la_029_full (Cubic 2 mm); E2b Task02_Heart_la_009_full (Cubic 2 mm); E2b Task02_Heart_la_003_full (Cubic 2 mm); E2b Task02_Heart_la_017_full (Cubic 2 mm); E2b Task02_Heart_la_011_full (Cubic 2 mm); E2b Task02_Heart_la_030_full (Cubic 2 mm); E2b Task02_Heart_la_020_full (Cubic 2 mm); E2b Task02_Heart_la_021_full (Cubic 2 mm); E2b Task02_Heart_la_026_full (Cubic 2 mm); E2b Task02_Heart_la_023_full (Cubic 2 mm); E2c Task06_Lung_lung_029_ctx30 (Linear 1.5 mm); E2c Task06_Lung_lung_095_ctx30 (Linear 1.5 mm); E2c Task06_Lung_lung_078_ctx30 (Linear 1.5 mm); E2c Task06_Lung_lung_028_ctx30 (Linear 1.5 mm); E2c Task06_Lung_lung_025_ctx30 (Linear 1.5 mm); E2c Task06_Lung_lung_073_ctx30 (Linear 1.5 mm); E2c Task06_Lung_lung_069_ctx30 (Linear 1.5 mm); E2c Task06_Lung_lung_070_ctx30 (Linear 1.5 mm); E2c Task06_Lung_lung_029_ctx30 (Cubic 2 mm); E2c Task06_Lung_lung_095_ctx30 (Cubic 2 mm); E2c Task06_Lung_lung_078_ctx30 (Cubic 2 mm); E2c Task06_Lung_lung_028_ctx30 (Cubic 2 mm); E2c Task06_Lung_lung_025_ctx30 (Cubic 2 mm); E2c Task06_Lung_lung_073_ctx30 (Cubic 2 mm); E2c Task06_Lung_lung_069_ctx30 (Cubic 2 mm); E2c Task06_Lung_lung_070_ctx30 (Cubic 2 mm); E2c Task06_Lung_lung_029_ctx60 (Linear 1.5 mm); E2c Task06_Lung_lung_095_ctx60 (Linear 1.5 mm); E2c Task06_Lung_lung_078_ctx60 (Linear 1.5 mm); E2c Task06_Lung_lung_028_ctx60 (Linear 1.5 mm); E2c Task06_Lung_lung_025_ctx60 (Linear 1.5 mm); E2c Task06_Lung_lung_073_ctx60 (Linear 1.5 mm); E2c Task06_Lung_lung_069_ctx60 (Linear 1.5 mm); E2c Task06_Lung_lung_070_ctx60 (Linear 1.5 mm); E2c Task06_Lung_lung_029_ctx60 (Cubic 2 mm); E2c Task06_Lung_lung_095_ctx60 (Cubic 2 mm); E2c Task06_Lung_lung_078_ctx60 (Cubic 2 mm); E2c Task06_Lung_lung_028_ctx60 (Cubic 2 mm); E2c Task06_Lung_lung_025_ctx60 (Cubic 2 mm); E2c Task06_Lung_lung_073_ctx60 (Cubic 2 mm); E2c Task06_Lung_lung_069_ctx60 (Cubic 2 mm); E2c Task06_Lung_lung_070_ctx60 (Cubic 2 mm); E2c_full Task06_Lung_lung_029_full (Linear 1.5 mm); E2c_full Task06_Lung_lung_095_full (Linear 1.5 mm); E2c_full Task06_Lung_lung_078_full (Linear 1.5 mm); E2c_full Task06_Lung_lung_028_full (Linear 1.5 mm); E2c_full Task06_Lung_lung_025_full (Linear 1.5 mm); E2c_full Task06_Lung_lung_069_full (Linear 1.5 mm); E2c_full Task06_Lung_lung_070_full (Linear 1.5 mm); E2c_full Task06_Lung_lung_029_full (Cubic 2 mm); E2c_full Task06_Lung_lung_095_full (Cubic 2 mm); E2c_full Task06_Lung_lung_078_full (Cubic 2 mm); E2c_full Task06_Lung_lung_028_full (Cubic 2 mm); E2c_full Task06_Lung_lung_025_full (Cubic 2 mm); E2c_full Task06_Lung_lung_069_full (Cubic 2 mm); E2c_full Task06_Lung_lung_070_full (Cubic 2 mm); E2d Task02_Heart_la_005 (Linear 1.5 mm); E2d Task02_Heart_la_010 (Linear 1.5 mm); E2d Task02_Heart_la_022 (Linear 1.5 mm); E2d Task02_Heart_la_019 (Linear 1.5 mm); E2d Task02_Heart_la_004 (Linear 1.5 mm); E2d Task02_Heart_la_024 (Linear 1.5 mm); E2d Task02_Heart_la_018 (Linear 1.5 mm); E2d Task02_Heart_la_016 (Linear 1.5 mm); E2d Task02_Heart_la_005 (Cubic 2 mm); E2d Task02_Heart_la_010 (Cubic 2 mm); E2d Task02_Heart_la_022 (Cubic 2 mm); E2d Task02_Heart_la_019 (Cubic 2 mm); E2d Task02_Heart_la_004 (Cubic 2 mm); E2d Task02_Heart_la_024 (Cubic 2 mm); E2d Task02_Heart_la_018 (Cubic 2 mm); E2d Task02_Heart_la_016 (Cubic 2 mm); E2d Task06_Lung_lung_016 (Linear 1.5 mm); E2d Task06_Lung_lung_055 (Linear 1.5 mm); E2d Task06_Lung_lung_080 (Linear 1.5 mm); E2d Task06_Lung_lung_031 (Linear 1.5 mm); E2d Task06_Lung_lung_023 (Linear 1.5 mm); E2d Task06_Lung_lung_079 (Linear 1.5 mm); E2d Task06_Lung_lung_015 (Linear 1.5 mm); E2d Task06_Lung_lung_045 (Linear 1.5 mm); E2d Task06_Lung_lung_084 (Linear 1.5 mm); E2d Task06_Lung_lung_027 (Linear 1.5 mm); E2d Task06_Lung_lung_092 (Linear 1.5 mm); E2d Task06_Lung_lung_053 (Linear 1.5 mm); E2d Task06_Lung_lung_044 (Linear 1.5 mm); E2d Task06_Lung_lung_009 (Linear 1.5 mm); E2d Task06_Lung_lung_034 (Linear 1.5 mm); E2d Task06_Lung_lung_004 (Linear 1.5 mm); E2d Task06_Lung_lung_022 (Linear 1.5 mm); E2d Task06_Lung_lung_061 (Linear 1.5 mm); E2d Task06_Lung_lung_062 (Linear 1.5 mm); E2d Task06_Lung_lung_043 (Linear 1.5 mm); E2d Task06_Lung_lung_054 (Linear 1.5 mm); E2d Task06_Lung_lung_046 (Linear 1.5 mm); E2d Task06_Lung_lung_096 (Linear 1.5 mm); E2d Task06_Lung_lung_086 (Linear 1.5 mm); E2d Task06_Lung_lung_033 (Linear 1.5 mm); E2d Task06_Lung_lung_041 (Linear 1.5 mm); E2d Task06_Lung_lung_010 (Linear 1.5 mm); E2d Task06_Lung_lung_066 (Linear 1.5 mm); E2d Task06_Lung_lung_093 (Linear 1.5 mm); E2d Task06_Lung_lung_071 (Linear 1.5 mm); E2d Task06_Lung_lung_065 (Linear 1.5 mm); E2d Task06_Lung_lung_036 (Linear 1.5 mm); E2d Task06_Lung_lung_006 (Linear 1.5 mm); E2d Task06_Lung_lung_064 (Linear 1.5 mm); E2d Task06_Lung_lung_003 (Linear 1.5 mm); E2d Task06_Lung_lung_059 (Linear 1.5 mm); E2d Task06_Lung_lung_014 (Linear 1.5 mm); E2d Task06_Lung_lung_081 (Linear 1.5 mm); E2d Task06_Lung_lung_058 (Linear 1.5 mm); E2d Task06_Lung_lung_042 (Linear 1.5 mm); E2d Task06_Lung_lung_026 (Linear 1.5 mm); E2d Task06_Lung_lung_016 (Cubic 2 mm); E2d Task06_Lung_lung_055 (Cubic 2 mm); E2d Task06_Lung_lung_080 (Cubic 2 mm); E2d Task06_Lung_lung_031 (Cubic 2 mm); E2d Task06_Lung_lung_023 (Cubic 2 mm); E2d Task06_Lung_lung_079 (Cubic 2 mm); E2d Task06_Lung_lung_015 (Cubic 2 mm); E2d Task06_Lung_lung_045 (Cubic 2 mm); E2d Task06_Lung_lung_084 (Cubic 2 mm); E2d Task06_Lung_lung_027 (Cubic 2 mm); E2d Task06_Lung_lung_092 (Cubic 2 mm); E2d Task06_Lung_lung_053 (Cubic 2 mm); E2d Task06_Lung_lung_044 (Cubic 2 mm); E2d Task06_Lung_lung_009 (Cubic 2 mm); E2d Task06_Lung_lung_034 (Cubic 2 mm); E2d Task06_Lung_lung_004 (Cubic 2 mm); E2d Task06_Lung_lung_022 (Cubic 2 mm); E2d Task06_Lung_lung_061 (Cubic 2 mm); E2d Task06_Lung_lung_062 (Cubic 2 mm); E2d Task06_Lung_lung_043 (Cubic 2 mm); E2d Task06_Lung_lung_054 (Cubic 2 mm); E2d Task06_Lung_lung_046 (Cubic 2 mm); E2d Task06_Lung_lung_096 (Cubic 2 mm); E2d Task06_Lung_lung_086 (Cubic 2 mm); E2d Task06_Lung_lung_033 (Cubic 2 mm); E2d Task06_Lung_lung_041 (Cubic 2 mm); E2d Task06_Lung_lung_010 (Cubic 2 mm); E2d Task06_Lung_lung_066 (Cubic 2 mm); E2d Task06_Lung_lung_093 (Cubic 2 mm); E2d Task06_Lung_lung_071 (Cubic 2 mm); E2d Task06_Lung_lung_065 (Cubic 2 mm); E2d Task06_Lung_lung_036 (Cubic 2 mm); E2d Task06_Lung_lung_006 (Cubic 2 mm); E2d Task06_Lung_lung_064 (Cubic 2 mm); E2d Task06_Lung_lung_003 (Cubic 2 mm); E2d Task06_Lung_lung_059 (Cubic 2 mm); E2d Task06_Lung_lung_014 (Cubic 2 mm); E2d Task06_Lung_lung_081 (Cubic 2 mm); E2d Task06_Lung_lung_058 (Cubic 2 mm); E2d Task06_Lung_lung_042 (Cubic 2 mm); E2d Task06_Lung_lung_026 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_01 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_02 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_06 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_07 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_10 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_13 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_14 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_16 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_17 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_18 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_20 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_21 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_24 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_25 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_28 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_29 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_32 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_35 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_38 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_39 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_40 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_41 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_43 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_44 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_46 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_47 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_01 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_02 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_06 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_07 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_10 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_13 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_14 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_16 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_17 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_18 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_20 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_21 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_24 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_25 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_28 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_29 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_32 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_35 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_38 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_39 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_40 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_41 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_43 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_44 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_46 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_47 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_01 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_02 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_06 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_07 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_10 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_13 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_14 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_16 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_17 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_20 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_21 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_24 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_25 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_28 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_29 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_35 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_38 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_39 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_40 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_41 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_43 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_44 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_46 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_47 (Linear 1.5 mm); E2e_prostate Task05_Prostate_prostate_01 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_02 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_06 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_07 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_10 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_13 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_14 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_16 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_17 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_20 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_21 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_24 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_25 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_28 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_29 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_35 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_38 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_39 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_40 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_41 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_43 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_44 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_46 (Cubic 2 mm); E2e_prostate Task05_Prostate_prostate_47 (Cubic 2 mm) (564 slots compared).",
+  "Flagged (Task02_Heart_la_014_full (PyRadiomics, Identity)): Section 3 item 1: the full-volume identity probe on la_014 (PyRadiomics) printed the pair state, checkpoint states, ambiguity counts, preservation, feature count, timings and memory before the protocol; no feature value was printed and crop-versus-full equality was not computed."
+ ],
+ "label": "Revision-stage, post hoc relative to the original frozen evaluation.",
+ "label_full": "Revision-stage, post hoc relative to the original frozen evaluation. (designed after peer review and after the frozen results were known; prespecified in the revision protocol, SHA-256 e84010bac762b8ec3f5e5f18579f26c074737a073e5ed986fc9e4a7b0b17d4be, before its own execution; author-run)",
+ "observed_violations": [],
+ "predictions_file": {
+  "carried_over_entries": 36,
+  "carried_over_entries_of_planned_slots": [],
+  "commit_check": {
+   "commit": "f0c1de9d94158fb9b49983a25f076d0a7cb4ab0a",
+   "commits_touching_file": 1,
+   "committed": true,
+   "committed_before_first_worker": true,
+   "committed_utc": "2026-12-06T09:38:26+01:00",
+   "earlier_versions_replaced": 0,
+   "first_worker_utc": "2026-12-06T08:38:42.261921+00:00",
+   "unchanged_since_commit": true,
+   "verdict": "committed before the first E2 worker and unchanged since"
+  },
+  "duplicate_keys": [],
+  "e2p_work_items": {
+   "attempts": {
+    "1": 1230
+   },
+   "concurrent_workers": {
+    "1": 48,
+    "5": 2,
+    "6": 1180
+   },
+   "final_state_and_reason": {
+    "completed": 1157,
+    "failed (analyse_raised)": 36,
+    "not_attempted (predicted_to_exceed_host_memory)": 1,
+    "not_constructible (harness_input_construction_failed)": 36
+   },
+   "memo": {
+    "grids": 1661,
+    "grids_not_verified": 0,
+    "items_not_recorded": 133,
+    "items_with_memo_records": 1097,
+    "memo_calls": 19716,
+    "memo_entries": 3690,
+    "memo_hits": 16026
+   },
+   "memo_verification_failed": 0,
+   "planned_items": 1230,
+   "power_compromised_items": 0,
+   "predictions_attempts": [
+    {
+     "attempt": 1,
+     "final_state_counts_in_journal": {
+      "completed": 1157,
+      "failed": 36,
+      "not_attempted": 1,
+      "not_constructible": 36
+     },
+     "items_run": 1230,
+     "items_used": 1230,
+     "journal_sha256": "024aa34774734e225fd4ccfface42b274a32ab3a5186da073b573a7eb5e9f391",
+     "note": "the run record of this attempt is written after predictions.json",
+     "run_record_sha256": null,
+     "status": "completed",
+     "technical_retry": null,
+     "work_plan_sha256": "30e2d78811ecc41fce0a5d6b56102bddb8da3bee4aed7f2d04b8f79fdb2c7d41"
+    }
+   ],
+   "reason_codes_outside_the_e2p_terms": {},
+   "serial_items": 48,
+   "source_image_datatypes": {
+    "float32": 1158,
+    "uint8": 72
+   },
+   "terms": "E2-P terms, not the harness final states"
+  },
+  "file": "results/revision_2026_12/E2P/predictions.json",
+  "harness_slot_mismatch": [],
+  "inconsistent": [],
+  "invalid_entries": [],
+  "memo_not_verified": [],
+  "not_planned_slot_predictions": 0,
+  "planned_slots_not_predicted_by_e2p": [
+   {
+    "final_state": "not_attempted",
+    "reason_code": "predicted_to_exceed_host_memory",
+    "slot": [
+     "E2a",
+     "pyradiomics",
+     "Task06_Lung_lung_073_full",
+     "identity_ct",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_320",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_320",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_087",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_087",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_166",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_166",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_143",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_143",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_123",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_123",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_177",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_177",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_320",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_087",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_166",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_143",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_123",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_177",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_320",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_320",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_087",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_087",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_166",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_166",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_143",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_143",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_123",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_123",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_177",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "pyradiomics",
+     "Task04_Hippocampus_hippocampus_177",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_320",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_087",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_166",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_143",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_123",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "failed",
+    "reason_code": "analyse_raised",
+    "slot": [
+     "E2e_hippocampus",
+     "mirp",
+     "Task04_Hippocampus_hippocampus_177",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_00",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_00",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_00",
+     "cubic_2_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_04",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_04",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_04",
+     "cubic_2_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_31",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_31",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_31",
+     "cubic_2_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_34",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_34",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_34",
+     "cubic_2_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_37",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_37",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_37",
+     "cubic_2_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_42",
+     "identity_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_42",
+     "linear_1p5_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_42",
+     "cubic_2_mr",
+     1
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_00",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_00",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_00",
+     "cubic_2_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_04",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_04",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_04",
+     "cubic_2_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_31",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_31",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_31",
+     "cubic_2_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_34",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_34",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_34",
+     "cubic_2_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_37",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_37",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_37",
+     "cubic_2_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_42",
+     "identity_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_42",
+     "linear_1p5_mr",
+     2
+    ]
+   },
+   {
+    "final_state": "not_constructible",
+    "reason_code": "harness_input_construction_failed",
+    "slot": [
+     "E2e_prostate",
+     "mirp",
+     "Task05_Prostate_prostate_42",
+     "cubic_2_mr",
+     2
+    ]
+   }
+  ],
+  "planned_slots_without_prediction": [
+   [
+    "E2a",
+    "pyradiomics",
+    "Task06_Lung_lung_073_full",
+    "identity_ct",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_320",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_087",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_166",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_143",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_123",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_177",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_320",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_087",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_166",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_143",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_123",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_177",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_320",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_087",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_166",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_143",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_123",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_177",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_320",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_087",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_166",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_143",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_123",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_177",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_320",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_087",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_166",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_143",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_123",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "pyradiomics",
+    "Task04_Hippocampus_hippocampus_177",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_320",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_087",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_166",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_143",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_123",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_hippocampus",
+    "mirp",
+    "Task04_Hippocampus_hippocampus_177",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_00",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_04",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_31",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_34",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_37",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_42",
+    "identity_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_00",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_04",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_31",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_34",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_37",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_42",
+    "linear_1p5_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_00",
+    "cubic_2_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_04",
+    "cubic_2_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_31",
+    "cubic_2_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_34",
+    "cubic_2_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_37",
+    "cubic_2_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_42",
+    "cubic_2_mr",
+    1
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_00",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_04",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_31",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_34",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_37",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_42",
+    "identity_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_00",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_04",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_31",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_34",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_37",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_42",
+    "linear_1p5_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_00",
+    "cubic_2_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_04",
+    "cubic_2_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_31",
+    "cubic_2_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_34",
+    "cubic_2_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_37",
+    "cubic_2_mr",
+    2
+   ],
+   [
+    "E2e_prostate",
+    "mirp",
+    "Task05_Prostate_prostate_42",
+    "cubic_2_mr",
+    2
+   ]
+  ],
+  "schema_valid": true,
+  "sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944",
+  "sha256_recorded_in": [
+   "results/revision_2026_12/E2a/E2a_run/run_metadata.json",
+   "results/revision_2026_12/E2a/E2a_run/run_record.json",
+   "results/revision_2026_12/E2b/E2b_run/run_metadata.json",
+   "results/revision_2026_12/E2b/E2b_run/run_record.json",
+   "results/revision_2026_12/E2b/E2b_technical_retry_1/run/run_metadata.json",
+   "results/revision_2026_12/E2b/E2b_technical_retry_1/run/run_record.json",
+   "results/revision_2026_12/E2c/E2c_full_run/run_metadata.json",
+   "results/revision_2026_12/E2c/E2c_full_run/run_record.json",
+   "results/revision_2026_12/E2c/E2c_run/run_metadata.json",
+   "results/revision_2026_12/E2c/E2c_run/run_record.json",
+   "results/revision_2026_12/E2d/E2d_run/run_metadata.json",
+   "results/revision_2026_12/E2d/E2d_run/run_record.json",
+   "results/revision_2026_12/E2e/E2e_hippocampus_run/run_metadata.json",
+   "results/revision_2026_12/E2e/E2e_hippocampus_run/run_record.json",
+   "results/revision_2026_12/E2e/E2e_prostate_run/run_metadata.json",
+   "results/revision_2026_12/E2e/E2e_prostate_run/run_record.json"
+  ],
+  "unmatched_entries": [],
+  "valid_predictions": 1157,
+  "without_checkpoints": []
+ },
+ "prospective": {
+  "commit_check_verdict": "committed before the first E2 worker and unchanged since",
+  "launcher_records": {
+   "passed": true,
+   "problems": [],
+   "records": [
+    {
+     "equal": true,
+     "file": "results/revision_2026_12/E2a/E2a_run/run_metadata.json",
+     "kind": "run_metadata",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+    },
+    {
+     "equal": true,
+     "file": "results/revision_2026_12/E2a/E2a_run/run_record.json",
+     "kind": "run_record",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+    },
+    {
+     "equal": true,
+     "file": "results/revision_2026_12/E2b/E2b_run/run_metadata.json",
+     "kind": "run_metadata",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+    },
+    {
+     "equal": true,
+     "file": "results/revision_2026_12/E2b/E2b_run/run_record.json",
+     "kind": "run_record",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+    },
+    {
+     "equal": true,
+     "file": "results/revision_2026_12/E2b/E2b_technical_retry_1/run/run_metadata.json",
+     "kind": "run_metadata",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+    },
+    {
+     "equal": true,
+     "file": "results/revision_2026_12/E2b/E2b_technical_retry_1/run/run_record.json",
+     "kind": "run_record",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+    },
+    {
+     "equal": true,
+     "file": "results/revision_2026_12/E2c/E2c_run/run_metadata.json",
+     "kind": "run_metadata",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+    },
+    {
+     "equal": true,
+     "file": "results/revision_2026_12/E2c/E2c_run/run_record.json",
+     "kind": "run_record",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+    },
+    {
+     "equal": true,
+     "file": "results/revision_2026_12/E2c/E2c_full_run/run_metadata.json",
+     "kind": "run_metadata",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+    },
+    {
+     "equal": true,
+     "file": "results/revision_2026_12/E2c/E2c_full_run/run_record.json",
+     "kind": "run_record",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+    },
+    {
+     "equal": true,
+     "file": "results/revision_2026_12/E2d/E2d_run/run_metadata.json",
+     "kind": "run_metadata",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+    },
+    {
+     "equal": true,
+     "file": "results/revision_2026_12/E2d/E2d_run/run_record.json",
+     "kind": "run_record",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+    },
+    {
+     "equal": true,
+     "file": "results/revision_2026_12/E2e/E2e_hippocampus_run/run_metadata.json",
+     "kind": "run_metadata",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+    },
+    {
+     "equal": true,
+     "file": "results/revision_2026_12/E2e/E2e_hippocampus_run/run_record.json",
+     "kind": "run_record",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+    },
+    {
+     "equal": true,
+     "file": "results/revision_2026_12/E2e/E2e_prostate_run/run_metadata.json",
+     "kind": "run_metadata",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+    },
+    {
+     "equal": true,
+     "file": "results/revision_2026_12/E2e/E2e_prostate_run/run_record.json",
+     "kind": "run_record",
+     "predictions_sha256": "e06e57088ea34d0286daafc6577ec8f05769aaa2047b01be21ffd14b30345944"
+    }
+   ],
+   "run_metadata": 8
+  },
+  "passed": true,
+  "problems": []
+ },
+ "protocol_section": "7.1",
+ "status": "evaluated",
+ "summary_rows": [
+  {
+   "N": 24,
+   "agree": 24,
+   "collection": "Task02_Heart",
+   "extent": "full volume",
+   "flags": [
+    "Section 3 item 1: the full-volume identity probe on la_014 (PyRadiomics) printed the pair state, checkpoint states, ambiguity counts, preservation, feature count, timings and memory before the protocol; no feature value was printed and crop-versus-full equality was not computed."
+   ],
+   "not_completed": 0,
+   "plan_set": "E2a",
+   "planned": 24,
+   "roi_label": 1,
+   "status_label": null,
+   "without_valid_prediction": 0
+  },
+  {
+   "N": 19,
+   "agree": 19,
+   "collection": "Task06_Lung",
+   "extent": "full volume",
+   "flags": [],
+   "not_completed": 0,
+   "plan_set": "E2a",
+   "planned": 20,
+   "roi_label": 1,
+   "status_label": null,
+   "without_valid_prediction": 1
+  },
+  {
+   "N": 48,
+   "agree": 48,
+   "collection": "Task02_Heart",
+   "extent": "full volume",
+   "flags": [],
+   "not_completed": 0,
+   "plan_set": "E2b",
+   "planned": 48,
+   "roi_label": 1,
+   "status_label": null,
+   "without_valid_prediction": 0
+  },
+  {
+   "N": 48,
+   "agree": 48,
+   "collection": "Task06_Lung",
+   "extent": "30 mm",
+   "flags": [],
+   "not_completed": 0,
+   "plan_set": "E2c",
+   "planned": 48,
+   "roi_label": 1,
+   "status_label": null,
+   "without_valid_prediction": 0
+  },
+  {
+   "N": 48,
+   "agree": 48,
+   "collection": "Task06_Lung",
+   "extent": "60 mm",
+   "flags": [],
+   "not_completed": 0,
+   "plan_set": "E2c",
+   "planned": 48,
+   "roi_label": 1,
+   "status_label": null,
+   "without_valid_prediction": 0
+  },
+  {
+   "N": 28,
+   "agree": 28,
+   "collection": "Task06_Lung",
+   "extent": "full volume",
+   "flags": [],
+   "not_completed": 0,
+   "plan_set": "E2c_full",
+   "planned": 28,
+   "roi_label": 1,
+   "status_label": null,
+   "without_valid_prediction": 0
+  },
+  {
+   "N": 48,
+   "agree": 48,
+   "collection": "Task02_Heart",
+   "extent": "10 mm",
+   "flags": [],
+   "not_completed": 0,
+   "plan_set": "E2d",
+   "planned": 48,
+   "roi_label": 1,
+   "status_label": null,
+   "without_valid_prediction": 0
+  },
+  {
+   "N": 306,
+   "agree": 306,
+   "collection": "Task06_Lung",
+   "extent": "10 mm",
+   "flags": [],
+   "not_completed": 0,
+   "plan_set": "E2d",
+   "planned": 306,
+   "roi_label": 1,
+   "status_label": null,
+   "without_valid_prediction": 0
+  },
+  {
+   "N": 126,
+   "agree": 126,
+   "collection": "Task04_Hippocampus",
+   "extent": "full released volume",
+   "flags": [],
+   "not_completed": 0,
+   "plan_set": "E2e_hippocampus",
+   "planned": 144,
+   "roi_label": 1,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "without_valid_prediction": 18
+  },
+  {
+   "N": 126,
+   "agree": 126,
+   "collection": "Task04_Hippocampus",
+   "extent": "full released volume",
+   "flags": [],
+   "not_completed": 0,
+   "plan_set": "E2e_hippocampus",
+   "planned": 144,
+   "roi_label": 2,
+   "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+   "without_valid_prediction": 18
+  },
+  {
+   "N": 169,
+   "agree": 169,
+   "collection": "Task05_Prostate",
+   "extent": "full released volume",
+   "flags": [],
+   "not_completed": 23,
+   "plan_set": "E2e_prostate",
+   "planned": 192,
+   "roi_label": 1,
+   "status_label": null,
+   "without_valid_prediction": 18
+  },
+  {
+   "N": 157,
+   "agree": 157,
+   "collection": "Task05_Prostate",
+   "extent": "full released volume",
+   "flags": [],
+   "not_completed": 23,
+   "plan_set": "E2e_prostate",
+   "planned": 180,
+   "roi_label": 2,
+   "status_label": null,
+   "without_valid_prediction": 18
+  }
+ ],
+ "tie_plane_rule": {
+  "reconstruction_differs_from_exact": [
+   "E2b Task02_Heart_la_014_full (Linear 1.5 mm)",
+   "E2b Task02_Heart_la_007_full (Linear 1.5 mm)",
+   "E2b Task02_Heart_la_029_full (Linear 1.5 mm)",
+   "E2b Task02_Heart_la_009_full (Linear 1.5 mm)",
+   "E2b Task02_Heart_la_003_full (Linear 1.5 mm)",
+   "E2b Task02_Heart_la_017_full (Linear 1.5 mm)",
+   "E2b Task02_Heart_la_011_full (Linear 1.5 mm)",
+   "E2b Task02_Heart_la_030_full (Linear 1.5 mm)",
+   "E2b Task02_Heart_la_020_full (Linear 1.5 mm)",
+   "E2b Task02_Heart_la_021_full (Linear 1.5 mm)",
+   "E2b Task02_Heart_la_026_full (Linear 1.5 mm)",
+   "E2b Task02_Heart_la_023_full (Linear 1.5 mm)",
+   "E2b Task02_Heart_la_014_full (Cubic 2 mm)",
+   "E2b Task02_Heart_la_007_full (Cubic 2 mm)",
+   "E2b Task02_Heart_la_029_full (Cubic 2 mm)",
+   "E2b Task02_Heart_la_009_full (Cubic 2 mm)",
+   "E2b Task02_Heart_la_003_full (Cubic 2 mm)",
+   "E2b Task02_Heart_la_017_full (Cubic 2 mm)",
+   "E2b Task02_Heart_la_011_full (Cubic 2 mm)",
+   "E2b Task02_Heart_la_030_full (Cubic 2 mm)",
+   "E2b Task02_Heart_la_020_full (Cubic 2 mm)",
+   "E2b Task02_Heart_la_021_full (Cubic 2 mm)",
+   "E2b Task02_Heart_la_026_full (Cubic 2 mm)",
+   "E2b Task02_Heart_la_023_full (Cubic 2 mm)",
+   "E2c Task06_Lung_lung_029_ctx30 (Linear 1.5 mm)",
+   "E2c Task06_Lung_lung_095_ctx30 (Linear 1.5 mm)",
+   "E2c Task06_Lung_lung_078_ctx30 (Linear 1.5 mm)",
+   "E2c Task06_Lung_lung_028_ctx30 (Linear 1.5 mm)",
+   "E2c Task06_Lung_lung_025_ctx30 (Linear 1.5 mm)",
+   "E2c Task06_Lung_lung_073_ctx30 (Linear 1.5 mm)",
+   "E2c Task06_Lung_lung_069_ctx30 (Linear 1.5 mm)",
+   "E2c Task06_Lung_lung_070_ctx30 (Linear 1.5 mm)",
+   "E2c Task06_Lung_lung_029_ctx30 (Cubic 2 mm)",
+   "E2c Task06_Lung_lung_095_ctx30 (Cubic 2 mm)",
+   "E2c Task06_Lung_lung_078_ctx30 (Cubic 2 mm)",
+   "E2c Task06_Lung_lung_028_ctx30 (Cubic 2 mm)",
+   "E2c Task06_Lung_lung_025_ctx30 (Cubic 2 mm)",
+   "E2c Task06_Lung_lung_073_ctx30 (Cubic 2 mm)",
+   "E2c Task06_Lung_lung_069_ctx30 (Cubic 2 mm)",
+   "E2c Task06_Lung_lung_070_ctx30 (Cubic 2 mm)",
+   "E2c Task06_Lung_lung_029_ctx60 (Linear 1.5 mm)",
+   "E2c Task06_Lung_lung_095_ctx60 (Linear 1.5 mm)",
+   "E2c Task06_Lung_lung_078_ctx60 (Linear 1.5 mm)",
+   "E2c Task06_Lung_lung_028_ctx60 (Linear 1.5 mm)",
+   "E2c Task06_Lung_lung_025_ctx60 (Linear 1.5 mm)",
+   "E2c Task06_Lung_lung_073_ctx60 (Linear 1.5 mm)",
+   "E2c Task06_Lung_lung_069_ctx60 (Linear 1.5 mm)",
+   "E2c Task06_Lung_lung_070_ctx60 (Linear 1.5 mm)",
+   "E2c Task06_Lung_lung_029_ctx60 (Cubic 2 mm)",
+   "E2c Task06_Lung_lung_095_ctx60 (Cubic 2 mm)",
+   "E2c Task06_Lung_lung_078_ctx60 (Cubic 2 mm)",
+   "E2c Task06_Lung_lung_028_ctx60 (Cubic 2 mm)",
+   "E2c Task06_Lung_lung_025_ctx60 (Cubic 2 mm)",
+   "E2c Task06_Lung_lung_073_ctx60 (Cubic 2 mm)",
+   "E2c Task06_Lung_lung_069_ctx60 (Cubic 2 mm)",
+   "E2c Task06_Lung_lung_070_ctx60 (Cubic 2 mm)",
+   "E2c_full Task06_Lung_lung_029_full (Linear 1.5 mm)",
+   "E2c_full Task06_Lung_lung_095_full (Linear 1.5 mm)",
+   "E2c_full Task06_Lung_lung_078_full (Linear 1.5 mm)",
+   "E2c_full Task06_Lung_lung_028_full (Linear 1.5 mm)",
+   "E2c_full Task06_Lung_lung_025_full (Linear 1.5 mm)",
+   "E2c_full Task06_Lung_lung_069_full (Linear 1.5 mm)",
+   "E2c_full Task06_Lung_lung_070_full (Linear 1.5 mm)",
+   "E2c_full Task06_Lung_lung_029_full (Cubic 2 mm)",
+   "E2c_full Task06_Lung_lung_095_full (Cubic 2 mm)",
+   "E2c_full Task06_Lung_lung_078_full (Cubic 2 mm)",
+   "E2c_full Task06_Lung_lung_028_full (Cubic 2 mm)",
+   "E2c_full Task06_Lung_lung_025_full (Cubic 2 mm)",
+   "E2c_full Task06_Lung_lung_069_full (Cubic 2 mm)",
+   "E2c_full Task06_Lung_lung_070_full (Cubic 2 mm)",
+   "E2d Task02_Heart_la_005 (Linear 1.5 mm)",
+   "E2d Task02_Heart_la_010 (Linear 1.5 mm)",
+   "E2d Task02_Heart_la_022 (Linear 1.5 mm)",
+   "E2d Task02_Heart_la_019 (Linear 1.5 mm)",
+   "E2d Task02_Heart_la_004 (Linear 1.5 mm)",
+   "E2d Task02_Heart_la_024 (Linear 1.5 mm)",
+   "E2d Task02_Heart_la_018 (Linear 1.5 mm)",
+   "E2d Task02_Heart_la_016 (Linear 1.5 mm)",
+   "E2d Task02_Heart_la_005 (Cubic 2 mm)",
+   "E2d Task02_Heart_la_010 (Cubic 2 mm)",
+   "E2d Task02_Heart_la_022 (Cubic 2 mm)",
+   "E2d Task02_Heart_la_019 (Cubic 2 mm)",
+   "E2d Task02_Heart_la_004 (Cubic 2 mm)",
+   "E2d Task02_Heart_la_024 (Cubic 2 mm)",
+   "E2d Task02_Heart_la_018 (Cubic 2 mm)",
+   "E2d Task02_Heart_la_016 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_016 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_055 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_080 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_031 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_023 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_079 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_015 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_045 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_084 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_027 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_092 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_053 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_044 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_009 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_034 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_004 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_022 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_061 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_062 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_043 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_054 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_046 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_096 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_086 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_033 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_041 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_010 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_066 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_093 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_071 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_065 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_036 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_006 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_064 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_003 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_059 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_014 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_081 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_058 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_042 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_026 (Linear 1.5 mm)",
+   "E2d Task06_Lung_lung_016 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_055 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_080 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_031 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_023 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_079 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_015 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_045 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_084 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_027 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_092 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_053 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_044 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_009 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_034 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_004 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_022 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_061 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_062 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_043 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_054 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_046 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_096 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_086 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_033 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_041 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_010 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_066 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_093 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_071 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_065 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_036 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_006 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_064 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_003 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_059 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_014 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_081 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_058 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_042 (Cubic 2 mm)",
+   "E2d Task06_Lung_lung_026 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_01 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_02 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_06 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_07 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_10 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_13 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_14 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_16 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_17 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_18 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_20 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_21 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_24 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_25 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_28 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_29 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_32 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_35 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_38 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_39 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_40 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_41 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_43 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_44 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_46 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_47 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_01 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_02 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_06 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_07 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_10 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_13 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_14 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_16 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_17 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_18 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_20 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_21 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_24 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_25 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_28 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_29 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_32 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_35 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_38 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_39 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_40 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_41 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_43 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_44 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_46 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_47 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_01 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_02 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_06 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_07 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_10 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_13 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_14 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_16 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_17 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_20 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_21 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_24 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_25 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_28 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_29 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_35 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_38 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_39 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_40 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_41 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_43 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_44 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_46 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_47 (Linear 1.5 mm)",
+   "E2e_prostate Task05_Prostate_prostate_01 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_02 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_06 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_07 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_10 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_13 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_14 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_16 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_17 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_20 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_21 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_24 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_25 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_28 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_29 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_35 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_38 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_39 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_40 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_41 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_43 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_44 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_46 (Cubic 2 mm)",
+   "E2e_prostate Task05_Prostate_prostate_47 (Cubic 2 mm)"
+  ],
+  "slots": 589,
+  "summary": [
+   {
+    "axes_agree": 36,
+    "axes_checked": 36,
+    "axis_disagreements": [],
+    "collection": "Task02_Heart",
+    "context_mm": null,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 12,
+    "e2p_checks": 12,
+    "e2p_tie_planes_equal_analyse": 12,
+    "exact_ratios_compared": 12,
+    "extent": "full_volume",
+    "plan_set": "E2a",
+    "reconstruction_differs_from_exact": [],
+    "roi_label": 1,
+    "rule_complete": 12,
+    "rule_planes_compared_with_e2p": 12,
+    "rule_planes_equal_to_e2p": 12,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 12,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 0,
+     "rule ties, none": 0
+    },
+    "slots": 12,
+    "status_label": null,
+    "workflow": "identity_mr"
+   },
+   {
+    "axes_agree": 36,
+    "axes_checked": 36,
+    "axis_disagreements": [],
+    "collection": "Task06_Lung",
+    "context_mm": null,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 11,
+    "e2p_checks": 11,
+    "e2p_tie_planes_equal_analyse": 11,
+    "exact_ratios_compared": 11,
+    "extent": "full_volume",
+    "plan_set": "E2a",
+    "reconstruction_differs_from_exact": [],
+    "roi_label": 1,
+    "rule_complete": 12,
+    "rule_planes_compared_with_e2p": 11,
+    "rule_planes_equal_to_e2p": 11,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 11,
+     "not evaluable": 1,
+     "rule ties, ambiguity": 0,
+     "rule ties, none": 0
+    },
+    "slots": 12,
+    "status_label": null,
+    "workflow": "identity_ct"
+   },
+   {
+    "axes_agree": 36,
+    "axes_checked": 36,
+    "axis_disagreements": [],
+    "collection": "Task02_Heart",
+    "context_mm": null,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 12,
+    "e2p_checks": 12,
+    "e2p_tie_planes_equal_analyse": 12,
+    "exact_ratios_compared": 12,
+    "extent": "full_volume",
+    "plan_set": "E2b",
+    "reconstruction_differs_from_exact": [
+     "Task02_Heart_la_014_full",
+     "Task02_Heart_la_007_full",
+     "Task02_Heart_la_029_full",
+     "Task02_Heart_la_009_full",
+     "Task02_Heart_la_003_full",
+     "Task02_Heart_la_017_full",
+     "Task02_Heart_la_011_full",
+     "Task02_Heart_la_030_full",
+     "Task02_Heart_la_020_full",
+     "Task02_Heart_la_021_full",
+     "Task02_Heart_la_026_full",
+     "Task02_Heart_la_023_full"
+    ],
+    "roi_label": 1,
+    "rule_complete": 12,
+    "rule_planes_compared_with_e2p": 12,
+    "rule_planes_equal_to_e2p": 12,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 0,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 12,
+     "rule ties, none": 0
+    },
+    "slots": 12,
+    "status_label": null,
+    "workflow": "linear_1p5_mr"
+   },
+   {
+    "axes_agree": 36,
+    "axes_checked": 36,
+    "axis_disagreements": [],
+    "collection": "Task02_Heart",
+    "context_mm": null,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 12,
+    "e2p_checks": 12,
+    "e2p_tie_planes_equal_analyse": 12,
+    "exact_ratios_compared": 12,
+    "extent": "full_volume",
+    "plan_set": "E2b",
+    "reconstruction_differs_from_exact": [
+     "Task02_Heart_la_014_full",
+     "Task02_Heart_la_007_full",
+     "Task02_Heart_la_029_full",
+     "Task02_Heart_la_009_full",
+     "Task02_Heart_la_003_full",
+     "Task02_Heart_la_017_full",
+     "Task02_Heart_la_011_full",
+     "Task02_Heart_la_030_full",
+     "Task02_Heart_la_020_full",
+     "Task02_Heart_la_021_full",
+     "Task02_Heart_la_026_full",
+     "Task02_Heart_la_023_full"
+    ],
+    "roi_label": 1,
+    "rule_complete": 12,
+    "rule_planes_compared_with_e2p": 12,
+    "rule_planes_equal_to_e2p": 12,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 0,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 12,
+     "rule ties, none": 0
+    },
+    "slots": 12,
+    "status_label": null,
+    "workflow": "cubic_2_mr"
+   },
+   {
+    "axes_agree": 36,
+    "axes_checked": 36,
+    "axis_disagreements": [],
+    "collection": "Task06_Lung",
+    "context_mm": 30,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 12,
+    "e2p_checks": 12,
+    "e2p_tie_planes_equal_analyse": 12,
+    "exact_ratios_compared": 12,
+    "extent": "context_crop",
+    "plan_set": "E2c",
+    "reconstruction_differs_from_exact": [
+     "Task06_Lung_lung_029_ctx30",
+     "Task06_Lung_lung_095_ctx30",
+     "Task06_Lung_lung_078_ctx30",
+     "Task06_Lung_lung_028_ctx30",
+     "Task06_Lung_lung_025_ctx30",
+     "Task06_Lung_lung_073_ctx30",
+     "Task06_Lung_lung_069_ctx30",
+     "Task06_Lung_lung_070_ctx30"
+    ],
+    "roi_label": 1,
+    "rule_complete": 12,
+    "rule_planes_compared_with_e2p": 12,
+    "rule_planes_equal_to_e2p": 12,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 9,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 3,
+     "rule ties, none": 0
+    },
+    "slots": 12,
+    "status_label": null,
+    "workflow": "linear_1p5_ct"
+   },
+   {
+    "axes_agree": 36,
+    "axes_checked": 36,
+    "axis_disagreements": [],
+    "collection": "Task06_Lung",
+    "context_mm": 30,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 12,
+    "e2p_checks": 12,
+    "e2p_tie_planes_equal_analyse": 12,
+    "exact_ratios_compared": 12,
+    "extent": "context_crop",
+    "plan_set": "E2c",
+    "reconstruction_differs_from_exact": [
+     "Task06_Lung_lung_029_ctx30",
+     "Task06_Lung_lung_095_ctx30",
+     "Task06_Lung_lung_078_ctx30",
+     "Task06_Lung_lung_028_ctx30",
+     "Task06_Lung_lung_025_ctx30",
+     "Task06_Lung_lung_073_ctx30",
+     "Task06_Lung_lung_069_ctx30",
+     "Task06_Lung_lung_070_ctx30"
+    ],
+    "roi_label": 1,
+    "rule_complete": 12,
+    "rule_planes_compared_with_e2p": 12,
+    "rule_planes_equal_to_e2p": 12,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 7,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 5,
+     "rule ties, none": 0
+    },
+    "slots": 12,
+    "status_label": null,
+    "workflow": "cubic_2_ct"
+   },
+   {
+    "axes_agree": 36,
+    "axes_checked": 36,
+    "axis_disagreements": [],
+    "collection": "Task06_Lung",
+    "context_mm": 60,
+    "discordant_with_full_prediction": [
+     "Task06_Lung_lung_037_ctx60"
+    ],
+    "discordant_with_observed_report": [
+     "Task06_Lung_lung_037_ctx60"
+    ],
+    "e2p_agreement_with_roi_ambiguity": 11,
+    "e2p_checks": 12,
+    "e2p_tie_planes_equal_analyse": 12,
+    "exact_ratios_compared": 12,
+    "extent": "context_crop",
+    "plan_set": "E2c",
+    "reconstruction_differs_from_exact": [
+     "Task06_Lung_lung_029_ctx60",
+     "Task06_Lung_lung_095_ctx60",
+     "Task06_Lung_lung_078_ctx60",
+     "Task06_Lung_lung_028_ctx60",
+     "Task06_Lung_lung_025_ctx60",
+     "Task06_Lung_lung_073_ctx60",
+     "Task06_Lung_lung_069_ctx60",
+     "Task06_Lung_lung_070_ctx60"
+    ],
+    "roi_label": 1,
+    "rule_complete": 12,
+    "rule_planes_compared_with_e2p": 12,
+    "rule_planes_equal_to_e2p": 12,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 8,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 3,
+     "rule ties, none": 1
+    },
+    "slots": 12,
+    "status_label": null,
+    "workflow": "linear_1p5_ct"
+   },
+   {
+    "axes_agree": 36,
+    "axes_checked": 36,
+    "axis_disagreements": [],
+    "collection": "Task06_Lung",
+    "context_mm": 60,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 12,
+    "e2p_checks": 12,
+    "e2p_tie_planes_equal_analyse": 12,
+    "exact_ratios_compared": 12,
+    "extent": "context_crop",
+    "plan_set": "E2c",
+    "reconstruction_differs_from_exact": [
+     "Task06_Lung_lung_029_ctx60",
+     "Task06_Lung_lung_095_ctx60",
+     "Task06_Lung_lung_078_ctx60",
+     "Task06_Lung_lung_028_ctx60",
+     "Task06_Lung_lung_025_ctx60",
+     "Task06_Lung_lung_073_ctx60",
+     "Task06_Lung_lung_069_ctx60",
+     "Task06_Lung_lung_070_ctx60"
+    ],
+    "roi_label": 1,
+    "rule_complete": 12,
+    "rule_planes_compared_with_e2p": 12,
+    "rule_planes_equal_to_e2p": 12,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 7,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 5,
+     "rule ties, none": 0
+    },
+    "slots": 12,
+    "status_label": null,
+    "workflow": "cubic_2_ct"
+   },
+   {
+    "axes_agree": 33,
+    "axes_checked": 33,
+    "axis_disagreements": [],
+    "collection": "Task06_Lung",
+    "context_mm": null,
+    "discordant_with_full_prediction": [
+     "Task06_Lung_lung_037_full"
+    ],
+    "discordant_with_observed_report": [
+     "Task06_Lung_lung_037_full"
+    ],
+    "e2p_agreement_with_roi_ambiguity": 10,
+    "e2p_checks": 11,
+    "e2p_tie_planes_equal_analyse": 11,
+    "exact_ratios_compared": 11,
+    "extent": "full_volume",
+    "plan_set": "E2c_full",
+    "reconstruction_differs_from_exact": [
+     "Task06_Lung_lung_029_full",
+     "Task06_Lung_lung_095_full",
+     "Task06_Lung_lung_078_full",
+     "Task06_Lung_lung_028_full",
+     "Task06_Lung_lung_025_full",
+     "Task06_Lung_lung_069_full",
+     "Task06_Lung_lung_070_full"
+    ],
+    "roi_label": 1,
+    "rule_complete": 11,
+    "rule_planes_compared_with_e2p": 11,
+    "rule_planes_equal_to_e2p": 11,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 8,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 2,
+     "rule ties, none": 1
+    },
+    "slots": 11,
+    "status_label": null,
+    "workflow": "linear_1p5_ct"
+   },
+   {
+    "axes_agree": 33,
+    "axes_checked": 33,
+    "axis_disagreements": [],
+    "collection": "Task06_Lung",
+    "context_mm": null,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 11,
+    "e2p_checks": 11,
+    "e2p_tie_planes_equal_analyse": 11,
+    "exact_ratios_compared": 11,
+    "extent": "full_volume",
+    "plan_set": "E2c_full",
+    "reconstruction_differs_from_exact": [
+     "Task06_Lung_lung_029_full",
+     "Task06_Lung_lung_095_full",
+     "Task06_Lung_lung_078_full",
+     "Task06_Lung_lung_028_full",
+     "Task06_Lung_lung_025_full",
+     "Task06_Lung_lung_069_full",
+     "Task06_Lung_lung_070_full"
+    ],
+    "roi_label": 1,
+    "rule_complete": 11,
+    "rule_planes_compared_with_e2p": 11,
+    "rule_planes_equal_to_e2p": 11,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 7,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 4,
+     "rule ties, none": 0
+    },
+    "slots": 11,
+    "status_label": null,
+    "workflow": "cubic_2_ct"
+   },
+   {
+    "axes_agree": 24,
+    "axes_checked": 24,
+    "axis_disagreements": [],
+    "collection": "Task02_Heart",
+    "context_mm": 10,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 8,
+    "e2p_checks": 8,
+    "e2p_tie_planes_equal_analyse": 8,
+    "exact_ratios_compared": 8,
+    "extent": "crop",
+    "plan_set": "E2d",
+    "reconstruction_differs_from_exact": [],
+    "roi_label": 1,
+    "rule_complete": 8,
+    "rule_planes_compared_with_e2p": 8,
+    "rule_planes_equal_to_e2p": 8,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 8,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 0,
+     "rule ties, none": 0
+    },
+    "slots": 8,
+    "status_label": null,
+    "workflow": "identity_mr"
+   },
+   {
+    "axes_agree": 24,
+    "axes_checked": 24,
+    "axis_disagreements": [],
+    "collection": "Task02_Heart",
+    "context_mm": 10,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 8,
+    "e2p_checks": 8,
+    "e2p_tie_planes_equal_analyse": 8,
+    "exact_ratios_compared": 8,
+    "extent": "crop",
+    "plan_set": "E2d",
+    "reconstruction_differs_from_exact": [
+     "Task02_Heart_la_005",
+     "Task02_Heart_la_010",
+     "Task02_Heart_la_022",
+     "Task02_Heart_la_019",
+     "Task02_Heart_la_004",
+     "Task02_Heart_la_024",
+     "Task02_Heart_la_018",
+     "Task02_Heart_la_016"
+    ],
+    "roi_label": 1,
+    "rule_complete": 8,
+    "rule_planes_compared_with_e2p": 8,
+    "rule_planes_equal_to_e2p": 8,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 0,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 8,
+     "rule ties, none": 0
+    },
+    "slots": 8,
+    "status_label": null,
+    "workflow": "linear_1p5_mr"
+   },
+   {
+    "axes_agree": 24,
+    "axes_checked": 24,
+    "axis_disagreements": [],
+    "collection": "Task02_Heart",
+    "context_mm": 10,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 8,
+    "e2p_checks": 8,
+    "e2p_tie_planes_equal_analyse": 8,
+    "exact_ratios_compared": 8,
+    "extent": "crop",
+    "plan_set": "E2d",
+    "reconstruction_differs_from_exact": [
+     "Task02_Heart_la_005",
+     "Task02_Heart_la_010",
+     "Task02_Heart_la_022",
+     "Task02_Heart_la_019",
+     "Task02_Heart_la_004",
+     "Task02_Heart_la_024",
+     "Task02_Heart_la_018",
+     "Task02_Heart_la_016"
+    ],
+    "roi_label": 1,
+    "rule_complete": 8,
+    "rule_planes_compared_with_e2p": 8,
+    "rule_planes_equal_to_e2p": 8,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 0,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 8,
+     "rule ties, none": 0
+    },
+    "slots": 8,
+    "status_label": null,
+    "workflow": "cubic_2_mr"
+   },
+   {
+    "axes_agree": 153,
+    "axes_checked": 153,
+    "axis_disagreements": [],
+    "collection": "Task06_Lung",
+    "context_mm": 10,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 51,
+    "e2p_checks": 51,
+    "e2p_tie_planes_equal_analyse": 51,
+    "exact_ratios_compared": 51,
+    "extent": "crop",
+    "plan_set": "E2d",
+    "reconstruction_differs_from_exact": [],
+    "roi_label": 1,
+    "rule_complete": 51,
+    "rule_planes_compared_with_e2p": 51,
+    "rule_planes_equal_to_e2p": 51,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 51,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 0,
+     "rule ties, none": 0
+    },
+    "slots": 51,
+    "status_label": null,
+    "workflow": "identity_ct"
+   },
+   {
+    "axes_agree": 153,
+    "axes_checked": 153,
+    "axis_disagreements": [],
+    "collection": "Task06_Lung",
+    "context_mm": 10,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 51,
+    "e2p_checks": 51,
+    "e2p_tie_planes_equal_analyse": 51,
+    "exact_ratios_compared": 51,
+    "extent": "crop",
+    "plan_set": "E2d",
+    "reconstruction_differs_from_exact": [
+     "Task06_Lung_lung_016",
+     "Task06_Lung_lung_055",
+     "Task06_Lung_lung_080",
+     "Task06_Lung_lung_031",
+     "Task06_Lung_lung_023",
+     "Task06_Lung_lung_079",
+     "Task06_Lung_lung_015",
+     "Task06_Lung_lung_045",
+     "Task06_Lung_lung_084",
+     "Task06_Lung_lung_027",
+     "Task06_Lung_lung_092",
+     "Task06_Lung_lung_053",
+     "Task06_Lung_lung_044",
+     "Task06_Lung_lung_009",
+     "Task06_Lung_lung_034",
+     "Task06_Lung_lung_004",
+     "Task06_Lung_lung_022",
+     "Task06_Lung_lung_061",
+     "Task06_Lung_lung_062",
+     "Task06_Lung_lung_043",
+     "Task06_Lung_lung_054",
+     "Task06_Lung_lung_046",
+     "Task06_Lung_lung_096",
+     "Task06_Lung_lung_086",
+     "Task06_Lung_lung_033",
+     "Task06_Lung_lung_041",
+     "Task06_Lung_lung_010",
+     "Task06_Lung_lung_066",
+     "Task06_Lung_lung_093",
+     "Task06_Lung_lung_071",
+     "Task06_Lung_lung_065",
+     "Task06_Lung_lung_036",
+     "Task06_Lung_lung_006",
+     "Task06_Lung_lung_064",
+     "Task06_Lung_lung_003",
+     "Task06_Lung_lung_059",
+     "Task06_Lung_lung_014",
+     "Task06_Lung_lung_081",
+     "Task06_Lung_lung_058",
+     "Task06_Lung_lung_042",
+     "Task06_Lung_lung_026"
+    ],
+    "roi_label": 1,
+    "rule_complete": 51,
+    "rule_planes_compared_with_e2p": 51,
+    "rule_planes_equal_to_e2p": 51,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 24,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 27,
+     "rule ties, none": 0
+    },
+    "slots": 51,
+    "status_label": null,
+    "workflow": "linear_1p5_ct"
+   },
+   {
+    "axes_agree": 153,
+    "axes_checked": 153,
+    "axis_disagreements": [],
+    "collection": "Task06_Lung",
+    "context_mm": 10,
+    "discordant_with_full_prediction": [
+     "Task06_Lung_lung_044"
+    ],
+    "discordant_with_observed_report": [
+     "Task06_Lung_lung_044"
+    ],
+    "e2p_agreement_with_roi_ambiguity": 50,
+    "e2p_checks": 51,
+    "e2p_tie_planes_equal_analyse": 51,
+    "exact_ratios_compared": 51,
+    "extent": "crop",
+    "plan_set": "E2d",
+    "reconstruction_differs_from_exact": [
+     "Task06_Lung_lung_016",
+     "Task06_Lung_lung_055",
+     "Task06_Lung_lung_080",
+     "Task06_Lung_lung_031",
+     "Task06_Lung_lung_023",
+     "Task06_Lung_lung_079",
+     "Task06_Lung_lung_015",
+     "Task06_Lung_lung_045",
+     "Task06_Lung_lung_084",
+     "Task06_Lung_lung_027",
+     "Task06_Lung_lung_092",
+     "Task06_Lung_lung_053",
+     "Task06_Lung_lung_044",
+     "Task06_Lung_lung_009",
+     "Task06_Lung_lung_034",
+     "Task06_Lung_lung_004",
+     "Task06_Lung_lung_022",
+     "Task06_Lung_lung_061",
+     "Task06_Lung_lung_062",
+     "Task06_Lung_lung_043",
+     "Task06_Lung_lung_054",
+     "Task06_Lung_lung_046",
+     "Task06_Lung_lung_096",
+     "Task06_Lung_lung_086",
+     "Task06_Lung_lung_033",
+     "Task06_Lung_lung_041",
+     "Task06_Lung_lung_010",
+     "Task06_Lung_lung_066",
+     "Task06_Lung_lung_093",
+     "Task06_Lung_lung_071",
+     "Task06_Lung_lung_065",
+     "Task06_Lung_lung_036",
+     "Task06_Lung_lung_006",
+     "Task06_Lung_lung_064",
+     "Task06_Lung_lung_003",
+     "Task06_Lung_lung_059",
+     "Task06_Lung_lung_014",
+     "Task06_Lung_lung_081",
+     "Task06_Lung_lung_058",
+     "Task06_Lung_lung_042",
+     "Task06_Lung_lung_026"
+    ],
+    "roi_label": 1,
+    "rule_complete": 51,
+    "rule_planes_compared_with_e2p": 51,
+    "rule_planes_equal_to_e2p": 51,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 17,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 33,
+     "rule ties, none": 1
+    },
+    "slots": 51,
+    "status_label": null,
+    "workflow": "cubic_2_ct"
+   },
+   {
+    "axes_agree": 72,
+    "axes_checked": 72,
+    "axis_disagreements": [],
+    "collection": "Task04_Hippocampus",
+    "context_mm": null,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 18,
+    "e2p_checks": 18,
+    "e2p_tie_planes_equal_analyse": 18,
+    "exact_ratios_compared": 18,
+    "extent": "full_released_volume",
+    "plan_set": "E2e_hippocampus",
+    "reconstruction_differs_from_exact": [],
+    "roi_label": 1,
+    "rule_complete": 24,
+    "rule_planes_compared_with_e2p": 18,
+    "rule_planes_equal_to_e2p": 18,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 18,
+     "not evaluable": 6,
+     "rule ties, ambiguity": 0,
+     "rule ties, none": 0
+    },
+    "slots": 24,
+    "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+    "workflow": "identity_mr"
+   },
+   {
+    "axes_agree": 72,
+    "axes_checked": 72,
+    "axis_disagreements": [],
+    "collection": "Task04_Hippocampus",
+    "context_mm": null,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 18,
+    "e2p_checks": 18,
+    "e2p_tie_planes_equal_analyse": 18,
+    "exact_ratios_compared": 18,
+    "extent": "full_released_volume",
+    "plan_set": "E2e_hippocampus",
+    "reconstruction_differs_from_exact": [],
+    "roi_label": 1,
+    "rule_complete": 24,
+    "rule_planes_compared_with_e2p": 18,
+    "rule_planes_equal_to_e2p": 18,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 18,
+     "not evaluable": 6,
+     "rule ties, ambiguity": 0,
+     "rule ties, none": 0
+    },
+    "slots": 24,
+    "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+    "workflow": "linear_1p5_mr"
+   },
+   {
+    "axes_agree": 72,
+    "axes_checked": 72,
+    "axis_disagreements": [],
+    "collection": "Task04_Hippocampus",
+    "context_mm": null,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 24,
+    "e2p_checks": 24,
+    "e2p_tie_planes_equal_analyse": 24,
+    "exact_ratios_compared": 24,
+    "extent": "full_released_volume",
+    "plan_set": "E2e_hippocampus",
+    "reconstruction_differs_from_exact": [],
+    "roi_label": 1,
+    "rule_complete": 24,
+    "rule_planes_compared_with_e2p": 24,
+    "rule_planes_equal_to_e2p": 24,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 0,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 24,
+     "rule ties, none": 0
+    },
+    "slots": 24,
+    "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+    "workflow": "cubic_2_mr"
+   },
+   {
+    "axes_agree": 72,
+    "axes_checked": 72,
+    "axis_disagreements": [],
+    "collection": "Task04_Hippocampus",
+    "context_mm": null,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 18,
+    "e2p_checks": 18,
+    "e2p_tie_planes_equal_analyse": 18,
+    "exact_ratios_compared": 18,
+    "extent": "full_released_volume",
+    "plan_set": "E2e_hippocampus",
+    "reconstruction_differs_from_exact": [],
+    "roi_label": 2,
+    "rule_complete": 24,
+    "rule_planes_compared_with_e2p": 18,
+    "rule_planes_equal_to_e2p": 18,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 18,
+     "not evaluable": 6,
+     "rule ties, ambiguity": 0,
+     "rule ties, none": 0
+    },
+    "slots": 24,
+    "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+    "workflow": "identity_mr"
+   },
+   {
+    "axes_agree": 72,
+    "axes_checked": 72,
+    "axis_disagreements": [],
+    "collection": "Task04_Hippocampus",
+    "context_mm": null,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 18,
+    "e2p_checks": 18,
+    "e2p_tie_planes_equal_analyse": 18,
+    "exact_ratios_compared": 18,
+    "extent": "full_released_volume",
+    "plan_set": "E2e_hippocampus",
+    "reconstruction_differs_from_exact": [],
+    "roi_label": 2,
+    "rule_complete": 24,
+    "rule_planes_compared_with_e2p": 18,
+    "rule_planes_equal_to_e2p": 18,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 18,
+     "not evaluable": 6,
+     "rule ties, ambiguity": 0,
+     "rule ties, none": 0
+    },
+    "slots": 24,
+    "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+    "workflow": "linear_1p5_mr"
+   },
+   {
+    "axes_agree": 72,
+    "axes_checked": 72,
+    "axis_disagreements": [],
+    "collection": "Task04_Hippocampus",
+    "context_mm": null,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 24,
+    "e2p_checks": 24,
+    "e2p_tie_planes_equal_analyse": 24,
+    "exact_ratios_compared": 24,
+    "extent": "full_released_volume",
+    "plan_set": "E2e_hippocampus",
+    "reconstruction_differs_from_exact": [],
+    "roi_label": 2,
+    "rule_complete": 24,
+    "rule_planes_compared_with_e2p": 24,
+    "rule_planes_equal_to_e2p": 24,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 0,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 24,
+     "rule ties, none": 0
+    },
+    "slots": 24,
+    "status_label": "development-exposed: all 260 Task04_Hippocampus volumes entered the anatomical challenge as a positive-label union, so this is not a held-out evaluation (Section 7.6).",
+    "workflow": "cubic_2_mr"
+   },
+   {
+    "axes_agree": 78,
+    "axes_checked": 78,
+    "axis_disagreements": [],
+    "collection": "Task05_Prostate",
+    "context_mm": null,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 26,
+    "e2p_checks": 26,
+    "e2p_tie_planes_equal_analyse": 26,
+    "exact_ratios_compared": 26,
+    "extent": "full_released_volume",
+    "plan_set": "E2e_prostate",
+    "reconstruction_differs_from_exact": [],
+    "roi_label": 1,
+    "rule_complete": 26,
+    "rule_planes_compared_with_e2p": 26,
+    "rule_planes_equal_to_e2p": 26,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 26,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 0,
+     "rule ties, none": 0
+    },
+    "slots": 26,
+    "status_label": null,
+    "workflow": "identity_mr"
+   },
+   {
+    "axes_agree": 77,
+    "axes_checked": 78,
+    "axis_disagreements": [
+     {
+      "axis": "y",
+      "declared_tie_planes": 43,
+      "input_id": "Task05_Prostate_prostate_18",
+      "rule_tie_planes": 0
+     }
+    ],
+    "collection": "Task05_Prostate",
+    "context_mm": null,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 26,
+    "e2p_checks": 26,
+    "e2p_tie_planes_equal_analyse": 25,
+    "exact_ratios_compared": 26,
+    "extent": "full_released_volume",
+    "plan_set": "E2e_prostate",
+    "reconstruction_differs_from_exact": [
+     "Task05_Prostate_prostate_01",
+     "Task05_Prostate_prostate_02",
+     "Task05_Prostate_prostate_06",
+     "Task05_Prostate_prostate_07",
+     "Task05_Prostate_prostate_10",
+     "Task05_Prostate_prostate_13",
+     "Task05_Prostate_prostate_14",
+     "Task05_Prostate_prostate_16",
+     "Task05_Prostate_prostate_17",
+     "Task05_Prostate_prostate_18",
+     "Task05_Prostate_prostate_20",
+     "Task05_Prostate_prostate_21",
+     "Task05_Prostate_prostate_24",
+     "Task05_Prostate_prostate_25",
+     "Task05_Prostate_prostate_28",
+     "Task05_Prostate_prostate_29",
+     "Task05_Prostate_prostate_32",
+     "Task05_Prostate_prostate_35",
+     "Task05_Prostate_prostate_38",
+     "Task05_Prostate_prostate_39",
+     "Task05_Prostate_prostate_40",
+     "Task05_Prostate_prostate_41",
+     "Task05_Prostate_prostate_43",
+     "Task05_Prostate_prostate_44",
+     "Task05_Prostate_prostate_46",
+     "Task05_Prostate_prostate_47"
+    ],
+    "roi_label": 1,
+    "rule_complete": 26,
+    "rule_planes_compared_with_e2p": 26,
+    "rule_planes_equal_to_e2p": 26,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 5,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 21,
+     "rule ties, none": 0
+    },
+    "slots": 26,
+    "status_label": null,
+    "workflow": "linear_1p5_mr"
+   },
+   {
+    "axes_agree": 77,
+    "axes_checked": 78,
+    "axis_disagreements": [
+     {
+      "axis": "y",
+      "declared_tie_planes": 12,
+      "input_id": "Task05_Prostate_prostate_18",
+      "rule_tie_planes": 0
+     }
+    ],
+    "collection": "Task05_Prostate",
+    "context_mm": null,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 26,
+    "e2p_checks": 26,
+    "e2p_tie_planes_equal_analyse": 25,
+    "exact_ratios_compared": 26,
+    "extent": "full_released_volume",
+    "plan_set": "E2e_prostate",
+    "reconstruction_differs_from_exact": [
+     "Task05_Prostate_prostate_01",
+     "Task05_Prostate_prostate_02",
+     "Task05_Prostate_prostate_06",
+     "Task05_Prostate_prostate_07",
+     "Task05_Prostate_prostate_10",
+     "Task05_Prostate_prostate_13",
+     "Task05_Prostate_prostate_14",
+     "Task05_Prostate_prostate_16",
+     "Task05_Prostate_prostate_17",
+     "Task05_Prostate_prostate_18",
+     "Task05_Prostate_prostate_20",
+     "Task05_Prostate_prostate_21",
+     "Task05_Prostate_prostate_24",
+     "Task05_Prostate_prostate_25",
+     "Task05_Prostate_prostate_28",
+     "Task05_Prostate_prostate_29",
+     "Task05_Prostate_prostate_32",
+     "Task05_Prostate_prostate_35",
+     "Task05_Prostate_prostate_38",
+     "Task05_Prostate_prostate_39",
+     "Task05_Prostate_prostate_40",
+     "Task05_Prostate_prostate_41",
+     "Task05_Prostate_prostate_43",
+     "Task05_Prostate_prostate_44",
+     "Task05_Prostate_prostate_46",
+     "Task05_Prostate_prostate_47"
+    ],
+    "roi_label": 1,
+    "rule_complete": 26,
+    "rule_planes_compared_with_e2p": 26,
+    "rule_planes_equal_to_e2p": 26,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 5,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 21,
+     "rule ties, none": 0
+    },
+    "slots": 26,
+    "status_label": null,
+    "workflow": "cubic_2_mr"
+   },
+   {
+    "axes_agree": 72,
+    "axes_checked": 72,
+    "axis_disagreements": [],
+    "collection": "Task05_Prostate",
+    "context_mm": null,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 24,
+    "e2p_checks": 24,
+    "e2p_tie_planes_equal_analyse": 24,
+    "exact_ratios_compared": 24,
+    "extent": "full_released_volume",
+    "plan_set": "E2e_prostate",
+    "reconstruction_differs_from_exact": [],
+    "roi_label": 2,
+    "rule_complete": 24,
+    "rule_planes_compared_with_e2p": 24,
+    "rule_planes_equal_to_e2p": 24,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 24,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 0,
+     "rule ties, none": 0
+    },
+    "slots": 24,
+    "status_label": null,
+    "workflow": "identity_mr"
+   },
+   {
+    "axes_agree": 72,
+    "axes_checked": 72,
+    "axis_disagreements": [],
+    "collection": "Task05_Prostate",
+    "context_mm": null,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 24,
+    "e2p_checks": 24,
+    "e2p_tie_planes_equal_analyse": 24,
+    "exact_ratios_compared": 24,
+    "extent": "full_released_volume",
+    "plan_set": "E2e_prostate",
+    "reconstruction_differs_from_exact": [
+     "Task05_Prostate_prostate_01",
+     "Task05_Prostate_prostate_02",
+     "Task05_Prostate_prostate_06",
+     "Task05_Prostate_prostate_07",
+     "Task05_Prostate_prostate_10",
+     "Task05_Prostate_prostate_13",
+     "Task05_Prostate_prostate_14",
+     "Task05_Prostate_prostate_16",
+     "Task05_Prostate_prostate_17",
+     "Task05_Prostate_prostate_20",
+     "Task05_Prostate_prostate_21",
+     "Task05_Prostate_prostate_24",
+     "Task05_Prostate_prostate_25",
+     "Task05_Prostate_prostate_28",
+     "Task05_Prostate_prostate_29",
+     "Task05_Prostate_prostate_35",
+     "Task05_Prostate_prostate_38",
+     "Task05_Prostate_prostate_39",
+     "Task05_Prostate_prostate_40",
+     "Task05_Prostate_prostate_41",
+     "Task05_Prostate_prostate_43",
+     "Task05_Prostate_prostate_44",
+     "Task05_Prostate_prostate_46",
+     "Task05_Prostate_prostate_47"
+    ],
+    "roi_label": 2,
+    "rule_complete": 24,
+    "rule_planes_compared_with_e2p": 24,
+    "rule_planes_equal_to_e2p": 24,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 5,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 19,
+     "rule ties, none": 0
+    },
+    "slots": 24,
+    "status_label": null,
+    "workflow": "linear_1p5_mr"
+   },
+   {
+    "axes_agree": 72,
+    "axes_checked": 72,
+    "axis_disagreements": [],
+    "collection": "Task05_Prostate",
+    "context_mm": null,
+    "discordant_with_full_prediction": [],
+    "discordant_with_observed_report": [],
+    "e2p_agreement_with_roi_ambiguity": 24,
+    "e2p_checks": 24,
+    "e2p_tie_planes_equal_analyse": 24,
+    "exact_ratios_compared": 24,
+    "extent": "full_released_volume",
+    "plan_set": "E2e_prostate",
+    "reconstruction_differs_from_exact": [
+     "Task05_Prostate_prostate_01",
+     "Task05_Prostate_prostate_02",
+     "Task05_Prostate_prostate_06",
+     "Task05_Prostate_prostate_07",
+     "Task05_Prostate_prostate_10",
+     "Task05_Prostate_prostate_13",
+     "Task05_Prostate_prostate_14",
+     "Task05_Prostate_prostate_16",
+     "Task05_Prostate_prostate_17",
+     "Task05_Prostate_prostate_20",
+     "Task05_Prostate_prostate_21",
+     "Task05_Prostate_prostate_24",
+     "Task05_Prostate_prostate_25",
+     "Task05_Prostate_prostate_28",
+     "Task05_Prostate_prostate_29",
+     "Task05_Prostate_prostate_35",
+     "Task05_Prostate_prostate_38",
+     "Task05_Prostate_prostate_39",
+     "Task05_Prostate_prostate_40",
+     "Task05_Prostate_prostate_41",
+     "Task05_Prostate_prostate_43",
+     "Task05_Prostate_prostate_44",
+     "Task05_Prostate_prostate_46",
+     "Task05_Prostate_prostate_47"
+    ],
+    "roi_label": 2,
+    "rule_complete": 24,
+    "rule_planes_compared_with_e2p": 24,
+    "rule_planes_equal_to_e2p": 24,
+    "rule_ties_and_predicted_roi_ambiguity": {
+     "no rule tie, ambiguity": 0,
+     "no rule tie, none": 5,
+     "not evaluable": 0,
+     "rule ties, ambiguity": 19,
+     "rule ties, none": 0
+    },
+    "slots": 24,
+    "status_label": null,
+    "workflow": "cubic_2_mr"
+   }
+  ]
+ },
+ "value_convention": "nonfinite numbers are written as the strings 'nan', 'inf' or '-inf'; null means not applicable"
+}
