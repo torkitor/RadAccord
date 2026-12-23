@@ -286,3 +286,14 @@ This file is the deviation record required by Section 0.4 of `REVISION_PROTOCOL.
   The other statements of D18 stand. No result, denominator, failed prediction, abstention, disclosure item or deviation is removed.
 - Changed files: none.
 - Results affected: none.
+
+### D20: Status of the experiments in the article
+- UTC time: 2026-12-23T20:59:11Z
+- Outcome of the affected arm seen before the change: yes. All outcomes of E0 to E6 and of the tie experiments had been seen. The change concerns the form of the report only.
+- Reason: The article reports the study and its findings and names the status of each part with the usual terms. When each protocol was written, and what was known by then, is reported in Online Resource 1. Therefore:
+    - D18 (a) and the first point of D19: the article calls the anatomical sampling challenge and the native evaluation "prespecified" and the experiments of this protocol and of the tie protocol "secondary" and "exploratory" (Abstract; Methods, "Study Design"; Discussion, including the Limitations; Conclusions; Table 1). It no longer states their timing relative to the primary results. Its Methods refer to Online Resource 1, Sections A4, E1, F0 and F9, which state when each protocol was written, frozen and timestamped and what was known by then.
+    - D18 (f): the Methods ("Statistical Analysis") name the post hoc analyses.
+    - D18 (g): the article calls the recommended use at storage ties post hoc, says that it rests on 23 pairs, and calls reporting the admissible range more cautious. Online Resource 1, Sections F0 and F3, states that this use goes further than Section 6.6.
+  The other statements of D18 and D19 stand. No result, denominator, failed prediction, abstention, disclosure item or deviation is removed.
+- Changed files: none.
+- Results affected: none.
