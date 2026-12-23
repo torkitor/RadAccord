@@ -297,3 +297,12 @@ This file is the deviation record required by Section 0.4 of `REVISION_PROTOCOL.
   The other statements of D18 and D19 stand. No result, denominator, failed prediction, abstention, disclosure item or deviation is removed.
 - Changed files: none.
 - Results affected: none.
+
+### D21: Correction of D20
+- UTC time: 2026-12-23T21:24:02Z
+- Outcome of the affected arm seen before the change: yes, as in D20. The change concerns the form of the report only.
+- Reason: D20 said that the other statements of D18 and D19 stand. One of them does not stand as written, and one statement of D20 was not precise enough:
+    - D18 (c): the article introduces the projections of E4 for 1,000 cases with "By extrapolation" and does not call them planning arithmetic. Online Resource 1, Section F6, keeps these words and the mark "[X]".
+    - D18 (f): the Methods ("Statistical Analysis") name the main post hoc analyses. Online Resource 1 labels every post hoc analysis where it is reported.
+- Changed files: none.
+- Results affected: none.
