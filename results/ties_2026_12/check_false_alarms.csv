@@ -1,0 +1,1141 @@
+name,target,roi,reference_state,recorded_state,repeated_state,checkpoints_violated,expected_grid,observed_grid,state_with_stored_spacing
+ProstateX-0004,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0004,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0004,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0004,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0009,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0009,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0009,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0009,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0012,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0012,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0012,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0012,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0015,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0015,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0015,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0015,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0020,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0020,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0020,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0020,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0026,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0026,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0026,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0026,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0029,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0029,1.0,2,unavailable,violated,violated,loaded_input shape_dispatch,62x52x62,62x52x61,unavailable
+ProstateX-0029,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0029,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0031,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0031,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0031,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0031,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0033,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0033,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0033,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0033,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0039,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0039,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0039,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0039,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0044,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0044,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0044,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0044,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0046,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0046,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0046,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0046,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0054,1.0,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0054,1.0,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0054,1.0,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0054,1.0,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0056,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0056,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0056,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0056,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0059,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0059,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0059,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0059,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0060,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0060,1.0,2,unavailable,violated,violated,loaded_input shape_dispatch feature_input:original,85x70x70,85x70x69,unavailable
+ProstateX-0060,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0060,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0065,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0065,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0065,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0065,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0066,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0066,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0066,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0066,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0069,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0069,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0069,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0069,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0070,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0070,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0070,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0070,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0072,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0072,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0072,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0072,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0076,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0076,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0076,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0076,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0080,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0080,1.0,2,unavailable,violated,violated,loaded_input shape_dispatch,72x66x68,72x66x67,unavailable
+ProstateX-0080,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0080,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0083,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0083,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0083,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0083,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0084,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0084,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0084,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0084,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0089,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0089,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0089,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0089,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0090,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0090,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0090,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0090,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0094,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0094,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0094,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0094,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0096,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0096,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0096,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0096,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0102,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0102,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0102,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0102,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0104,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0104,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0104,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0104,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0107,1.0,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0107,1.0,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0107,1.0,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0107,1.0,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0111,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0111,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0111,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0111,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0112,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0112,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0112,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0112,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0117,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0117,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0117,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0117,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0118,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0118,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0118,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0118,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0120,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0120,1.0,2,unavailable,violated,violated,loaded_input shape_dispatch feature_input:original,64x70x76,64x70x75,unavailable
+ProstateX-0120,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0120,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0121,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0121,1.0,2,unavailable,violated,violated,loaded_input shape_dispatch,63x53x64,63x53x63,unavailable
+ProstateX-0121,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0121,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0125,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0125,1.0,2,unavailable,violated,violated,loaded_input shape_dispatch,51x37x56,51x37x55,unavailable
+ProstateX-0125,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0125,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0129,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0129,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0129,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0129,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0130,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0130,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0130,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0130,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0134,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0134,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0134,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0134,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0136,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0136,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0136,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0136,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0141,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0141,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0141,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0141,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0142,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0142,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0142,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0142,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0144,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0144,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0144,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0144,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0146,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0146,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0146,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0146,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0150,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0150,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0150,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0150,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0154,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0154,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0154,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0154,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0156,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0156,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0156,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0156,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0161,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0161,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0161,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0161,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0162,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0162,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0162,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0162,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0166,1.0,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0166,1.0,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0166,1.0,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0166,1.0,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0168,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0168,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0168,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0168,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0170,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0170,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0170,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0170,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0176,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0176,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0176,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0176,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0177,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0177,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0177,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0177,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0182,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0182,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0182,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0182,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0183,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0183,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0183,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0183,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0184,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0184,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0184,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0184,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0188,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0188,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0188,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0188,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0190,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0190,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0190,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0190,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0193,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0193,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0193,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0193,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0196,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0196,1.0,2,unavailable,violated,violated,loaded_input shape_dispatch,58x50x59,58x50x58,unavailable
+ProstateX-0196,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0196,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0198,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0198,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0198,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0198,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0199,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0199,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0199,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0199,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0201,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0201,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0201,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0201,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0209,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0209,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0209,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0209,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0217,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0217,1.0,2,unavailable,violated,violated,loaded_input shape_dispatch,59x51x65,59x51x64,unavailable
+ProstateX-0217,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0217,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0219,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0219,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0219,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0219,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0227,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0227,1.0,2,unavailable,violated,violated,loaded_input shape_dispatch,65x53x56,65x53x55,unavailable
+ProstateX-0227,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0227,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0234,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0234,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0234,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0234,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0238,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0238,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0238,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0238,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0239,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0239,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0239,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0239,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0241,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0241,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0241,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0241,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0244,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0244,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0244,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0244,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0249,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0249,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0249,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0249,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0251,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0251,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0251,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0251,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0254,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0254,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0254,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0254,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0265,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0265,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0265,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0265,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0275,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0275,1.0,2,unavailable,violated,violated,loaded_input shape_dispatch,51x40x53,51x40x52,unavailable
+ProstateX-0275,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0275,1.0,4,unavailable,violated,violated,loaded_input shape_dispatch,50x29x41,50x29x40,unavailable
+ProstateX-0283,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0283,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0283,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0283,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0288,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0288,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0288,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0288,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0293,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0293,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0293,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0293,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0296,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0296,1.0,2,unavailable,violated,violated,loaded_input shape_dispatch feature_input:original,69x54x58,69x54x57,unavailable
+ProstateX-0296,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0296,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0297,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0297,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0297,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0297,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0304,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0304,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0304,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0304,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0309,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0309,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0309,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0309,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0311,1.0,1,unavailable,violated,violated,loaded_input shape_dispatch,67x53x53,67x53x52,unavailable
+ProstateX-0311,1.0,2,unavailable,violated,violated,loaded_input shape_dispatch feature_input:original,53x46x53,53x46x52,unavailable
+ProstateX-0311,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0311,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0320,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0320,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0320,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0320,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0323,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0323,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0323,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0323,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0331,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0331,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0331,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0331,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0332,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0332,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0332,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0332,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0334,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0334,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0334,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0334,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0340,1.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0340,1.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0340,1.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0340,1.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0004,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0004,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0004,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0004,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0009,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0009,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0009,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0009,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0012,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0012,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0012,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0012,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0015,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0015,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0015,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0015,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0020,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,45x26x34,45x26x33,satisfied
+ProstateX-0020,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,45x41x41,45x41x40,satisfied
+ProstateX-0020,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0020,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,37x21x20,37x21x19,satisfied
+ProstateX-0026,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0026,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0026,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0026,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0029,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,46x34x38,46x34x37,satisfied
+ProstateX-0029,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,46x39x43,46x39x42,satisfied
+ProstateX-0029,1.5,3,satisfied,violated,violated,loaded_input shape_dispatch,17x17x20,17x17x19,satisfied
+ProstateX-0029,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,31x16x24,31x16x23,satisfied
+ProstateX-0031,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0031,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0031,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0031,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0033,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0033,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0033,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0033,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0039,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,51x38x42,51x38x41,satisfied
+ProstateX-0039,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,48x41x47,48x41x46,satisfied
+ProstateX-0039,1.5,3,satisfied,violated,violated,loaded_input shape_dispatch,18x19x16,18x19x15,satisfied
+ProstateX-0039,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,44x23x24,44x23x23,satisfied
+ProstateX-0044,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0044,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,40x38x35,40x38x34,satisfied
+ProstateX-0044,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0044,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,37x19x26,37x19x25,satisfied
+ProstateX-0046,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0046,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0046,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0046,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0054,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0054,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0054,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0054,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0056,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0056,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0056,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0056,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0059,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0059,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0059,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0059,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0060,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,60x40x46,60x40x45,satisfied
+ProstateX-0060,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,61x51x47,61x51x46,satisfied
+ProstateX-0060,1.5,3,satisfied,violated,violated,loaded_input shape_dispatch,17x21x34,17x21x33,satisfied
+ProstateX-0060,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,34x20x28,34x20x27,satisfied
+ProstateX-0065,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0065,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0065,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0065,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0066,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,52x37x34,52x37x33,satisfied
+ProstateX-0066,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0066,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0066,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,41x32x34,41x32x33,satisfied
+ProstateX-0069,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0069,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,34x27x34,34x27x33,satisfied
+ProstateX-0069,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0069,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,32x18x24,32x18x23,satisfied
+ProstateX-0070,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0070,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0070,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0070,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0072,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0072,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0072,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0072,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0076,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0076,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0076,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0076,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0080,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,52x36x44,52x36x43,satisfied
+ProstateX-0080,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,52x48x47,52x48x46,satisfied
+ProstateX-0080,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0080,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,29x16x20,29x16x19,satisfied
+ProstateX-0083,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,42x32x36,42x32x35,satisfied
+ProstateX-0083,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,36x29x31,36x29x30,satisfied
+ProstateX-0083,1.5,3,satisfied,violated,violated,loaded_input shape_dispatch,19x20x28,19x20x27,satisfied
+ProstateX-0083,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,36x21x24,36x21x23,satisfied
+ProstateX-0084,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0084,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,44x35x37,44x35x36,satisfied
+ProstateX-0084,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0084,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,37x19x22,37x19x21,satisfied
+ProstateX-0089,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0089,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0089,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0089,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0090,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0090,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0090,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0090,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0094,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0094,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0094,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0094,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0096,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0096,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0096,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0096,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0102,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0102,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0102,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0102,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0104,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,50x38x40,50x38x39,satisfied
+ProstateX-0104,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,46x36x40,46x36x39,satisfied
+ProstateX-0104,1.5,3,satisfied,violated,violated,loaded_input shape_dispatch,21x21x22,21x21x21,satisfied
+ProstateX-0104,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,36x23x28,36x23x27,satisfied
+ProstateX-0107,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0107,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0107,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0107,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0111,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,44x33x34,44x33x33,satisfied
+ProstateX-0111,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,41x29x36,41x29x35,satisfied
+ProstateX-0111,1.5,3,satisfied,violated,violated,loaded_input shape_dispatch,19x21x24,19x21x23,satisfied
+ProstateX-0111,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,37x20x28,37x20x27,satisfied
+ProstateX-0112,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0112,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0112,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0112,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0117,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0117,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0117,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0117,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0118,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,48x38x36,48x38x35,satisfied
+ProstateX-0118,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,40x32x42,40x32x41,satisfied
+ProstateX-0118,1.5,3,satisfied,violated,violated,loaded_input shape_dispatch,20x23x26,20x23x25,satisfied
+ProstateX-0118,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,35x19x24,35x19x23,satisfied
+ProstateX-0120,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,47x27x38,47x27x37,satisfied
+ProstateX-0120,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,47x50x51,47x50x50,satisfied
+ProstateX-0120,1.5,3,satisfied,violated,violated,loaded_input shape_dispatch,18x19x22,18x19x21,satisfied
+ProstateX-0120,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,32x28x32,32x28x31,satisfied
+ProstateX-0121,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,52x38x36,52x38x35,satisfied
+ProstateX-0121,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,46x39x43,46x39x42,satisfied
+ProstateX-0121,1.5,3,satisfied,violated,violated,loaded_input shape_dispatch,19x19x28,19x19x27,satisfied
+ProstateX-0121,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,41x22x34,41x22x33,satisfied
+ProstateX-0125,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,44x34x38,44x34x37,satisfied
+ProstateX-0125,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,38x29x39,38x29x38,satisfied
+ProstateX-0125,1.5,3,satisfied,violated,violated,loaded_input shape_dispatch,20x24x28,20x24x27,satisfied
+ProstateX-0125,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,35x23x30,35x23x29,satisfied
+ProstateX-0129,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0129,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0129,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0129,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0130,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0130,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0130,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0130,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0134,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0134,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0134,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0134,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0136,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,47x38x38,47x38x37,satisfied
+ProstateX-0136,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,39x37x39,39x37x38,satisfied
+ProstateX-0136,1.5,3,satisfied,violated,violated,loaded_input shape_dispatch,19x20x22,19x20x21,satisfied
+ProstateX-0136,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,36x24x28,36x24x27,satisfied
+ProstateX-0141,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,49x34x40,49x34x39,satisfied
+ProstateX-0141,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,38x35x43,38x35x42,satisfied
+ProstateX-0141,1.5,3,satisfied,violated,violated,loaded_input shape_dispatch,19x21x24,19x21x23,satisfied
+ProstateX-0141,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,34x20x22,34x20x21,satisfied
+ProstateX-0142,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0142,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0142,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0142,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0144,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0144,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0144,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0144,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0146,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0146,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0146,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0146,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0150,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0150,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0150,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0150,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0154,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,48x35x38,48x35x37,satisfied
+ProstateX-0154,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,48x44x43,48x44x42,satisfied
+ProstateX-0154,1.5,3,satisfied,violated,violated,loaded_input shape_dispatch,18x19x22,18x19x21,satisfied
+ProstateX-0154,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,32x18x26,32x18x25,satisfied
+ProstateX-0156,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0156,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0156,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0156,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0161,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0161,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0161,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0161,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0162,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0162,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0162,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0162,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0166,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,51x44x32,51x44x31,satisfied
+ProstateX-0166,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,43x39x39,43x39x38,satisfied
+ProstateX-0166,1.5,3,satisfied,violated,violated,loaded_input shape_dispatch,19x19x16,19x19x15,satisfied
+ProstateX-0166,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,31x18x22,31x18x21,satisfied
+ProstateX-0168,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0168,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0168,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0168,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0170,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0170,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0170,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0170,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0176,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0176,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0176,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0176,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0177,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0177,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0177,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0177,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0182,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0182,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0182,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0182,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0183,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,49x38x30,49x38x29,satisfied
+ProstateX-0183,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,44x43x42,44x43x41,satisfied
+ProstateX-0183,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0183,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,37x19x18,37x19x17,satisfied
+ProstateX-0184,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,45x34x34,45x34x33,satisfied
+ProstateX-0184,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,29x27x28,29x27x27,satisfied
+ProstateX-0184,1.5,3,satisfied,violated,violated,loaded_input shape_dispatch,19x21x30,19x21x29,satisfied
+ProstateX-0184,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,31x20x28,31x20x27,satisfied
+ProstateX-0188,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0188,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0188,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0188,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0190,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0190,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0190,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0190,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0193,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,41x31x34,41x31x33,satisfied
+ProstateX-0193,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,41x35x37,41x35x36,satisfied
+ProstateX-0193,1.5,3,satisfied,violated,violated,loaded_input shape_dispatch,18x20x24,18x20x23,satisfied
+ProstateX-0193,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,26x21x24,26x21x23,satisfied
+ProstateX-0196,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,48x37x36,48x37x35,satisfied
+ProstateX-0196,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,43x37x41,43x37x40,satisfied
+ProstateX-0196,1.5,3,satisfied,violated,violated,loaded_input shape_dispatch,19x21x26,19x21x25,satisfied
+ProstateX-0196,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,36x27x26,36x27x25,satisfied
+ProstateX-0198,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,48x36x35,48x36x34,satisfied
+ProstateX-0198,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,43x33x35,43x33x34,satisfied
+ProstateX-0198,1.5,3,satisfied,violated,violated,loaded_input shape_dispatch,20x22x28,20x22x27,satisfied
+ProstateX-0198,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,27x19x30,27x19x29,satisfied
+ProstateX-0199,1.5,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0199,1.5,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0199,1.5,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0199,1.5,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0201,1.5,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0201,1.5,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0201,1.5,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0201,1.5,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0209,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0209,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0209,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0209,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0217,1.5,1,unavailable,violated,violated,loaded_input shape_dispatch,50x37x40,50x37x39,unavailable
+ProstateX-0217,1.5,2,unavailable,violated,violated,loaded_input shape_dispatch feature_input:original,43x38x45,43x38x44,unavailable
+ProstateX-0217,1.5,3,unavailable,violated,violated,loaded_input shape_dispatch,18x23x26,18x23x25,unavailable
+ProstateX-0217,1.5,4,unavailable,violated,violated,loaded_input shape_dispatch,46x24x30,46x24x29,unavailable
+ProstateX-0219,1.5,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0219,1.5,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0219,1.5,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0219,1.5,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0227,1.5,1,unavailable,violated,violated,loaded_input shape_dispatch,55x40x32,55x40x31,unavailable
+ProstateX-0227,1.5,2,unavailable,violated,violated,loaded_input shape_dispatch,47x40x39,47x40x38,unavailable
+ProstateX-0227,1.5,3,unavailable,violated,violated,loaded_input shape_dispatch,19x22x24,19x22x23,unavailable
+ProstateX-0227,1.5,4,unavailable,violated,violated,loaded_input shape_dispatch,44x25x30,44x25x29,unavailable
+ProstateX-0234,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,52x44x40,52x44x39,satisfied
+ProstateX-0234,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,52x42x45,52x42x44,satisfied
+ProstateX-0234,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0234,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,51x26x28,51x26x27,satisfied
+ProstateX-0238,1.5,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0238,1.5,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0238,1.5,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0238,1.5,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0239,1.5,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0239,1.5,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0239,1.5,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0239,1.5,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0241,1.5,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0241,1.5,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0241,1.5,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0241,1.5,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0244,1.5,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0244,1.5,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0244,1.5,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0244,1.5,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0249,1.5,1,unavailable,violated,violated,loaded_input shape_dispatch,53x39x40,53x39x39,unavailable
+ProstateX-0249,1.5,2,unavailable,violated,violated,loaded_input shape_dispatch,38x34x40,38x34x39,unavailable
+ProstateX-0249,1.5,3,unavailable,violated,violated,loaded_input shape_dispatch,18x20x22,18x20x21,unavailable
+ProstateX-0249,1.5,4,unavailable,violated,violated,loaded_input shape_dispatch,36x19x26,36x19x25,unavailable
+ProstateX-0251,1.5,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0251,1.5,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0251,1.5,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0251,1.5,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0254,1.5,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0254,1.5,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0254,1.5,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0254,1.5,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0265,1.5,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0265,1.5,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0265,1.5,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0265,1.5,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0275,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,44x32x37,44x32x36,satisfied
+ProstateX-0275,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,38x31x37,38x31x36,satisfied
+ProstateX-0275,1.5,3,satisfied,violated,violated,loaded_input shape_dispatch,19x19x28,19x19x27,satisfied
+ProstateX-0275,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,37x23x29,37x23x28,satisfied
+ProstateX-0283,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0283,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0283,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0283,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0288,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0288,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0288,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0288,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0293,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0293,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0293,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0293,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0296,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,52x35x34,52x35x33,satisfied
+ProstateX-0296,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,51x40x39,51x40x38,satisfied
+ProstateX-0296,1.5,3,satisfied,violated,violated,loaded_input shape_dispatch,18x19x24,18x19x23,satisfied
+ProstateX-0296,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,49x29x28,49x29x27,satisfied
+ProstateX-0297,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0297,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0297,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0297,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0304,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0304,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,32x30x33,32x30x32,satisfied
+ProstateX-0304,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0304,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,31x21x32,31x21x31,satisfied
+ProstateX-0309,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0309,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0309,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0309,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0311,1.5,1,satisfied,violated,violated,loaded_input shape_dispatch,49x39x37,49x39x36,satisfied
+ProstateX-0311,1.5,2,satisfied,violated,violated,loaded_input shape_dispatch,40x35x37,40x35x36,satisfied
+ProstateX-0311,1.5,3,satisfied,violated,violated,loaded_input shape_dispatch,18x18x26,18x18x25,satisfied
+ProstateX-0311,1.5,4,satisfied,violated,violated,loaded_input shape_dispatch,27x16x18,27x16x17,satisfied
+ProstateX-0320,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0320,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0320,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0320,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0323,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0323,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0323,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0323,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0331,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0331,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0331,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0331,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0332,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0332,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0332,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0332,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0334,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0334,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0334,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0334,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0340,1.5,1,satisfied,satisfied,,,,,satisfied
+ProstateX-0340,1.5,2,satisfied,satisfied,,,,,satisfied
+ProstateX-0340,1.5,3,satisfied,satisfied,,,,,satisfied
+ProstateX-0340,1.5,4,satisfied,satisfied,,,,,satisfied
+ProstateX-0004,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0004,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0004,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0004,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0009,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0009,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0009,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0009,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0012,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0012,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0012,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0012,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0015,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0015,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0015,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0015,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0020,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0020,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0020,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0020,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0026,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0026,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0026,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0026,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0029,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0029,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0029,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0029,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0031,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0031,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0031,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0031,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0033,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0033,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0033,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0033,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0039,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0039,2.0,2,unavailable,violated,violated,loaded_input shape_dispatch,38x33x37,38x33x36,unavailable
+ProstateX-0039,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0039,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0044,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0044,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0044,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0044,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0046,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0046,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0046,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0046,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0054,2.0,1,satisfied,unavailable,,,,,unavailable
+ProstateX-0054,2.0,2,satisfied,unavailable,,,,,unavailable
+ProstateX-0054,2.0,3,satisfied,unavailable,,,,,unavailable
+ProstateX-0054,2.0,4,satisfied,unavailable,,,,,unavailable
+ProstateX-0056,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0056,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0056,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0056,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0059,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0059,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0059,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0059,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0060,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0060,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0060,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0060,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0065,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0065,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0065,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0065,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0066,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0066,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0066,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0066,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0069,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0069,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0069,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0069,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0070,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0070,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0070,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0070,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0072,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0072,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0072,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0072,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0076,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0076,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0076,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0076,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0080,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0080,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0080,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0080,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0083,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0083,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0083,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0083,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0084,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0084,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0084,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0084,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0089,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0089,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0089,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0089,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0090,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0090,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0090,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0090,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0094,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0094,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0094,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0094,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0096,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0096,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0096,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0096,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0102,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0102,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0102,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0102,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0104,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0104,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0104,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0104,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0107,2.0,1,satisfied,unavailable,,,,,unavailable
+ProstateX-0107,2.0,2,satisfied,unavailable,,,,,unavailable
+ProstateX-0107,2.0,3,satisfied,unavailable,,,,,unavailable
+ProstateX-0107,2.0,4,satisfied,unavailable,,,,,unavailable
+ProstateX-0111,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0111,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0111,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0111,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0112,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0112,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0112,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0112,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0117,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0117,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0117,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0117,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0118,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0118,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0118,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0118,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0120,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0120,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0120,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0120,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0121,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0121,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0121,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0121,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0125,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0125,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0125,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0125,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0129,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0129,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0129,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0129,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0130,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0130,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0130,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0130,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0134,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0134,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0134,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0134,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0136,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0136,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0136,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0136,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0141,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0141,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0141,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0141,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0142,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0142,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0142,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0142,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0144,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0144,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0144,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0144,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0146,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0146,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0146,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0146,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0150,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0150,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0150,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0150,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0154,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0154,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0154,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0154,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0156,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0156,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0156,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0156,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0161,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0161,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0161,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0161,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0162,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0162,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0162,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0162,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0166,2.0,1,satisfied,unavailable,,,,,unavailable
+ProstateX-0166,2.0,2,satisfied,unavailable,,,,,unavailable
+ProstateX-0166,2.0,3,satisfied,unavailable,,,,,unavailable
+ProstateX-0166,2.0,4,satisfied,unavailable,,,,,unavailable
+ProstateX-0168,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0168,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0168,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0168,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0170,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0170,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0170,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0170,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0176,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0176,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0176,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0176,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0177,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0177,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0177,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0177,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0182,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0182,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0182,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0182,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0183,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0183,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0183,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0183,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0184,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0184,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0184,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0184,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0188,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0188,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0188,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0188,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0190,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0190,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0190,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0190,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0193,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0193,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0193,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0193,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0196,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0196,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0196,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0196,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0198,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0198,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0198,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0198,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0199,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0199,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0199,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0199,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0201,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0201,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0201,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0201,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0209,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0209,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0209,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0209,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0217,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0217,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0217,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0217,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0219,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0219,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0219,2.0,3,satisfied,unavailable,,,,,unavailable
+ProstateX-0219,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0227,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0227,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0227,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0227,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0234,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0234,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0234,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0234,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0238,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0238,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0238,2.0,3,satisfied,unavailable,,,,,unavailable
+ProstateX-0238,2.0,4,satisfied,unavailable,,,,,unavailable
+ProstateX-0239,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0239,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0239,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0239,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0241,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0241,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0241,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0241,2.0,4,satisfied,unavailable,,,,,unavailable
+ProstateX-0244,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0244,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0244,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0244,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0249,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0249,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0249,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0249,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0251,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0251,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0251,2.0,3,satisfied,unavailable,,,,,unavailable
+ProstateX-0251,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0254,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0254,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0254,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0254,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0265,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0265,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0265,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0265,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0275,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0275,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0275,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0275,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0283,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0283,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0283,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0283,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0288,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0288,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0288,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0288,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0293,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0293,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0293,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0293,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0296,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0296,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0296,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0296,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0297,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0297,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0297,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0297,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0304,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0304,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0304,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0304,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0309,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0309,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0309,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0309,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0311,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0311,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0311,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0311,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0320,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0320,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0320,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0320,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0323,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0323,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0323,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0323,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0331,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0331,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0331,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0331,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0332,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0332,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0332,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0332,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0334,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0334,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0334,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0334,2.0,4,unavailable,unavailable,,,,,unavailable
+ProstateX-0340,2.0,1,unavailable,unavailable,,,,,unavailable
+ProstateX-0340,2.0,2,unavailable,unavailable,,,,,unavailable
+ProstateX-0340,2.0,3,unavailable,unavailable,,,,,unavailable
+ProstateX-0340,2.0,4,unavailable,unavailable,,,,,unavailable

@@ -1,0 +1,2118 @@
+{
+ "A": {
+  "1.0": {
+   "NIfTI": {
+    "patients_changed": 92,
+    "patients_complete_and_unchanged": 3,
+    "ci95_percent": [
+     91.04775020130901,
+     99.34397082498417
+    ],
+    "zones_changed": 357,
+    "zones_compared": 380,
+    "voxels_changed": 217381,
+    "voxels_changed_at_near_ties_only": 9579,
+    "changed_percent_of_roi": {
+     "n": 380,
+     "median": 3.989077197954024,
+     "q1": 0.5399346515185866,
+     "q3": 11.32722164597347,
+     "min": 0,
+     "max": 70.89452603471295
+    },
+    "features_mask_changed": {
+     "n": 357,
+     "median": 8,
+     "q1": 0,
+     "q3": 31,
+     "min": 0,
+     "max": 84
+    },
+    "features_mask_unchanged": {
+     "n": 23,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 3
+    },
+    "largest_change_mask_unchanged": 0.12641558162365615,
+    "icc": {
+     "1": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "2": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "3": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 2,
+      "value_below_0.75": 0
+     },
+     "4": {
+      "value_below_0.90": 22,
+      "lower_bound_below_0.90": 47,
+      "value_below_0.75": 1
+     }
+    }
+   },
+   "NRRD": {
+    "patients_changed": 72,
+    "patients_complete_and_unchanged": 23,
+    "ci95_percent": [
+     65.9193944310996,
+     83.99187944769727
+    ],
+    "zones_changed": 238,
+    "zones_compared": 380,
+    "voxels_changed": 85962,
+    "voxels_changed_at_near_ties_only": 0,
+    "changed_percent_of_roi": {
+     "n": 380,
+     "median": 0.19628921754699863,
+     "q1": 0,
+     "q3": 3.167764534931806,
+     "min": 0,
+     "max": 48.73164218958612
+    },
+    "features_mask_changed": {
+     "n": 238,
+     "median": 3,
+     "q1": 0,
+     "q3": 19,
+     "min": 0,
+     "max": 82
+    },
+    "features_mask_unchanged": {
+     "n": 142,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "largest_change_mask_unchanged": 0,
+    "icc": {
+     "1": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "2": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "3": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "4": {
+      "value_below_0.90": 9,
+      "lower_bound_below_0.90": 26,
+      "value_below_0.75": 0
+     }
+    }
+   },
+   "MetaImage": {
+    "patients_changed": 0,
+    "patients_complete_and_unchanged": 95,
+    "ci95_percent": [
+     0,
+     3.808607757001057
+    ],
+    "zones_changed": 0,
+    "zones_compared": 380,
+    "voxels_changed": 0,
+    "voxels_changed_at_near_ties_only": 0,
+    "changed_percent_of_roi": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "features_mask_changed": null,
+    "features_mask_unchanged": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "largest_change_mask_unchanged": 0,
+    "icc": {
+     "1": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "2": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "3": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "4": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     }
+    }
+   },
+   "reversed rows": {
+    "all": {
+     "n": 380,
+     "median": 12,
+     "q1": 3,
+     "q3": 36,
+     "min": 0,
+     "max": 84
+    },
+    "ties": {
+     "n": 372,
+     "median": 13,
+     "q1": 3,
+     "q3": 37,
+     "min": 0,
+     "max": 84
+    },
+    "no tie, field of view a multiple of the target": {
+     "n": 8,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "no tie, other field of view": null
+   },
+   "states": {
+    "reference": {
+     "satisfied": 12,
+     "unavailable": 368
+    },
+    "NIfTI": {
+     "satisfied": 12,
+     "unavailable": 354,
+     "violated": 14
+    },
+    "planned settings": null
+   },
+   "reference_states_by_change": {
+    "satisfied|unchanged": 12,
+    "unavailable|changed": 360,
+    "unavailable|unchanged": 8
+   },
+   "satisfied_and_changed_at_a_tie": 0,
+   "satisfied_and_changed_at_near_ties_only": 0,
+   "zones_with_ties": 368,
+   "patients_with_ties": 92,
+   "zones_with_ties_or_near_ties": 372,
+   "patients_with_ties_or_near_ties": 93,
+   "NIfTI_violated": 14,
+   "NIfTI_violated_with_same_mask_and_no_changed_feature": 0
+  },
+  "1.5": {
+   "NIfTI": {
+    "patients_changed": 13,
+    "patients_complete_and_unchanged": 82,
+    "ci95_percent": [
+     7.492246533367615,
+     22.26312492173608
+    ],
+    "zones_changed": 47,
+    "zones_compared": 380,
+    "voxels_changed": 3407,
+    "voxels_changed_at_near_ties_only": 0,
+    "changed_percent_of_roi": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 29.957805907172997
+    },
+    "features_mask_changed": {
+     "n": 47,
+     "median": 1,
+     "q1": 0,
+     "q3": 11,
+     "min": 0,
+     "max": 75
+    },
+    "features_mask_unchanged": {
+     "n": 333,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 1
+    },
+    "largest_change_mask_unchanged": 0.10452461372158041,
+    "icc": {
+     "1": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "2": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "3": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "4": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     }
+    }
+   },
+   "NRRD": {
+    "patients_changed": 8,
+    "patients_complete_and_unchanged": 87,
+    "ci95_percent": [
+     3.705905246306021,
+     15.92002843496825
+    ],
+    "zones_changed": 28,
+    "zones_compared": 380,
+    "voxels_changed": 2622,
+    "voxels_changed_at_near_ties_only": 0,
+    "changed_percent_of_roi": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 24.285714285714285
+    },
+    "features_mask_changed": {
+     "n": 28,
+     "median": 6,
+     "q1": 0,
+     "q3": 13.5,
+     "min": 0,
+     "max": 86
+    },
+    "features_mask_unchanged": {
+     "n": 352,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "largest_change_mask_unchanged": 8.03233162796804e-14,
+    "icc": {
+     "1": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "2": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "3": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "4": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     }
+    }
+   },
+   "MetaImage": {
+    "patients_changed": 0,
+    "patients_complete_and_unchanged": 95,
+    "ci95_percent": [
+     0,
+     3.808607757001057
+    ],
+    "zones_changed": 0,
+    "zones_compared": 380,
+    "voxels_changed": 0,
+    "voxels_changed_at_near_ties_only": 0,
+    "changed_percent_of_roi": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "features_mask_changed": null,
+    "features_mask_unchanged": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "largest_change_mask_unchanged": 0,
+    "icc": {
+     "1": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "2": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "3": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "4": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     }
+    }
+   },
+   "reversed rows": {
+    "all": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 86
+    },
+    "ties": {
+     "n": 52,
+     "median": 10,
+     "q1": 2,
+     "q3": 29.75,
+     "min": 0,
+     "max": 86
+    },
+    "no tie, field of view a multiple of the target": {
+     "n": 328,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 3
+    },
+    "no tie, other field of view": null
+   },
+   "states": {
+    "reference": {
+     "satisfied": 328,
+     "unavailable": 52
+    },
+    "NIfTI": {
+     "satisfied": 222,
+     "unavailable": 40,
+     "violated": 118
+    },
+    "planned settings": null
+   },
+   "reference_states_by_change": {
+    "satisfied|unchanged": 328,
+    "unavailable|changed": 50,
+    "unavailable|unchanged": 2
+   },
+   "satisfied_and_changed_at_a_tie": 0,
+   "satisfied_and_changed_at_near_ties_only": 0,
+   "zones_with_ties": 52,
+   "patients_with_ties": 13,
+   "zones_with_ties_or_near_ties": 52,
+   "patients_with_ties_or_near_ties": 13,
+   "NIfTI_violated": 118,
+   "NIfTI_violated_with_same_mask_and_no_changed_feature": 106
+  },
+  "2.0": {
+   "NIfTI": {
+    "patients_changed": 94,
+    "patients_complete_and_unchanged": 1,
+    "ci95_percent": [
+     94.27430194068643,
+     99.97335322668947
+    ],
+    "zones_changed": 354,
+    "zones_compared": 380,
+    "voxels_changed": 67036,
+    "voxels_changed_at_near_ties_only": 37323,
+    "changed_percent_of_roi": {
+     "n": 380,
+     "median": 11.11111111111111,
+     "q1": 4.2785061397453,
+     "q3": 21.17264445874072,
+     "min": 0,
+     "max": 109.23076923076923
+    },
+    "features_mask_changed": {
+     "n": 354,
+     "median": 36,
+     "q1": 9,
+     "q3": 56,
+     "min": 0,
+     "max": 95
+    },
+    "features_mask_unchanged": {
+     "n": 26,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "largest_change_mask_unchanged": 0.004065268655485891,
+    "icc": {
+     "1": {
+      "value_below_0.90": 4,
+      "lower_bound_below_0.90": 11,
+      "value_below_0.75": 0
+     },
+     "2": {
+      "value_below_0.90": 3,
+      "lower_bound_below_0.90": 7,
+      "value_below_0.75": 0
+     },
+     "3": {
+      "value_below_0.90": 5,
+      "lower_bound_below_0.90": 5,
+      "value_below_0.75": 0
+     },
+     "4": {
+      "value_below_0.90": 48,
+      "lower_bound_below_0.90": 64,
+      "value_below_0.75": 4
+     }
+    }
+   },
+   "NRRD": {
+    "patients_changed": 66,
+    "patients_complete_and_unchanged": 29,
+    "ci95_percent": [
+     59.182008503204365,
+     78.51209096149826
+    ],
+    "zones_changed": 193,
+    "zones_compared": 380,
+    "voxels_changed": 9962,
+    "voxels_changed_at_near_ties_only": 0,
+    "changed_percent_of_roi": {
+     "n": 380,
+     "median": 0.03646313253235842,
+     "q1": 0,
+     "q3": 2.86322315900033,
+     "min": 0,
+     "max": 41.95804195804196
+    },
+    "features_mask_changed": {
+     "n": 193,
+     "median": 4,
+     "q1": 0,
+     "q3": 19,
+     "min": 0,
+     "max": 87
+    },
+    "features_mask_unchanged": {
+     "n": 187,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "largest_change_mask_unchanged": 0,
+    "icc": {
+     "1": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 2,
+      "value_below_0.75": 0
+     },
+     "2": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "3": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "4": {
+      "value_below_0.90": 3,
+      "lower_bound_below_0.90": 14,
+      "value_below_0.75": 0
+     }
+    }
+   },
+   "MetaImage": {
+    "patients_changed": 0,
+    "patients_complete_and_unchanged": 95,
+    "ci95_percent": [
+     0,
+     3.808607757001057
+    ],
+    "zones_changed": 0,
+    "zones_compared": 380,
+    "voxels_changed": 0,
+    "voxels_changed_at_near_ties_only": 0,
+    "changed_percent_of_roi": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "features_mask_changed": null,
+    "features_mask_unchanged": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "largest_change_mask_unchanged": 0,
+    "icc": {
+     "1": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "2": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "3": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "4": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     }
+    }
+   },
+   "reversed rows": {
+    "all": {
+     "n": 380,
+     "median": 19,
+     "q1": 4,
+     "q3": 42.25,
+     "min": 0,
+     "max": 93
+    },
+    "ties": {
+     "n": 380,
+     "median": 19,
+     "q1": 4,
+     "q3": 42.25,
+     "min": 0,
+     "max": 93
+    },
+    "no tie, field of view a multiple of the target": null,
+    "no tie, other field of view": null
+   },
+   "states": {
+    "reference": {
+     "satisfied": 17,
+     "unavailable": 363
+    },
+    "NIfTI": {
+     "unavailable": 379,
+     "violated": 1
+    },
+    "planned settings": null
+   },
+   "reference_states_by_change": {
+    "satisfied|changed": 9,
+    "satisfied|unchanged": 8,
+    "unavailable|changed": 349,
+    "unavailable|unchanged": 14
+   },
+   "satisfied_and_changed_at_a_tie": 0,
+   "satisfied_and_changed_at_near_ties_only": 9,
+   "zones_with_ties": 363,
+   "patients_with_ties": 92,
+   "zones_with_ties_or_near_ties": 380,
+   "patients_with_ties_or_near_ties": 95,
+   "NIfTI_violated": 1,
+   "NIfTI_violated_with_same_mask_and_no_changed_feature": 0
+  },
+  "0.997": {
+   "NIfTI": {
+    "patients_changed": 0,
+    "patients_complete_and_unchanged": 95,
+    "ci95_percent": [
+     0,
+     3.808607757001057
+    ],
+    "zones_changed": 0,
+    "zones_compared": 380,
+    "voxels_changed": 0,
+    "voxels_changed_at_near_ties_only": 0,
+    "changed_percent_of_roi": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "features_mask_changed": null,
+    "features_mask_unchanged": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "largest_change_mask_unchanged": 0.007132755243365456,
+    "icc": {
+     "1": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "2": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "3": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "4": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     }
+    }
+   },
+   "NRRD": {
+    "patients_changed": 0,
+    "patients_complete_and_unchanged": 95,
+    "ci95_percent": [
+     0,
+     3.808607757001057
+    ],
+    "zones_changed": 0,
+    "zones_compared": 380,
+    "voxels_changed": 0,
+    "voxels_changed_at_near_ties_only": 0,
+    "changed_percent_of_roi": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "features_mask_changed": null,
+    "features_mask_unchanged": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "largest_change_mask_unchanged": 7.328936029897766e-11,
+    "icc": {
+     "1": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "2": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "3": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "4": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     }
+    }
+   },
+   "MetaImage": {
+    "patients_changed": 0,
+    "patients_complete_and_unchanged": 95,
+    "ci95_percent": [
+     0,
+     3.808607757001057
+    ],
+    "zones_changed": 0,
+    "zones_compared": 380,
+    "voxels_changed": 0,
+    "voxels_changed_at_near_ties_only": 0,
+    "changed_percent_of_roi": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "features_mask_changed": null,
+    "features_mask_unchanged": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "largest_change_mask_unchanged": 0,
+    "icc": {
+     "1": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "2": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "3": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "4": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     }
+    }
+   },
+   "reversed rows": {
+    "all": {
+     "n": 380,
+     "median": 58,
+     "q1": 43,
+     "q3": 68,
+     "min": 3,
+     "max": 85
+    },
+    "ties": null,
+    "no tie, field of view a multiple of the target": null,
+    "no tie, other field of view": {
+     "n": 380,
+     "median": 58,
+     "q1": 43,
+     "q3": 68,
+     "min": 3,
+     "max": 85
+    }
+   },
+   "states": {
+    "reference": {
+     "indeterminate": 1,
+     "satisfied": 379
+    },
+    "NIfTI": {
+     "satisfied": 380
+    },
+    "planned settings": {
+     "satisfied": 380
+    }
+   },
+   "reference_states_by_change": {
+    "indeterminate|unchanged": 1,
+    "satisfied|unchanged": 379
+   },
+   "satisfied_and_changed_at_a_tie": 0,
+   "satisfied_and_changed_at_near_ties_only": 0,
+   "zones_with_ties": 0,
+   "patients_with_ties": 0,
+   "zones_with_ties_or_near_ties": 0,
+   "patients_with_ties_or_near_ties": 0,
+   "NIfTI_violated": 0,
+   "NIfTI_violated_with_same_mask_and_no_changed_feature": 0
+  },
+  "1.499": {
+   "NIfTI": {
+    "patients_changed": 0,
+    "patients_complete_and_unchanged": 95,
+    "ci95_percent": [
+     0,
+     3.808607757001057
+    ],
+    "zones_changed": 0,
+    "zones_compared": 380,
+    "voxels_changed": 0,
+    "voxels_changed_at_near_ties_only": 0,
+    "changed_percent_of_roi": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "features_mask_changed": null,
+    "features_mask_unchanged": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "largest_change_mask_unchanged": 0.013682790781281522,
+    "icc": {
+     "1": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "2": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "3": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "4": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     }
+    }
+   },
+   "NRRD": {
+    "patients_changed": 0,
+    "patients_complete_and_unchanged": 95,
+    "ci95_percent": [
+     0,
+     3.808607757001057
+    ],
+    "zones_changed": 0,
+    "zones_compared": 380,
+    "voxels_changed": 0,
+    "voxels_changed_at_near_ties_only": 0,
+    "changed_percent_of_roi": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "features_mask_changed": null,
+    "features_mask_unchanged": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "largest_change_mask_unchanged": 0,
+    "icc": {
+     "1": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "2": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "3": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "4": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     }
+    }
+   },
+   "MetaImage": {
+    "patients_changed": 0,
+    "patients_complete_and_unchanged": 95,
+    "ci95_percent": [
+     0,
+     3.808607757001057
+    ],
+    "zones_changed": 0,
+    "zones_compared": 380,
+    "voxels_changed": 0,
+    "voxels_changed_at_near_ties_only": 0,
+    "changed_percent_of_roi": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "features_mask_changed": null,
+    "features_mask_unchanged": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "largest_change_mask_unchanged": 0,
+    "icc": {
+     "1": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "2": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "3": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "4": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     }
+    }
+   },
+   "reversed rows": {
+    "all": {
+     "n": 380,
+     "median": 34,
+     "q1": 21,
+     "q3": 47,
+     "min": 2,
+     "max": 84
+    },
+    "ties": null,
+    "no tie, field of view a multiple of the target": null,
+    "no tie, other field of view": {
+     "n": 380,
+     "median": 34,
+     "q1": 21,
+     "q3": 47,
+     "min": 2,
+     "max": 84
+    }
+   },
+   "states": {
+    "reference": {
+     "satisfied": 380
+    },
+    "NIfTI": {
+     "satisfied": 380
+    },
+    "planned settings": {
+     "satisfied": 380
+    }
+   },
+   "reference_states_by_change": {
+    "satisfied|unchanged": 380
+   },
+   "satisfied_and_changed_at_a_tie": 0,
+   "satisfied_and_changed_at_near_ties_only": 0,
+   "zones_with_ties": 0,
+   "patients_with_ties": 0,
+   "zones_with_ties_or_near_ties": 0,
+   "patients_with_ties_or_near_ties": 0,
+   "NIfTI_violated": 0,
+   "NIfTI_violated_with_same_mask_and_no_changed_feature": 0
+  },
+  "1.999": {
+   "NIfTI": {
+    "patients_changed": 0,
+    "patients_complete_and_unchanged": 95,
+    "ci95_percent": [
+     0,
+     3.808607757001057
+    ],
+    "zones_changed": 0,
+    "zones_compared": 380,
+    "voxels_changed": 0,
+    "voxels_changed_at_near_ties_only": 0,
+    "changed_percent_of_roi": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "features_mask_changed": null,
+    "features_mask_unchanged": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "largest_change_mask_unchanged": 0.01140213960186504,
+    "icc": {
+     "1": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "2": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "3": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "4": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     }
+    }
+   },
+   "NRRD": {
+    "patients_changed": 0,
+    "patients_complete_and_unchanged": 95,
+    "ci95_percent": [
+     0,
+     3.808607757001057
+    ],
+    "zones_changed": 0,
+    "zones_compared": 380,
+    "voxels_changed": 0,
+    "voxels_changed_at_near_ties_only": 0,
+    "changed_percent_of_roi": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "features_mask_changed": null,
+    "features_mask_unchanged": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "largest_change_mask_unchanged": 0,
+    "icc": {
+     "1": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "2": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "3": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "4": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     }
+    }
+   },
+   "MetaImage": {
+    "patients_changed": 0,
+    "patients_complete_and_unchanged": 95,
+    "ci95_percent": [
+     0,
+     3.808607757001057
+    ],
+    "zones_changed": 0,
+    "zones_compared": 380,
+    "voxels_changed": 0,
+    "voxels_changed_at_near_ties_only": 0,
+    "changed_percent_of_roi": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "features_mask_changed": null,
+    "features_mask_unchanged": {
+     "n": 380,
+     "median": 0,
+     "q1": 0,
+     "q3": 0,
+     "min": 0,
+     "max": 0
+    },
+    "largest_change_mask_unchanged": 0,
+    "icc": {
+     "1": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "2": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "3": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     },
+     "4": {
+      "value_below_0.90": 0,
+      "lower_bound_below_0.90": 0,
+      "value_below_0.75": 0
+     }
+    }
+   },
+   "reversed rows": {
+    "all": {
+     "n": 380,
+     "median": 48.5,
+     "q1": 32,
+     "q3": 64,
+     "min": 3,
+     "max": 92
+    },
+    "ties": null,
+    "no tie, field of view a multiple of the target": null,
+    "no tie, other field of view": {
+     "n": 380,
+     "median": 48.5,
+     "q1": 32,
+     "q3": 64,
+     "min": 3,
+     "max": 92
+    }
+   },
+   "states": {
+    "reference": {
+     "satisfied": 380
+    },
+    "NIfTI": {
+     "satisfied": 380
+    },
+    "planned settings": {
+     "satisfied": 380
+    }
+   },
+   "reference_states_by_change": {
+    "satisfied|unchanged": 380
+   },
+   "satisfied_and_changed_at_a_tie": 0,
+   "satisfied_and_changed_at_near_ties_only": 0,
+   "zones_with_ties": 0,
+   "patients_with_ties": 0,
+   "zones_with_ties_or_near_ties": 0,
+   "patients_with_ties_or_near_ties": 0,
+   "NIfTI_violated": 0,
+   "NIfTI_violated_with_same_mask_and_no_changed_feature": 0
+  }
+ },
+ "usual_to_prime": {
+  "1.0 to 0.997": {
+   "n": 380,
+   "median": 68,
+   "q1": 60,
+   "q3": 74,
+   "min": 9,
+   "max": 88
+  },
+  "1.5 to 1.499": {
+   "n": 380,
+   "median": 46,
+   "q1": 37,
+   "q3": 54,
+   "min": 3,
+   "max": 88
+  },
+  "2.0 to 1.999": {
+   "n": 380,
+   "median": 53,
+   "q1": 32.75,
+   "q3": 68,
+   "min": 5,
+   "max": 95
+  }
+ },
+ "MIRP": {
+  "1.0": {
+   "patients": 95,
+   "patients_with_different_grids": 63,
+   "axes_that_differ": 77,
+   "axes_listed": 280,
+   "axes_that_differ_but_were_not_listed": 0,
+   "median_displacement_mm_different_grids": 0.50000010546771,
+   "patients_same_grid_but_another_mask": 27,
+   "voxels_same_grid_but_another_mask": 3838,
+   "features_different_grids": {
+    "n": 252,
+    "median": 83,
+    "q1": 61.75,
+    "q3": 103,
+    "min": 12,
+    "max": 136
+   },
+   "features_same_grid": {
+    "n": 128,
+    "median": 0,
+    "q1": 0,
+    "q3": 3.75,
+    "min": 0,
+    "max": 106
+   },
+   "states": {
+    "NIfTI": {
+     "indeterminate": 30,
+     "satisfied": 65
+    },
+    "NRRD": {
+     "indeterminate": 14,
+     "satisfied": 81
+    }
+   },
+   "patients_checked_on_another_grid_or_mask": 10,
+   "patients_satisfied_for_both_files_although_the_grids_differ": 40
+  },
+  "1.5": {
+   "patients": 95,
+   "patients_with_different_grids": 63,
+   "axes_that_differ": 77,
+   "axes_listed": 281,
+   "axes_that_differ_but_were_not_listed": 0,
+   "median_displacement_mm_different_grids": 0.7500001000057924,
+   "patients_same_grid_but_another_mask": 3,
+   "voxels_same_grid_but_another_mask": 59,
+   "features_different_grids": null,
+   "features_same_grid": null,
+   "states": {
+    "NIfTI": null,
+    "NRRD": null
+   },
+   "patients_checked_on_another_grid_or_mask": null,
+   "patients_satisfied_for_both_files_although_the_grids_differ": null
+  },
+  "2.0": {
+   "patients": 95,
+   "patients_with_different_grids": 35,
+   "axes_that_differ": 37,
+   "axes_listed": 192,
+   "axes_that_differ_but_were_not_listed": 0,
+   "median_displacement_mm_different_grids": 1.0000007613584483,
+   "patients_same_grid_but_another_mask": 1,
+   "voxels_same_grid_but_another_mask": 5,
+   "features_different_grids": null,
+   "features_same_grid": null,
+   "states": {
+    "NIfTI": null,
+    "NRRD": null
+   },
+   "patients_checked_on_another_grid_or_mask": null,
+   "patients_satisfied_for_both_files_although_the_grids_differ": null
+  },
+  "0.997": {
+   "patients": 95,
+   "patients_with_different_grids": 0,
+   "axes_that_differ": 0,
+   "axes_listed": 0,
+   "axes_that_differ_but_were_not_listed": 0,
+   "median_displacement_mm_different_grids": null,
+   "patients_same_grid_but_another_mask": 0,
+   "voxels_same_grid_but_another_mask": 0,
+   "features_different_grids": null,
+   "features_same_grid": {
+    "n": 380,
+    "median": 0,
+    "q1": 0,
+    "q3": 0,
+    "min": 0,
+    "max": 0
+   },
+   "states": {
+    "NIfTI": {
+     "satisfied": 95
+    },
+    "NRRD": {
+     "indeterminate": 1,
+     "satisfied": 94
+    }
+   },
+   "patients_checked_on_another_grid_or_mask": 0,
+   "patients_satisfied_for_both_files_although_the_grids_differ": 0
+  },
+  "1.499": {
+   "patients": 95,
+   "patients_with_different_grids": 0,
+   "axes_that_differ": 0,
+   "axes_listed": 0,
+   "axes_that_differ_but_were_not_listed": 0,
+   "median_displacement_mm_different_grids": null,
+   "patients_same_grid_but_another_mask": 0,
+   "voxels_same_grid_but_another_mask": 0,
+   "features_different_grids": null,
+   "features_same_grid": null,
+   "states": {
+    "NIfTI": null,
+    "NRRD": null
+   },
+   "patients_checked_on_another_grid_or_mask": null,
+   "patients_satisfied_for_both_files_although_the_grids_differ": null
+  },
+  "1.999": {
+   "patients": 95,
+   "patients_with_different_grids": 0,
+   "axes_that_differ": 0,
+   "axes_listed": 0,
+   "axes_that_differ_but_were_not_listed": 0,
+   "median_displacement_mm_different_grids": null,
+   "patients_same_grid_but_another_mask": 0,
+   "voxels_same_grid_but_another_mask": 0,
+   "features_different_grids": null,
+   "features_same_grid": null,
+   "states": {
+    "NIfTI": null,
+    "NRRD": null
+   },
+   "patients_checked_on_another_grid_or_mask": null,
+   "patients_satisfied_for_both_files_although_the_grids_differ": null
+  }
+ },
+ "B": {
+  "primary|Heart MRI|1.499|1": {
+   "sources": 12,
+   "sources_changed": 0,
+   "changed_by_padding": 0,
+   "changed_by_orientation": 0,
+   "changed_by_NIfTI": 0,
+   "voxels_changed": 0,
+   "states": {
+    "indeterminate": 5,
+    "satisfied": 7
+   },
+   "features_mask_changed": null,
+   "features_mask_unchanged": {
+    "n": 12,
+    "median": 0,
+    "q1": 0,
+    "q3": 0,
+    "min": 0,
+    "max": 0
+   }
+  },
+  "primary|Heart MRI|1.499|4": {
+   "sources": 12,
+   "sources_changed": 0,
+   "changed_by_padding": 0,
+   "changed_by_orientation": 0,
+   "changed_by_NIfTI": 0,
+   "voxels_changed": 0,
+   "states": {
+    "satisfied": 12
+   },
+   "features_mask_changed": null,
+   "features_mask_unchanged": {
+    "n": 12,
+    "median": 0,
+    "q1": 0,
+    "q3": 0,
+    "min": 0,
+    "max": 0
+   }
+  },
+  "primary|Heart MRI|1.5|1": {
+   "sources": 12,
+   "sources_changed": 12,
+   "changed_by_padding": 8,
+   "changed_by_orientation": 12,
+   "changed_by_NIfTI": 12,
+   "voxels_changed": 15888,
+   "states": {
+    "unavailable": 12
+   },
+   "features_mask_changed": {
+    "n": 12,
+    "median": 16,
+    "q1": 8.5,
+    "q3": 45,
+    "min": 4,
+    "max": 73
+   },
+   "features_mask_unchanged": null
+  },
+  "primary|Heart MRI|1.999|1": {
+   "sources": 12,
+   "sources_changed": 0,
+   "changed_by_padding": 0,
+   "changed_by_orientation": 0,
+   "changed_by_NIfTI": 0,
+   "voxels_changed": 0,
+   "states": {
+    "indeterminate": 12
+   },
+   "features_mask_changed": null,
+   "features_mask_unchanged": {
+    "n": 12,
+    "median": 0,
+    "q1": 0,
+    "q3": 0,
+    "min": 0,
+    "max": 0
+   }
+  },
+  "primary|Heart MRI|1.999|4": {
+   "sources": 12,
+   "sources_changed": 0,
+   "changed_by_padding": 0,
+   "changed_by_orientation": 0,
+   "changed_by_NIfTI": 0,
+   "voxels_changed": 0,
+   "states": {
+    "satisfied": 12
+   },
+   "features_mask_changed": null,
+   "features_mask_unchanged": {
+    "n": 12,
+    "median": 0,
+    "q1": 0,
+    "q3": 0,
+    "min": 0,
+    "max": 0
+   }
+  },
+  "primary|Heart MRI|2.0|1": {
+   "sources": 12,
+   "sources_changed": 12,
+   "changed_by_padding": 2,
+   "changed_by_orientation": 12,
+   "changed_by_NIfTI": 12,
+   "voxels_changed": 5624,
+   "states": {
+    "unavailable": 12
+   },
+   "features_mask_changed": {
+    "n": 12,
+    "median": 8.5,
+    "q1": 4.5,
+    "q3": 68.75,
+    "min": 2,
+    "max": 77
+   },
+   "features_mask_unchanged": null
+  },
+  "primary|Lung CT|1.499|1": {
+   "sources": 12,
+   "sources_changed": 0,
+   "changed_by_padding": 0,
+   "changed_by_orientation": 0,
+   "changed_by_NIfTI": 0,
+   "voxels_changed": 0,
+   "states": {
+    "satisfied": 12
+   },
+   "features_mask_changed": null,
+   "features_mask_unchanged": {
+    "n": 12,
+    "median": 0,
+    "q1": 0,
+    "q3": 0,
+    "min": 0,
+    "max": 0
+   }
+  },
+  "primary|Lung CT|1.5|1": {
+   "sources": 12,
+   "sources_changed": 4,
+   "changed_by_padding": 2,
+   "changed_by_orientation": 4,
+   "changed_by_NIfTI": 4,
+   "voxels_changed": 735,
+   "states": {
+    "satisfied": 8,
+    "unavailable": 4
+   },
+   "features_mask_changed": {
+    "n": 4,
+    "median": 0.5,
+    "q1": 0,
+    "q3": 1.25,
+    "min": 0,
+    "max": 2
+   },
+   "features_mask_unchanged": {
+    "n": 8,
+    "median": 0,
+    "q1": 0,
+    "q3": 0,
+    "min": 0,
+    "max": 0
+   }
+  },
+  "primary|Lung CT|1.999|1": {
+   "sources": 12,
+   "sources_changed": 0,
+   "changed_by_padding": 0,
+   "changed_by_orientation": 0,
+   "changed_by_NIfTI": 0,
+   "voxels_changed": 0,
+   "states": {
+    "indeterminate": 1,
+    "satisfied": 11
+   },
+   "features_mask_changed": null,
+   "features_mask_unchanged": {
+    "n": 12,
+    "median": 0,
+    "q1": 0,
+    "q3": 0,
+    "min": 0,
+    "max": 0
+   }
+  },
+  "primary|Lung CT|2.0|1": {
+   "sources": 12,
+   "sources_changed": 5,
+   "changed_by_padding": 0,
+   "changed_by_orientation": 5,
+   "changed_by_NIfTI": 4,
+   "voxels_changed": 1508,
+   "states": {
+    "satisfied": 7,
+    "unavailable": 5
+   },
+   "features_mask_changed": {
+    "n": 5,
+    "median": 21,
+    "q1": 9,
+    "q3": 31,
+    "min": 1,
+    "max": 39
+   },
+   "features_mask_unchanged": {
+    "n": 7,
+    "median": 0,
+    "q1": 0,
+    "q3": 0,
+    "min": 0,
+    "max": 0
+   }
+  },
+  "remaining|Heart MRI|1.499|1": {
+   "sources": 8,
+   "sources_changed": 0,
+   "changed_by_padding": 0,
+   "changed_by_orientation": 0,
+   "changed_by_NIfTI": 0,
+   "voxels_changed": 0,
+   "states": {
+    "indeterminate": 3,
+    "satisfied": 5
+   },
+   "features_mask_changed": null,
+   "features_mask_unchanged": {
+    "n": 8,
+    "median": 0,
+    "q1": 0,
+    "q3": 0,
+    "min": 0,
+    "max": 0
+   }
+  },
+  "remaining|Heart MRI|1.499|4": {
+   "sources": 8,
+   "sources_changed": 0,
+   "changed_by_padding": 0,
+   "changed_by_orientation": 0,
+   "changed_by_NIfTI": 0,
+   "voxels_changed": 0,
+   "states": {
+    "satisfied": 8
+   },
+   "features_mask_changed": null,
+   "features_mask_unchanged": {
+    "n": 8,
+    "median": 0,
+    "q1": 0,
+    "q3": 0,
+    "min": 0,
+    "max": 0
+   }
+  },
+  "remaining|Heart MRI|1.5|1": {
+   "sources": 8,
+   "sources_changed": 8,
+   "changed_by_padding": 6,
+   "changed_by_orientation": 8,
+   "changed_by_NIfTI": 8,
+   "voxels_changed": 10251,
+   "states": {
+    "unavailable": 8
+   },
+   "features_mask_changed": {
+    "n": 8,
+    "median": 55,
+    "q1": 14.25,
+    "q3": 70,
+    "min": 5,
+    "max": 73
+   },
+   "features_mask_unchanged": null
+  },
+  "remaining|Heart MRI|1.999|1": {
+   "sources": 8,
+   "sources_changed": 0,
+   "changed_by_padding": 0,
+   "changed_by_orientation": 0,
+   "changed_by_NIfTI": 0,
+   "voxels_changed": 0,
+   "states": {
+    "indeterminate": 8
+   },
+   "features_mask_changed": null,
+   "features_mask_unchanged": {
+    "n": 8,
+    "median": 0,
+    "q1": 0,
+    "q3": 0,
+    "min": 0,
+    "max": 0
+   }
+  },
+  "remaining|Heart MRI|1.999|4": {
+   "sources": 8,
+   "sources_changed": 0,
+   "changed_by_padding": 0,
+   "changed_by_orientation": 0,
+   "changed_by_NIfTI": 0,
+   "voxels_changed": 0,
+   "states": {
+    "satisfied": 8
+   },
+   "features_mask_changed": null,
+   "features_mask_unchanged": {
+    "n": 8,
+    "median": 0,
+    "q1": 0,
+    "q3": 0,
+    "min": 0,
+    "max": 0
+   }
+  },
+  "remaining|Heart MRI|2.0|1": {
+   "sources": 8,
+   "sources_changed": 8,
+   "changed_by_padding": 0,
+   "changed_by_orientation": 8,
+   "changed_by_NIfTI": 8,
+   "voxels_changed": 3925,
+   "states": {
+    "unavailable": 8
+   },
+   "features_mask_changed": {
+    "n": 8,
+    "median": 12.5,
+    "q1": 5.5,
+    "q3": 21,
+    "min": 1,
+    "max": 74
+   },
+   "features_mask_unchanged": null
+  },
+  "remaining|Lung CT|1.499|1": {
+   "sources": 51,
+   "sources_changed": 0,
+   "changed_by_padding": 0,
+   "changed_by_orientation": 0,
+   "changed_by_NIfTI": 0,
+   "voxels_changed": 0,
+   "states": {
+    "satisfied": 51
+   },
+   "features_mask_changed": null,
+   "features_mask_unchanged": {
+    "n": 51,
+    "median": 0,
+    "q1": 0,
+    "q3": 0,
+    "min": 0,
+    "max": 0
+   }
+  },
+  "remaining|Lung CT|1.5|1": {
+   "sources": 51,
+   "sources_changed": 27,
+   "changed_by_padding": 10,
+   "changed_by_orientation": 27,
+   "changed_by_NIfTI": 23,
+   "voxels_changed": 6225,
+   "states": {
+    "satisfied": 24,
+    "unavailable": 27
+   },
+   "features_mask_changed": {
+    "n": 27,
+    "median": 1,
+    "q1": 0,
+    "q3": 6,
+    "min": 0,
+    "max": 23
+   },
+   "features_mask_unchanged": {
+    "n": 24,
+    "median": 0,
+    "q1": 0,
+    "q3": 0,
+    "min": 0,
+    "max": 0
+   }
+  },
+  "remaining|Lung CT|1.999|1": {
+   "sources": 51,
+   "sources_changed": 0,
+   "changed_by_padding": 0,
+   "changed_by_orientation": 0,
+   "changed_by_NIfTI": 0,
+   "voxels_changed": 0,
+   "states": {
+    "indeterminate": 2,
+    "satisfied": 49
+   },
+   "features_mask_changed": null,
+   "features_mask_unchanged": {
+    "n": 51,
+    "median": 0,
+    "q1": 0,
+    "q3": 0,
+    "min": 0,
+    "max": 0
+   }
+  },
+  "remaining|Lung CT|2.0|1": {
+   "sources": 51,
+   "sources_changed": 33,
+   "changed_by_padding": 3,
+   "changed_by_orientation": 32,
+   "changed_by_NIfTI": 30,
+   "voxels_changed": 2961,
+   "states": {
+    "indeterminate": 3,
+    "satisfied": 15,
+    "unavailable": 33
+   },
+   "features_mask_changed": {
+    "n": 33,
+    "median": 3,
+    "q1": 0,
+    "q3": 14,
+    "min": 0,
+    "max": 58
+   },
+   "features_mask_unchanged": {
+    "n": 18,
+    "median": 0,
+    "q1": 0,
+    "q3": 0,
+    "min": 0,
+    "max": 0
+   }
+  }
+ },
+ "planned": {
+  "primary": {
+   "pairs": 96,
+   "unresolved_before": 56,
+   "states_before": {
+    "indeterminate": 23,
+    "satisfied": 40,
+    "unavailable": 33
+   },
+   "states_prime_target_alone": {
+    "indeterminate": 36,
+    "satisfied": 60
+   },
+   "states_planned_settings": {
+    "indeterminate": 1,
+    "satisfied": 95
+   },
+   "unresolved_before_now_satisfied": 56,
+   "sources_unresolved_before": 17,
+   "sources_unresolved_before_now_all_satisfied": 17
+  },
+  "remaining": {
+   "pairs": 236,
+   "unresolved_before": 94,
+   "states_before": {
+    "indeterminate": 18,
+    "satisfied": 142,
+    "unavailable": 76
+   },
+   "states_prime_target_alone": {
+    "indeterminate": 23,
+    "satisfied": 213
+   },
+   "states_planned_settings": {
+    "indeterminate": 2,
+    "satisfied": 234
+   },
+   "unresolved_before_now_satisfied": 93,
+   "sources_unresolved_before": 46,
+   "sources_unresolved_before_now_all_satisfied": 45
+  }
+ },
+ "C": {
+  "heart and lung masks|0.997": {
+   "inputs": 59,
+   "inputs_that_differ_at_ties": 0,
+   "voxels_that_differ_at_ties": 0,
+   "inputs_that_differ_within_a_program": 0,
+   "inputs_that_differ_at_the_border": 0,
+   "voxels_that_differ_at_the_border": 0,
+   "most_different_results": 1
+  },
+  "heart and lung masks|1.0": {
+   "inputs": 59,
+   "inputs_that_differ_at_ties": 39,
+   "voxels_that_differ_at_ties": 27815,
+   "inputs_that_differ_within_a_program": 39,
+   "inputs_that_differ_at_the_border": 0,
+   "voxels_that_differ_at_the_border": 0,
+   "most_different_results": 6
+  },
+  "heart and lung masks|1.499": {
+   "inputs": 59,
+   "inputs_that_differ_at_ties": 0,
+   "voxels_that_differ_at_ties": 0,
+   "inputs_that_differ_within_a_program": 0,
+   "inputs_that_differ_at_the_border": 0,
+   "voxels_that_differ_at_the_border": 0,
+   "most_different_results": 1
+  },
+  "heart and lung masks|1.5": {
+   "inputs": 59,
+   "inputs_that_differ_at_ties": 33,
+   "voxels_that_differ_at_ties": 11359,
+   "inputs_that_differ_within_a_program": 33,
+   "inputs_that_differ_at_the_border": 0,
+   "voxels_that_differ_at_the_border": 0,
+   "most_different_results": 7
+  },
+  "heart and lung masks|1.999": {
+   "inputs": 59,
+   "inputs_that_differ_at_ties": 0,
+   "voxels_that_differ_at_ties": 0,
+   "inputs_that_differ_within_a_program": 0,
+   "inputs_that_differ_at_the_border": 0,
+   "voxels_that_differ_at_the_border": 0,
+   "most_different_results": 1
+  },
+  "heart and lung masks|2.0": {
+   "inputs": 59,
+   "inputs_that_differ_at_ties": 37,
+   "voxels_that_differ_at_ties": 3207,
+   "inputs_that_differ_within_a_program": 37,
+   "inputs_that_differ_at_the_border": 0,
+   "voxels_that_differ_at_the_border": 0,
+   "most_different_results": 6
+  },
+  "heart and lung masks|2.999": {
+   "inputs": 59,
+   "inputs_that_differ_at_ties": 0,
+   "voxels_that_differ_at_ties": 0,
+   "inputs_that_differ_within_a_program": 0,
+   "inputs_that_differ_at_the_border": 0,
+   "voxels_that_differ_at_the_border": 0,
+   "most_different_results": 1
+  },
+  "heart and lung masks|3.0": {
+   "inputs": 59,
+   "inputs_that_differ_at_ties": 30,
+   "voxels_that_differ_at_ties": 1232,
+   "inputs_that_differ_within_a_program": 29,
+   "inputs_that_differ_at_the_border": 0,
+   "voxels_that_differ_at_the_border": 0,
+   "most_different_results": 6
+  },
+  "prostate label maps|0.997": {
+   "inputs": 95,
+   "inputs_that_differ_at_ties": 0,
+   "voxels_that_differ_at_ties": 0,
+   "inputs_that_differ_within_a_program": 0,
+   "inputs_that_differ_at_the_border": 92,
+   "voxels_that_differ_at_the_border": 27882,
+   "most_different_results": 3
+  },
+  "prostate label maps|1.0": {
+   "inputs": 95,
+   "inputs_that_differ_at_ties": 92,
+   "voxels_that_differ_at_ties": 401512,
+   "inputs_that_differ_within_a_program": 92,
+   "inputs_that_differ_at_the_border": 92,
+   "voxels_that_differ_at_the_border": 26019,
+   "most_different_results": 7
+  },
+  "prostate label maps|1.499": {
+   "inputs": 95,
+   "inputs_that_differ_at_ties": 0,
+   "voxels_that_differ_at_ties": 0,
+   "inputs_that_differ_within_a_program": 0,
+   "inputs_that_differ_at_the_border": 92,
+   "voxels_that_differ_at_the_border": 7560,
+   "most_different_results": 3
+  },
+  "prostate label maps|1.5": {
+   "inputs": 95,
+   "inputs_that_differ_at_ties": 13,
+   "voxels_that_differ_at_ties": 6655,
+   "inputs_that_differ_within_a_program": 13,
+   "inputs_that_differ_at_the_border": 92,
+   "voxels_that_differ_at_the_border": 6771,
+   "most_different_results": 7
+  },
+  "prostate label maps|1.999": {
+   "inputs": 95,
+   "inputs_that_differ_at_ties": 0,
+   "voxels_that_differ_at_ties": 0,
+   "inputs_that_differ_within_a_program": 0,
+   "inputs_that_differ_at_the_border": 92,
+   "voxels_that_differ_at_the_border": 3472,
+   "most_different_results": 2
+  },
+  "prostate label maps|2.0": {
+   "inputs": 95,
+   "inputs_that_differ_at_ties": 95,
+   "voxels_that_differ_at_ties": 81962,
+   "inputs_that_differ_within_a_program": 95,
+   "inputs_that_differ_at_the_border": 92,
+   "voxels_that_differ_at_the_border": 3679,
+   "most_different_results": 8
+  },
+  "prostate label maps|2.999": {
+   "inputs": 95,
+   "inputs_that_differ_at_ties": 0,
+   "voxels_that_differ_at_ties": 0,
+   "inputs_that_differ_within_a_program": 0,
+   "inputs_that_differ_at_the_border": 92,
+   "voxels_that_differ_at_the_border": 1546,
+   "most_different_results": 3
+  },
+  "prostate label maps|3.0": {
+   "inputs": 95,
+   "inputs_that_differ_at_ties": 92,
+   "voxels_that_differ_at_ties": 15482,
+   "inputs_that_differ_within_a_program": 92,
+   "inputs_that_differ_at_the_border": 83,
+   "voxels_that_differ_at_the_border": 1218,
+   "most_different_results": 7
+  }
+ },
+ "inadmissible_voxels": {
+  "A": 0,
+  "B": 0,
+  "C": 0
+ },
+ "masks_checked": {
+  "A": 11400,
+  "B": 3720,
+  "C": 13552
+ },
+ "attempts": {
+  "libraries": {
+   "jobs": 10,
+   "completed": 10,
+   "not_completed": 0,
+   "second_attempts": 0
+  },
+  "prostate_mirp": {
+   "jobs": 570,
+   "completed": 570,
+   "not_completed": 0,
+   "second_attempts": 0
+  },
+  "prostate_pyradiomics": {
+   "jobs": 570,
+   "completed": 570,
+   "not_completed": 0,
+   "second_attempts": 0
+  },
+  "sources_mirp": {
+   "jobs": 206,
+   "completed": 206,
+   "not_completed": 0,
+   "second_attempts": 0
+  },
+  "sources_pyradiomics": {
+   "jobs": 372,
+   "completed": 372,
+   "not_completed": 0,
+   "second_attempts": 0
+  }
+ },
+ "predictions": {
+  "P1": true,
+  "P2": true,
+  "P3": true,
+  "P4": true,
+  "P5": true,
+  "P6": true,
+  "P7": true,
+  "P8": true
+ }
+}

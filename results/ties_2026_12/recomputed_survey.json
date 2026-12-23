@@ -1,0 +1,2969 @@
+{
+ "flow": {
+  "series in the release": {
+   "CT": 270916,
+   "MR": 128322,
+   "PT": 5929
+  },
+  "regularly spaced volume": {
+   "CT": 170121,
+   "MR": 97642,
+   "PT": 4561
+  },
+  "at least 8 slices": {
+   "CT": 169773,
+   "MR": 96526,
+   "PT": 4555
+  },
+  "spacings and sizes indexed": {
+   "CT": 169773,
+   "MR": 96526,
+   "PT": 4549
+  }
+ },
+ "oblique_percent_of_series": {
+  "CT": 0.5006685397560272,
+  "CT with a segmentation": 0.00802767358019646,
+  "MR": 26.8269688995711,
+  "MR with a segmentation": 17.48829523547232,
+  "PT": 0.0
+ },
+ "targets": {
+  "1.0": {
+   "CT": {
+    "series": 169773,
+    "patients": 37454,
+    "collections": 100,
+    "mean_percent_over_collections": {
+     "main": 33.84765816843733,
+     "main_long_axes": 33.79130341570782,
+     "any_plane": 91.51543399427815,
+     "exact_plane": 81.98078034974496,
+     "every_plane": 0.7433050235011336,
+     "size": 84.20165943159621,
+     "size_exact": 82.7483467403945,
+     "center_plane": 71.28719942679929,
+     "first_plane": 14.639309203872202
+    },
+    "median_percent_over_collections": {
+     "main": 27.332767281655325,
+     "main_long_axes": 27.332767281655325,
+     "any_plane": 98.24363033318258,
+     "exact_plane": 88.51867350141228,
+     "every_plane": 0.0,
+     "size": 90.44164960514772,
+     "size_exact": 89.22074523759682,
+     "center_plane": 72.5595556138034,
+     "first_plane": 10.62530413625304
+    },
+    "percent_of_series": {
+     "main": 39.59227910209515,
+     "main_long_axes": 39.53337692094738,
+     "any_plane": 96.7698043858564,
+     "exact_plane": 78.31162787958039,
+     "every_plane": 0.10838001331189294,
+     "size": 88.45635053866044,
+     "size_exact": 86.38711691493936,
+     "center_plane": 77.7567693331684,
+     "first_plane": 39.12930795827369
+    },
+    "count": {
+     "main": 67217,
+     "main_long_axes": 67117,
+     "any_plane": 164289,
+     "exact_plane": 132952,
+     "every_plane": 184,
+     "size": 150175,
+     "size_exact": 146662,
+     "center_plane": 132010,
+     "first_plane": 66431
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 32.538674511500204,
+      "main_long_axes": 32.52373831272905,
+      "any_plane": 91.3424801975468,
+      "exact_plane": 79.98381558798135,
+      "every_plane": 0.7496936747361328,
+      "size": 84.56575265206992,
+      "size_exact": 83.16833293919514,
+      "center_plane": 68.93097358143287,
+      "first_plane": 16.60434207212508
+     },
+     "percent": {
+      "main": 41.928765952902225,
+      "main_long_axes": 41.89939659315427,
+      "any_plane": 96.57980456026058,
+      "exact_plane": 80.24243071501041,
+      "every_plane": 0.194905751054627,
+      "size": 87.19228920809526,
+      "size_exact": 85.04832594649437,
+      "center_plane": 75.98120360976131,
+      "first_plane": 39.02653922144497
+     }
+    }
+   },
+   "CT with a segmentation": {
+    "series": 137026,
+    "patients": 31241,
+    "collections": 58,
+    "mean_percent_over_collections": {
+     "main": 36.62419456908484,
+     "main_long_axes": 36.62419456908484,
+     "any_plane": 93.00247943416925,
+     "exact_plane": 85.46792508687209,
+     "every_plane": 1.143554000305495,
+     "size": 84.63676231235044,
+     "size_exact": 82.69806820154527,
+     "center_plane": 69.85662307961056,
+     "first_plane": 11.713455000945826
+    },
+    "median_percent_over_collections": {
+     "main": 32.66666666666667,
+     "main_long_axes": 32.66666666666667,
+     "any_plane": 98.2979334098737,
+     "exact_plane": 91.95676586187534,
+     "every_plane": 0.0,
+     "size": 90.60906515580737,
+     "size_exact": 87.6925400181214,
+     "center_plane": 72.92728989612843,
+     "first_plane": 6.6239316239316235
+    },
+    "percent_of_series": {
+     "main": 40.02306131683038,
+     "main_long_axes": 40.02306131683038,
+     "any_plane": 97.28226759884986,
+     "exact_plane": 80.33146994001139,
+     "every_plane": 0.11165764161545984,
+     "size": 87.73882328901084,
+     "size_exact": 85.408608585232,
+     "center_plane": 77.1598090873265,
+     "first_plane": 43.32389473530571
+    },
+    "count": {
+     "main": 54842,
+     "main_long_axes": 54842,
+     "any_plane": 133302,
+     "exact_plane": 110075,
+     "every_plane": 153,
+     "size": 120225,
+     "size_exact": 117032,
+     "center_plane": 105729,
+     "first_plane": 59365
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 36.340377606082754,
+      "main_long_axes": 36.340377606082754,
+      "any_plane": 93.34046861777698,
+      "exact_plane": 85.36749663992845,
+      "every_plane": 1.228501749794659,
+      "size": 83.56057361392119,
+      "size_exact": 81.11014155819575,
+      "center_plane": 69.63926758706992,
+      "first_plane": 13.238954276128066
+     },
+     "percent": {
+      "main": 42.796325341698406,
+      "main_long_axes": 42.796325341698406,
+      "any_plane": 97.25360903940334,
+      "exact_plane": 80.2343074805544,
+      "every_plane": 0.2784802022982619,
+      "size": 86.86021574213373,
+      "size_exact": 84.54594923337922,
+      "center_plane": 76.58205563202202,
+      "first_plane": 41.791235875932266
+     }
+    }
+   },
+   "MR": {
+    "series": 96526,
+    "patients": 8174,
+    "collections": 71,
+    "mean_percent_over_collections": {
+     "main": 57.07764068537576,
+     "main_long_axes": 55.7106650113527,
+     "any_plane": 81.36392364518913,
+     "exact_plane": 69.50170503539184,
+     "every_plane": 14.1214592574252,
+     "size": 90.89085017449393,
+     "size_exact": 87.51156451864249,
+     "center_plane": 81.88832530838246,
+     "first_plane": 34.26707972837207
+    },
+    "median_percent_over_collections": {
+     "main": 53.82716049382716,
+     "main_long_axes": 53.67024925680311,
+     "any_plane": 86.33540372670808,
+     "exact_plane": 80.08474576271186,
+     "every_plane": 0.0,
+     "size": 96.95121951219512,
+     "size_exact": 91.95046439628483,
+     "center_plane": 87.67967145790554,
+     "first_plane": 31.85185185185185
+    },
+    "percent_of_series": {
+     "main": 52.38484967780702,
+     "main_long_axes": 52.13206804384311,
+     "any_plane": 70.3644613886414,
+     "exact_plane": 62.41841576362845,
+     "every_plane": 1.7756873795661272,
+     "size": 87.73283882062864,
+     "size_exact": 84.94395292460062,
+     "center_plane": 76.28928993224623,
+     "first_plane": 44.28547748793071
+    },
+    "count": {
+     "main": 50565,
+     "main_long_axes": 50321,
+     "any_plane": 67920,
+     "exact_plane": 60250,
+     "every_plane": 1714,
+     "size": 84685,
+     "size_exact": 81993,
+     "center_plane": 73639,
+     "first_plane": 42747
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 60.16768821367368,
+      "main_long_axes": 58.47706707850806,
+      "any_plane": 80.12105098296094,
+      "exact_plane": 68.93549112022313,
+      "every_plane": 14.108226214578982,
+      "size": 89.15780874793614,
+      "size_exact": 86.02719513184242,
+      "center_plane": 81.84333560516244,
+      "first_plane": 32.851759484375144
+     },
+     "percent": {
+      "main": 52.28774161977,
+      "main_long_axes": 51.39466601419134,
+      "any_plane": 74.1375091754343,
+      "exact_plane": 64.76633227306093,
+      "every_plane": 5.0770736481526795,
+      "size": 89.0261805725471,
+      "size_exact": 85.71079031074137,
+      "center_plane": 77.22045510154148,
+      "first_plane": 38.34108147785662
+     }
+    }
+   },
+   "MR with a segmentation": {
+    "series": 7262,
+    "patients": 3221,
+    "collections": 16,
+    "mean_percent_over_collections": {
+     "main": 61.09649667320794,
+     "main_long_axes": 61.09649667320794,
+     "any_plane": 84.07529222158485,
+     "exact_plane": 67.58957474122585,
+     "every_plane": 8.077336224799733,
+     "size": 88.46630597120308,
+     "size_exact": 87.48169401547024,
+     "center_plane": 81.92086471815604,
+     "first_plane": 35.01759635031727
+    },
+    "median_percent_over_collections": {
+     "main": 60.11904761904762,
+     "main_long_axes": 60.11904761904762,
+     "any_plane": 94.90940465918897,
+     "exact_plane": 80.71818891491023,
+     "every_plane": 0.0,
+     "size": 98.757403458896,
+     "size_exact": 98.18648692023751,
+     "center_plane": 94.03828530699522,
+     "first_plane": 20.903110047846887
+    },
+    "percent_of_series": {
+     "main": 64.3348939686037,
+     "main_long_axes": 64.3348939686037,
+     "any_plane": 92.53649132470395,
+     "exact_plane": 85.29330762875242,
+     "every_plane": 3.952079316992564,
+     "size": 94.96006609749381,
+     "size_exact": 93.07353346185624,
+     "center_plane": 91.20077113742771,
+     "first_plane": 20.600385568713854
+    },
+    "count": {
+     "main": 4672,
+     "main_long_axes": 4672,
+     "any_plane": 6720,
+     "exact_plane": 6194,
+     "every_plane": 287,
+     "size": 6896,
+     "size_exact": 6759,
+     "center_plane": 6623,
+     "first_plane": 1496
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 59.47512378486435,
+      "main_long_axes": 59.47512378486435,
+      "any_plane": 80.4725726465006,
+      "exact_plane": 65.1581080450028,
+      "every_plane": 8.086297155290627,
+      "size": 87.15544945205902,
+      "size_exact": 86.23131087969361,
+      "center_plane": 80.33180762258945,
+      "first_plane": 35.25519679091786
+     },
+     "percent": {
+      "main": 68.20863085998137,
+      "main_long_axes": 68.20863085998137,
+      "any_plane": 86.09127600124185,
+      "exact_plane": 79.35423781434338,
+      "every_plane": 8.692952499223843,
+      "size": 92.42471282210494,
+      "size_exact": 90.22042843837318,
+      "center_plane": 86.18441477801925,
+      "first_plane": 10.52468177584601
+     }
+    }
+   },
+   "PT": {
+    "series": 4549,
+    "patients": 2215,
+    "collections": 40,
+    "mean_percent_over_collections": {
+     "main": 11.08289520967274,
+     "main_long_axes": 11.08289520967274,
+     "any_plane": 55.417920694862985,
+     "exact_plane": 53.84314512997829,
+     "every_plane": 0.0,
+     "size": 85.06257342249502,
+     "size_exact": 76.47316254954754,
+     "center_plane": 50.41650941362964,
+     "first_plane": 30.292610432815714
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 60.749574105621804,
+     "exact_plane": 60.749574105621804,
+     "every_plane": 0.0,
+     "size": 100.0,
+     "size_exact": 89.52991452991452,
+     "center_plane": 50.0,
+     "first_plane": 18.223443223443226
+    },
+    "percent_of_series": {
+     "main": 14.794460320949659,
+     "main_long_axes": 14.794460320949659,
+     "any_plane": 45.54847219169048,
+     "exact_plane": 45.13079797757749,
+     "every_plane": 0.0,
+     "size": 89.93185315453945,
+     "size_exact": 85.49131677291713,
+     "center_plane": 40.33853594196527,
+     "first_plane": 25.895801275005496
+    },
+    "count": {
+     "main": 673,
+     "main_long_axes": 673,
+     "any_plane": 2072,
+     "exact_plane": 2053,
+     "every_plane": 0,
+     "size": 4091,
+     "size_exact": 3889,
+     "center_plane": 1835,
+     "first_plane": 1178
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 10.056205097280309,
+      "main_long_axes": 10.056205097280309,
+      "any_plane": 53.2654340059582,
+      "exact_plane": 51.82604006656426,
+      "every_plane": 0.0,
+      "size": 86.41004878474902,
+      "size_exact": 78.7962160449082,
+      "center_plane": 49.554461692019785,
+      "first_plane": 30.385646814318562
+     },
+     "percent": {
+      "main": 6.8623024830699775,
+      "main_long_axes": 6.8623024830699775,
+      "any_plane": 31.693002257336342,
+      "exact_plane": 31.376975169300227,
+      "every_plane": 0.0,
+      "size": 91.10609480812641,
+      "size_exact": 86.41083521444695,
+      "center_plane": 28.984198645598195,
+      "first_plane": 20.677200902934537
+     }
+    }
+   }
+  },
+  "1.5": {
+   "CT": {
+    "series": 169773,
+    "patients": 37454,
+    "collections": 100,
+    "mean_percent_over_collections": {
+     "main": 17.26695920513907,
+     "main_long_axes": 17.251989006930913,
+     "any_plane": 87.72163170473434,
+     "exact_plane": 70.95882578146454,
+     "every_plane": 0.7403057924515299,
+     "size": 49.145607702198284,
+     "size_exact": 47.374425852576934,
+     "center_plane": 75.99735252886857,
+     "first_plane": 64.44906233507167
+    },
+    "median_percent_over_collections": {
+     "main": 13.600034302375441,
+     "main_long_axes": 13.600034302375441,
+     "any_plane": 95.62215659669567,
+     "exact_plane": 73.36751480587849,
+     "every_plane": 0.0,
+     "size": 52.211640211640216,
+     "size_exact": 49.9691738594328,
+     "center_plane": 78.98305084745763,
+     "first_plane": 72.1331494488858
+    },
+    "percent_of_series": {
+     "main": 23.049012504933057,
+     "main_long_axes": 23.034286959646117,
+     "any_plane": 94.00022382828836,
+     "exact_plane": 63.60552031241717,
+     "every_plane": 0.3092364510257815,
+     "size": 51.86042539155225,
+     "size_exact": 46.89202641173803,
+     "center_plane": 80.71660393584375,
+     "first_plane": 66.75678700382275
+    },
+    "count": {
+     "main": 39131,
+     "main_long_axes": 39106,
+     "any_plane": 159587,
+     "exact_plane": 107985,
+     "every_plane": 525,
+     "size": 88045,
+     "size_exact": 79610,
+     "center_plane": 137035,
+     "first_plane": 113335
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 15.827464554267124,
+      "main_long_axes": 15.813912869900873,
+      "any_plane": 86.46099519433491,
+      "exact_plane": 67.31052864170539,
+      "every_plane": 0.7650401688545007,
+      "size": 47.71348113942586,
+      "size_exact": 45.75510318355549,
+      "center_plane": 75.82846501299942,
+      "first_plane": 65.7994030428758
+     },
+     "percent": {
+      "main": 24.101564585892028,
+      "main_long_axes": 24.093554760506223,
+      "any_plane": 93.09019063384419,
+      "exact_plane": 63.288300315053135,
+      "every_plane": 0.28568377209376833,
+      "size": 51.43642868585465,
+      "size_exact": 46.3475196240722,
+      "center_plane": 79.14508463715491,
+      "first_plane": 63.75821007102045
+     }
+    }
+   },
+   "CT with a segmentation": {
+    "series": 137026,
+    "patients": 31241,
+    "collections": 58,
+    "mean_percent_over_collections": {
+     "main": 20.380710479829634,
+     "main_long_axes": 20.380710479829634,
+     "any_plane": 89.55324699437418,
+     "exact_plane": 71.99970028653519,
+     "every_plane": 1.0560656194688713,
+     "size": 51.68164876361986,
+     "size_exact": 48.901594076891755,
+     "center_plane": 76.20271845612811,
+     "first_plane": 62.55849478882348
+    },
+    "median_percent_over_collections": {
+     "main": 18.30357142857143,
+     "main_long_axes": 18.30357142857143,
+     "any_plane": 95.41533188684397,
+     "exact_plane": 72.6545842217484,
+     "every_plane": 0.0,
+     "size": 53.20879120879121,
+     "size_exact": 50.49019607843137,
+     "center_plane": 78.93129770992365,
+     "first_plane": 68.32457399735904
+    },
+    "percent_of_series": {
+     "main": 25.573248872476757,
+     "main_long_axes": 25.573248872476757,
+     "any_plane": 94.47550099981025,
+     "exact_plane": 63.63536847021733,
+     "every_plane": 0.32329630872973014,
+     "size": 50.83925678338417,
+     "size_exact": 45.06371053668647,
+     "center_plane": 80.16142921781268,
+     "first_plane": 66.35018171733832
+    },
+    "count": {
+     "main": 35042,
+     "main_long_axes": 35042,
+     "any_plane": 129456,
+     "exact_plane": 87197,
+     "every_plane": 443,
+     "size": 69663,
+     "size_exact": 61749,
+     "center_plane": 109842,
+     "first_plane": 90917
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 18.001419007023756,
+      "main_long_axes": 18.001419007023756,
+      "any_plane": 88.50307721212035,
+      "exact_plane": 68.77227939557228,
+      "every_plane": 0.6126098745811362,
+      "size": 51.7791052883258,
+      "size_exact": 48.7990534966907,
+      "center_plane": 77.83168074062365,
+      "first_plane": 61.803102329278516
+     },
+     "percent": {
+      "main": 26.823725232867066,
+      "main_long_axes": 26.823725232867066,
+      "any_plane": 93.47972215998207,
+      "exact_plane": 61.72977817611472,
+      "every_plane": 0.27207835856726736,
+      "size": 51.62446784673986,
+      "size_exact": 45.91722416055824,
+      "center_plane": 79.69975352901636,
+      "first_plane": 63.34624371819084
+     }
+    }
+   },
+   "MR": {
+    "series": 96526,
+    "patients": 8174,
+    "collections": 71,
+    "mean_percent_over_collections": {
+     "main": 32.35263823499615,
+     "main_long_axes": 31.494262385364127,
+     "any_plane": 63.11801403537679,
+     "exact_plane": 51.43305432804706,
+     "every_plane": 2.115297317386689,
+     "size": 65.24478236135641,
+     "size_exact": 64.06292522090583,
+     "center_plane": 80.9117081578551,
+     "first_plane": 66.53225983246641
+    },
+    "median_percent_over_collections": {
+     "main": 27.36842105263158,
+     "main_long_axes": 26.363867038822633,
+     "any_plane": 69.6969696969697,
+     "exact_plane": 50.23041474654378,
+     "every_plane": 0.0,
+     "size": 62.454873646209386,
+     "size_exact": 59.475218658892125,
+     "center_plane": 83.22981366459628,
+     "first_plane": 73.73188405797102
+    },
+    "percent_of_series": {
+     "main": 23.2942419658952,
+     "main_long_axes": 23.144023371941238,
+     "any_plane": 48.63145680956426,
+     "exact_plane": 38.82891656134099,
+     "every_plane": 0.6847895903694341,
+     "size": 57.88803016803763,
+     "size_exact": 57.00433043946709,
+     "center_plane": 69.29635538611359,
+     "first_plane": 75.43148996125396
+    },
+    "count": {
+     "main": 22485,
+     "main_long_axes": 22340,
+     "any_plane": 46942,
+     "exact_plane": 37480,
+     "every_plane": 661,
+     "size": 55877,
+     "size_exact": 55024,
+     "center_plane": 66889,
+     "first_plane": 72811
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 30.090687896414455,
+      "main_long_axes": 29.55331332217161,
+      "any_plane": 60.98419421098833,
+      "exact_plane": 50.19188322110156,
+      "every_plane": 1.7643762499147608,
+      "size": 60.619449644889194,
+      "size_exact": 59.609267264002945,
+      "center_plane": 78.6976151094364,
+      "first_plane": 66.07990537421087
+     },
+     "percent": {
+      "main": 27.391729875214093,
+      "main_long_axes": 27.159285539515537,
+      "any_plane": 60.90041595302178,
+      "exact_plane": 48.91118179593834,
+      "every_plane": 0.8074382187423538,
+      "size": 59.81159774896012,
+      "size_exact": 58.53927085882065,
+      "center_plane": 74.79814044531442,
+      "first_plane": 71.33594323464644
+     }
+    }
+   },
+   "MR with a segmentation": {
+    "series": 7262,
+    "patients": 3221,
+    "collections": 16,
+    "mean_percent_over_collections": {
+     "main": 23.750578441866605,
+     "main_long_axes": 23.750578441866605,
+     "any_plane": 68.61075725227059,
+     "exact_plane": 51.81988790795601,
+     "every_plane": 0.04401618601986249,
+     "size": 66.08723880822694,
+     "size_exact": 62.81442468013729,
+     "center_plane": 74.27092631536883,
+     "first_plane": 67.71359709108363
+    },
+    "median_percent_over_collections": {
+     "main": 17.47159090909091,
+     "main_long_axes": 17.47159090909091,
+     "any_plane": 80.59210526315789,
+     "exact_plane": 47.61904761904762,
+     "every_plane": 0.0,
+     "size": 70.53571428571428,
+     "size_exact": 64.60506706408346,
+     "center_plane": 83.90461997019375,
+     "first_plane": 71.56032373423679
+    },
+    "percent_of_series": {
+     "main": 26.67309281189755,
+     "main_long_axes": 26.67309281189755,
+     "any_plane": 85.25199669512531,
+     "exact_plane": 74.63508675296062,
+     "every_plane": 0.13770311209033323,
+     "size": 78.43569264665382,
+     "size_exact": 77.16882401542274,
+     "center_plane": 73.49215092261085,
+     "first_plane": 66.02864224731479
+    },
+    "count": {
+     "main": 1937,
+     "main_long_axes": 1937,
+     "any_plane": 6191,
+     "exact_plane": 5420,
+     "every_plane": 10,
+     "size": 5696,
+     "size_exact": 5604,
+     "center_plane": 5337,
+     "first_plane": 4795
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 24.49712062087989,
+      "main_long_axes": 24.49712062087989,
+      "any_plane": 66.1478426352838,
+      "exact_plane": 49.803703920050964,
+      "every_plane": 0.041316752799310935,
+      "size": 64.24042442749457,
+      "size_exact": 61.33726004394502,
+      "center_plane": 73.0920152372943,
+      "first_plane": 66.52119252503574
+     },
+     "percent": {
+      "main": 18.814032909034463,
+      "main_long_axes": 18.814032909034463,
+      "any_plane": 71.80999689537411,
+      "exact_plane": 60.41601986960571,
+      "every_plane": 0.09313877677739832,
+      "size": 73.70381868984788,
+      "size_exact": 71.9031356721515,
+      "center_plane": 70.28873020800994,
+      "first_plane": 54.67246196833282
+     }
+    }
+   },
+   "PT": {
+    "series": 4549,
+    "patients": 2215,
+    "collections": 40,
+    "mean_percent_over_collections": {
+     "main": 6.548566218095661,
+     "main_long_axes": 6.548566218095661,
+     "any_plane": 47.88164996357006,
+     "exact_plane": 45.568393762523954,
+     "every_plane": 0.0,
+     "size": 40.26525402478961,
+     "size_exact": 40.26525402478961,
+     "center_plane": 45.93298715096972,
+     "first_plane": 44.83585157731935
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 44.06147179199101,
+     "exact_plane": 39.67525659924737,
+     "every_plane": 0.0,
+     "size": 34.84504540071062,
+     "size_exact": 34.84504540071062,
+     "center_plane": 49.87223168654174,
+     "first_plane": 40.58823529411765
+    },
+    "percent_of_series": {
+     "main": 11.540998021543196,
+     "main_long_axes": 11.540998021543196,
+     "any_plane": 41.921301384919765,
+     "exact_plane": 41.65750714442735,
+     "every_plane": 0.0,
+     "size": 48.75796878434821,
+     "size_exact": 48.75796878434821,
+     "center_plane": 38.55792481864146,
+     "first_plane": 54.42954495493515
+    },
+    "count": {
+     "main": 525,
+     "main_long_axes": 525,
+     "any_plane": 1907,
+     "exact_plane": 1895,
+     "every_plane": 0,
+     "size": 2218,
+     "size_exact": 2218,
+     "center_plane": 1754,
+     "first_plane": 2476
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 6.730075765218774,
+      "main_long_axes": 6.730075765218774,
+      "any_plane": 46.495881336405525,
+      "exact_plane": 44.336790427314625,
+      "every_plane": 0.0,
+      "size": 41.75216061847854,
+      "size_exact": 41.75216061847854,
+      "center_plane": 45.22003485963214,
+      "first_plane": 46.28134183194163
+     },
+     "percent": {
+      "main": 5.327313769751693,
+      "main_long_axes": 5.327313769751693,
+      "any_plane": 29.48081264108352,
+      "exact_plane": 29.30022573363431,
+      "every_plane": 0.0,
+      "size": 59.09706546275395,
+      "size_exact": 59.09706546275395,
+      "center_plane": 29.30022573363431,
+      "first_plane": 65.4627539503386
+     }
+    }
+   }
+  },
+  "2.0": {
+   "CT": {
+    "series": 169773,
+    "patients": 37454,
+    "collections": 100,
+    "mean_percent_over_collections": {
+     "main": 77.75993935634501,
+     "main_long_axes": 77.68840726276757,
+     "any_plane": 93.0933840724823,
+     "exact_plane": 90.72809949207975,
+     "every_plane": 13.33825676705501,
+     "size": 72.33811717698322,
+     "size_exact": 68.08475176255759,
+     "center_plane": 66.37042773188819,
+     "first_plane": 5.18129733188888
+    },
+    "median_percent_over_collections": {
+     "main": 88.82947118241236,
+     "main_long_axes": 88.47359735973598,
+     "any_plane": 98.75058275058275,
+     "exact_plane": 96.70074415560393,
+     "every_plane": 1.8663930464417082,
+     "size": 75.04145339196886,
+     "size_exact": 70.42318610946063,
+     "center_plane": 66.94641357626887,
+     "first_plane": 0.0
+    },
+    "percent_of_series": {
+     "main": 61.576929193688045,
+     "main_long_axes": 61.47974059479422,
+     "any_plane": 90.3789177313236,
+     "exact_plane": 83.43258350856732,
+     "every_plane": 4.255093566114753,
+     "size": 85.18197828865603,
+     "size_exact": 77.8834090226361,
+     "center_plane": 62.01162729055857,
+     "first_plane": 2.2176671202134615
+    },
+    "count": {
+     "main": 104541,
+     "main_long_axes": 104376,
+     "any_plane": 153439,
+     "exact_plane": 141646,
+     "every_plane": 7224,
+     "size": 144616,
+     "size_exact": 132225,
+     "center_plane": 105279,
+     "first_plane": 3765
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 76.26730882587803,
+      "main_long_axes": 76.21819685207056,
+      "any_plane": 93.13233982687787,
+      "exact_plane": 90.7795622432566,
+      "every_plane": 13.596631595210448,
+      "size": 70.58432640046277,
+      "size_exact": 66.68695312656249,
+      "center_plane": 65.77209094925131,
+      "first_plane": 5.300869484671591
+     },
+     "percent": {
+      "main": 61.48341966145138,
+      "main_long_axes": 61.408661291183854,
+      "any_plane": 89.40567095637316,
+      "exact_plane": 81.6334703903455,
+      "every_plane": 5.4333315533721365,
+      "size": 82.85363379078336,
+      "size_exact": 75.48993431943184,
+      "center_plane": 61.1042879265232,
+      "first_plane": 3.4442249158968337
+     }
+    }
+   },
+   "CT with a segmentation": {
+    "series": 137026,
+    "patients": 31241,
+    "collections": 58,
+    "mean_percent_over_collections": {
+     "main": 83.52431892614408,
+     "main_long_axes": 83.52431892614408,
+     "any_plane": 96.41139783432835,
+     "exact_plane": 95.87131387183733,
+     "every_plane": 14.736418552919051,
+     "size": 72.20774903861461,
+     "size_exact": 66.03858707318723,
+     "center_plane": 67.43169758302469,
+     "first_plane": 3.1727093740295422
+    },
+    "median_percent_over_collections": {
+     "main": 92.42879633605267,
+     "main_long_axes": 92.42879633605267,
+     "any_plane": 98.90555555555557,
+     "exact_plane": 97.8713768115942,
+     "every_plane": 3.258465778931604,
+     "size": 72.45337159253945,
+     "size_exact": 64.91834236754678,
+     "center_plane": 66.54728819872217,
+     "first_plane": 0.0
+    },
+    "percent_of_series": {
+     "main": 58.47065520412185,
+     "main_long_axes": 58.47065520412185,
+     "any_plane": 89.35749419818137,
+     "exact_plane": 81.79031716608527,
+     "every_plane": 3.8299300862610015,
+     "size": 85.7961262826033,
+     "size_exact": 77.33422854056894,
+     "center_plane": 58.27069315312423,
+     "first_plane": 0.9764570227548056
+    },
+    "count": {
+     "main": 80120,
+     "main_long_axes": 80120,
+     "any_plane": 122443,
+     "exact_plane": 112074,
+     "every_plane": 5248,
+     "size": 117563,
+     "size_exact": 105968,
+     "center_plane": 79846,
+     "first_plane": 1338
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 81.45552055940854,
+      "main_long_axes": 81.45552055940854,
+      "any_plane": 96.4552448429047,
+      "exact_plane": 95.86402573876053,
+      "every_plane": 14.673940479910325,
+      "size": 70.18652819257929,
+      "size_exact": 64.42834614531802,
+      "center_plane": 67.98578280602675,
+      "first_plane": 2.9902598371887823
+     },
+     "percent": {
+      "main": 59.91805640024327,
+      "main_long_axes": 59.91805640024327,
+      "any_plane": 88.58551262763676,
+      "exact_plane": 80.43596555808072,
+      "every_plane": 5.191895265836561,
+      "size": 84.45952434301078,
+      "size_exact": 76.26516436733779,
+      "center_plane": 59.32908677699177,
+      "first_plane": 1.107518965462053
+     }
+    }
+   },
+   "MR": {
+    "series": 96526,
+    "patients": 8174,
+    "collections": 71,
+    "mean_percent_over_collections": {
+     "main": 69.2033491480525,
+     "main_long_axes": 67.79956604381496,
+     "any_plane": 91.22432920709684,
+     "exact_plane": 82.17825834106083,
+     "every_plane": 20.98523747861319,
+     "size": 89.90324488099323,
+     "size_exact": 84.12977757226163,
+     "center_plane": 85.53833912372991,
+     "first_plane": 12.692746693146395
+    },
+    "median_percent_over_collections": {
+     "main": 69.05829596412556,
+     "main_long_axes": 68.75,
+     "any_plane": 97.39309398582209,
+     "exact_plane": 91.09697933227345,
+     "every_plane": 1.8433179723502304,
+     "size": 97.27512452387928,
+     "size_exact": 88.94557823129252,
+     "center_plane": 87.14499252615845,
+     "first_plane": 7.894736842105263
+    },
+    "percent_of_series": {
+     "main": 65.58751010090546,
+     "main_long_axes": 65.32229658330398,
+     "any_plane": 80.11313014110188,
+     "exact_plane": 76.45712036135342,
+     "every_plane": 12.092078818142262,
+     "size": 86.61811325445994,
+     "size_exact": 82.81292087106064,
+     "center_plane": 80.07790647079544,
+     "first_plane": 16.16248471914303
+    },
+    "count": {
+     "main": 63309,
+     "main_long_axes": 63053,
+     "any_plane": 77330,
+     "exact_plane": 73801,
+     "every_plane": 11672,
+     "size": 83609,
+     "size_exact": 79936,
+     "center_plane": 77296,
+     "first_plane": 15601
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 71.88704397541134,
+      "main_long_axes": 70.15039503945403,
+      "any_plane": 90.39411314117335,
+      "exact_plane": 81.57918663823203,
+      "every_plane": 21.145188539170015,
+      "size": 87.47775283482946,
+      "size_exact": 80.57554582893766,
+      "center_plane": 84.74890412050529,
+      "first_plane": 12.03804320522072
+     },
+     "percent": {
+      "main": 69.58649376070467,
+      "main_long_axes": 68.63224859310007,
+      "any_plane": 83.83900171274773,
+      "exact_plane": 79.04330804991436,
+      "every_plane": 18.95033031563494,
+      "size": 87.92512845608026,
+      "size_exact": 82.60337655982383,
+      "center_plane": 82.00391485196965,
+      "first_plane": 10.570100318081723
+     }
+    }
+   },
+   "MR with a segmentation": {
+    "series": 7262,
+    "patients": 3221,
+    "collections": 16,
+    "mean_percent_over_collections": {
+     "main": 66.60697395003587,
+     "main_long_axes": 66.60697395003587,
+     "any_plane": 91.24953304482875,
+     "exact_plane": 78.61082686365819,
+     "every_plane": 18.204270494476223,
+     "size": 87.99677331702341,
+     "size_exact": 86.47282417286078,
+     "center_plane": 87.42256716294406,
+     "first_plane": 15.21878940578752
+    },
+    "median_percent_over_collections": {
+     "main": 76.61982825917252,
+     "main_long_axes": 76.61982825917252,
+     "any_plane": 98.61817938956789,
+     "exact_plane": 93.97475541812172,
+     "every_plane": 0.0,
+     "size": 98.48499438292409,
+     "size_exact": 96.73224785165084,
+     "center_plane": 95.20866099752087,
+     "first_plane": 3.347135955831608
+    },
+    "percent_of_series": {
+     "main": 75.64031947122005,
+     "main_long_axes": 75.64031947122005,
+     "any_plane": 97.78297989534563,
+     "exact_plane": 93.12861470669237,
+     "every_plane": 25.22721013494905,
+     "size": 93.7620490223079,
+     "size_exact": 92.50895070228587,
+     "center_plane": 95.6623519691545,
+     "first_plane": 2.0655466813549985
+    },
+    "count": {
+     "main": 5493,
+     "main_long_axes": 5493,
+     "any_plane": 7101,
+     "exact_plane": 6763,
+     "every_plane": 1832,
+     "size": 6809,
+     "size_exact": 6718,
+     "center_plane": 6947,
+     "first_plane": 150
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 64.75481722991353,
+      "main_long_axes": 64.75481722991353,
+      "any_plane": 88.74040563777353,
+      "exact_plane": 76.1997713853032,
+      "every_plane": 18.287616610071275,
+      "size": 86.3052913307807,
+      "size_exact": 84.92217095902663,
+      "center_plane": 85.70230175846069,
+      "first_plane": 14.131644970780812
+     },
+     "percent": {
+      "main": 88.23346786712202,
+      "main_long_axes": 88.23346786712202,
+      "any_plane": 97.17479043775225,
+      "exact_plane": 93.97702576839491,
+      "every_plane": 32.19497050605402,
+      "size": 91.64855634895996,
+      "size_exact": 89.41322570630238,
+      "center_plane": 96.11921763427507,
+      "first_plane": 1.8317292766221671
+     }
+    }
+   },
+   "PT": {
+    "series": 4549,
+    "patients": 2215,
+    "collections": 40,
+    "mean_percent_over_collections": {
+     "main": 32.32185575145217,
+     "main_long_axes": 32.32185575145217,
+     "any_plane": 80.93780407468171,
+     "exact_plane": 77.79285555473321,
+     "every_plane": 0.6193693693693694,
+     "size": 77.14204425574715,
+     "size_exact": 68.55263338279968,
+     "center_plane": 57.79974220931742,
+     "first_plane": 13.002504502230826
+    },
+    "median_percent_over_collections": {
+     "main": 17.064574806730334,
+     "main_long_axes": 17.064574806730334,
+     "any_plane": 100.0,
+     "exact_plane": 91.83823529411765,
+     "every_plane": 0.0,
+     "size": 97.41468071962109,
+     "size_exact": 74.28315990861904,
+     "center_plane": 59.301533219761495,
+     "first_plane": 0.0
+    },
+    "percent_of_series": {
+     "main": 35.634205319850516,
+     "main_long_axes": 35.634205319850516,
+     "any_plane": 78.25895801275006,
+     "exact_plane": 77.92921521213454,
+     "every_plane": 0.08793141349747197,
+     "size": 79.27016926797099,
+     "size_exact": 74.82963288634865,
+     "center_plane": 53.66014508683227,
+     "first_plane": 11.6069465816663
+    },
+    "count": {
+     "main": 1621,
+     "main_long_axes": 1621,
+     "any_plane": 3560,
+     "exact_plane": 3545,
+     "every_plane": 4,
+     "size": 3606,
+     "size_exact": 3404,
+     "center_plane": 2441,
+     "first_plane": 528
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 32.97412747462089,
+      "main_long_axes": 32.97412747462089,
+      "any_plane": 81.33617042718804,
+      "exact_plane": 78.98660332762094,
+      "every_plane": 0.9090909090909092,
+      "size": 76.5894237926602,
+      "size_exact": 68.9755910528194,
+      "center_plane": 57.39132128629454,
+      "first_plane": 14.589641373411535
+     },
+     "percent": {
+      "main": 52.64108352144469,
+      "main_long_axes": 52.64108352144469,
+      "any_plane": 82.57336343115124,
+      "exact_plane": 82.25733634311513,
+      "every_plane": 0.09029345372460497,
+      "size": 74.627539503386,
+      "size_exact": 69.93227990970655,
+      "center_plane": 57.74266365688488,
+      "first_plane": 5.507900677200903
+     }
+    }
+   }
+  },
+  "3.0": {
+   "CT": {
+    "series": 169773,
+    "patients": 37454,
+    "collections": 100,
+    "mean_percent_over_collections": {
+     "main": 29.77986872458416,
+     "main_long_axes": 29.731407151824673,
+     "any_plane": 76.44788891110407,
+     "exact_plane": 72.31710129855578,
+     "every_plane": 4.535450132140837,
+     "size": 47.503989139040605,
+     "size_exact": 43.19137741294744,
+     "center_plane": 55.215895904051266,
+     "first_plane": 14.26726880079254
+    },
+    "median_percent_over_collections": {
+     "main": 22.739850404254398,
+     "main_long_axes": 22.244800899303904,
+     "any_plane": 80.60657708163131,
+     "exact_plane": 75.82140697440033,
+     "every_plane": 0.6506777893639207,
+     "size": 52.62583314180648,
+     "size_exact": 44.76568207911491,
+     "center_plane": 55.0,
+     "first_plane": 9.928514912415658
+    },
+    "percent_of_series": {
+     "main": 34.56262185388725,
+     "main_long_axes": 34.50254162911653,
+     "any_plane": 84.03044064721716,
+     "exact_plane": 73.97583832529318,
+     "every_plane": 2.9739711261508015,
+     "size": 51.08703975308206,
+     "size_exact": 42.484376196450555,
+     "center_plane": 65.50158152356381,
+     "first_plane": 39.00679142148634
+    },
+    "count": {
+     "main": 58678,
+     "main_long_axes": 58576,
+     "any_plane": 142661,
+     "exact_plane": 125591,
+     "every_plane": 5049,
+     "size": 86732,
+     "size_exact": 72127,
+     "center_plane": 111204,
+     "first_plane": 66223
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 28.3184002013071,
+      "main_long_axes": 28.31014441758722,
+      "any_plane": 74.22423335553594,
+      "exact_plane": 69.26336044422736,
+      "every_plane": 4.175529309678817,
+      "size": 46.78965717762503,
+      "size_exact": 41.77731366744176,
+      "center_plane": 55.70579056602109,
+      "first_plane": 16.068255848575962
+     },
+     "percent": {
+      "main": 37.38452501735462,
+      "main_long_axes": 37.3524857158114,
+      "any_plane": 81.8817749773055,
+      "exact_plane": 75.04939392321248,
+      "every_plane": 2.53644470550542,
+      "size": 51.2522027019811,
+      "size_exact": 41.88871682597319,
+      "center_plane": 62.87712927858173,
+      "first_plane": 38.925081433224754
+     }
+    }
+   },
+   "CT with a segmentation": {
+    "series": 137026,
+    "patients": 31241,
+    "collections": 58,
+    "mean_percent_over_collections": {
+     "main": 34.11866974669957,
+     "main_long_axes": 34.11866974669957,
+     "any_plane": 77.7645712320689,
+     "exact_plane": 74.41436453885738,
+     "every_plane": 4.629182314702044,
+     "size": 50.59029188831998,
+     "size_exact": 44.23198381916324,
+     "center_plane": 52.02213832698066,
+     "first_plane": 11.694476706782734
+    },
+    "median_percent_over_collections": {
+     "main": 29.793764416138675,
+     "main_long_axes": 29.793764416138675,
+     "any_plane": 82.99061324372694,
+     "exact_plane": 77.24887490901037,
+     "every_plane": 0.09746588693957114,
+     "size": 52.972636815920396,
+     "size_exact": 43.539766248574686,
+     "center_plane": 54.660493827160494,
+     "first_plane": 6.6239316239316235
+    },
+    "percent_of_series": {
+     "main": 36.147154554610076,
+     "main_long_axes": 36.147154554610076,
+     "any_plane": 84.34457694160233,
+     "exact_plane": 76.46505042838585,
+     "every_plane": 2.1769591172478218,
+     "size": 50.77138645220615,
+     "size_exact": 40.946243778552976,
+     "center_plane": 64.76362150248858,
+     "first_plane": 43.321705369783835
+    },
+    "count": {
+     "main": 49531,
+     "main_long_axes": 49531,
+     "any_plane": 115574,
+     "exact_plane": 104777,
+     "every_plane": 2983,
+     "size": 69570,
+     "size_exact": 56107,
+     "center_plane": 88743,
+     "first_plane": 59362
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 34.209424587488826,
+      "main_long_axes": 34.209424587488826,
+      "any_plane": 77.60357881994221,
+      "exact_plane": 74.08239310862307,
+      "every_plane": 4.092444745492808,
+      "size": 50.32332525672463,
+      "size_exact": 43.16741634322324,
+      "center_plane": 52.43157215330752,
+      "first_plane": 13.216686255619367
+     },
+     "percent": {
+      "main": 38.86239236900227,
+      "main_long_axes": 38.86239236900227,
+      "any_plane": 82.73422745750776,
+      "exact_plane": 75.58336800998687,
+      "every_plane": 2.4294996959124227,
+      "size": 51.67568259658782,
+      "size_exact": 41.2886911430492,
+      "center_plane": 64.40254793380494,
+      "first_plane": 41.784834032201275
+     }
+    }
+   },
+   "MR": {
+    "series": 96526,
+    "patients": 8174,
+    "collections": 71,
+    "mean_percent_over_collections": {
+     "main": 40.940754941890255,
+     "main_long_axes": 39.19591736139131,
+     "any_plane": 79.77568373359239,
+     "exact_plane": 69.21678804495524,
+     "every_plane": 19.637310672458085,
+     "size": 64.10922821489544,
+     "size_exact": 62.46167794128298,
+     "center_plane": 76.94419435378617,
+     "first_plane": 33.608419440968994
+    },
+    "median_percent_over_collections": {
+     "main": 29.447852760736197,
+     "main_long_axes": 29.25170068027211,
+     "any_plane": 85.29411764705883,
+     "exact_plane": 79.41176470588235,
+     "every_plane": 1.6129032258064515,
+     "size": 59.78260869565217,
+     "size_exact": 57.06521739130435,
+     "center_plane": 79.93197278911565,
+     "first_plane": 31.604938271604937
+    },
+    "percent_of_series": {
+     "main": 38.91801172741023,
+     "main_long_axes": 38.63311439404927,
+     "any_plane": 69.59472059341525,
+     "exact_plane": 62.22882953815552,
+     "every_plane": 20.367569359550796,
+     "size": 57.644572446801895,
+     "size_exact": 56.331972732735224,
+     "center_plane": 75.8572819758407,
+     "first_plane": 43.850361560615795
+    },
+    "count": {
+     "main": 37566,
+     "main_long_axes": 37291,
+     "any_plane": 67177,
+     "exact_plane": 60067,
+     "every_plane": 19660,
+     "size": 55642,
+     "size_exact": 54375,
+     "center_plane": 73222,
+     "first_plane": 42327
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 42.86468331595637,
+      "main_long_axes": 40.925972334523586,
+      "any_plane": 78.1508732541817,
+      "exact_plane": 68.77915089905848,
+      "every_plane": 19.62465621812717,
+      "size": 59.93537489158439,
+      "size_exact": 58.35220371256736,
+      "center_plane": 78.56995608707429,
+      "first_plane": 32.47200543817259
+     },
+     "percent": {
+      "main": 34.670907756300466,
+      "main_long_axes": 33.69219476388549,
+      "any_plane": 72.49816491313922,
+      "exact_plane": 64.68069488622461,
+      "every_plane": 16.576951309028626,
+      "size": 59.469048201614875,
+      "size_exact": 57.670663078052364,
+      "center_plane": 73.33007095669196,
+      "first_plane": 38.01076584291656
+     }
+    }
+   },
+   "MR with a segmentation": {
+    "series": 7262,
+    "patients": 3221,
+    "collections": 16,
+    "mean_percent_over_collections": {
+     "main": 38.95016654826322,
+     "main_long_axes": 38.95016654826322,
+     "any_plane": 80.0219192793127,
+     "exact_plane": 67.58957474122583,
+     "every_plane": 21.163260400396496,
+     "size": 66.55706327331782,
+     "size_exact": 61.90886446871667,
+     "center_plane": 77.40476982593185,
+     "first_plane": 33.85458286166
+    },
+    "median_percent_over_collections": {
+     "main": 31.482861400894187,
+     "main_long_axes": 31.482861400894187,
+     "any_plane": 94.90940465918897,
+     "exact_plane": 80.71818891491023,
+     "every_plane": 0.5553151160321067,
+     "size": 69.2476580796253,
+     "size_exact": 64.36583261432268,
+     "center_plane": 85.37532355478861,
+     "first_plane": 20.903110047846887
+    },
+    "percent_of_series": {
+     "main": 43.2663178187827,
+     "main_long_axes": 43.2663178187827,
+     "any_plane": 90.64995868906637,
+     "exact_plane": 85.29330762875242,
+     "every_plane": 24.40099146240705,
+     "size": 78.42192233544478,
+     "size_exact": 76.90718810245112,
+     "center_plane": 78.21536766730928,
+     "first_plane": 20.435141834205453
+    },
+    "count": {
+     "main": 3142,
+     "main_long_axes": 3142,
+     "any_plane": 6583,
+     "exact_plane": 6194,
+     "every_plane": 1772,
+     "size": 5695,
+     "size_exact": 5585,
+     "center_plane": 5680,
+     "first_plane": 1484
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 39.34378251499477,
+      "main_long_axes": 39.34378251499477,
+      "any_plane": 76.22297515069226,
+      "exact_plane": 65.1581080450028,
+      "every_plane": 21.371505850660068,
+      "size": 64.94174446846178,
+      "size_exact": 60.40050075429764,
+      "center_plane": 77.6282374052351,
+      "first_plane": 34.68901883847933
+     },
+     "percent": {
+      "main": 53.741074200558835,
+      "main_long_axes": 53.741074200558835,
+      "any_plane": 84.81837938528408,
+      "exact_plane": 79.35423781434338,
+      "every_plane": 40.360136603539274,
+      "size": 73.67277243092208,
+      "size_exact": 71.56162682396771,
+      "center_plane": 81.09282831418814,
+      "first_plane": 10.307357963365414
+     }
+    }
+   },
+   "PT": {
+    "series": 4549,
+    "patients": 2215,
+    "collections": 40,
+    "mean_percent_over_collections": {
+     "main": 6.400971842001586,
+     "main_long_axes": 6.400971842001586,
+     "any_plane": 51.998872724655406,
+     "exact_plane": 51.197778071241515,
+     "every_plane": 0.0,
+     "size": 38.625772886796376,
+     "size_exact": 38.625772886796376,
+     "center_plane": 42.590716899956696,
+     "first_plane": 16.309257412310988
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 59.41176470588235,
+     "exact_plane": 59.41176470588235,
+     "every_plane": 0.0,
+     "size": 32.05128205128205,
+     "size_exact": 32.05128205128205,
+     "center_plane": 35.294117647058826,
+     "first_plane": 0.0
+    },
+    "percent_of_series": {
+     "main": 4.946142009232799,
+     "main_long_axes": 4.946142009232799,
+     "any_plane": 44.75708947021323,
+     "exact_plane": 44.47131237634645,
+     "every_plane": 0.0,
+     "size": 48.27434601011211,
+     "size_exact": 48.27434601011211,
+     "center_plane": 27.874258078698617,
+     "first_plane": 20.83974499890086
+    },
+    "count": {
+     "main": 225,
+     "main_long_axes": 225,
+     "any_plane": 2036,
+     "exact_plane": 2023,
+     "every_plane": 0,
+     "size": 2196,
+     "size_exact": 2196,
+     "center_plane": 1268,
+     "first_plane": 948
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 5.807792207792208,
+      "main_long_axes": 5.807792207792208,
+      "any_plane": 50.462403702927894,
+      "exact_plane": 49.174524915049105,
+      "every_plane": 0.0,
+      "size": 40.17842324474116,
+      "size_exact": 40.17842324474116,
+      "center_plane": 42.71201855860737,
+      "first_plane": 16.214375833837057
+     },
+     "percent": {
+      "main": 2.979683972911964,
+      "main_long_axes": 2.979683972911964,
+      "any_plane": 30.880361173814897,
+      "exact_plane": 30.654627539503387,
+      "every_plane": 0.0,
+      "size": 58.871331828442436,
+      "size_exact": 58.871331828442436,
+      "center_plane": 23.83747178329571,
+      "first_plane": 13.769751693002258
+     }
+    }
+   }
+  },
+  "0.997": {
+   "CT": {
+    "series": 169773,
+    "patients": 37454,
+    "collections": 100,
+    "mean_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 4.945622708244778,
+     "exact_plane": 0.0005425935973955507,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 1.9362675683099753,
+     "first_plane": 13.563601921911104
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 2.1900260309631454,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.4959713968320576,
+     "first_plane": 6.893327760300943
+    },
+    "percent_of_series": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 1.288190701701684,
+     "exact_plane": 0.000589021811477679,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.81461716527363,
+     "first_plane": 6.88271986711668
+    },
+    "count": {
+     "main": 0,
+     "main_long_axes": 0,
+     "any_plane": 2187,
+     "exact_plane": 1,
+     "every_plane": 0,
+     "size": 0,
+     "size_exact": 0,
+     "center_plane": 1383,
+     "first_plane": 11685
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 4.614394067142837,
+      "exact_plane": 0.0011173184357541898,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 1.8735296168998175,
+      "first_plane": 13.955071355103849
+     },
+     "percent": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 1.6286644951140066,
+      "exact_plane": 0.0026699417952688632,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 1.030597532973781,
+      "first_plane": 8.906925829016927
+     }
+    }
+   },
+   "CT with a segmentation": {
+    "series": 137026,
+    "patients": 31241,
+    "collections": 58,
+    "mean_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 2.685429468689083,
+     "exact_plane": 0.004672460517708625,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 2.2729372294434658,
+     "first_plane": 14.972956223596379
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 1.6652661624851612,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.0,
+     "first_plane": 7.417582417582418
+    },
+    "percent_of_series": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.83268868681856,
+     "exact_plane": 0.0007297885072905872,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.7027863325208354,
+     "first_plane": 5.242800636375578
+    },
+    "count": {
+     "main": 0,
+     "main_long_axes": 0,
+     "any_plane": 1141,
+     "exact_plane": 1,
+     "every_plane": 0,
+     "size": 0,
+     "size_exact": 0,
+     "center_plane": 963,
+     "first_plane": 7184
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 2.7612974698088846,
+      "exact_plane": 0.005026641198351262,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 2.5922683971054123,
+      "first_plane": 14.875864220379098
+     },
+     "percent": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 1.0755097468070804,
+      "exact_plane": 0.003200921865497263,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.851445216222272,
+      "first_plane": 6.325021606222592
+     }
+    }
+   },
+   "MR": {
+    "series": 96526,
+    "patients": 8174,
+    "collections": 71,
+    "mean_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 2.92668621361628,
+     "exact_plane": 0.0010559232011971152,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.8875589964331719,
+     "first_plane": 3.7224484799824427
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.09639070365213666,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.0,
+     "first_plane": 0.11614401858304298
+    },
+    "percent_of_series": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 1.3550753164950375,
+     "exact_plane": 0.007251932121915339,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.5293910448998197,
+     "first_plane": 1.1468412655657543
+    },
+    "count": {
+     "main": 0,
+     "main_long_axes": 0,
+     "any_plane": 1308,
+     "exact_plane": 7,
+     "every_plane": 0,
+     "size": 0,
+     "size_exact": 0,
+     "center_plane": 511,
+     "first_plane": 1107
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 3.4678870960831527,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.6698435927236674,
+      "first_plane": 3.5531618409473364
+     },
+     "percent": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 1.4803034010276486,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.31808172253486666,
+      "first_plane": 2.0063616344506974
+     }
+    }
+   },
+   "MR with a segmentation": {
+    "series": 7262,
+    "patients": 3221,
+    "collections": 16,
+    "mean_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 1.5014076780742294,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.013412017167381975,
+     "first_plane": 4.322907850871452
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.0,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.0,
+     "first_plane": 0.0
+    },
+    "percent_of_series": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.6472046268245663,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.027540622418066648,
+     "first_plane": 1.6248967226659323
+    },
+    "count": {
+     "main": 0,
+     "main_long_axes": 0,
+     "any_plane": 47,
+     "exact_plane": 0,
+     "every_plane": 0,
+     "size": 0,
+     "size_exact": 0,
+     "center_plane": 2,
+     "first_plane": 118
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 1.4269518602819335,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.015114873035066506,
+      "first_plane": 4.017111356156309
+     },
+     "percent": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 0.8382489909965849,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.06209251785159888,
+      "first_plane": 3.0114871158025456
+     }
+    }
+   },
+   "PT": {
+    "series": 4549,
+    "patients": 2215,
+    "collections": 40,
+    "mean_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 7.221281887949999,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.0068212824010914054,
+     "first_plane": 23.051693593915406
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.0,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.0,
+     "first_plane": 2.0845036513923443
+    },
+    "percent_of_series": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 6.155198944823038,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.04396570674873598,
+     "first_plane": 29.43504066827874
+    },
+    "count": {
+     "main": 0,
+     "main_long_axes": 0,
+     "any_plane": 280,
+     "exact_plane": 0,
+     "every_plane": 0,
+     "size": 0,
+     "size_exact": 0,
+     "center_plane": 2,
+     "first_plane": 1339
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 7.9716658106488625,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.0,
+      "first_plane": 22.042048848702073
+     },
+     "percent": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 7.3589164785553045,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.0,
+      "first_plane": 47.1783295711061
+     }
+    }
+   }
+  },
+  "1.499": {
+   "CT": {
+    "series": 169773,
+    "patients": 37454,
+    "collections": 100,
+    "mean_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 5.268739388060262,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 4.153889686262656,
+     "first_plane": 4.258347186439528
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 2.5112612612612613,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 1.0325919454724048,
+     "first_plane": 1.6408703454463884
+    },
+    "percent_of_series": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 5.933216707014661,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 5.156296937675602,
+     "first_plane": 1.4248437619645056
+    },
+    "count": {
+     "main": 0,
+     "main_long_axes": 0,
+     "any_plane": 10073,
+     "exact_plane": 0,
+     "every_plane": 0,
+     "size": 0,
+     "size_exact": 0,
+     "center_plane": 8754,
+     "first_plane": 2419
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 5.264080738660604,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 4.207976305998329,
+      "first_plane": 4.396392725748733
+     },
+     "percent": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 5.540129225182891,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 4.741816628397501,
+      "first_plane": 2.053185240561756
+     }
+    }
+   },
+   "CT with a segmentation": {
+    "series": 137026,
+    "patients": 31241,
+    "collections": 58,
+    "mean_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 3.915364853019452,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 2.8105811227217434,
+     "first_plane": 5.257005699423709
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 2.835499185022223,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.9487893208823441,
+     "first_plane": 1.5476190476190477
+    },
+    "percent_of_series": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 6.361566418052049,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 5.579233138236539,
+     "first_plane": 1.1355509173441536
+    },
+    "count": {
+     "main": 0,
+     "main_long_axes": 0,
+     "any_plane": 8717,
+     "exact_plane": 0,
+     "every_plane": 0,
+     "size": 0,
+     "size_exact": 0,
+     "center_plane": 7645,
+     "first_plane": 1556
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 4.012900586256142,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 2.7450626449573368,
+      "first_plane": 5.881230919744414
+     },
+     "percent": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 5.643225248871675,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 4.961428891520758,
+      "first_plane": 1.3187798085848725
+     }
+    }
+   },
+   "MR": {
+    "series": 96526,
+    "patients": 8174,
+    "collections": 71,
+    "mean_percent_over_collections": {
+     "main": 0.0001786920457022776,
+     "main_long_axes": 0.0001786920457022776,
+     "any_plane": 2.953159971858323,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 2.229046853732196,
+     "first_plane": 1.4712288959745823
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.0,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.0,
+     "first_plane": 0.0
+    },
+    "percent_of_series": {
+     "main": 0.0031079709093922883,
+     "main_long_axes": 0.0031079709093922883,
+     "any_plane": 0.4527277624681433,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.2496736630545138,
+     "first_plane": 0.49520336489650457
+    },
+    "count": {
+     "main": 3,
+     "main_long_axes": 3,
+     "any_plane": 437,
+     "exact_plane": 0,
+     "every_plane": 0,
+     "size": 0,
+     "size_exact": 0,
+     "center_plane": 241,
+     "first_plane": 478
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 3.1150361773569117,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 2.706828244761602,
+      "first_plane": 1.0800037757472214
+     },
+     "percent": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 0.5749938830437974,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.28137998531930514,
+      "first_plane": 0.8074382187423538
+     }
+    }
+   },
+   "MR with a segmentation": {
+    "series": 7262,
+    "patients": 3221,
+    "collections": 16,
+    "mean_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 2.3089345614641887,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 1.6930132708821235,
+     "first_plane": 0.1561588279026234
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.0,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.0,
+     "first_plane": 0.0
+    },
+    "percent_of_series": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.2340952905535665,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.09639217846323327,
+     "first_plane": 0.33048746901679976
+    },
+    "count": {
+     "main": 0,
+     "main_long_axes": 0,
+     "any_plane": 17,
+     "exact_plane": 0,
+     "every_plane": 0,
+     "size": 0,
+     "size_exact": 0,
+     "center_plane": 7,
+     "first_plane": 24
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 0.6632269385026739,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.0,
+      "first_plane": 0.16775974564047164
+     },
+     "percent": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 0.12418503570319776,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.0,
+      "first_plane": 0.5898789195901893
+     }
+    }
+   },
+   "PT": {
+    "series": 4549,
+    "patients": 2215,
+    "collections": 40,
+    "mean_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 5.549645049505835,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 1.7621095471762724,
+     "first_plane": 6.389429013848601
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.0,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.0,
+     "first_plane": 0.0
+    },
+    "percent_of_series": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 5.80347329083315,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.43965706748735983,
+     "first_plane": 1.8245768300725433
+    },
+    "count": {
+     "main": 0,
+     "main_long_axes": 0,
+     "any_plane": 264,
+     "exact_plane": 0,
+     "every_plane": 0,
+     "size": 0,
+     "size_exact": 0,
+     "center_plane": 20,
+     "first_plane": 83
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 5.5410804473304465,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 1.8109668109668113,
+      "first_plane": 6.68856721981722
+     },
+     "percent": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 3.7020316027088036,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.2708803611738149,
+      "first_plane": 1.5349887133182845
+     }
+    }
+   }
+  },
+  "1.999": {
+   "CT": {
+    "series": 169773,
+    "patients": 37454,
+    "collections": 100,
+    "mean_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 2.022753301469186,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.38473072496238797,
+     "first_plane": 7.727900954743841
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.44024222056191453,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.0,
+     "first_plane": 5.248214892893573
+    },
+    "percent_of_series": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.6526361671172684,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.05949120295924558,
+     "first_plane": 10.127641026547213
+    },
+    "count": {
+     "main": 0,
+     "main_long_axes": 0,
+     "any_plane": 1108,
+     "exact_plane": 0,
+     "every_plane": 0,
+     "size": 0,
+     "size_exact": 0,
+     "center_plane": 101,
+     "first_plane": 17194
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 2.3742518579185883,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.8174679463364722,
+      "first_plane": 8.049239693639619
+     },
+     "percent": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 0.643455972659796,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.06674854488172158,
+      "first_plane": 10.861323223153736
+     }
+    }
+   },
+   "CT with a segmentation": {
+    "series": 137026,
+    "patients": 31241,
+    "collections": 58,
+    "mean_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 1.940321575981391,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.08567082322184762,
+     "first_plane": 9.723861588126919
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.0,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.0,
+     "first_plane": 5.718215491883647
+    },
+    "percent_of_series": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.5568286310627181,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.012406404623939982,
+     "first_plane": 10.994263862332696
+    },
+    "count": {
+     "main": 0,
+     "main_long_axes": 0,
+     "any_plane": 763,
+     "exact_plane": 0,
+     "every_plane": 0,
+     "size": 0,
+     "size_exact": 0,
+     "center_plane": 17,
+     "first_plane": 15065
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 2.284960055763473,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.05931436614054489,
+      "first_plane": 9.26528991123041
+     },
+     "percent": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 0.43852629557312506,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.00960276559649179,
+      "first_plane": 11.513715950193657
+     }
+    }
+   },
+   "MR": {
+    "series": 96526,
+    "patients": 8174,
+    "collections": 71,
+    "mean_percent_over_collections": {
+     "main": 0.002105307480157477,
+     "main_long_axes": 0.002105307480157477,
+     "any_plane": 0.3664508481604775,
+     "exact_plane": 0.002105307480157477,
+     "every_plane": 0.002105307480157477,
+     "size": 0.008966779167250867,
+     "size_exact": 0.002105307480157477,
+     "center_plane": 0.03439245378309747,
+     "first_plane": 4.2005459699531995
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.0,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.0,
+     "first_plane": 0.09900990099009901
+    },
+    "percent_of_series": {
+     "main": 0.0010359903031307628,
+     "main_long_axes": 0.0010359903031307628,
+     "any_plane": 0.09841907879742245,
+     "exact_plane": 0.0010359903031307628,
+     "every_plane": 0.0010359903031307628,
+     "size": 0.017611835153222965,
+     "size_exact": 0.0010359903031307628,
+     "center_plane": 0.02693574788139983,
+     "first_plane": 6.389988189710544
+    },
+    "count": {
+     "main": 1,
+     "main_long_axes": 1,
+     "any_plane": 95,
+     "exact_plane": 1,
+     "every_plane": 1,
+     "size": 17,
+     "size_exact": 1,
+     "center_plane": 26,
+     "first_plane": 6168
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 0.21420674011947868,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.01676727028839705,
+      "size_exact": 0.0,
+      "center_plane": 0.03940664958660132,
+      "first_plane": 2.8574161940055913
+     },
+     "percent": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 0.14680694886224616,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.012233912405187179,
+      "size_exact": 0.0,
+      "center_plane": 0.061169562025935896,
+      "first_plane": 5.309517983851236
+     }
+    }
+   },
+   "MR with a segmentation": {
+    "series": 7262,
+    "patients": 3221,
+    "collections": 16,
+    "mean_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.40274585901838633,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.013412017167381975,
+     "first_plane": 5.905649698888073
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.0,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.0,
+     "first_plane": 0.0
+    },
+    "percent_of_series": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.33048746901679976,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.027540622418066648,
+     "first_plane": 7.807766455521895
+    },
+    "count": {
+     "main": 0,
+     "main_long_axes": 0,
+     "any_plane": 24,
+     "exact_plane": 0,
+     "every_plane": 0,
+     "size": 0,
+     "size_exact": 0,
+     "center_plane": 2,
+     "first_plane": 567
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 0.5370368397913121,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.015114873035066506,
+      "first_plane": 6.33171346114289
+     },
+     "percent": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 0.2173238124805961,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.06209251785159888,
+      "first_plane": 2.9183483390251475
+     }
+    }
+   },
+   "PT": {
+    "series": 4549,
+    "patients": 2215,
+    "collections": 40,
+    "mean_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.07352941176470588,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.29411764705882354,
+     "first_plane": 0.29411764705882354
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.0,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.0,
+     "first_plane": 0.0
+    },
+    "percent_of_series": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.02198285337436799,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.08793141349747197,
+     "first_plane": 0.08793141349747197
+    },
+    "count": {
+     "main": 0,
+     "main_long_axes": 0,
+     "any_plane": 1,
+     "exact_plane": 0,
+     "every_plane": 0,
+     "size": 0,
+     "size_exact": 0,
+     "center_plane": 4,
+     "first_plane": 4
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 0.17857142857142858,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.35714285714285715,
+      "first_plane": 0.35714285714285715
+     },
+     "percent": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 0.045146726862302484,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.09029345372460497,
+      "first_plane": 0.09029345372460497
+     }
+    }
+   }
+  },
+  "2.999": {
+   "CT": {
+    "series": 169773,
+    "patients": 37454,
+    "collections": 100,
+    "mean_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 3.668835283808526,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 2.47831878476095,
+     "first_plane": 1.0290787105794281
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.7065903273416945,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.0,
+     "first_plane": 0.0
+    },
+    "percent_of_series": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 1.2711090691688314,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.6803201922567192,
+     "first_plane": 0.25681350980426804
+    },
+    "count": {
+     "main": 0,
+     "main_long_axes": 0,
+     "any_plane": 2158,
+     "exact_plane": 0,
+     "every_plane": 0,
+     "size": 0,
+     "size_exact": 0,
+     "center_plane": 1155,
+     "first_plane": 436
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 3.656895514462454,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 2.33330136128597,
+      "first_plane": 1.3791887205497326
+     },
+     "percent": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 1.4177390932877663,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.7929727131948524,
+      "first_plane": 0.3177230736369947
+     }
+    }
+   },
+   "CT with a segmentation": {
+    "series": 137026,
+    "patients": 31241,
+    "collections": 58,
+    "mean_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 1.4477617129140243,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.7850983564472925,
+     "first_plane": 0.1962283026639946
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.0,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.0,
+     "first_plane": 0.0
+    },
+    "percent_of_series": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.924642038737174,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.45246887452016404,
+     "first_plane": 0.22477486024550086
+    },
+    "count": {
+     "main": 0,
+     "main_long_axes": 0,
+     "any_plane": 1267,
+     "exact_plane": 0,
+     "every_plane": 0,
+     "size": 0,
+     "size_exact": 0,
+     "center_plane": 620,
+     "first_plane": 308
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 1.7705981816153078,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.9680320842719524,
+      "first_plane": 0.2522004046270607
+     },
+     "percent": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 0.8738516692807529,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.44812906116961687,
+      "first_plane": 0.2272654524503057
+     }
+    }
+   },
+   "MR": {
+    "series": 96526,
+    "patients": 8174,
+    "collections": 71,
+    "mean_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 2.065962160730982,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.40491226703304817,
+     "first_plane": 0.42578833774605196
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.0,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.0,
+     "first_plane": 0.0
+    },
+    "percent_of_series": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 1.2545842570913537,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.5273190642935582,
+     "first_plane": 0.14607463274143753
+    },
+    "count": {
+     "main": 0,
+     "main_long_axes": 0,
+     "any_plane": 1211,
+     "exact_plane": 0,
+     "every_plane": 0,
+     "size": 0,
+     "size_exact": 0,
+     "center_plane": 509,
+     "first_plane": 141
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 2.0287263015041717,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.622484746161945,
+      "first_plane": 0.3190240666592418
+     },
+     "percent": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 1.223391240518718,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.5994617078541717,
+      "first_plane": 0.07340347443112308
+     }
+    }
+   },
+   "MR with a segmentation": {
+    "series": 7262,
+    "patients": 3221,
+    "collections": 16,
+    "mean_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 1.4231370908615628,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.9868421052631579,
+     "first_plane": 0.0
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.0,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.0,
+     "first_plane": 0.0
+    },
+    "percent_of_series": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.11016248967226659,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.04131093362709997,
+     "first_plane": 0.0
+    },
+    "count": {
+     "main": 0,
+     "main_long_axes": 0,
+     "any_plane": 8,
+     "exact_plane": 0,
+     "every_plane": 0,
+     "size": 0,
+     "size_exact": 0,
+     "center_plane": 3,
+     "first_plane": 0
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 0.8522727272727273,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.5681818181818182,
+      "first_plane": 0.0
+     },
+     "percent": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 0.06209251785159888,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 0.03104625892579944,
+      "first_plane": 0.0
+     }
+    }
+   },
+   "PT": {
+    "series": 4549,
+    "patients": 2215,
+    "collections": 40,
+    "mean_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 10.316776434401207,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 11.191932951800755,
+     "first_plane": 9.014121297657884
+    },
+    "median_percent_over_collections": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 0.0,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 0.0,
+     "first_plane": 0.0
+    },
+    "percent_of_series": {
+     "main": 0.0,
+     "main_long_axes": 0.0,
+     "any_plane": 8.881072763244669,
+     "exact_plane": 0.0,
+     "every_plane": 0.0,
+     "size": 0.0,
+     "size_exact": 0.0,
+     "center_plane": 9.628489777973181,
+     "first_plane": 4.5504506484941745
+    },
+    "count": {
+     "main": 0,
+     "main_long_axes": 0,
+     "any_plane": 404,
+     "exact_plane": 0,
+     "every_plane": 0,
+     "size": 0,
+     "size_exact": 0,
+     "center_plane": 438,
+     "first_plane": 207
+    },
+    "one_series_per_patient": {
+     "mean_percent_over_collections": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 11.408665069818706,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 12.242173360420182,
+      "first_plane": 8.106256982265048
+     },
+     "percent": {
+      "main": 0.0,
+      "main_long_axes": 0.0,
+      "any_plane": 9.43566591422122,
+      "exact_plane": 0.0,
+      "every_plane": 0.0,
+      "size": 0.0,
+      "size_exact": 0.0,
+      "center_plane": 10.022573363431151,
+      "first_plane": 4.785553047404063
+     }
+    }
+   }
+  }
+ }
+}

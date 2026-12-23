@@ -1,0 +1,2981 @@
+{
+ "source": "Imaging Data Commons, idc-index-data 26.0.0",
+ "outcomes": {
+  "corner_tied_plane_in_every_30_mm": "grid of PyRadiomics: every region that extends 30 mm along the axes, or over all planes of a thinner volume, contains a tied or nearly tied target plane",
+  "corner_tied_plane_in_every_30_mm_of_long_axes": "the same, but an axis shorter than 30 mm never counts",
+  "corner_tied_plane": "the same grid: at least one target plane is tied or nearly tied",
+  "corner_exactly_tied_plane": "the same without near-ties",
+  "corner_every_plane_tied": "the same grid: every plane of an axis is tied, except one on the outer face",
+  "center_size_tie": "grid with the center of the image in common (IBSI, MIRP): rounding can add a plane along an axis",
+  "center_exact_size_tie": "the same without near-ties",
+  "center_tied_plane": "the same grid: a plane other than the central one is tied or nearly tied",
+  "first_tied_plane": "grid with the center of the first voxel in common: at least one target plane is tied or nearly tied"
+ },
+ "flow": {
+  "series in the release": {
+   "CT": 270916,
+   "MR": 128322,
+   "PT": 5930
+  },
+  "regularly spaced volume": {
+   "CT": 170121,
+   "MR": 97642,
+   "PT": 4561
+  },
+  "at least 8 slices": {
+   "CT": 169773,
+   "MR": 96526,
+   "PT": 4555
+  },
+  "spacings and sizes indexed": {
+   "CT": 169773,
+   "MR": 96526,
+   "PT": 4555
+  }
+ },
+ "targets": {
+  "1.0": {
+   "CT": {
+    "series": 169773,
+    "patients": 37454,
+    "collections": 100,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 33.84765816843733,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 33.79130341570784,
+     "corner_tied_plane": 91.51543399427814,
+     "corner_exactly_tied_plane": 81.98078034974495,
+     "corner_every_plane_tied": 0.7433050235011336,
+     "center_size_tie": 84.20165943159617,
+     "center_exact_size_tie": 82.74834674039447,
+     "center_tied_plane": 71.28719942679928,
+     "first_tied_plane": 14.639309203872203
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 27.33276728165532,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 27.33276728165532,
+     "corner_tied_plane": 98.24363033318258,
+     "corner_exactly_tied_plane": 88.51867350141228,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 90.44164960514772,
+     "center_exact_size_tie": 89.22074523759682,
+     "center_tied_plane": 72.5595556138034,
+     "first_tied_plane": 10.62530413625304
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 39.59227910209515,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 39.53337692094738,
+     "corner_tied_plane": 96.7698043858564,
+     "corner_exactly_tied_plane": 78.31162787958039,
+     "corner_every_plane_tied": 0.10838001331189293,
+     "center_size_tie": 88.45635053866044,
+     "center_exact_size_tie": 86.38711691493936,
+     "center_tied_plane": 77.7567693331684,
+     "first_tied_plane": 39.1293079582737
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 67217,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 67117,
+     "corner_tied_plane": 164289,
+     "corner_exactly_tied_plane": 132952,
+     "corner_every_plane_tied": 184,
+     "center_size_tie": 150175,
+     "center_exact_size_tie": 146662,
+     "center_tied_plane": 132010,
+     "first_tied_plane": 66431
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 41.928765952902225,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 41.89939659315427,
+      "corner_tied_plane": 96.57980456026058,
+      "corner_exactly_tied_plane": 80.24243071501041,
+      "corner_every_plane_tied": 0.194905751054627,
+      "center_size_tie": 87.19228920809526,
+      "center_exact_size_tie": 85.04832594649436,
+      "center_tied_plane": 75.98120360976131,
+      "first_tied_plane": 39.02653922144497
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 32.538674511500204,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 32.52373831272904,
+      "corner_tied_plane": 91.34248019754679,
+      "corner_exactly_tied_plane": 79.98381558798137,
+      "corner_every_plane_tied": 0.7496936747361329,
+      "center_size_tie": 84.56575265206989,
+      "center_exact_size_tie": 83.16833293919512,
+      "center_tied_plane": 68.93097358143287,
+      "first_tied_plane": 16.604342072125085
+     }
+    }
+   },
+   "MR": {
+    "series": 96526,
+    "patients": 8174,
+    "collections": 71,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 57.077640685375776,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 55.71066501135271,
+     "corner_tied_plane": 81.36392364518915,
+     "corner_exactly_tied_plane": 69.50170503539184,
+     "corner_every_plane_tied": 14.121459257425192,
+     "center_size_tie": 90.89128091945415,
+     "center_exact_size_tie": 87.5119952636027,
+     "center_tied_plane": 81.88804540959383,
+     "first_tied_plane": 34.26707972837208
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 53.827160493827165,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 53.67024925680312,
+     "corner_tied_plane": 86.33540372670807,
+     "corner_exactly_tied_plane": 80.08474576271186,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 96.95121951219512,
+     "center_exact_size_tie": 91.95046439628483,
+     "center_tied_plane": 87.67967145790554,
+     "first_tied_plane": 31.851851851851855
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 52.38484967780701,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 52.132068043843105,
+     "corner_tied_plane": 70.3644613886414,
+     "corner_exactly_tied_plane": 62.41841576362845,
+     "corner_every_plane_tied": 1.7756873795661272,
+     "center_size_tie": 87.7349108012349,
+     "center_exact_size_tie": 84.94602490520688,
+     "center_tied_plane": 76.28825394194311,
+     "first_tied_plane": 44.28547748793071
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 50565,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 50321,
+     "corner_tied_plane": 67920,
+     "corner_exactly_tied_plane": 60250,
+     "corner_every_plane_tied": 1714,
+     "center_size_tie": 84687,
+     "center_exact_size_tie": 81995,
+     "center_tied_plane": 73638,
+     "first_tied_plane": 42747
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 52.28774161977,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 51.39466601419134,
+      "corner_tied_plane": 74.1375091754343,
+      "corner_exactly_tied_plane": 64.76633227306093,
+      "corner_every_plane_tied": 5.0770736481526795,
+      "center_size_tie": 89.0261805725471,
+      "center_exact_size_tie": 85.71079031074137,
+      "center_tied_plane": 77.22045510154148,
+      "first_tied_plane": 38.34108147785662
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 60.167688213673664,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 58.477067078508036,
+      "corner_tied_plane": 80.12105098296092,
+      "corner_exactly_tied_plane": 68.93549112022312,
+      "corner_every_plane_tied": 14.108226214578984,
+      "center_size_tie": 89.15780874793613,
+      "center_exact_size_tie": 86.02719513184242,
+      "center_tied_plane": 81.84333560516244,
+      "first_tied_plane": 32.85175948437514
+     }
+    }
+   },
+   "PT": {
+    "series": 4555,
+    "patients": 2215,
+    "collections": 40,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 11.027103243366236,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 11.027103243366236,
+     "corner_tied_plane": 56.73182970956264,
+     "corner_exactly_tied_plane": 55.15722074316264,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 85.11592194435934,
+     "center_exact_size_tie": 76.52651107141189,
+     "center_tied_plane": 51.78945906508734,
+     "first_tied_plane": 31.622648422109677
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 61.30512966117736,
+     "corner_exactly_tied_plane": 61.30512966117736,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 100.0,
+     "center_exact_size_tie": 89.52991452991452,
+     "center_tied_plane": 50.0,
+     "first_tied_plane": 24.17582417582417
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 14.818880351262347,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 14.818880351262347,
+     "corner_tied_plane": 45.620197585071345,
+     "corner_exactly_tied_plane": 45.20307354555433,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 89.90120746432491,
+     "center_exact_size_tie": 85.46652030735456,
+     "center_tied_plane": 40.41712403951701,
+     "first_tied_plane": 25.92755214050494
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 675,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 675,
+     "corner_tied_plane": 2078,
+     "corner_exactly_tied_plane": 2059,
+     "corner_every_plane_tied": 0,
+     "center_size_tie": 4095,
+     "center_exact_size_tie": 3893,
+     "center_tied_plane": 1841,
+     "first_tied_plane": 1181
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 6.8623024830699775,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 6.8623024830699775,
+      "corner_tied_plane": 31.783295711060948,
+      "corner_exactly_tied_plane": 31.46726862302483,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 91.10609480812641,
+      "center_exact_size_tie": 86.41083521444696,
+      "center_tied_plane": 29.074492099322804,
+      "first_tied_plane": 20.72234762979684
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 10.056205097280309,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 10.056205097280309,
+      "corner_tied_plane": 55.778060268584476,
+      "corner_exactly_tied_plane": 54.33866632919053,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 86.41004878474904,
+      "center_exact_size_tie": 78.79621604490823,
+      "center_tied_plane": 52.067087954646055,
+      "first_tied_plane": 32.88564681431856
+     }
+    }
+   },
+   "CT with a segmentation": {
+    "series": 137026,
+    "patients": 31241,
+    "collections": 58,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 36.624194569084835,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 36.624194569084835,
+     "corner_tied_plane": 93.00247943416923,
+     "corner_exactly_tied_plane": 85.46792508687204,
+     "corner_every_plane_tied": 1.1435540003054947,
+     "center_size_tie": 84.63676231235043,
+     "center_exact_size_tie": 82.69806820154527,
+     "center_tied_plane": 69.85662307961057,
+     "first_tied_plane": 11.713455000945824
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 32.666666666666664,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 32.666666666666664,
+     "corner_tied_plane": 98.29793340987372,
+     "corner_exactly_tied_plane": 91.95676586187535,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 90.60906515580737,
+     "center_exact_size_tie": 87.6925400181214,
+     "center_tied_plane": 72.92728989612843,
+     "first_tied_plane": 6.623931623931624
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 40.023061316830386,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 40.023061316830386,
+     "corner_tied_plane": 97.28226759884986,
+     "corner_exactly_tied_plane": 80.33146994001137,
+     "corner_every_plane_tied": 0.11165764161545984,
+     "center_size_tie": 87.73882328901085,
+     "center_exact_size_tie": 85.408608585232,
+     "center_tied_plane": 77.1598090873265,
+     "first_tied_plane": 43.32389473530571
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 54842,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 54842,
+     "corner_tied_plane": 133302,
+     "corner_exactly_tied_plane": 110075,
+     "corner_every_plane_tied": 153,
+     "center_size_tie": 120225,
+     "center_exact_size_tie": 117032,
+     "center_tied_plane": 105729,
+     "first_tied_plane": 59365
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 42.79632534169841,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 42.79632534169841,
+      "corner_tied_plane": 97.25360903940334,
+      "corner_exactly_tied_plane": 80.2343074805544,
+      "corner_every_plane_tied": 0.2784802022982619,
+      "center_size_tie": 86.86021574213373,
+      "center_exact_size_tie": 84.54594923337922,
+      "center_tied_plane": 76.58205563202202,
+      "first_tied_plane": 41.79123587593227
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 36.34037760608273,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 36.34037760608273,
+      "corner_tied_plane": 93.34046861777696,
+      "corner_exactly_tied_plane": 85.36749663992843,
+      "corner_every_plane_tied": 1.2285017497946593,
+      "center_size_tie": 83.5605736139212,
+      "center_exact_size_tie": 81.11014155819576,
+      "center_tied_plane": 69.63926758706994,
+      "first_tied_plane": 13.238954276128064
+     }
+    }
+   },
+   "MR with a segmentation": {
+    "series": 7262,
+    "patients": 3221,
+    "collections": 16,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 61.09649667320792,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 61.09649667320792,
+     "corner_tied_plane": 84.07529222158485,
+     "corner_exactly_tied_plane": 67.58957474122583,
+     "corner_every_plane_tied": 8.077336224799735,
+     "center_size_tie": 88.46630597120307,
+     "center_exact_size_tie": 87.48169401547027,
+     "center_tied_plane": 81.92086471815604,
+     "first_tied_plane": 35.01759635031726
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 60.11904761904763,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 60.11904761904763,
+     "corner_tied_plane": 94.90940465918895,
+     "corner_exactly_tied_plane": 80.71818891491023,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 98.757403458896,
+     "center_exact_size_tie": 98.18648692023753,
+     "center_tied_plane": 94.03828530699522,
+     "first_tied_plane": 20.90311004784689
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 64.3348939686037,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 64.3348939686037,
+     "corner_tied_plane": 92.53649132470395,
+     "corner_exactly_tied_plane": 85.29330762875242,
+     "corner_every_plane_tied": 3.952079316992564,
+     "center_size_tie": 94.9600660974938,
+     "center_exact_size_tie": 93.07353346185624,
+     "center_tied_plane": 91.20077113742771,
+     "first_tied_plane": 20.600385568713854
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 4672,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 4672,
+     "corner_tied_plane": 6720,
+     "corner_exactly_tied_plane": 6194,
+     "corner_every_plane_tied": 287,
+     "center_size_tie": 6896,
+     "center_exact_size_tie": 6759,
+     "center_tied_plane": 6623,
+     "first_tied_plane": 1496
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 68.20863085998137,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 68.20863085998137,
+      "corner_tied_plane": 86.09127600124185,
+      "corner_exactly_tied_plane": 79.35423781434338,
+      "corner_every_plane_tied": 8.692952499223844,
+      "center_size_tie": 92.42471282210494,
+      "center_exact_size_tie": 90.22042843837318,
+      "center_tied_plane": 86.18441477801925,
+      "first_tied_plane": 10.52468177584601
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 59.47512378486435,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 59.47512378486435,
+      "corner_tied_plane": 80.47257264650058,
+      "corner_exactly_tied_plane": 65.1581080450028,
+      "corner_every_plane_tied": 8.086297155290628,
+      "center_size_tie": 87.155449452059,
+      "center_exact_size_tie": 86.23131087969362,
+      "center_tied_plane": 80.33180762258948,
+      "first_tied_plane": 35.25519679091786
+     }
+    }
+   }
+  },
+  "1.5": {
+   "CT": {
+    "series": 169773,
+    "patients": 37454,
+    "collections": 100,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 17.266959205139067,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 17.25198900693091,
+     "corner_tied_plane": 87.72163170473432,
+     "corner_exactly_tied_plane": 70.95882578146454,
+     "corner_every_plane_tied": 0.7403057924515298,
+     "center_size_tie": 49.14560770219829,
+     "center_exact_size_tie": 47.37442585257693,
+     "center_tied_plane": 75.99735252886862,
+     "first_tied_plane": 64.44906233507164
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 13.600034302375441,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 13.600034302375441,
+     "corner_tied_plane": 95.62215659669566,
+     "corner_exactly_tied_plane": 73.36751480587849,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 52.21164021164021,
+     "center_exact_size_tie": 49.9691738594328,
+     "center_tied_plane": 78.98305084745762,
+     "first_tied_plane": 72.1331494488858
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 23.04901250493306,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 23.034286959646117,
+     "corner_tied_plane": 94.00022382828837,
+     "corner_exactly_tied_plane": 63.60552031241718,
+     "corner_every_plane_tied": 0.3092364510257815,
+     "center_size_tie": 51.86042539155225,
+     "center_exact_size_tie": 46.89202641173802,
+     "center_tied_plane": 80.71660393584375,
+     "first_tied_plane": 66.75678700382275
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 39131,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 39106,
+     "corner_tied_plane": 159587,
+     "corner_exactly_tied_plane": 107985,
+     "corner_every_plane_tied": 525,
+     "center_size_tie": 88045,
+     "center_exact_size_tie": 79610,
+     "center_tied_plane": 137035,
+     "first_tied_plane": 113335
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 24.101564585892028,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 24.093554760506223,
+      "corner_tied_plane": 93.09019063384419,
+      "corner_exactly_tied_plane": 63.288300315053135,
+      "corner_every_plane_tied": 0.2856837720937684,
+      "center_size_tie": 51.43642868585465,
+      "center_exact_size_tie": 46.3475196240722,
+      "center_tied_plane": 79.14508463715491,
+      "first_tied_plane": 63.75821007102045
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 15.82746455426712,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 15.81391286990087,
+      "corner_tied_plane": 86.46099519433491,
+      "corner_exactly_tied_plane": 67.31052864170539,
+      "corner_every_plane_tied": 0.7650401688545008,
+      "center_size_tie": 47.71348113942586,
+      "center_exact_size_tie": 45.75510318355551,
+      "center_tied_plane": 75.8284650129994,
+      "first_tied_plane": 65.79940304287577
+     }
+    }
+   },
+   "MR": {
+    "series": 96526,
+    "patients": 8174,
+    "collections": 71,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 32.35263823499616,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 31.49426238536414,
+     "corner_tied_plane": 63.1180140353768,
+     "corner_exactly_tied_plane": 51.43305432804708,
+     "corner_every_plane_tied": 2.115297317386688,
+     "center_size_tie": 65.24870166764947,
+     "center_exact_size_tie": 64.06320511969442,
+     "center_tied_plane": 80.91142825906648,
+     "first_tied_plane": 66.53225983246641
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 27.368421052631582,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 26.363867038822637,
+     "corner_tied_plane": 69.6969696969697,
+     "corner_exactly_tied_plane": 50.23041474654379,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 62.454873646209386,
+     "center_exact_size_tie": 59.475218658892125,
+     "center_tied_plane": 83.22981366459628,
+     "first_tied_plane": 73.73188405797102
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 23.2942419658952,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 23.144023371941238,
+     "corner_tied_plane": 48.63145680956426,
+     "corner_exactly_tied_plane": 38.82891656134099,
+     "corner_every_plane_tied": 0.6847895903694341,
+     "center_size_tie": 57.890102148643884,
+     "center_exact_size_tie": 57.00536642977022,
+     "center_tied_plane": 69.29531939581045,
+     "first_tied_plane": 75.43148996125396
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 22485,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 22340,
+     "corner_tied_plane": 46942,
+     "corner_exactly_tied_plane": 37480,
+     "corner_every_plane_tied": 661,
+     "center_size_tie": 55879,
+     "center_exact_size_tie": 55025,
+     "center_tied_plane": 66888,
+     "first_tied_plane": 72811
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 27.391729875214093,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 27.159285539515537,
+      "corner_tied_plane": 60.90041595302178,
+      "corner_exactly_tied_plane": 48.91118179593834,
+      "corner_every_plane_tied": 0.8074382187423538,
+      "center_size_tie": 59.823831661365304,
+      "center_exact_size_tie": 58.53927085882064,
+      "center_tied_plane": 74.7981404453144,
+      "first_tied_plane": 71.33594323464644
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 30.090687896414458,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 29.553313322171622,
+      "corner_tied_plane": 60.98419421098833,
+      "corner_exactly_tied_plane": 50.19188322110156,
+      "corner_every_plane_tied": 1.7643762499147608,
+      "center_size_tie": 60.62865520504752,
+      "center_exact_size_tie": 59.60926726400295,
+      "center_tied_plane": 78.6976151094364,
+      "first_tied_plane": 66.07990537421087
+     }
+    }
+   },
+   "PT": {
+    "series": 4555,
+    "patients": 2215,
+    "collections": 40,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 6.51026179952032,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 6.51026179952032,
+     "corner_tied_plane": 49.21317610260009,
+     "corner_exactly_tied_plane": 46.89993841249673,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 39.102740021957096,
+     "center_exact_size_tie": 39.102740021957096,
+     "center_tied_plane": 47.3061404227976,
+     "first_tied_plane": 44.91761571202419
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 50.0,
+     "corner_exactly_tied_plane": 45.62415196743555,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 36.642431021625654,
+     "center_exact_size_tie": 36.642431021625654,
+     "center_tied_plane": 50.0,
+     "first_tied_plane": 41.42857142857142
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 11.569703622392975,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 11.569703622392975,
+     "corner_tied_plane": 41.997804610318326,
+     "corner_exactly_tied_plane": 41.73435784851811,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 48.73765093304062,
+     "center_exact_size_tie": 48.73765093304062,
+     "center_tied_plane": 38.63885839736553,
+     "first_tied_plane": 54.4456641053787
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 527,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 527,
+     "corner_tied_plane": 1913,
+     "corner_exactly_tied_plane": 1901,
+     "corner_every_plane_tied": 0,
+     "center_size_tie": 2220,
+     "center_exact_size_tie": 2220,
+     "center_tied_plane": 1760,
+     "first_tied_plane": 2480
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 5.327313769751693,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 5.327313769751693,
+      "corner_tied_plane": 29.571106094808126,
+      "corner_exactly_tied_plane": 29.390519187358915,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 59.051918735891654,
+      "center_exact_size_tie": 59.051918735891654,
+      "center_tied_plane": 29.345372460496616,
+      "first_tied_plane": 65.46275395033861
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 6.730075765218772,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 6.730075765218772,
+      "corner_tied_plane": 49.008507599031795,
+      "corner_exactly_tied_plane": 46.84941668994089,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 39.25216061847854,
+      "center_exact_size_tie": 39.25216061847854,
+      "center_tied_plane": 47.72003485963214,
+      "first_tied_plane": 46.281341831941624
+     }
+    }
+   },
+   "CT with a segmentation": {
+    "series": 137026,
+    "patients": 31241,
+    "collections": 58,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 20.38071047982963,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 20.38071047982963,
+     "corner_tied_plane": 89.55324699437422,
+     "corner_exactly_tied_plane": 71.99970028653519,
+     "corner_every_plane_tied": 1.0560656194688711,
+     "center_size_tie": 51.68164876361986,
+     "center_exact_size_tie": 48.90159407689176,
+     "center_tied_plane": 76.20271845612811,
+     "first_tied_plane": 62.55849478882346
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 18.30357142857143,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 18.30357142857143,
+     "corner_tied_plane": 95.41533188684397,
+     "corner_exactly_tied_plane": 72.6545842217484,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 53.208791208791204,
+     "center_exact_size_tie": 50.49019607843137,
+     "center_tied_plane": 78.93129770992367,
+     "first_tied_plane": 68.32457399735905
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 25.573248872476757,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 25.573248872476757,
+     "corner_tied_plane": 94.47550099981027,
+     "corner_exactly_tied_plane": 63.63536847021734,
+     "corner_every_plane_tied": 0.3232963087297301,
+     "center_size_tie": 50.83925678338418,
+     "center_exact_size_tie": 45.06371053668647,
+     "center_tied_plane": 80.16142921781267,
+     "first_tied_plane": 66.35018171733832
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 35042,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 35042,
+     "corner_tied_plane": 129456,
+     "corner_exactly_tied_plane": 87197,
+     "corner_every_plane_tied": 443,
+     "center_size_tie": 69663,
+     "center_exact_size_tie": 61749,
+     "center_tied_plane": 109842,
+     "first_tied_plane": 90917
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 26.82372523286707,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 26.82372523286707,
+      "corner_tied_plane": 93.47972215998207,
+      "corner_exactly_tied_plane": 61.72977817611473,
+      "corner_every_plane_tied": 0.27207835856726736,
+      "center_size_tie": 51.62446784673986,
+      "center_exact_size_tie": 45.91722416055824,
+      "center_tied_plane": 79.69975352901636,
+      "first_tied_plane": 63.34624371819084
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 18.00141900702375,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 18.00141900702375,
+      "corner_tied_plane": 88.50307721212035,
+      "corner_exactly_tied_plane": 68.7722793955723,
+      "corner_every_plane_tied": 0.6126098745811359,
+      "center_size_tie": 51.7791052883258,
+      "center_exact_size_tie": 48.79905349669068,
+      "center_tied_plane": 77.83168074062368,
+      "first_tied_plane": 61.803102329278516
+     }
+    }
+   },
+   "MR with a segmentation": {
+    "series": 7262,
+    "patients": 3221,
+    "collections": 16,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 23.750578441866598,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 23.750578441866598,
+     "corner_tied_plane": 68.61075725227059,
+     "corner_exactly_tied_plane": 51.819887907956016,
+     "corner_every_plane_tied": 0.04401618601986249,
+     "center_size_tie": 66.08723880822694,
+     "center_exact_size_tie": 62.81442468013729,
+     "center_tied_plane": 74.27092631536884,
+     "first_tied_plane": 67.71359709108363
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 17.47159090909091,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 17.47159090909091,
+     "corner_tied_plane": 80.5921052631579,
+     "corner_exactly_tied_plane": 47.61904761904761,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 70.53571428571428,
+     "center_exact_size_tie": 64.60506706408346,
+     "center_tied_plane": 83.90461997019374,
+     "first_tied_plane": 71.56032373423677
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 26.673092811897547,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 26.673092811897547,
+     "corner_tied_plane": 85.25199669512531,
+     "corner_exactly_tied_plane": 74.63508675296062,
+     "corner_every_plane_tied": 0.13770311209033323,
+     "center_size_tie": 78.4356926466538,
+     "center_exact_size_tie": 77.16882401542274,
+     "center_tied_plane": 73.49215092261086,
+     "first_tied_plane": 66.02864224731478
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 1937,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 1937,
+     "corner_tied_plane": 6191,
+     "corner_exactly_tied_plane": 5420,
+     "corner_every_plane_tied": 10,
+     "center_size_tie": 5696,
+     "center_exact_size_tie": 5604,
+     "center_tied_plane": 5337,
+     "first_tied_plane": 4795
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 18.814032909034463,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 18.814032909034463,
+      "corner_tied_plane": 71.80999689537411,
+      "corner_exactly_tied_plane": 60.416019869605705,
+      "corner_every_plane_tied": 0.09313877677739833,
+      "center_size_tie": 73.70381868984788,
+      "center_exact_size_tie": 71.9031356721515,
+      "center_tied_plane": 70.28873020800994,
+      "first_tied_plane": 54.67246196833282
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 24.497120620879898,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 24.497120620879898,
+      "corner_tied_plane": 66.1478426352838,
+      "corner_exactly_tied_plane": 49.80370392005097,
+      "corner_every_plane_tied": 0.04131675279931094,
+      "center_size_tie": 64.24042442749457,
+      "center_exact_size_tie": 61.33726004394503,
+      "center_tied_plane": 73.09201523729429,
+      "first_tied_plane": 66.52119252503577
+     }
+    }
+   }
+  },
+  "2.0": {
+   "CT": {
+    "series": 169773,
+    "patients": 37454,
+    "collections": 100,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 77.75993935634501,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 77.68840726276757,
+     "corner_tied_plane": 93.09338407248228,
+     "corner_exactly_tied_plane": 90.7280994920797,
+     "corner_every_plane_tied": 13.338256767055007,
+     "center_size_tie": 72.3381171769832,
+     "center_exact_size_tie": 68.08475176255762,
+     "center_tied_plane": 66.37042773188819,
+     "first_tied_plane": 5.181297331888881
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 88.82947118241236,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 88.47359735973596,
+     "corner_tied_plane": 98.75058275058275,
+     "corner_exactly_tied_plane": 96.70074415560393,
+     "corner_every_plane_tied": 1.8663930464417082,
+     "center_size_tie": 75.04145339196886,
+     "center_exact_size_tie": 70.42318610946062,
+     "center_tied_plane": 66.94641357626887,
+     "first_tied_plane": 0.0
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 61.576929193688045,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 61.47974059479423,
+     "corner_tied_plane": 90.3789177313236,
+     "corner_exactly_tied_plane": 83.43258350856732,
+     "corner_every_plane_tied": 4.255093566114753,
+     "center_size_tie": 85.18197828865603,
+     "center_exact_size_tie": 77.8834090226361,
+     "center_tied_plane": 62.01162729055857,
+     "first_tied_plane": 2.2176671202134615
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 104541,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 104376,
+     "corner_tied_plane": 153439,
+     "corner_exactly_tied_plane": 141646,
+     "corner_every_plane_tied": 7224,
+     "center_size_tie": 144616,
+     "center_exact_size_tie": 132225,
+     "center_tied_plane": 105279,
+     "first_tied_plane": 3765
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 61.48341966145138,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 61.408661291183854,
+      "corner_tied_plane": 89.40567095637316,
+      "corner_exactly_tied_plane": 81.63347039034548,
+      "corner_every_plane_tied": 5.4333315533721365,
+      "center_size_tie": 82.85363379078336,
+      "center_exact_size_tie": 75.48993431943184,
+      "center_tied_plane": 61.104287926523206,
+      "first_tied_plane": 3.444224915896833
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 76.267308825878,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 76.21819685207053,
+      "corner_tied_plane": 93.13233982687782,
+      "corner_exactly_tied_plane": 90.77956224325663,
+      "corner_every_plane_tied": 13.596631595210457,
+      "center_size_tie": 70.5843264004628,
+      "center_exact_size_tie": 66.68695312656249,
+      "center_tied_plane": 65.7720909492513,
+      "first_tied_plane": 5.3008694846715905
+     }
+    }
+   },
+   "MR": {
+    "series": 96526,
+    "patients": 8174,
+    "collections": 71,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 69.20362904684109,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 67.79984594260358,
+     "corner_tied_plane": 91.22432920709684,
+     "corner_exactly_tied_plane": 82.17853823984942,
+     "corner_every_plane_tied": 20.985237478613183,
+     "center_size_tie": 89.90687156809514,
+     "center_exact_size_tie": 84.12992841843322,
+     "center_tied_plane": 85.5383391237299,
+     "first_tied_plane": 12.692746693146395
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 69.05829596412556,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 68.75,
+     "corner_tied_plane": 97.39309398582209,
+     "corner_exactly_tied_plane": 91.11685214626391,
+     "corner_every_plane_tied": 1.8433179723502304,
+     "center_size_tie": 97.27512452387928,
+     "center_exact_size_tie": 88.94557823129252,
+     "center_tied_plane": 87.14499252615845,
+     "first_tied_plane": 7.894736842105263
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 65.58854609120858,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 65.3233325736071,
+     "corner_tied_plane": 80.11313014110189,
+     "corner_exactly_tied_plane": 76.45815635165654,
+     "corner_every_plane_tied": 12.092078818142262,
+     "center_size_tie": 86.6232932059756,
+     "center_exact_size_tie": 82.81395686136378,
+     "center_tied_plane": 80.07790647079544,
+     "first_tied_plane": 16.162484719143027
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 63310,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 63054,
+     "corner_tied_plane": 77330,
+     "corner_exactly_tied_plane": 73802,
+     "corner_every_plane_tied": 11672,
+     "center_size_tie": 83614,
+     "center_exact_size_tie": 79937,
+     "center_tied_plane": 77296,
+     "first_tied_plane": 15601
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 69.58649376070467,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 68.63224859310007,
+      "corner_tied_plane": 83.83900171274774,
+      "corner_exactly_tied_plane": 79.04330804991436,
+      "corner_every_plane_tied": 18.95033031563494,
+      "center_size_tie": 87.93736236848544,
+      "center_exact_size_tie": 82.60337655982383,
+      "center_tied_plane": 82.00391485196967,
+      "first_tied_plane": 10.570100318081723
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 71.88704397541134,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 70.15039503945403,
+      "corner_tied_plane": 90.39411314117338,
+      "corner_exactly_tied_plane": 81.57918663823203,
+      "corner_every_plane_tied": 21.145188539170015,
+      "center_size_tie": 87.47943156034104,
+      "center_exact_size_tie": 80.57554582893765,
+      "center_tied_plane": 84.7489041205053,
+      "first_tied_plane": 12.038043205220717
+     }
+    }
+   },
+   "PT": {
+    "series": 4555,
+    "patients": 2215,
+    "collections": 40,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 31.056538611757723,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 31.056538611757723,
+     "corner_tied_plane": 81.00026923584738,
+     "corner_exactly_tied_plane": 77.85532071589884,
+     "corner_every_plane_tied": 0.6193693693693694,
+     "center_size_tie": 78.44585555118006,
+     "center_exact_size_tie": 69.8564446782326,
+     "center_tied_plane": 59.172062488721835,
+     "first_tied_plane": 13.083431016776501
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 17.085029398462233,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 17.085029398462233,
+     "corner_tied_plane": 100.0,
+     "corner_exactly_tied_plane": 91.83823529411765,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 97.41468071962109,
+     "center_exact_size_tie": 74.21559496760415,
+     "center_tied_plane": 59.3015332197615,
+     "first_tied_plane": 0.0
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 35.60922063666301,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 35.60922063666301,
+     "corner_tied_plane": 78.28759604829857,
+     "corner_exactly_tied_plane": 77.95828759604831,
+     "corner_every_plane_tied": 0.08781558726673984,
+     "center_size_tie": 79.25356750823272,
+     "center_exact_size_tie": 74.81888035126235,
+     "center_tied_plane": 53.72118551042811,
+     "first_tied_plane": 11.63556531284303
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 1622,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 1622,
+     "corner_tied_plane": 3566,
+     "corner_exactly_tied_plane": 3551,
+     "corner_every_plane_tied": 4,
+     "center_size_tie": 3610,
+     "center_exact_size_tie": 3408,
+     "center_tied_plane": 2447,
+     "first_tied_plane": 530
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 52.595936794582386,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 52.595936794582386,
+      "corner_tied_plane": 82.61851015801355,
+      "corner_exactly_tied_plane": 82.30248306997743,
+      "corner_every_plane_tied": 0.09029345372460496,
+      "center_size_tie": 74.6726862302483,
+      "center_exact_size_tie": 69.97742663656885,
+      "center_tied_plane": 57.832957110609485,
+      "first_tied_plane": 5.507900677200903
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 30.474127474620893,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 30.474127474620893,
+      "corner_tied_plane": 81.3487966898143,
+      "corner_exactly_tied_plane": 78.99922959024723,
+      "corner_every_plane_tied": 0.9090909090909091,
+      "center_size_tie": 79.08942379266021,
+      "center_exact_size_tie": 71.47559105281941,
+      "center_tied_plane": 59.9039475489208,
+      "first_tied_plane": 14.589641373411538
+     }
+    }
+   },
+   "CT with a segmentation": {
+    "series": 137026,
+    "patients": 31241,
+    "collections": 58,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 83.52431892614408,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 83.52431892614408,
+     "corner_tied_plane": 96.41139783432835,
+     "corner_exactly_tied_plane": 95.87131387183729,
+     "corner_every_plane_tied": 14.736418552919051,
+     "center_size_tie": 72.2077490386146,
+     "center_exact_size_tie": 66.03858707318724,
+     "center_tied_plane": 67.43169758302464,
+     "first_tied_plane": 3.172709374029542
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 92.42879633605267,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 92.42879633605267,
+     "corner_tied_plane": 98.90555555555555,
+     "corner_exactly_tied_plane": 97.8713768115942,
+     "corner_every_plane_tied": 3.2584657789316047,
+     "center_size_tie": 72.45337159253947,
+     "center_exact_size_tie": 64.91834236754677,
+     "center_tied_plane": 66.54728819872217,
+     "first_tied_plane": 0.0
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 58.47065520412185,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 58.47065520412185,
+     "corner_tied_plane": 89.35749419818137,
+     "corner_exactly_tied_plane": 81.79031716608527,
+     "corner_every_plane_tied": 3.829930086261001,
+     "center_size_tie": 85.7961262826033,
+     "center_exact_size_tie": 77.33422854056894,
+     "center_tied_plane": 58.27069315312422,
+     "first_tied_plane": 0.9764570227548057
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 80120,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 80120,
+     "corner_tied_plane": 122443,
+     "corner_exactly_tied_plane": 112074,
+     "corner_every_plane_tied": 5248,
+     "center_size_tie": 117563,
+     "center_exact_size_tie": 105968,
+     "center_tied_plane": 79846,
+     "first_tied_plane": 1338
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 59.918056400243266,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 59.918056400243266,
+      "corner_tied_plane": 88.58551262763676,
+      "corner_exactly_tied_plane": 80.43596555808072,
+      "corner_every_plane_tied": 5.191895265836561,
+      "center_size_tie": 84.45952434301078,
+      "center_exact_size_tie": 76.26516436733779,
+      "center_tied_plane": 59.329086776991765,
+      "first_tied_plane": 1.107518965462053
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 81.45552055940853,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 81.45552055940853,
+      "corner_tied_plane": 96.4552448429047,
+      "corner_exactly_tied_plane": 95.8640257387605,
+      "corner_every_plane_tied": 14.673940479910325,
+      "center_size_tie": 70.1865281925793,
+      "center_exact_size_tie": 64.42834614531805,
+      "center_tied_plane": 67.98578280602673,
+      "first_tied_plane": 2.9902598371887814
+     }
+    }
+   },
+   "MR with a segmentation": {
+    "series": 7262,
+    "patients": 3221,
+    "collections": 16,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 66.60697395003588,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 66.60697395003588,
+     "corner_tied_plane": 91.24953304482875,
+     "corner_exactly_tied_plane": 78.6108268636582,
+     "corner_every_plane_tied": 18.204270494476223,
+     "center_size_tie": 87.99677331702344,
+     "center_exact_size_tie": 86.47282417286078,
+     "center_tied_plane": 87.42256716294405,
+     "first_tied_plane": 15.218789405787517
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 76.61982825917252,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 76.61982825917252,
+     "corner_tied_plane": 98.61817938956789,
+     "corner_exactly_tied_plane": 93.97475541812173,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 98.48499438292409,
+     "center_exact_size_tie": 96.73224785165084,
+     "center_tied_plane": 95.20866099752085,
+     "first_tied_plane": 3.347135955831608
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 75.64031947122005,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 75.64031947122005,
+     "corner_tied_plane": 97.78297989534563,
+     "corner_exactly_tied_plane": 93.12861470669237,
+     "corner_every_plane_tied": 25.22721013494905,
+     "center_size_tie": 93.7620490223079,
+     "center_exact_size_tie": 92.50895070228587,
+     "center_tied_plane": 95.6623519691545,
+     "first_tied_plane": 2.0655466813549985
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 5493,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 5493,
+     "corner_tied_plane": 7101,
+     "corner_exactly_tied_plane": 6763,
+     "corner_every_plane_tied": 1832,
+     "center_size_tie": 6809,
+     "center_exact_size_tie": 6718,
+     "center_tied_plane": 6947,
+     "first_tied_plane": 150
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 88.233467867122,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 88.233467867122,
+      "corner_tied_plane": 97.17479043775225,
+      "corner_exactly_tied_plane": 93.97702576839491,
+      "corner_every_plane_tied": 32.19497050605402,
+      "center_size_tie": 91.64855634895996,
+      "center_exact_size_tie": 89.41322570630238,
+      "center_tied_plane": 96.11921763427506,
+      "first_tied_plane": 1.8317292766221671
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 64.75481722991354,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 64.75481722991354,
+      "corner_tied_plane": 88.74040563777353,
+      "corner_exactly_tied_plane": 76.19977138530318,
+      "corner_every_plane_tied": 18.287616610071275,
+      "center_size_tie": 86.3052913307807,
+      "center_exact_size_tie": 84.92217095902662,
+      "center_tied_plane": 85.70230175846068,
+      "first_tied_plane": 14.13164497078081
+     }
+    }
+   }
+  },
+  "3.0": {
+   "CT": {
+    "series": 169773,
+    "patients": 37454,
+    "collections": 100,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 29.77986872458417,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 29.73140715182469,
+     "corner_tied_plane": 76.44788891110406,
+     "corner_exactly_tied_plane": 72.31710129855578,
+     "corner_every_plane_tied": 4.535450132140839,
+     "center_size_tie": 47.5039891390406,
+     "center_exact_size_tie": 43.19137741294746,
+     "center_tied_plane": 55.21589590405127,
+     "first_tied_plane": 14.26726880079254
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 22.7398504042544,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 22.244800899303904,
+     "corner_tied_plane": 80.60657708163131,
+     "corner_exactly_tied_plane": 75.82140697440032,
+     "corner_every_plane_tied": 0.6506777893639207,
+     "center_size_tie": 52.625833141806474,
+     "center_exact_size_tie": 44.76568207911492,
+     "center_tied_plane": 55.00000000000001,
+     "first_tied_plane": 9.928514912415658
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 34.56262185388725,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 34.50254162911653,
+     "corner_tied_plane": 84.03044064721716,
+     "corner_exactly_tied_plane": 73.97583832529318,
+     "corner_every_plane_tied": 2.9739711261508015,
+     "center_size_tie": 51.08703975308205,
+     "center_exact_size_tie": 42.484376196450555,
+     "center_tied_plane": 65.50158152356381,
+     "first_tied_plane": 39.006791421486334
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 58678,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 58576,
+     "corner_tied_plane": 142661,
+     "corner_exactly_tied_plane": 125591,
+     "corner_every_plane_tied": 5049,
+     "center_size_tie": 86732,
+     "center_exact_size_tie": 72127,
+     "center_tied_plane": 111204,
+     "first_tied_plane": 66223
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 37.38452501735462,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 37.3524857158114,
+      "corner_tied_plane": 81.8817749773055,
+      "corner_exactly_tied_plane": 75.04939392321248,
+      "corner_every_plane_tied": 2.53644470550542,
+      "center_size_tie": 51.2522027019811,
+      "center_exact_size_tie": 41.88871682597319,
+      "center_tied_plane": 62.87712927858172,
+      "first_tied_plane": 38.925081433224754
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 28.31840020130711,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 28.310144417587225,
+      "corner_tied_plane": 74.22423335553593,
+      "corner_exactly_tied_plane": 69.26336044422735,
+      "corner_every_plane_tied": 4.175529309678817,
+      "center_size_tie": 46.78965717762503,
+      "center_exact_size_tie": 41.77731366744176,
+      "center_tied_plane": 55.70579056602112,
+      "first_tied_plane": 16.068255848575962
+     }
+    }
+   },
+   "MR": {
+    "series": 96526,
+    "patients": 8174,
+    "collections": 71,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 40.940754941890255,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 39.19591736139131,
+     "corner_tied_plane": 79.7756837335924,
+     "corner_exactly_tied_plane": 69.21678804495522,
+     "corner_every_plane_tied": 19.63731067245808,
+     "center_size_tie": 64.27210090877047,
+     "center_exact_size_tie": 62.46195784007159,
+     "center_tied_plane": 76.94391445499755,
+     "first_tied_plane": 33.608419440969
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 29.447852760736197,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 29.25170068027211,
+     "corner_tied_plane": 85.29411764705883,
+     "corner_exactly_tied_plane": 79.41176470588235,
+     "corner_every_plane_tied": 1.6129032258064515,
+     "center_size_tie": 62.31884057971014,
+     "center_exact_size_tie": 57.065217391304344,
+     "center_tied_plane": 79.93197278911565,
+     "first_tied_plane": 31.604938271604937
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 38.91801172741023,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 38.63311439404927,
+     "corner_tied_plane": 69.59472059341525,
+     "corner_exactly_tied_plane": 62.22882953815553,
+     "corner_every_plane_tied": 20.367569359550792,
+     "center_size_tie": 57.79582703105899,
+     "center_exact_size_tie": 56.33300872303835,
+     "center_tied_plane": 75.85624598553757,
+     "first_tied_plane": 43.850361560615795
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 37566,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 37291,
+     "corner_tied_plane": 67177,
+     "corner_exactly_tied_plane": 60067,
+     "corner_every_plane_tied": 19660,
+     "center_size_tie": 55788,
+     "center_exact_size_tie": 54376,
+     "center_tied_plane": 73221,
+     "first_tied_plane": 42327
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 34.670907756300466,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 33.69219476388549,
+      "corner_tied_plane": 72.49816491313922,
+      "corner_exactly_tied_plane": 64.68069488622461,
+      "corner_every_plane_tied": 16.57695130902863,
+      "center_size_tie": 59.591387325666744,
+      "center_exact_size_tie": 57.670663078052364,
+      "center_tied_plane": 73.33007095669196,
+      "first_tied_plane": 38.01076584291657
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 42.86468331595636,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 40.92597233452358,
+      "corner_tied_plane": 78.15087325418166,
+      "corner_exactly_tied_plane": 68.77915089905848,
+      "corner_every_plane_tied": 19.624656218127175,
+      "center_size_tie": 60.18165628147795,
+      "center_exact_size_tie": 58.35220371256737,
+      "center_tied_plane": 78.56995608707429,
+      "first_tied_plane": 32.47200543817258
+     }
+    }
+   },
+   "PT": {
+    "series": 4555,
+    "patients": 2215,
+    "collections": 40,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 6.341116723762817,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 6.341116723762817,
+     "corner_tied_plane": 53.312855783126025,
+     "corner_exactly_tied_plane": 52.51190921725411,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 37.4715213733181,
+     "center_exact_size_tie": 37.4715213733181,
+     "center_tied_plane": 43.79522362670626,
+     "first_tied_plane": 17.63929540160496
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 60.555555555555564,
+     "corner_exactly_tied_plane": 60.555555555555564,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 33.33333333333333,
+     "center_exact_size_tie": 33.33333333333333,
+     "center_tied_plane": 37.808349146110054,
+     "first_tied_plane": 1.7857142857142856
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 4.939626783754116,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 4.939626783754116,
+     "corner_tied_plane": 44.82985729967069,
+     "corner_exactly_tied_plane": 44.544456641053785,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 48.25466520307354,
+     "center_exact_size_tie": 48.25466520307354,
+     "center_tied_plane": 27.903402854006586,
+     "first_tied_plane": 20.8781558726674
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 225,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 225,
+     "corner_tied_plane": 2042,
+     "corner_exactly_tied_plane": 2029,
+     "corner_every_plane_tied": 0,
+     "center_size_tie": 2198,
+     "center_exact_size_tie": 2198,
+     "center_tied_plane": 1271,
+     "first_tied_plane": 951
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 2.979683972911964,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 2.979683972911964,
+      "corner_tied_plane": 30.970654627539503,
+      "corner_exactly_tied_plane": 30.744920993227993,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 58.82618510158013,
+      "center_exact_size_tie": 58.82618510158013,
+      "center_tied_plane": 23.927765237020317,
+      "first_tied_plane": 13.81489841986456
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 5.807792207792208,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 5.807792207792208,
+      "corner_tied_plane": 52.97502996555418,
+      "corner_exactly_tied_plane": 51.68715117767538,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 37.67842324474117,
+      "center_exact_size_tie": 37.67842324474117,
+      "center_tied_plane": 45.224644821233625,
+      "first_tied_plane": 18.714375833837053
+     }
+    }
+   },
+   "CT with a segmentation": {
+    "series": 137026,
+    "patients": 31241,
+    "collections": 58,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 34.11866974669958,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 34.11866974669958,
+     "corner_tied_plane": 77.76457123206887,
+     "corner_exactly_tied_plane": 74.41436453885736,
+     "corner_every_plane_tied": 4.629182314702045,
+     "center_size_tie": 50.59029188831998,
+     "center_exact_size_tie": 44.23198381916325,
+     "center_tied_plane": 52.022138326980674,
+     "first_tied_plane": 11.694476706782735
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 29.793764416138675,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 29.793764416138675,
+     "corner_tied_plane": 82.99061324372694,
+     "corner_exactly_tied_plane": 77.24887490901037,
+     "corner_every_plane_tied": 0.09746588693957114,
+     "center_size_tie": 52.972636815920396,
+     "center_exact_size_tie": 43.539766248574686,
+     "center_tied_plane": 54.660493827160494,
+     "first_tied_plane": 6.623931623931624
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 36.147154554610076,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 36.147154554610076,
+     "corner_tied_plane": 84.34457694160233,
+     "corner_exactly_tied_plane": 76.46505042838585,
+     "corner_every_plane_tied": 2.1769591172478218,
+     "center_size_tie": 50.771386452206144,
+     "center_exact_size_tie": 40.946243778552976,
+     "center_tied_plane": 64.76362150248858,
+     "first_tied_plane": 43.321705369783835
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 49531,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 49531,
+     "corner_tied_plane": 115574,
+     "corner_exactly_tied_plane": 104777,
+     "corner_every_plane_tied": 2983,
+     "center_size_tie": 69570,
+     "center_exact_size_tie": 56107,
+     "center_tied_plane": 88743,
+     "first_tied_plane": 59362
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 38.86239236900227,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 38.86239236900227,
+      "corner_tied_plane": 82.73422745750776,
+      "corner_exactly_tied_plane": 75.58336800998687,
+      "corner_every_plane_tied": 2.4294996959124227,
+      "center_size_tie": 51.67568259658781,
+      "center_exact_size_tie": 41.2886911430492,
+      "center_tied_plane": 64.40254793380493,
+      "first_tied_plane": 41.784834032201275
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 34.209424587488826,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 34.209424587488826,
+      "corner_tied_plane": 77.60357881994221,
+      "corner_exactly_tied_plane": 74.08239310862305,
+      "corner_every_plane_tied": 4.09244474549281,
+      "center_size_tie": 50.32332525672464,
+      "center_exact_size_tie": 43.16741634322324,
+      "center_tied_plane": 52.43157215330755,
+      "first_tied_plane": 13.21668625561937
+     }
+    }
+   },
+   "MR with a segmentation": {
+    "series": 7262,
+    "patients": 3221,
+    "collections": 16,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 38.95016654826321,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 38.95016654826321,
+     "corner_tied_plane": 80.0219192793127,
+     "corner_exactly_tied_plane": 67.58957474122583,
+     "corner_every_plane_tied": 21.163260400396496,
+     "center_size_tie": 66.55706327331782,
+     "center_exact_size_tie": 61.90886446871667,
+     "center_tied_plane": 77.40476982593185,
+     "first_tied_plane": 33.854582861660006
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 31.48286140089419,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 31.48286140089419,
+     "corner_tied_plane": 94.90940465918895,
+     "corner_exactly_tied_plane": 80.71818891491023,
+     "corner_every_plane_tied": 0.5553151160321066,
+     "center_size_tie": 69.2476580796253,
+     "center_exact_size_tie": 64.3658326143227,
+     "center_tied_plane": 85.37532355478861,
+     "first_tied_plane": 20.90311004784689
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 43.26631781878271,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 43.26631781878271,
+     "corner_tied_plane": 90.64995868906637,
+     "corner_exactly_tied_plane": 85.29330762875242,
+     "corner_every_plane_tied": 24.400991462407053,
+     "center_size_tie": 78.42192233544478,
+     "center_exact_size_tie": 76.90718810245112,
+     "center_tied_plane": 78.21536766730928,
+     "first_tied_plane": 20.435141834205453
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 3142,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 3142,
+     "corner_tied_plane": 6583,
+     "corner_exactly_tied_plane": 6194,
+     "corner_every_plane_tied": 1772,
+     "center_size_tie": 5695,
+     "center_exact_size_tie": 5585,
+     "center_tied_plane": 5680,
+     "first_tied_plane": 1484
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 53.741074200558835,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 53.741074200558835,
+      "corner_tied_plane": 84.81837938528408,
+      "corner_exactly_tied_plane": 79.35423781434338,
+      "corner_every_plane_tied": 40.360136603539274,
+      "center_size_tie": 73.67277243092207,
+      "center_exact_size_tie": 71.56162682396771,
+      "center_tied_plane": 81.09282831418814,
+      "first_tied_plane": 10.307357963365414
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 39.34378251499478,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 39.34378251499478,
+      "corner_tied_plane": 76.22297515069226,
+      "corner_exactly_tied_plane": 65.1581080450028,
+      "corner_every_plane_tied": 21.371505850660068,
+      "center_size_tie": 64.94174446846176,
+      "center_exact_size_tie": 60.400500754297646,
+      "center_tied_plane": 77.6282374052351,
+      "first_tied_plane": 34.68901883847933
+     }
+    }
+   }
+  },
+  "0.997": {
+   "CT": {
+    "series": 169773,
+    "patients": 37454,
+    "collections": 100,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 4.945622708244779,
+     "corner_exactly_tied_plane": 0.0005425935973955507,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 2.0685668669845785,
+     "first_tied_plane": 13.563601921911097
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 2.190026030963146,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.9648179443846981,
+     "first_tied_plane": 6.893327760300943
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 1.288190701701684,
+     "corner_exactly_tied_plane": 0.000589021811477679,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.8470133649049024,
+     "first_tied_plane": 6.88271986711668
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0,
+     "corner_tied_plane": 2187,
+     "corner_exactly_tied_plane": 1,
+     "corner_every_plane_tied": 0,
+     "center_size_tie": 0,
+     "center_exact_size_tie": 0,
+     "center_tied_plane": 1438,
+     "first_tied_plane": 11685
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 1.6286644951140066,
+      "corner_exactly_tied_plane": 0.0026699417952688632,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 1.0599668927217385,
+      "first_tied_plane": 8.906925829016927
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 4.614394067142836,
+      "corner_exactly_tied_plane": 0.0011173184357541898,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 1.9572124393497692,
+      "first_tied_plane": 13.95507135510385
+     }
+    }
+   },
+   "MR": {
+    "series": 96526,
+    "patients": 8174,
+    "collections": 71,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 2.92668621361628,
+     "corner_exactly_tied_plane": 0.0010559232011971152,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.887558996433172,
+     "first_tied_plane": 3.722448479982443
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.09639070365213666,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.0,
+     "first_tied_plane": 0.11614401858304298
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 1.3550753164950378,
+     "corner_exactly_tied_plane": 0.007251932121915338,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.5293910448998198,
+     "first_tied_plane": 1.1468412655657543
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0,
+     "corner_tied_plane": 1308,
+     "corner_exactly_tied_plane": 7,
+     "corner_every_plane_tied": 0,
+     "center_size_tie": 0,
+     "center_exact_size_tie": 0,
+     "center_tied_plane": 511,
+     "first_tied_plane": 1107
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 1.4803034010276486,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.31808172253486666,
+      "first_tied_plane": 2.0063616344506974
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 3.467887096083153,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.6698435927236673,
+      "first_tied_plane": 3.5531618409473364
+     }
+    }
+   },
+   "PT": {
+    "series": 4555,
+    "patients": 2215,
+    "collections": 40,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 7.224618485379568,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.3579817261826678,
+     "first_tied_plane": 23.051526995430706
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.0,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.0,
+     "first_tied_plane": 2.0811716816984593
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 6.169045005488474,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 1.5587266739846322,
+     "first_tied_plane": 29.396267837541163
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0,
+     "corner_tied_plane": 281,
+     "corner_exactly_tied_plane": 0,
+     "corner_every_plane_tied": 0,
+     "center_size_tie": 0,
+     "center_exact_size_tie": 0,
+     "center_tied_plane": 71,
+     "first_tied_plane": 1339
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 7.404063205417607,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 1.8961625282167043,
+      "first_tied_plane": 47.17832957110609
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 7.984292073275123,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.35293410293410293,
+      "first_tied_plane": 22.042048848702073
+     }
+    }
+   },
+   "CT with a segmentation": {
+    "series": 137026,
+    "patients": 31241,
+    "collections": 58,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 2.6854294686890827,
+     "corner_exactly_tied_plane": 0.004672460517708626,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 2.402829133162967,
+     "first_tied_plane": 14.972956223596375
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 1.6652661624851615,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.5525444143330323,
+     "first_tied_plane": 7.417582417582418
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.83268868681856,
+     "corner_exactly_tied_plane": 0.0007297885072905872,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.7195714681885189,
+     "first_tied_plane": 5.242800636375578
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0,
+     "corner_tied_plane": 1141,
+     "corner_exactly_tied_plane": 1,
+     "corner_every_plane_tied": 0,
+     "center_size_tie": 0,
+     "center_exact_size_tie": 0,
+     "center_tied_plane": 986,
+     "first_tied_plane": 7184
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 1.0755097468070804,
+      "corner_exactly_tied_plane": 0.003200921865497263,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.8738516692807529,
+      "first_tied_plane": 6.325021606222592
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 2.7612974698088846,
+      "corner_exactly_tied_plane": 0.005026641198351262,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 2.664179339406548,
+      "first_tied_plane": 14.875864220379093
+     }
+    }
+   },
+   "MR with a segmentation": {
+    "series": 7262,
+    "patients": 3221,
+    "collections": 16,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 1.5014076780742294,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.013412017167381975,
+     "first_tied_plane": 4.322907850871452
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.0,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.0,
+     "first_tied_plane": 0.0
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.6472046268245663,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.02754062241806665,
+     "first_tied_plane": 1.6248967226659323
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0,
+     "corner_tied_plane": 47,
+     "corner_exactly_tied_plane": 0,
+     "corner_every_plane_tied": 0,
+     "center_size_tie": 0,
+     "center_exact_size_tie": 0,
+     "center_tied_plane": 2,
+     "first_tied_plane": 118
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 0.8382489909965849,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.06209251785159888,
+      "first_tied_plane": 3.011487115802546
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 1.4269518602819335,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.015114873035066504,
+      "first_tied_plane": 4.01711135615631
+     }
+    }
+   }
+  },
+  "1.499": {
+   "CT": {
+    "series": 169773,
+    "patients": 37454,
+    "collections": 100,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 5.268739388060264,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 4.153889686262657,
+     "first_tied_plane": 4.2583471864395275
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 2.5112612612612613,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 1.0325919454724046,
+     "first_tied_plane": 1.6408703454463887
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 5.933216707014661,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 5.156296937675602,
+     "first_tied_plane": 1.4248437619645056
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0,
+     "corner_tied_plane": 10073,
+     "corner_exactly_tied_plane": 0,
+     "corner_every_plane_tied": 0,
+     "center_size_tie": 0,
+     "center_exact_size_tie": 0,
+     "center_tied_plane": 8754,
+     "first_tied_plane": 2419
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 5.540129225182891,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 4.741816628397501,
+      "first_tied_plane": 2.0531852405617554
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 5.264080738660604,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 4.20797630599833,
+      "first_tied_plane": 4.396392725748733
+     }
+    }
+   },
+   "MR": {
+    "series": 96526,
+    "patients": 8174,
+    "collections": 71,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.00017869204570227762,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.00017869204570227762,
+     "corner_tied_plane": 2.953159971858323,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 2.229046853732196,
+     "first_tied_plane": 1.471228895974582
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.0,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.0,
+     "first_tied_plane": 0.0
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 0.003107970909392288,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.003107970909392288,
+     "corner_tied_plane": 0.4527277624681433,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.2496736630545138,
+     "first_tied_plane": 0.49520336489650457
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 3,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 3,
+     "corner_tied_plane": 437,
+     "corner_exactly_tied_plane": 0,
+     "corner_every_plane_tied": 0,
+     "center_size_tie": 0,
+     "center_exact_size_tie": 0,
+     "center_tied_plane": 241,
+     "first_tied_plane": 478
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 0.5749938830437974,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.2813799853193051,
+      "first_tied_plane": 0.8074382187423538
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 3.1150361773569113,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 2.7068282447616014,
+      "first_tied_plane": 1.0800037757472212
+     }
+    }
+   },
+   "PT": {
+    "series": 4555,
+    "patients": 2215,
+    "collections": 40,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 5.530250874672062,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 1.761961459634322,
+     "first_tied_plane": 5.122071042716645
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.0,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.0,
+     "first_tied_plane": 0.0
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 5.79582875960483,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.43907793633369924,
+     "first_tied_plane": 1.8221734357848518
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0,
+     "corner_tied_plane": 264,
+     "corner_exactly_tied_plane": 0,
+     "corner_every_plane_tied": 0,
+     "center_size_tie": 0,
+     "center_exact_size_tie": 0,
+     "center_tied_plane": 20,
+     "first_tied_plane": 83
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 3.7020316027088036,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.27088036117381487,
+      "first_tied_plane": 1.489841986455982
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 5.541080447330447,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 1.8109668109668111,
+      "first_tied_plane": 4.18856721981722
+     }
+    }
+   },
+   "CT with a segmentation": {
+    "series": 137026,
+    "patients": 31241,
+    "collections": 58,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 3.915364853019452,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 2.8105811227217434,
+     "first_tied_plane": 5.257005699423707
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 2.835499185022223,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.9487893208823441,
+     "first_tied_plane": 1.5476190476190477
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 6.361566418052049,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 5.579233138236539,
+     "first_tied_plane": 1.1355509173441536
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0,
+     "corner_tied_plane": 8717,
+     "corner_exactly_tied_plane": 0,
+     "corner_every_plane_tied": 0,
+     "center_size_tie": 0,
+     "center_exact_size_tie": 0,
+     "center_tied_plane": 7645,
+     "first_tied_plane": 1556
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 5.6432252488716745,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 4.961428891520758,
+      "first_tied_plane": 1.3187798085848725
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 4.012900586256142,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 2.7450626449573363,
+      "first_tied_plane": 5.8812309197444135
+     }
+    }
+   },
+   "MR with a segmentation": {
+    "series": 7262,
+    "patients": 3221,
+    "collections": 16,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 2.3089345614641883,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 1.693013270882123,
+     "first_tied_plane": 0.1561588279026234
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.0,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.0,
+     "first_tied_plane": 0.0
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.2340952905535665,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.09639217846323327,
+     "first_tied_plane": 0.33048746901679976
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0,
+     "corner_tied_plane": 17,
+     "corner_exactly_tied_plane": 0,
+     "corner_every_plane_tied": 0,
+     "center_size_tie": 0,
+     "center_exact_size_tie": 0,
+     "center_tied_plane": 7,
+     "first_tied_plane": 24
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 0.12418503570319776,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.0,
+      "first_tied_plane": 0.5898789195901893
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 0.6632269385026738,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.0,
+      "first_tied_plane": 0.16775974564047164
+     }
+    }
+   }
+  },
+  "1.999": {
+   "CT": {
+    "series": 169773,
+    "patients": 37454,
+    "collections": 100,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 2.0227533014691863,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.384730724962388,
+     "first_tied_plane": 7.727900954743841
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.4402422205619145,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.0,
+     "first_tied_plane": 5.248214892893574
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.6526361671172684,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.059491202959245586,
+     "first_tied_plane": 10.127641026547213
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0,
+     "corner_tied_plane": 1108,
+     "corner_exactly_tied_plane": 0,
+     "corner_every_plane_tied": 0,
+     "center_size_tie": 0,
+     "center_exact_size_tie": 0,
+     "center_tied_plane": 101,
+     "first_tied_plane": 17194
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 0.643455972659796,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.06674854488172158,
+      "first_tied_plane": 10.861323223153734
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 2.3742518579185883,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.8174679463364722,
+      "first_tied_plane": 8.049239693639619
+     }
+    }
+   },
+   "MR": {
+    "series": 96526,
+    "patients": 8174,
+    "collections": 71,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.002105307480157477,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.002105307480157477,
+     "corner_tied_plane": 0.36645084816047746,
+     "corner_exactly_tied_plane": 0.002105307480157477,
+     "corner_every_plane_tied": 0.002105307480157477,
+     "center_size_tie": 0.008966779167250865,
+     "center_exact_size_tie": 0.002105307480157477,
+     "center_tied_plane": 0.03439245378309747,
+     "first_tied_plane": 4.200545969953198
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.0,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.0,
+     "first_tied_plane": 0.09900990099009901
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 0.0010359903031307628,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0010359903031307628,
+     "corner_tied_plane": 0.09841907879742245,
+     "corner_exactly_tied_plane": 0.0010359903031307628,
+     "corner_every_plane_tied": 0.0010359903031307628,
+     "center_size_tie": 0.017611835153222965,
+     "center_exact_size_tie": 0.0010359903031307628,
+     "center_tied_plane": 0.026935747881399828,
+     "first_tied_plane": 6.389988189710544
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 1,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 1,
+     "corner_tied_plane": 95,
+     "corner_exactly_tied_plane": 1,
+     "corner_every_plane_tied": 1,
+     "center_size_tie": 17,
+     "center_exact_size_tie": 1,
+     "center_tied_plane": 26,
+     "first_tied_plane": 6168
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 0.14680694886224616,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.012233912405187179,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.061169562025935896,
+      "first_tied_plane": 5.309517983851236
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 0.21420674011947866,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.01676727028839705,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.03940664958660131,
+      "first_tied_plane": 2.8574161940055918
+     }
+    }
+   },
+   "PT": {
+    "series": 4555,
+    "patients": 2215,
+    "collections": 40,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.07352941176470588,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.29411764705882354,
+     "first_tied_plane": 0.29411764705882354
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.0,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.0,
+     "first_tied_plane": 0.0
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.02195389681668496,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.08781558726673984,
+     "first_tied_plane": 0.08781558726673984
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0,
+     "corner_tied_plane": 1,
+     "corner_exactly_tied_plane": 0,
+     "corner_every_plane_tied": 0,
+     "center_size_tie": 0,
+     "center_exact_size_tie": 0,
+     "center_tied_plane": 4,
+     "first_tied_plane": 4
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 0.04514672686230248,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.09029345372460496,
+      "first_tied_plane": 0.09029345372460496
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 0.17857142857142858,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.35714285714285715,
+      "first_tied_plane": 0.35714285714285715
+     }
+    }
+   },
+   "CT with a segmentation": {
+    "series": 137026,
+    "patients": 31241,
+    "collections": 58,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 1.9403215759813912,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.08567082322184762,
+     "first_tied_plane": 9.723861588126917
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.0,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.0,
+     "first_tied_plane": 5.718215491883647
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.5568286310627181,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.012406404623939982,
+     "first_tied_plane": 10.994263862332696
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0,
+     "corner_tied_plane": 763,
+     "corner_exactly_tied_plane": 0,
+     "corner_every_plane_tied": 0,
+     "center_size_tie": 0,
+     "center_exact_size_tie": 0,
+     "center_tied_plane": 17,
+     "first_tied_plane": 15065
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 0.438526295573125,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.009602765596491791,
+      "first_tied_plane": 11.513715950193657
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 2.2849600557634733,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.05931436614054488,
+      "first_tied_plane": 9.265289911230406
+     }
+    }
+   },
+   "MR with a segmentation": {
+    "series": 7262,
+    "patients": 3221,
+    "collections": 16,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.4027458590183863,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.013412017167381975,
+     "first_tied_plane": 5.905649698888073
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.0,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.0,
+     "first_tied_plane": 0.0
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.33048746901679976,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.02754062241806665,
+     "first_tied_plane": 7.807766455521895
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0,
+     "corner_tied_plane": 24,
+     "corner_exactly_tied_plane": 0,
+     "corner_every_plane_tied": 0,
+     "center_size_tie": 0,
+     "center_exact_size_tie": 0,
+     "center_tied_plane": 2,
+     "first_tied_plane": 567
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 0.21732381248059607,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.06209251785159888,
+      "first_tied_plane": 2.9183483390251475
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 0.5370368397913121,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.015114873035066504,
+      "first_tied_plane": 6.331713461142891
+     }
+    }
+   }
+  },
+  "2.999": {
+   "CT": {
+    "series": 169773,
+    "patients": 37454,
+    "collections": 100,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 3.668835283808527,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 2.47831878476095,
+     "first_tied_plane": 1.029078710579428
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.7065903273416946,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.0,
+     "first_tied_plane": 0.0
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 1.2711090691688314,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.6803201922567192,
+     "first_tied_plane": 0.25681350980426804
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0,
+     "corner_tied_plane": 2158,
+     "corner_exactly_tied_plane": 0,
+     "corner_every_plane_tied": 0,
+     "center_size_tie": 0,
+     "center_exact_size_tie": 0,
+     "center_tied_plane": 1155,
+     "first_tied_plane": 436
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 1.4177390932877665,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.7929727131948524,
+      "first_tied_plane": 0.3177230736369947
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 3.656895514462454,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 2.3333013612859705,
+      "first_tied_plane": 1.3791887205497326
+     }
+    }
+   },
+   "MR": {
+    "series": 96526,
+    "patients": 8174,
+    "collections": 71,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 2.065962160730982,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.40491226703304817,
+     "first_tied_plane": 0.42578833774605185
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.0,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.0,
+     "first_tied_plane": 0.0
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 1.2545842570913537,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.5273190642935582,
+     "first_tied_plane": 0.14607463274143753
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0,
+     "corner_tied_plane": 1211,
+     "corner_exactly_tied_plane": 0,
+     "corner_every_plane_tied": 0,
+     "center_size_tie": 0,
+     "center_exact_size_tie": 0,
+     "center_tied_plane": 509,
+     "first_tied_plane": 141
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 1.223391240518718,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.5994617078541717,
+      "first_tied_plane": 0.07340347443112308
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 2.028726301504171,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.622484746161945,
+      "first_tied_plane": 0.31902406665924177
+     }
+    }
+   },
+   "PT": {
+    "series": 4555,
+    "patients": 2215,
+    "collections": 40,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 10.320168564659008,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 11.195306571115813,
+     "first_tied_plane": 9.014121297657884
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.0,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.0,
+     "first_tied_plane": 0.0
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 8.89132821075741,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 9.637760702524698,
+     "first_tied_plane": 4.544456641053787
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0,
+     "corner_tied_plane": 405,
+     "corner_exactly_tied_plane": 0,
+     "corner_every_plane_tied": 0,
+     "center_size_tie": 0,
+     "center_exact_size_tie": 0,
+     "center_tied_plane": 439,
+     "first_tied_plane": 207
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 9.480812641083523,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 10.067720090293454,
+      "first_tied_plane": 4.785553047404063
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 11.421291332444968,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 12.254799623046445,
+      "first_tied_plane": 8.106256982265046
+     }
+    }
+   },
+   "CT with a segmentation": {
+    "series": 137026,
+    "patients": 31241,
+    "collections": 58,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 1.4477617129140248,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.7850983564472929,
+     "first_tied_plane": 0.19622830266399463
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.0,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.0,
+     "first_tied_plane": 0.0
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.9246420387371739,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.45246887452016404,
+     "first_tied_plane": 0.22477486024550086
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0,
+     "corner_tied_plane": 1267,
+     "corner_exactly_tied_plane": 0,
+     "corner_every_plane_tied": 0,
+     "center_size_tie": 0,
+     "center_exact_size_tie": 0,
+     "center_tied_plane": 620,
+     "first_tied_plane": 308
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 0.8738516692807529,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.4481290611696168,
+      "first_tied_plane": 0.22726545245030566
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 1.7705981816153082,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.9680320842719525,
+      "first_tied_plane": 0.2522004046270607
+     }
+    }
+   },
+   "MR with a segmentation": {
+    "series": 7262,
+    "patients": 3221,
+    "collections": 16,
+    "mean_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 1.4231370908615628,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.9868421052631579,
+     "first_tied_plane": 0.0
+    },
+    "median_percent_over_collections": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.0,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.0,
+     "first_tied_plane": 0.0
+    },
+    "percent_of_series": {
+     "corner_tied_plane_in_every_30_mm": 0.0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+     "corner_tied_plane": 0.1101624896722666,
+     "corner_exactly_tied_plane": 0.0,
+     "corner_every_plane_tied": 0.0,
+     "center_size_tie": 0.0,
+     "center_exact_size_tie": 0.0,
+     "center_tied_plane": 0.04131093362709997,
+     "first_tied_plane": 0.0
+    },
+    "count": {
+     "corner_tied_plane_in_every_30_mm": 0,
+     "corner_tied_plane_in_every_30_mm_of_long_axes": 0,
+     "corner_tied_plane": 8,
+     "corner_exactly_tied_plane": 0,
+     "corner_every_plane_tied": 0,
+     "center_size_tie": 0,
+     "center_exact_size_tie": 0,
+     "center_tied_plane": 3,
+     "first_tied_plane": 0
+    },
+    "one_series_per_patient": {
+     "percent": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 0.06209251785159888,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.03104625892579944,
+      "first_tied_plane": 0.0
+     },
+     "mean_percent_over_collections": {
+      "corner_tied_plane_in_every_30_mm": 0.0,
+      "corner_tied_plane_in_every_30_mm_of_long_axes": 0.0,
+      "corner_tied_plane": 0.8522727272727272,
+      "corner_exactly_tied_plane": 0.0,
+      "corner_every_plane_tied": 0.0,
+      "center_size_tie": 0.0,
+      "center_exact_size_tie": 0.0,
+      "center_tied_plane": 0.5681818181818182,
+      "first_tied_plane": 0.0
+     }
+    }
+   }
+  }
+ },
+ "oblique_percent_of_series": {
+  "CT": 0.5006685397560271,
+  "MR": 26.826968899571103,
+  "PT": 0.0,
+  "CT with a segmentation": 0.00802767358019646,
+  "MR with a segmentation": 17.48829523547232
+ }
+}

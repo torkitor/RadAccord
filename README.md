@@ -12,6 +12,7 @@
 <p align="center">
   <a href="#try-it"><strong>Try it</strong></a> ·
   <a href="#native-integrations"><strong>Native integrations</strong></a> ·
+  <a href="#choose-a-target-spacing-without-rounding-ties"><strong>Avoid rounding ties</strong></a> ·
   <a href="docs/SAMPLING.md"><strong>Use your images</strong></a> ·
   <a href="docs/PROSPECTIVE_VALIDATION.md"><strong>Inspect the evidence</strong></a> ·
   <a href="#historical-full-grid-profile"><strong>Full-grid profile</strong></a> ·
@@ -103,6 +104,44 @@ independent audit byte for byte. Separately, all eight required CI jobs passed
 for commit [`9963d594`](https://github.com/torkitor/RadAccord/commit/9963d5940f5fa863b27c63932a704b822ddbfc41).
 That receipt identifies the tested commit; verification of the final publication
 commit is recorded separately when complete.
+
+## Choose a target spacing without rounding ties
+
+When a scan is resampled, the center of a new voxel can fall exactly on the face
+between two old ones. Rounding then decides which of the two a nearest-neighbor
+mask takes. Saving a prostate MRI scan as NIfTI instead of DICOM changed at least
+one mask that unmodified PyRadiomics resampled to 1 mm in 92 of 95 patients,
+although every voxel value was the same. At **0.997 mm, a prime number of
+micrometers, no mask changed.**
+
+```
+python tools/plan_spacing.py --source 0.5 0.5 3 --size 384 384 21 --target 1
+python tools/plan_spacing.py scan1.nii.gz scan2.nii.gz --target 1
+```
+
+Such ties are common. In the index of the Imaging Data Commons, every region that
+extends 30 mm along the axes contains one, exact or within 0.0001 voxel, in this
+share of the series (mean over collections, grid of PyRadiomics):
+
+| Target spacing | CT (169,773 series, 100 collections) | MRI (96,526 series, 71 collections) |
+| :--- | ---: | ---: |
+| 1 mm | 33.8% | 57.1% |
+| 1.5 mm | 17.3% | 32.4% |
+| 2 mm | 77.8% | 69.2% |
+| 3 mm | 29.8% | 40.9% |
+| 0.997, 1.499, 1.999 or 2.999 mm | none | 4 series in all |
+
+The script lists the ties of a planned target before anything is extracted and
+proposes a prime target with none or the fewest of them, usually 0.997, 1.499, 1.999
+or 2.999 mm. It assumes the grid of PyRadiomics; add `--grid center` for MIRP and
+`--grid first` for MONAI. Choose the target before a study and use it for every scan:
+features at 0.997 mm and at 1 mm are not interchangeable. Convert all scans with one
+converter as well, because the grid of PyRadiomics also depends on the order in which
+the rows are stored.
+
+[How to use the script, and what a tie-free target does not do](tools/README.md) ·
+[Protocol, frozen and timestamped before the runs](protocol/ties_2026-12/PROTOCOL.md) ·
+[Records and results](results/ties_2026_12/README.md)
 
 ## Native integrations
 
