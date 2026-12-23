@@ -275,3 +275,14 @@ This file is the deviation record required by Section 0.4 of `REVISION_PROTOCOL.
   No result, denominator, failed prediction, abstention, disclosure item or deviation is removed, and no experiment is pooled with another or with the frozen evaluation.
 - Changed files: none.
 - Results affected: none.
+
+### D19: Final numbers of figures and tables in the article
+- UTC time: 2026-12-23T08:08:11Z
+- Outcome of the affected arm seen before the change: yes. All outcomes of E0 to E6 and of the tie experiments had been seen. The change concerns the form of the report only.
+- Reason: The article was shortened to the usual length of the journal, and detail moved from it to Online Resource 1. Some figures and tables that D18 names therefore have other numbers or places:
+    - D18 (a): the timing of the further experiments relative to the primary results is stated in the Methods, the Limitations, the Abstract, the headings of the blocks of Table 1 and Online Resource 1, no longer in the note of Table 1.
+    - D18 (e): all five tables proposed for the main text are given in Online Resource 1: T-E1.1, T-E2.5, T-E3.2, T-E4.1 and T-E5.1 in Supplementary Tables F3 to F7. In the main text, Figs. 2b and 4b draw values of T-E3.2 and T-E4.1, Fig. 3 redraws F-E6 and Fig. 5 redraws the quantity of F-E1.
+    - D18 (g): the recommended use of features is given in Table 2 of the main text.
+  The other statements of D18 stand. No result, denominator, failed prediction, abstention, disclosure item or deviation is removed.
+- Changed files: none.
+- Results affected: none.
